@@ -1,0 +1,41 @@
+{
+  "version": "0.2",
+  "status": "finite tests only, NOT Lean kernel verification",
+  "S7": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+  ],
+  "O7": [
+    1,
+    3,
+    6,
+    8,
+    10
+  ],
+  "P5": [
+    0,
+    2,
+    4,
+    7,
+    9
+  ],
+  "unique_ocean_to_major_pent_rotation_semitones": [
+    6
+  ],
+  "collection_cases_checked": 12,
+  "distinct_address_tables_checked": 24,
+  "individual_transposition_label_checks": 3456,
+  "mode_invariance_table_checks": 144,
+  "pivoted_ocean_map_for_C_pent": {
+    "1": "4.",
+    "2": "5.",
+    "3": "6.",
+    "4": "1.",
+    "5": "2."
+  }
+}

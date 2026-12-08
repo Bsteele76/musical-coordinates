@@ -1,0 +1,202 @@
+{
+  "version": "v0.4 task-based efficiency study",
+  "prior_formal_build": {
+    "github_run_id": 48042248652,
+    "commit": "fe0c00e",
+    "lean_job": "success (user screenshot)",
+    "python_job": "success (user screenshot)",
+    "scope": "Lean modules in v0.3.1; not a proof of v0.4 comparative efficiency"
+  },
+  "chord_label_lengths": {
+    "corpus": "All 7 diatonic roots * 2 standard stack sizes * 12 collection rotations; 168 cases",
+    "information": "Declared collection + root + standard diatonic stack size; counts symbols, not exact voicing or construction intent beyond this subset",
+    "totals": {
+      "abs_quality": 540,
+      "rel_quality": 468,
+      "abs_stack": 408,
+      "rel_stack": 336,
+      "roman_chars": 444
+    },
+    "factorial": {
+      "combined_savings": 204,
+      "root_frame_component": 72,
+      "construction_component": 132,
+      "zero_interaction": true
+    },
+    "relative_stack_vs_abs_quality": {
+      "rel_stack_shorter": 104,
+      "equal": 44,
+      "abs_quality_shorter": 20
+    },
+    "relative_stack_vs_roman": {
+      "rel_stack_shorter": 84,
+      "equal": 60,
+      "roman_shorter": 24
+    },
+    "chord_pitch_parity_checks": 168
+  },
+  "pentatonic_12_origin_workflows": {
+    "task": "Produce unordered 5-element pitch-class set for each of 12 C=0 origins",
+    "all_methods_equal_sound_content": true,
+    "origins": 12,
+    "operations_sum_across_origins": {
+      "S7 subset (inspect 7 points)": {
+        "template_reads": 60,
+        "pitch_additions": 60,
+        "pitch_mod_reductions": 60,
+        "subset_membership_checks": 84,
+        "pivot_additions": 0,
+        "pivot_mod_reductions": 0,
+        "point_reindex_lookups": 0,
+        "bitmask_rotations": 0,
+        "extracted_setbits": 0
+      },
+      "P5 direct 5-point template": {
+        "template_reads": 60,
+        "pitch_additions": 60,
+        "pitch_mod_reductions": 60,
+        "subset_membership_checks": 0,
+        "pivot_additions": 0,
+        "pivot_mod_reductions": 0,
+        "point_reindex_lookups": 0,
+        "bitmask_rotations": 0,
+        "extracted_setbits": 0
+      },
+      "S7 oceans +6 pivot/reindex": {
+        "template_reads": 60,
+        "pitch_additions": 60,
+        "pitch_mod_reductions": 60,
+        "subset_membership_checks": 0,
+        "pivot_additions": 12,
+        "pivot_mod_reductions": 12,
+        "point_reindex_lookups": 60,
+        "bitmask_rotations": 0,
+        "extracted_setbits": 0
+      },
+      "12-bit precompiled mask": {
+        "template_reads": 0,
+        "pitch_additions": 0,
+        "pitch_mod_reductions": 0,
+        "subset_membership_checks": 0,
+        "pivot_additions": 0,
+        "pivot_mod_reductions": 0,
+        "point_reindex_lookups": 0,
+        "bitmask_rotations": 12,
+        "extracted_setbits": 60
+      }
+    },
+    "important_semantic_limit": "P5 degree labels and author-declared construction not provided by the bitmask alone; costs have different units"
+  },
+  "ordinal_32_segment_chain": {
+    "segments": 32,
+    "literal_ordinal": {
+      "additions": 31,
+      "per_join_endpoint_subtractions": 31,
+      "boundary_conversions": 0
+    },
+    "optimized_conventional_signed_internal": {
+      "additions": 31,
+      "per_join_endpoint_subtractions": 0,
+      "input_ordinal_to_signed_conversions": 32,
+      "final_signed_to_ordinal_conversion": 1
+    },
+    "direct_signed_internal": {
+      "additions": 31,
+      "per_join_endpoint_subtractions": 0,
+      "input_ordinal_to_signed_conversions": 0,
+      "final_signed_to_ordinal_conversion": 1
+    },
+    "qualification": "Different source encodings; no universal time or cognitive cost implied."
+  },
+  "transposition_materialized_24_events_12_keys": {
+    "source_events": 24,
+    "including_original_keys": 12,
+    "materialized_absolute_new_event_labels": 264,
+    "collection_relative_new_event_labels": 0,
+    "conventional_Roman_or_relative_quality_new_event_labels": 0,
+    "deferred_absolute_plus_transposition_metadata_new_event_labels": 0,
+    "all_renderers_event_outputs": 288,
+    "qualification": "Counts rewritten source labels in the named materialization workflow, not sound-generation arithmetic or human recognition time."
+  },
+  "numeric_vs_letter_absolute_labels": {
+    "labels": "12 exact pitch classes (enharmonic spellings intentionally discarded)",
+    "one_based_clock_characters": 15,
+    "canonical_sharp_letter_characters": 17,
+    "per_label": [
+      {
+        "clock": 1,
+        "sharp_name": "A",
+        "clock_len": 1,
+        "sharp_name_len": 1
+      },
+      {
+        "clock": 2,
+        "sharp_name": "A#",
+        "clock_len": 1,
+        "sharp_name_len": 2
+      },
+      {
+        "clock": 3,
+        "sharp_name": "B",
+        "clock_len": 1,
+        "sharp_name_len": 1
+      },
+      {
+        "clock": 4,
+        "sharp_name": "C",
+        "clock_len": 1,
+        "sharp_name_len": 1
+      },
+      {
+        "clock": 5,
+        "sharp_name": "C#",
+        "clock_len": 1,
+        "sharp_name_len": 2
+      },
+      {
+        "clock": 6,
+        "sharp_name": "D",
+        "clock_len": 1,
+        "sharp_name_len": 1
+      },
+      {
+        "clock": 7,
+        "sharp_name": "D#",
+        "clock_len": 1,
+        "sharp_name_len": 2
+      },
+      {
+        "clock": 8,
+        "sharp_name": "E",
+        "clock_len": 1,
+        "sharp_name_len": 1
+      },
+      {
+        "clock": 9,
+        "sharp_name": "F",
+        "clock_len": 1,
+        "sharp_name_len": 1
+      },
+      {
+        "clock": 10,
+        "sharp_name": "F#",
+        "clock_len": 2,
+        "sharp_name_len": 2
+      },
+      {
+        "clock": 11,
+        "sharp_name": "G",
+        "clock_len": 2,
+        "sharp_name_len": 1
+      },
+      {
+        "clock": 12,
+        "sharp_name": "G#",
+        "clock_len": 2,
+        "sharp_name_len": 2
+      }
+    ],
+    "qualification": "Number strings do not retain diatonic/enharmonic spelling; equal-information requirement is only pitch-class identity."
+  },
+  "general_caution": "Cost categories are not directly commensurate. No learning or time advantage is inferred."
+}

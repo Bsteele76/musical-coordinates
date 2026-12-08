@@ -1,0 +1,11 @@
+name = "MusicalCoordinates"
+version = "0.5.2"
+defaultTargets = ["MusicalCoordinates"]
+
+[[lean_lib]]
+name = "MusicalCoordinates"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
