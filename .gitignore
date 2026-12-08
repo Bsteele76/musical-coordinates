@@ -1,0 +1,11 @@
+# Generated tooling and test artifacts
+.lake/
+__pycache__/
+*.py[cod]
+*.olean
+*.ilean
+*.c
+.pytest_cache/
+.venv/
+.DS_Store
+Thumbs.db
