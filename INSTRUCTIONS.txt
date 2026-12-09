@@ -1,0 +1,18 @@
+Musical Coordinates v0.11 — Lean list-proof repair candidate
+
+What the screenshot tells us:
+- Python job passed.
+- Lean build stopped in MusicalCoordinates/GeneralChordConstruction.lean.
+- The shown goal left the tail of a List.map expression unresolved.
+- The unused `ih` argument is a secondary linter warning.
+
+Change: replace the list round-trip proof scripts (near original lines 71–90) with explicit one-cell unfolding followed by induction and the established tone-level round-trip lemmas. No mathematical definitions were changed.
+
+GitHub Desktop:
+1. Extract the ZIP.
+2. Repository > Show in Explorer in musical-coordinates.
+3. Copy ONLY the new MusicalCoordinates/GeneralChordConstruction.lean from the extracted folder over the existing file of the same name in the repository's MusicalCoordinates folder.
+4. GitHub Desktop: select the changed file, put Fix Lean list round-trip proofs in top Summary, Commit 1 file to main, and Push origin.
+5. Check Actions again. If Lean still fails, copy or screenshot all error messages including the very first error above the visible lines.
+
+Honest status: This repair was derived from the source and CI screenshot but has NOT been checked with a Lean compiler locally. Only a successful GitHub Action will verify it.

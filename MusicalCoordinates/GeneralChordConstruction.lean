@@ -74,9 +74,17 @@ theorem decode_encode_tones (root : PitchClass) (source : Fin 7)
   induction notes with
   | nil => rfl
   | cons n ns ih =>
+    -- Unfold a single list cell instead of asking `simp` to rewrite a
+    -- composed map across the entire tail. The induction hypothesis then
+    -- identifies the tail, while `realize_offsetFor` handles the head.
+    change (⟨n.step,
+       realizeTone root source
+         ⟨n.step, offsetFor root source n.step n.pitch⟩⟩ : IndexedPitch)
+       :: decodeTones root source (encodeTones root source ns) = n :: ns
+    rw [ih]
     cases n with
     | mk step pitch =>
-      simp [encodeTones, decodeTones, realize_offsetFor, ih]
+      simp only [realize_offsetFor]
 
 /-- No author-selected diatonic step or alteration is lost in the reverse. -/
 theorem encode_decode_tones (root : PitchClass) (source : Fin 7)
@@ -85,9 +93,15 @@ theorem encode_decode_tones (root : PitchClass) (source : Fin 7)
   induction instructions with
   | nil => rfl
   | cons i is ih =>
+    -- A single decoded instruction expands to one list cell. Prove the
+    -- tail via induction and recover the head's alteration algebraically.
+    change (⟨i.step,
+       offsetFor root source i.step (realizeTone root source i)⟩ : ToneInstruction)
+       :: encodeTones root source (decodeTones root source is) = i :: is
+    rw [ih]
     cases i with
     | mk step alteration =>
-      simp [encodeTones, decodeTones, offsetFor_realize, ih]
+      simp only [offsetFor_realize]
 
 /-- Full intended chord: the selected source point is not inferred from sound. -/
 structure Meaning where
