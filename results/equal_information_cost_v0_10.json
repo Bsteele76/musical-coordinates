@@ -1,0 +1,40 @@
+{
+  "version": "v0.10",
+  "status": "local Python evidence, Lean file is candidate until GitHub green",
+  "domain": "12 collections x 7 modes x 12 roots x 7 source points x 2 stack sizes; tick=120",
+  "meaning_fields": [
+    "collection",
+    "modal_center",
+    "onset_tick",
+    "root",
+    "source_point",
+    "jumps"
+  ],
+  "sound": "root-ordered pitch classes, no registered voicing",
+  "unicode_codepoint_cost": {
+    "events": 14112,
+    "total_codepoints": {
+      "coordinate": 178752,
+      "absolute_annotated": 178752,
+      "relative_annotated": 178752,
+      "quality_annotated": 203952
+    },
+    "head_to_head": {
+      "tie": 7252,
+      "coordinate_shorter": 3430,
+      "absolute_shorter": 3430
+    },
+    "example_C_parent_A_major_Ionian_source": {
+      "coordinate": "4:6@120|6/12",
+      "absolute_annotated": "4:6@120|A~12",
+      "relative_annotated": "4:6@120|6~12",
+      "quality_annotated": "4:6@120|A~12"
+    }
+  },
+  "full_roundtrips_per_encoding": 14112,
+  "transposition_note_rewrites_for_24_events_11_keys": 264,
+  "relative_chord_token_rewrites_for_24_events_11_keys": 0,
+  "source_free_not_admissible_for_full_meaning": true,
+  "conventional_annotation_is_experimental": true,
+  "claim_not_made": "universal shorter notation, full construction language, or cognitive improvement"
+}

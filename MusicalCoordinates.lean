@@ -8,3 +8,5 @@ import MusicalCoordinates.ChordCensus
 import MusicalCoordinates.SemanticEquivalence
 import MusicalCoordinates.ExpressiveCompleteness
 import MusicalCoordinates.ConstructionPerspectives
+
+import MusicalCoordinates.EqualInformationCosts
