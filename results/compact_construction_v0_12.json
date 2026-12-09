@@ -1,0 +1,54 @@
+{
+  "version": "v0.12 candidate",
+  "meaning_fields": [
+    "collection",
+    "modal_center",
+    "onset",
+    "duration",
+    "sounding root",
+    "selected source",
+    "ordered authored per-tone steps",
+    "ordered sounding pitches"
+  ],
+  "canonical_rooted_source_cases_exhaustively_decoded_at_one_context": 123816,
+  "possible_context_variants_by_independent_12x7_factor": 10400544,
+  "source_selected_sounding_pitches_are_not_unique_composer_intents": true,
+  "comparators": "min-length of indexed or positional coordinate; equally optimized source-annotated star; relative; v0.11 explicit forms",
+  "definition_of_characters": "Unicode code points including repeated event metadata",
+  "canonical_corpus_C_collection_La_mode_onset120_duration48": {
+    "events": 123816,
+    "total_codepoints": {
+      "coordinate_sparse": 3748046,
+      "star_sparse": 3748046,
+      "relative_sparse": 3748046,
+      "coordinate_full_v11": 4968194,
+      "star_full_v11": 4624851
+    },
+    "win_counts": {
+      "tie": 123816
+    },
+    "compression_counts": {
+      "compact_shorter_than_v11_coordinate": 123816,
+      "nonzero_chromatic_alteration": 555360
+    },
+    "examples": {
+      "source_1": {
+        "coordinate_sparse": "4:6@120+48|6/12",
+        "star_sparse": "4:6@120+48|A~12",
+        "relative_sparse": "4:6@120+48|6~12",
+        "coordinate_full_v11": "4:6@120+48|6/1[2:+0,4:+0]",
+        "star_full_v11": "4:6@120+48|A~1[2:C#,4:E]"
+      },
+      "source_4": {
+        "coordinate_sparse": "4:6@120+48|6/42",
+        "star_sparse": "4:6@120+48|A~42",
+        "relative_sparse": "4:6@120+48|6~42",
+        "coordinate_full_v11": "4:6@120+48|6/4[2:+0,4:+0]",
+        "star_full_v11": "4:6@120+48|A~4[2:C#,4:E]"
+      }
+    }
+  },
+  "domain_limitation": "single pitch-class roots, 3..7 distinct sounding notes, 7 source points; no registered voicing",
+  "proof_status": "Python checked locally; new Lean theorem candidate until CI build succeeds",
+  "claims_not_made": "universal minimal notation, actual historical chord vocabulary equivalence, human-learning advantage"
+}
