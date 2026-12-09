@@ -12,3 +12,4 @@ import MusicalCoordinates.ConstructionPerspectives
 import MusicalCoordinates.EqualInformationCosts
 import MusicalCoordinates.GeneralChordConstruction
 import MusicalCoordinates.CompactConstruction
+import MusicalCoordinates.PassageFrames

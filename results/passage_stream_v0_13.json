@@ -1,0 +1,228 @@
+{
+  "version": "v0.13 research candidate",
+  "corpus": "five constructed passages; not a transcription or representative population sample",
+  "cases": {
+    "steady_frame_16": {
+      "events": 16,
+      "frame_runs": 1,
+      "frame_reuses": 15,
+      "comparators": {
+        "coordinate_sparse": {
+          "v0_12_full_packets_chars": 314,
+          "v0_12_segmented_shared_frame_chars": 270,
+          "v0_12_best_available_chars": 270,
+          "v0_13_frame_change_chars": 269,
+          "chars_saved_vs_best_v0_12": 1,
+          "percent_saved_vs_best_v0_12": 0.37,
+          "chars_saved": 45,
+          "percent_saved_vs_full_packets": 14.331
+        },
+        "star_sparse": {
+          "v0_12_full_packets_chars": 314,
+          "v0_12_segmented_shared_frame_chars": 270,
+          "v0_12_best_available_chars": 270,
+          "v0_13_frame_change_chars": 269,
+          "chars_saved_vs_best_v0_12": 1,
+          "percent_saved_vs_best_v0_12": 0.37,
+          "chars_saved": 45,
+          "percent_saved_vs_full_packets": 14.331
+        },
+        "relative_sparse": {
+          "v0_12_full_packets_chars": 314,
+          "v0_12_segmented_shared_frame_chars": 270,
+          "v0_12_best_available_chars": 270,
+          "v0_13_frame_change_chars": 269,
+          "chars_saved_vs_best_v0_12": 1,
+          "percent_saved_vs_best_v0_12": 0.37,
+          "chars_saved": 45,
+          "percent_saved_vs_full_packets": 14.331
+        }
+      },
+      "all_schemes_exact_roundtrip": true,
+      "coordinate_vs_optimized_star": "tie"
+    },
+    "modal_changes_16": {
+      "events": 16,
+      "frame_runs": 4,
+      "frame_reuses": 12,
+      "comparators": {
+        "coordinate_sparse": {
+          "v0_12_full_packets_chars": 314,
+          "v0_12_segmented_shared_frame_chars": 285,
+          "v0_12_best_available_chars": 285,
+          "v0_13_frame_change_chars": 278,
+          "chars_saved_vs_best_v0_12": 7,
+          "percent_saved_vs_best_v0_12": 2.456,
+          "chars_saved": 36,
+          "percent_saved_vs_full_packets": 11.465
+        },
+        "star_sparse": {
+          "v0_12_full_packets_chars": 314,
+          "v0_12_segmented_shared_frame_chars": 285,
+          "v0_12_best_available_chars": 285,
+          "v0_13_frame_change_chars": 278,
+          "chars_saved_vs_best_v0_12": 7,
+          "percent_saved_vs_best_v0_12": 2.456,
+          "chars_saved": 36,
+          "percent_saved_vs_full_packets": 11.465
+        },
+        "relative_sparse": {
+          "v0_12_full_packets_chars": 314,
+          "v0_12_segmented_shared_frame_chars": 285,
+          "v0_12_best_available_chars": 285,
+          "v0_13_frame_change_chars": 278,
+          "chars_saved_vs_best_v0_12": 7,
+          "percent_saved_vs_best_v0_12": 2.456,
+          "chars_saved": 36,
+          "percent_saved_vs_full_packets": 11.465
+        }
+      },
+      "all_schemes_exact_roundtrip": true,
+      "coordinate_vs_optimized_star": "tie"
+    },
+    "mixed_frames_24": {
+      "events": 24,
+      "frame_runs": 4,
+      "frame_reuses": 20,
+      "comparators": {
+        "coordinate_sparse": {
+          "v0_12_full_packets_chars": 496,
+          "v0_12_segmented_shared_frame_chars": 438,
+          "v0_12_best_available_chars": 438,
+          "v0_13_frame_change_chars": 431,
+          "chars_saved_vs_best_v0_12": 7,
+          "percent_saved_vs_best_v0_12": 1.598,
+          "chars_saved": 65,
+          "percent_saved_vs_full_packets": 13.105
+        },
+        "star_sparse": {
+          "v0_12_full_packets_chars": 496,
+          "v0_12_segmented_shared_frame_chars": 438,
+          "v0_12_best_available_chars": 438,
+          "v0_13_frame_change_chars": 431,
+          "chars_saved_vs_best_v0_12": 7,
+          "percent_saved_vs_best_v0_12": 1.598,
+          "chars_saved": 65,
+          "percent_saved_vs_full_packets": 13.105
+        },
+        "relative_sparse": {
+          "v0_12_full_packets_chars": 496,
+          "v0_12_segmented_shared_frame_chars": 438,
+          "v0_12_best_available_chars": 438,
+          "v0_13_frame_change_chars": 431,
+          "chars_saved_vs_best_v0_12": 7,
+          "percent_saved_vs_best_v0_12": 1.598,
+          "chars_saved": 65,
+          "percent_saved_vs_full_packets": 13.105
+        }
+      },
+      "all_schemes_exact_roundtrip": true,
+      "coordinate_vs_optimized_star": "tie"
+    },
+    "every_event_changes_12": {
+      "events": 12,
+      "frame_runs": 12,
+      "frame_reuses": 0,
+      "comparators": {
+        "coordinate_sparse": {
+          "v0_12_full_packets_chars": 230,
+          "v0_12_segmented_shared_frame_chars": 253,
+          "v0_12_best_available_chars": 230,
+          "v0_13_frame_change_chars": 230,
+          "chars_saved_vs_best_v0_12": 0,
+          "percent_saved_vs_best_v0_12": 0.0,
+          "chars_saved": 0,
+          "percent_saved_vs_full_packets": 0.0
+        },
+        "star_sparse": {
+          "v0_12_full_packets_chars": 226,
+          "v0_12_segmented_shared_frame_chars": 249,
+          "v0_12_best_available_chars": 226,
+          "v0_13_frame_change_chars": 226,
+          "chars_saved_vs_best_v0_12": 0,
+          "percent_saved_vs_best_v0_12": 0.0,
+          "chars_saved": 0,
+          "percent_saved_vs_full_packets": 0.0
+        },
+        "relative_sparse": {
+          "v0_12_full_packets_chars": 230,
+          "v0_12_segmented_shared_frame_chars": 253,
+          "v0_12_best_available_chars": 230,
+          "v0_13_frame_change_chars": 230,
+          "chars_saved_vs_best_v0_12": 0,
+          "percent_saved_vs_best_v0_12": 0.0,
+          "chars_saved": 0,
+          "percent_saved_vs_full_packets": 0.0
+        }
+      },
+      "all_schemes_exact_roundtrip": true,
+      "coordinate_vs_optimized_star": "star_shorter"
+    },
+    "returning_frames_18": {
+      "events": 18,
+      "frame_runs": 6,
+      "frame_reuses": 12,
+      "comparators": {
+        "coordinate_sparse": {
+          "v0_12_full_packets_chars": 361,
+          "v0_12_segmented_shared_frame_chars": 336,
+          "v0_12_best_available_chars": 336,
+          "v0_13_frame_change_chars": 325,
+          "chars_saved_vs_best_v0_12": 11,
+          "percent_saved_vs_best_v0_12": 3.274,
+          "chars_saved": 36,
+          "percent_saved_vs_full_packets": 9.972
+        },
+        "star_sparse": {
+          "v0_12_full_packets_chars": 361,
+          "v0_12_segmented_shared_frame_chars": 336,
+          "v0_12_best_available_chars": 336,
+          "v0_13_frame_change_chars": 325,
+          "chars_saved_vs_best_v0_12": 11,
+          "percent_saved_vs_best_v0_12": 3.274,
+          "chars_saved": 36,
+          "percent_saved_vs_full_packets": 9.972
+        },
+        "relative_sparse": {
+          "v0_12_full_packets_chars": 361,
+          "v0_12_segmented_shared_frame_chars": 336,
+          "v0_12_best_available_chars": 336,
+          "v0_13_frame_change_chars": 325,
+          "chars_saved_vs_best_v0_12": 11,
+          "percent_saved_vs_best_v0_12": 3.274,
+          "chars_saved": 36,
+          "percent_saved_vs_full_packets": 9.972
+        }
+      },
+      "all_schemes_exact_roundtrip": true,
+      "coordinate_vs_optimized_star": "tie"
+    }
+  },
+  "transposition": {
+    "semitones": 1,
+    "events": 24,
+    "coordinate_chord_bodies_rewritten": 0,
+    "absolute_star_chord_bodies_rewritten": 24,
+    "coordinate_packet_headers_change": true,
+    "meaning_preserved_under_decode_for_shifted_passage": true
+  },
+  "meaning_fields": [
+    "collection",
+    "modal_center",
+    "onset_tick",
+    "duration_ticks",
+    "sounding_root",
+    "source_point",
+    "ordered_authored_steps",
+    "ordered_sounding_pitches"
+  ],
+  "conclusion_limitations": [
+    "all three optimized encodings can use the same frame-change elision",
+    "v0.12 already had a shared-frame stream, so full-packet savings are not wholly new",
+    "star_sparse is a custom annotated comparator, not established chord-symbol shorthand",
+    "no registered pitch, per-voice articulation, dynamics, DAW channel or note-off information",
+    "character counts are Python measurements, not Lean proofs or human cognition measurements",
+    "controlled examples are not naturalistic music statistics"
+  ],
+  "formal_status": "Lean file is a candidate; no local Lean compiler confirmation"
+}
