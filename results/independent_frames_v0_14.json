@@ -1,0 +1,503 @@
+{
+  "version": "v0.14 research candidate",
+  "topic": "independent collection and modal-center inheritance",
+  "corpus": "eleven constructed event passages, not real recordings",
+  "case_count": 11,
+  "total_events_in_examples": 196,
+  "all_7056_ordered_frame_pairs_roundtrip_all_schemes": true,
+  "comparison": "each scheme against its own lossless v0.13 encoder",
+  "meaning_fields": [
+    "collection",
+    "modal_center",
+    "onset_tick",
+    "duration_ticks",
+    "sounding_root",
+    "source_point",
+    "ordered_authored_steps",
+    "ordered_sounding_pitch_classes"
+  ],
+  "cases": {
+    "steady_frame_16": {
+      "events": 16,
+      "frame_transitions": {
+        "first_full": 1,
+        "same_both": 15,
+        "modal_only": 0,
+        "collection_only": 0,
+        "both_changed": 0
+      },
+      "comparators": {
+        "coordinate_sparse": {
+          "v0_12_full_packets_chars": 314,
+          "v0_12_segmented_shared_frame_chars": 270,
+          "v0_13_chars": 269,
+          "v0_14_chars": 269,
+          "saved_vs_v0_13": 0,
+          "percent_saved_vs_v0_13": 0.0,
+          "saved_vs_v0_12_full_packets": 45,
+          "equal_information_roundtrip": true
+        },
+        "star_sparse": {
+          "v0_12_full_packets_chars": 314,
+          "v0_12_segmented_shared_frame_chars": 270,
+          "v0_13_chars": 269,
+          "v0_14_chars": 269,
+          "saved_vs_v0_13": 0,
+          "percent_saved_vs_v0_13": 0.0,
+          "saved_vs_v0_12_full_packets": 45,
+          "equal_information_roundtrip": true
+        },
+        "relative_sparse": {
+          "v0_12_full_packets_chars": 314,
+          "v0_12_segmented_shared_frame_chars": 270,
+          "v0_13_chars": 269,
+          "v0_14_chars": 269,
+          "saved_vs_v0_13": 0,
+          "percent_saved_vs_v0_13": 0.0,
+          "saved_vs_v0_12_full_packets": 45,
+          "equal_information_roundtrip": true
+        }
+      },
+      "same_savings_for_all_three_comparators": true
+    },
+    "modal_changes_16": {
+      "events": 16,
+      "frame_transitions": {
+        "first_full": 1,
+        "same_both": 12,
+        "modal_only": 3,
+        "collection_only": 0,
+        "both_changed": 0
+      },
+      "comparators": {
+        "coordinate_sparse": {
+          "v0_12_full_packets_chars": 314,
+          "v0_12_segmented_shared_frame_chars": 285,
+          "v0_13_chars": 278,
+          "v0_14_chars": 275,
+          "saved_vs_v0_13": 3,
+          "percent_saved_vs_v0_13": 1.079,
+          "saved_vs_v0_12_full_packets": 39,
+          "equal_information_roundtrip": true
+        },
+        "star_sparse": {
+          "v0_12_full_packets_chars": 314,
+          "v0_12_segmented_shared_frame_chars": 285,
+          "v0_13_chars": 278,
+          "v0_14_chars": 275,
+          "saved_vs_v0_13": 3,
+          "percent_saved_vs_v0_13": 1.079,
+          "saved_vs_v0_12_full_packets": 39,
+          "equal_information_roundtrip": true
+        },
+        "relative_sparse": {
+          "v0_12_full_packets_chars": 314,
+          "v0_12_segmented_shared_frame_chars": 285,
+          "v0_13_chars": 278,
+          "v0_14_chars": 275,
+          "saved_vs_v0_13": 3,
+          "percent_saved_vs_v0_13": 1.079,
+          "saved_vs_v0_12_full_packets": 39,
+          "equal_information_roundtrip": true
+        }
+      },
+      "same_savings_for_all_three_comparators": true
+    },
+    "mixed_frames_24": {
+      "events": 24,
+      "frame_transitions": {
+        "first_full": 1,
+        "same_both": 20,
+        "modal_only": 0,
+        "collection_only": 0,
+        "both_changed": 3
+      },
+      "comparators": {
+        "coordinate_sparse": {
+          "v0_12_full_packets_chars": 496,
+          "v0_12_segmented_shared_frame_chars": 438,
+          "v0_13_chars": 431,
+          "v0_14_chars": 431,
+          "saved_vs_v0_13": 0,
+          "percent_saved_vs_v0_13": 0.0,
+          "saved_vs_v0_12_full_packets": 65,
+          "equal_information_roundtrip": true
+        },
+        "star_sparse": {
+          "v0_12_full_packets_chars": 496,
+          "v0_12_segmented_shared_frame_chars": 438,
+          "v0_13_chars": 431,
+          "v0_14_chars": 431,
+          "saved_vs_v0_13": 0,
+          "percent_saved_vs_v0_13": 0.0,
+          "saved_vs_v0_12_full_packets": 65,
+          "equal_information_roundtrip": true
+        },
+        "relative_sparse": {
+          "v0_12_full_packets_chars": 496,
+          "v0_12_segmented_shared_frame_chars": 438,
+          "v0_13_chars": 431,
+          "v0_14_chars": 431,
+          "saved_vs_v0_13": 0,
+          "percent_saved_vs_v0_13": 0.0,
+          "saved_vs_v0_12_full_packets": 65,
+          "equal_information_roundtrip": true
+        }
+      },
+      "same_savings_for_all_three_comparators": true
+    },
+    "every_event_changes_12": {
+      "events": 12,
+      "frame_transitions": {
+        "first_full": 1,
+        "same_both": 0,
+        "modal_only": 0,
+        "collection_only": 0,
+        "both_changed": 11
+      },
+      "comparators": {
+        "coordinate_sparse": {
+          "v0_12_full_packets_chars": 230,
+          "v0_12_segmented_shared_frame_chars": 253,
+          "v0_13_chars": 230,
+          "v0_14_chars": 230,
+          "saved_vs_v0_13": 0,
+          "percent_saved_vs_v0_13": 0.0,
+          "saved_vs_v0_12_full_packets": 0,
+          "equal_information_roundtrip": true
+        },
+        "star_sparse": {
+          "v0_12_full_packets_chars": 226,
+          "v0_12_segmented_shared_frame_chars": 249,
+          "v0_13_chars": 226,
+          "v0_14_chars": 226,
+          "saved_vs_v0_13": 0,
+          "percent_saved_vs_v0_13": 0.0,
+          "saved_vs_v0_12_full_packets": 0,
+          "equal_information_roundtrip": true
+        },
+        "relative_sparse": {
+          "v0_12_full_packets_chars": 230,
+          "v0_12_segmented_shared_frame_chars": 253,
+          "v0_13_chars": 230,
+          "v0_14_chars": 230,
+          "saved_vs_v0_13": 0,
+          "percent_saved_vs_v0_13": 0.0,
+          "saved_vs_v0_12_full_packets": 0,
+          "equal_information_roundtrip": true
+        }
+      },
+      "same_savings_for_all_three_comparators": true
+    },
+    "returning_frames_18": {
+      "events": 18,
+      "frame_transitions": {
+        "first_full": 1,
+        "same_both": 12,
+        "modal_only": 0,
+        "collection_only": 0,
+        "both_changed": 5
+      },
+      "comparators": {
+        "coordinate_sparse": {
+          "v0_12_full_packets_chars": 361,
+          "v0_12_segmented_shared_frame_chars": 336,
+          "v0_13_chars": 325,
+          "v0_14_chars": 325,
+          "saved_vs_v0_13": 0,
+          "percent_saved_vs_v0_13": 0.0,
+          "saved_vs_v0_12_full_packets": 36,
+          "equal_information_roundtrip": true
+        },
+        "star_sparse": {
+          "v0_12_full_packets_chars": 361,
+          "v0_12_segmented_shared_frame_chars": 336,
+          "v0_13_chars": 325,
+          "v0_14_chars": 325,
+          "saved_vs_v0_13": 0,
+          "percent_saved_vs_v0_13": 0.0,
+          "saved_vs_v0_12_full_packets": 36,
+          "equal_information_roundtrip": true
+        },
+        "relative_sparse": {
+          "v0_12_full_packets_chars": 361,
+          "v0_12_segmented_shared_frame_chars": 336,
+          "v0_13_chars": 325,
+          "v0_14_chars": 325,
+          "saved_vs_v0_13": 0,
+          "percent_saved_vs_v0_13": 0.0,
+          "saved_vs_v0_12_full_packets": 36,
+          "equal_information_roundtrip": true
+        }
+      },
+      "same_savings_for_all_three_comparators": true
+    },
+    "collection_changes_16": {
+      "events": 16,
+      "frame_transitions": {
+        "first_full": 1,
+        "same_both": 12,
+        "modal_only": 0,
+        "collection_only": 3,
+        "both_changed": 0
+      },
+      "comparators": {
+        "coordinate_sparse": {
+          "v0_12_full_packets_chars": 312,
+          "v0_12_segmented_shared_frame_chars": 283,
+          "v0_13_chars": 276,
+          "v0_14_chars": 273,
+          "saved_vs_v0_13": 3,
+          "percent_saved_vs_v0_13": 1.087,
+          "saved_vs_v0_12_full_packets": 39,
+          "equal_information_roundtrip": true
+        },
+        "star_sparse": {
+          "v0_12_full_packets_chars": 306,
+          "v0_12_segmented_shared_frame_chars": 277,
+          "v0_13_chars": 270,
+          "v0_14_chars": 267,
+          "saved_vs_v0_13": 3,
+          "percent_saved_vs_v0_13": 1.111,
+          "saved_vs_v0_12_full_packets": 39,
+          "equal_information_roundtrip": true
+        },
+        "relative_sparse": {
+          "v0_12_full_packets_chars": 312,
+          "v0_12_segmented_shared_frame_chars": 283,
+          "v0_13_chars": 276,
+          "v0_14_chars": 273,
+          "saved_vs_v0_13": 3,
+          "percent_saved_vs_v0_13": 1.087,
+          "saved_vs_v0_12_full_packets": 39,
+          "equal_information_roundtrip": true
+        }
+      },
+      "same_savings_for_all_three_comparators": true
+    },
+    "alternating_modal_18": {
+      "events": 18,
+      "frame_transitions": {
+        "first_full": 1,
+        "same_both": 0,
+        "modal_only": 17,
+        "collection_only": 0,
+        "both_changed": 0
+      },
+      "comparators": {
+        "coordinate_sparse": {
+          "v0_12_full_packets_chars": 353,
+          "v0_12_segmented_shared_frame_chars": 388,
+          "v0_13_chars": 353,
+          "v0_14_chars": 336,
+          "saved_vs_v0_13": 17,
+          "percent_saved_vs_v0_13": 4.816,
+          "saved_vs_v0_12_full_packets": 17,
+          "equal_information_roundtrip": true
+        },
+        "star_sparse": {
+          "v0_12_full_packets_chars": 353,
+          "v0_12_segmented_shared_frame_chars": 388,
+          "v0_13_chars": 353,
+          "v0_14_chars": 336,
+          "saved_vs_v0_13": 17,
+          "percent_saved_vs_v0_13": 4.816,
+          "saved_vs_v0_12_full_packets": 17,
+          "equal_information_roundtrip": true
+        },
+        "relative_sparse": {
+          "v0_12_full_packets_chars": 353,
+          "v0_12_segmented_shared_frame_chars": 388,
+          "v0_13_chars": 353,
+          "v0_14_chars": 336,
+          "saved_vs_v0_13": 17,
+          "percent_saved_vs_v0_13": 4.816,
+          "saved_vs_v0_12_full_packets": 17,
+          "equal_information_roundtrip": true
+        }
+      },
+      "same_savings_for_all_three_comparators": true
+    },
+    "alternating_collection_18": {
+      "events": 18,
+      "frame_transitions": {
+        "first_full": 1,
+        "same_both": 0,
+        "modal_only": 0,
+        "collection_only": 17,
+        "both_changed": 0
+      },
+      "comparators": {
+        "coordinate_sparse": {
+          "v0_12_full_packets_chars": 359,
+          "v0_12_segmented_shared_frame_chars": 394,
+          "v0_13_chars": 359,
+          "v0_14_chars": 342,
+          "saved_vs_v0_13": 17,
+          "percent_saved_vs_v0_13": 4.735,
+          "saved_vs_v0_12_full_packets": 17,
+          "equal_information_roundtrip": true
+        },
+        "star_sparse": {
+          "v0_12_full_packets_chars": 353,
+          "v0_12_segmented_shared_frame_chars": 388,
+          "v0_13_chars": 353,
+          "v0_14_chars": 336,
+          "saved_vs_v0_13": 17,
+          "percent_saved_vs_v0_13": 4.816,
+          "saved_vs_v0_12_full_packets": 17,
+          "equal_information_roundtrip": true
+        },
+        "relative_sparse": {
+          "v0_12_full_packets_chars": 359,
+          "v0_12_segmented_shared_frame_chars": 394,
+          "v0_13_chars": 359,
+          "v0_14_chars": 342,
+          "saved_vs_v0_13": 17,
+          "percent_saved_vs_v0_13": 4.735,
+          "saved_vs_v0_12_full_packets": 17,
+          "equal_information_roundtrip": true
+        }
+      },
+      "same_savings_for_all_three_comparators": true
+    },
+    "alternating_both_18": {
+      "events": 18,
+      "frame_transitions": {
+        "first_full": 1,
+        "same_both": 0,
+        "modal_only": 0,
+        "collection_only": 0,
+        "both_changed": 17
+      },
+      "comparators": {
+        "coordinate_sparse": {
+          "v0_12_full_packets_chars": 359,
+          "v0_12_segmented_shared_frame_chars": 394,
+          "v0_13_chars": 359,
+          "v0_14_chars": 359,
+          "saved_vs_v0_13": 0,
+          "percent_saved_vs_v0_13": 0.0,
+          "saved_vs_v0_12_full_packets": 0,
+          "equal_information_roundtrip": true
+        },
+        "star_sparse": {
+          "v0_12_full_packets_chars": 353,
+          "v0_12_segmented_shared_frame_chars": 388,
+          "v0_13_chars": 353,
+          "v0_14_chars": 353,
+          "saved_vs_v0_13": 0,
+          "percent_saved_vs_v0_13": 0.0,
+          "saved_vs_v0_12_full_packets": 0,
+          "equal_information_roundtrip": true
+        },
+        "relative_sparse": {
+          "v0_12_full_packets_chars": 359,
+          "v0_12_segmented_shared_frame_chars": 394,
+          "v0_13_chars": 359,
+          "v0_14_chars": 359,
+          "saved_vs_v0_13": 0,
+          "percent_saved_vs_v0_13": 0.0,
+          "saved_vs_v0_12_full_packets": 0,
+          "equal_information_roundtrip": true
+        }
+      },
+      "same_savings_for_all_three_comparators": true
+    },
+    "interleaved_transitions_32": {
+      "events": 32,
+      "frame_transitions": {
+        "first_full": 1,
+        "same_both": 0,
+        "modal_only": 8,
+        "collection_only": 8,
+        "both_changed": 15
+      },
+      "comparators": {
+        "coordinate_sparse": {
+          "v0_12_full_packets_chars": 665,
+          "v0_12_segmented_shared_frame_chars": 728,
+          "v0_13_chars": 665,
+          "v0_14_chars": 647,
+          "saved_vs_v0_13": 18,
+          "percent_saved_vs_v0_13": 2.707,
+          "saved_vs_v0_12_full_packets": 18,
+          "equal_information_roundtrip": true
+        },
+        "star_sparse": {
+          "v0_12_full_packets_chars": 654,
+          "v0_12_segmented_shared_frame_chars": 717,
+          "v0_13_chars": 654,
+          "v0_14_chars": 636,
+          "saved_vs_v0_13": 18,
+          "percent_saved_vs_v0_13": 2.752,
+          "saved_vs_v0_12_full_packets": 18,
+          "equal_information_roundtrip": true
+        },
+        "relative_sparse": {
+          "v0_12_full_packets_chars": 665,
+          "v0_12_segmented_shared_frame_chars": 728,
+          "v0_13_chars": 665,
+          "v0_14_chars": 647,
+          "saved_vs_v0_13": 18,
+          "percent_saved_vs_v0_13": 2.707,
+          "saved_vs_v0_12_full_packets": 18,
+          "equal_information_roundtrip": true
+        }
+      },
+      "same_savings_for_all_three_comparators": true
+    },
+    "two_digit_clock_collection_only_8": {
+      "events": 8,
+      "frame_transitions": {
+        "first_full": 1,
+        "same_both": 0,
+        "modal_only": 0,
+        "collection_only": 7,
+        "both_changed": 0
+      },
+      "comparators": {
+        "coordinate_sparse": {
+          "v0_12_full_packets_chars": 156,
+          "v0_12_segmented_shared_frame_chars": 171,
+          "v0_13_chars": 156,
+          "v0_14_chars": 149,
+          "saved_vs_v0_13": 7,
+          "percent_saved_vs_v0_13": 4.487,
+          "saved_vs_v0_12_full_packets": 7,
+          "equal_information_roundtrip": true
+        },
+        "star_sparse": {
+          "v0_12_full_packets_chars": 152,
+          "v0_12_segmented_shared_frame_chars": 167,
+          "v0_13_chars": 152,
+          "v0_14_chars": 145,
+          "saved_vs_v0_13": 7,
+          "percent_saved_vs_v0_13": 4.605,
+          "saved_vs_v0_12_full_packets": 7,
+          "equal_information_roundtrip": true
+        },
+        "relative_sparse": {
+          "v0_12_full_packets_chars": 156,
+          "v0_12_segmented_shared_frame_chars": 171,
+          "v0_13_chars": 156,
+          "v0_14_chars": 149,
+          "saved_vs_v0_13": 7,
+          "percent_saved_vs_v0_13": 4.487,
+          "saved_vs_v0_12_full_packets": 7,
+          "equal_information_roundtrip": true
+        }
+      },
+      "same_savings_for_all_three_comparators": true
+    }
+  },
+  "conclusion_limitations": [
+    "This result compresses unchanged frame declarations; same technique works for the custom annotated star and relative comparators.",
+    "New savings relative to v0.13 occur only when exactly one frame component changes.",
+    "Savings are lengths of omitted characters in specified event-string grammars, not a statement about human learning.",
+    "Selected synthetic schedules are not representative of natural music or real harmonic analysis.",
+    "These models do not encode octave/register, dynamics, instrumentation, voicing or all DAW/MIDI metadata.",
+    "Lean formalizes typed packets, not the string parser, Python arithmetic or optimality against every possible notation."
+  ],
+  "formal_status": "Lean source candidate awaiting GitHub Lean 4 verification"
+}
