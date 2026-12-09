@@ -1,4 +1,4 @@
--- Root library. Earlier modules and v0.7 remain in the build graph.
+-- Root library. Earlier verified modules remain in the build graph.
 import MusicalCoordinates.PointsAndDistances
 import MusicalCoordinates.PentatonicRotation
 import MusicalCoordinates.Addresses
@@ -7,3 +7,4 @@ import MusicalCoordinates.EfficiencyCosts
 import MusicalCoordinates.ChordCensus
 import MusicalCoordinates.SemanticEquivalence
 import MusicalCoordinates.ExpressiveCompleteness
+import MusicalCoordinates.ConstructionPerspectives

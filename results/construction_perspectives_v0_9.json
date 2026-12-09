@@ -1,0 +1,34 @@
+{
+  "version": "v0.9 candidate",
+  "information_domain": "collection, modal, sounding root, source point, onset tick",
+  "sound_domain": "root-ordered pitch classes only (triads)",
+  "source_templates": {
+    "0,4,7": [
+      0,
+      3,
+      4
+    ],
+    "0,3,7": [
+      1,
+      2,
+      5
+    ],
+    "0,3,6": [
+      6
+    ]
+  },
+  "full_source_context_meanings": 7056,
+  "contextual_note_time_labels": 3024,
+  "excess_full_meanings_over_contextual_note_labels": 4032,
+  "full_meanings_in_ambiguous_contextual_note_groups": 6048,
+  "contextual_label_multiplicities": {
+    "3": 2016,
+    "1": 1008
+  },
+  "bare_root_and_sound_labels": 36,
+  "all_full_meaning_roundtrips": 7056,
+  "major_source_count": 3,
+  "minimum_fixed_bits_to_identify_one_of_three_equal_sound_major_sources": 2,
+  "minimum_fixed_bits_to_identify_one_of_two_equal_sound_sources": 1,
+  "claim_not_made": "universally shorter notation or exhaustive construction grammar"
+}
