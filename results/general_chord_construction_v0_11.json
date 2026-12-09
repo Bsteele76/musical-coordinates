@@ -1,0 +1,67 @@
+{
+  "version": "v0.11 candidate",
+  "domain": "unique 3..7 pitch-class sets, sounding root, 7 construction sources",
+  "rooted_pitch_class_sets": 17688,
+  "source_selected_cases_exhaustively_parsed_at_one_context": 123816,
+  "contextual_cases_from_count_only": 10400544,
+  "contextual_count_factors": "17688 rooted sets * 7 sources * 12 collections * 7 modal centers",
+  "information_preserved": [
+    "collection",
+    "independent modal center",
+    "sounding root",
+    "source perspective",
+    "ordered authored diatonic steps",
+    "sounding pitches",
+    "onset tick",
+    "duration ticks"
+  ],
+  "source_relative_signed_alterations": {
+    "minimum": -6,
+    "maximum": 5,
+    "observed_counts": {
+      "-6": 52848,
+      "-5": 59160,
+      "-4": 63000,
+      "-3": 77040,
+      "-2": 80244,
+      "-1": 49788,
+      "0": 33228,
+      "1": 26952,
+      "2": 32520,
+      "3": 31356,
+      "4": 33996,
+      "5": 48456
+    }
+  },
+  "character_count_one_C_collection_fixed_mode_tick_duration": {
+    "events": 123816,
+    "total_unicode_codepoints": {
+      "coordinate": 4968194,
+      "star_annotated": 4624851,
+      "relative_annotated": 4968194
+    },
+    "head_to_head": {
+      "star_shorter": 122157,
+      "tie": 1659
+    }
+  },
+  "A_major_from_two_source_perspectives": {
+    "1": {
+      "coordinate": "4:6@120+48|6/1[2:+0,4:+0]",
+      "star_annotated": "4:6@120+48|A~1[2:C#,4:E]",
+      "relative_annotated": "4:6@120+48|6~1[2:+0,4:+0]"
+    },
+    "4": {
+      "coordinate": "4:6@120+48|6/4[2:+0,4:+0]",
+      "star_annotated": "4:6@120+48|A~4[2:C#,4:E]",
+      "relative_annotated": "4:6@120+48|6~4[2:+0,4:+0]"
+    }
+  },
+  "limitations": [
+    "general per-tone chromatic alterations are a fallback, not all conceivable compositional algorithms",
+    "every source-selected perspective here means one of the seven declared diatonic template origins",
+    "pitch classes exclude octave/register, duplicate notes, MIDI note-offs and voices",
+    "fixed context census is not representative of music and does not establish optimal code length",
+    "full Lean module needs GitHub Actions kernel verification"
+  ]
+}

@@ -10,3 +10,4 @@ import MusicalCoordinates.ExpressiveCompleteness
 import MusicalCoordinates.ConstructionPerspectives
 
 import MusicalCoordinates.EqualInformationCosts
+import MusicalCoordinates.GeneralChordConstruction
