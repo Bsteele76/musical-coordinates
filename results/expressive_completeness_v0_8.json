@@ -1,0 +1,22 @@
+{
+  "version": "v0.8 candidate",
+  "all_mask_parent_mode_roundtrips_including_empty": 344064,
+  "rooted_3_to_7_cases_counted_by_independent_enumeration": 1485792,
+  "nonempty_mask_parent_mode_roundtrips": 343980,
+  "intent_collision_kept_distinct": true,
+  "registered_midi_and_tick_example": true,
+  "counts": {
+    "nonempty_pitch_class_sets": 4095,
+    "chromatic_3_to_7_sets": 3223,
+    "diatonic_3_to_7_sets_per_collection": 99,
+    "contextual_1_to_12": 343980,
+    "contextual_3_to_7": 270732,
+    "contextual_strict_diatonic_3_to_7": 8316,
+    "rooted_contextual_3_to_7": 1485792
+  },
+  "claims_not_proved": [
+    "all conceivable construction procedures have formally specified syntax and semantics",
+    "universal superiority in symbol counts or human cognition",
+    "arbitrary registered MIDI voices are constrained consistently with a separately supplied pitch mask"
+  ]
+}

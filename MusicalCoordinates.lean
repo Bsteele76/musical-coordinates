@@ -1,4 +1,4 @@
--- Root Lean library: verified foundations plus proposed semantic-equivalence proof.
+-- Root library. Earlier modules and v0.7 remain in the build graph.
 import MusicalCoordinates.PointsAndDistances
 import MusicalCoordinates.PentatonicRotation
 import MusicalCoordinates.Addresses
@@ -6,3 +6,4 @@ import MusicalCoordinates.ReferenceFrames
 import MusicalCoordinates.EfficiencyCosts
 import MusicalCoordinates.ChordCensus
 import MusicalCoordinates.SemanticEquivalence
+import MusicalCoordinates.ExpressiveCompleteness
