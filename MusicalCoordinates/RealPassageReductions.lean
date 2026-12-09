@@ -50,7 +50,7 @@ subsequent event may inherit both coordinates without erasing its payload. -/
 theorem repeated_frame_reuses_header (payload : List Nat) (c m : Nat) :
     V14.encodeOne (some (c, m))
       (⟨(c, m), payload⟩ : ReducedEvent) = .inheritBoth payload := by
-  exact V14.same_frame_inherits_both _
+  exact V14.same_frame_inherits_both (⟨(c, m), payload⟩ : ReducedEvent)
 
 end V15
 end MusicalCoordinates
