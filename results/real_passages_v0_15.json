@@ -1,0 +1,568 @@
+{
+  "version": "v0.15 research candidate",
+  "project": "Musical Coordinates",
+  "scope": "Reproducible REAL-score excerpts; lossless only relative to analytical pitch-class reductions, NOT full scores",
+  "input_type": "published ABC monophonic scores and printed chord-label annotations; no audio analysis",
+  "source_reference_dates": "accessed 2026-12-09",
+  "source_points_are": "deterministic analyst-specified Ionian source (1), not composer intent",
+  "modal_centers_are": "declared analytical context, not proven perceptual tonic",
+  "three_competing_strong_schemes": [
+    "coordinate_sparse",
+    "star_sparse",
+    "relative_sparse"
+  ],
+  "important_boundaries": [
+    "Melody windows are sets of distinct pitch classes, NOT complete melodies or simultaneous chords.",
+    "Chord tags describe the published setting, not an actual sounding accompaniment or original compositional instructions.",
+    "Durations and event onsets are derived from the limited scored ABC data; each window loses internal note timing.",
+    "v0.14 relative and custom star schemes all preserve the SAME reduced Meaning object.",
+    "Our optimized relative_sparse comparator is a distinct strong encoding, NOT conventional Roman numeral nomenclature.",
+    "Scores do not establish a modal change within a work merely because a chromatic tone occurs.",
+    "A uniform frame through a single work means v0.14 should tie v0.13.",
+    "Lean source formalizes typed stream properties, not ABC transcription fidelity, Python parser, or character counts."
+  ],
+  "scores": {
+    "ode_to_joy_16_bars": {
+      "title": "Ode to Joy, opening melody",
+      "source": "https://smile-pi.github.io/smilepi_music/",
+      "written_bars_including_pickup": 16,
+      "pitched_note_attacks": 62,
+      "score_chord_tag_count": 0,
+      "observed_pitch_classes": [
+        2,
+        4,
+        6,
+        7,
+        9
+      ],
+      "chromatic_outside_declared_collection": [],
+      "chord_tag_pitches_outside_declared_collection": [],
+      "declared_parent_collection_pc": 2,
+      "declared_modal_center": 1,
+      "analyses": {
+        "melody_bar_windows": {
+          "events": 8,
+          "frame_changes": {
+            "first_full": 1,
+            "same_both": 7,
+            "modal_only": 0,
+            "collection_only": 0,
+            "both_changed": 0
+          },
+          "written_events": [
+            {
+              "onset": 0,
+              "duration": 192,
+              "root_pc": 6,
+              "sound_pcs": [
+                4,
+                6,
+                7,
+                9
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "6:1@0+192|3/13(-3,-4,-1)"
+            },
+            {
+              "onset": 192,
+              "duration": 192,
+              "root_pc": 2,
+              "sound_pcs": [
+                2,
+                4,
+                6
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "6:1@192+192|1/12(-2,-3)"
+            },
+            {
+              "onset": 384,
+              "duration": 192,
+              "root_pc": 6,
+              "sound_pcs": [
+                4,
+                6,
+                7,
+                9
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "6:1@384+192|3/13(-3,-4,-1)"
+            },
+            {
+              "onset": 576,
+              "duration": 192,
+              "root_pc": 2,
+              "sound_pcs": [
+                2,
+                4,
+                6
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "6:1@576+192|1/12(-2,-3)"
+            }
+          ],
+          "comparators": {
+            "coordinate_sparse": {
+              "v0_12_full_event_chars": 209,
+              "v0_13_chars": 188,
+              "v0_14_chars": 188,
+              "savings_vs_v0_12_chars": 21,
+              "savings_vs_v0_13_chars": 0,
+              "transposition_invariant_bodies": 88,
+              "transposition_checks": 88,
+              "v0_14_roundtrip": true
+            },
+            "star_sparse": {
+              "v0_12_full_event_chars": 212,
+              "v0_13_chars": 191,
+              "v0_14_chars": 191,
+              "savings_vs_v0_12_chars": 21,
+              "savings_vs_v0_13_chars": 0,
+              "transposition_invariant_bodies": 0,
+              "transposition_checks": 88,
+              "v0_14_roundtrip": true
+            },
+            "relative_sparse": {
+              "v0_12_full_event_chars": 209,
+              "v0_13_chars": 188,
+              "v0_14_chars": 188,
+              "savings_vs_v0_12_chars": 21,
+              "savings_vs_v0_13_chars": 0,
+              "transposition_invariant_bodies": 88,
+              "transposition_checks": 88,
+              "v0_14_roundtrip": true
+            }
+          }
+        }
+      }
+    },
+    "amazing_grace_16_bars": {
+      "title": "Amazing Grace, selected hymn melody with chord tags",
+      "source": "https://github.com/rjl20/abc-tunebook/blob/master/Combined_Tunebook.abc#L2522-L2538",
+      "written_bars_including_pickup": 17,
+      "pitched_note_attacks": 34,
+      "score_chord_tag_count": 14,
+      "observed_pitch_classes": [
+        2,
+        4,
+        7,
+        9,
+        11
+      ],
+      "chromatic_outside_declared_collection": [],
+      "chord_tag_pitches_outside_declared_collection": [
+        6
+      ],
+      "declared_parent_collection_pc": 0,
+      "declared_modal_center": 1,
+      "analyses": {
+        "melody_bar_windows": {
+          "events": 7,
+          "frame_changes": {
+            "first_full": 1,
+            "same_both": 6,
+            "modal_only": 0,
+            "collection_only": 0,
+            "both_changed": 0
+          },
+          "written_events": [
+            {
+              "onset": 24,
+              "duration": 144,
+              "root_pc": 7,
+              "sound_pcs": [
+                7,
+                9,
+                11
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "4:1@24+144|5/12(-2,-3)"
+            },
+            {
+              "onset": 168,
+              "duration": 144,
+              "root_pc": 7,
+              "sound_pcs": [
+                2,
+                4,
+                7
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "4:1@168+144|5/12(+3,+2)"
+            },
+            {
+              "onset": 312,
+              "duration": 144,
+              "root_pc": 7,
+              "sound_pcs": [
+                7,
+                9,
+                11
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "4:1@312+144|5/12(-2,-3)"
+            },
+            {
+              "onset": 456,
+              "duration": 216,
+              "root_pc": 2,
+              "sound_pcs": [
+                2,
+                7,
+                11
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "4:1@456+216|2/12(+1,+2)"
+            }
+          ],
+          "comparators": {
+            "coordinate_sparse": {
+              "v0_12_full_event_chars": 169,
+              "v0_13_chars": 151,
+              "v0_14_chars": 151,
+              "savings_vs_v0_12_chars": 18,
+              "savings_vs_v0_13_chars": 0,
+              "transposition_invariant_bodies": 77,
+              "transposition_checks": 77,
+              "v0_14_roundtrip": true
+            },
+            "star_sparse": {
+              "v0_12_full_event_chars": 169,
+              "v0_13_chars": 151,
+              "v0_14_chars": 151,
+              "savings_vs_v0_12_chars": 18,
+              "savings_vs_v0_13_chars": 0,
+              "transposition_invariant_bodies": 0,
+              "transposition_checks": 77,
+              "v0_14_roundtrip": true
+            },
+            "relative_sparse": {
+              "v0_12_full_event_chars": 169,
+              "v0_13_chars": 151,
+              "v0_14_chars": 151,
+              "savings_vs_v0_12_chars": 18,
+              "savings_vs_v0_13_chars": 0,
+              "transposition_invariant_bodies": 77,
+              "transposition_checks": 77,
+              "v0_14_roundtrip": true
+            }
+          }
+        },
+        "score_chord_tags": {
+          "events": 14,
+          "frame_changes": {
+            "first_full": 1,
+            "same_both": 13,
+            "modal_only": 0,
+            "collection_only": 0,
+            "both_changed": 0
+          },
+          "written_events": [
+            {
+              "onset": 24,
+              "duration": 72,
+              "root_pc": 7,
+              "sound_pcs": [
+                2,
+                7,
+                11
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "4:1@24+72|5/12"
+            },
+            {
+              "onset": 96,
+              "duration": 72,
+              "root_pc": 7,
+              "sound_pcs": [
+                2,
+                5,
+                7,
+                11
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "4:1@96+72|5/13{3=-1}"
+            },
+            {
+              "onset": 168,
+              "duration": 72,
+              "root_pc": 0,
+              "sound_pcs": [
+                0,
+                4,
+                7
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "4:1@168+72|1/12"
+            },
+            {
+              "onset": 240,
+              "duration": 144,
+              "root_pc": 7,
+              "sound_pcs": [
+                2,
+                7,
+                11
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "4:1@240+144|5/12"
+            }
+          ],
+          "comparators": {
+            "coordinate_sparse": {
+              "v0_12_full_event_chars": 245,
+              "v0_13_chars": 206,
+              "v0_14_chars": 206,
+              "savings_vs_v0_12_chars": 39,
+              "savings_vs_v0_13_chars": 0,
+              "transposition_invariant_bodies": 154,
+              "transposition_checks": 154,
+              "v0_14_roundtrip": true
+            },
+            "star_sparse": {
+              "v0_12_full_event_chars": 245,
+              "v0_13_chars": 206,
+              "v0_14_chars": 206,
+              "savings_vs_v0_12_chars": 39,
+              "savings_vs_v0_13_chars": 0,
+              "transposition_invariant_bodies": 0,
+              "transposition_checks": 154,
+              "v0_14_roundtrip": true
+            },
+            "relative_sparse": {
+              "v0_12_full_event_chars": 245,
+              "v0_13_chars": 206,
+              "v0_14_chars": 206,
+              "savings_vs_v0_12_chars": 39,
+              "savings_vs_v0_13_chars": 0,
+              "transposition_invariant_bodies": 154,
+              "transposition_checks": 154,
+              "v0_14_roundtrip": true
+            }
+          }
+        }
+      }
+    },
+    "greensleeves_8_bars": {
+      "title": "Greensleeves, opening tune with chord tags",
+      "source": "https://abcnotation.com/tunePage?a=trillian.mit.edu%2F~jc%2Fmusic%2Fabc%2Fprogram%2FGreenSleeves%2F0002",
+      "written_bars_including_pickup": 9,
+      "pitched_note_attacks": 39,
+      "score_chord_tag_count": 9,
+      "observed_pitch_classes": [
+        0,
+        2,
+        4,
+        7,
+        8,
+        9,
+        11
+      ],
+      "chromatic_outside_declared_collection": [
+        8
+      ],
+      "chord_tag_pitches_outside_declared_collection": [
+        8
+      ],
+      "declared_parent_collection_pc": 0,
+      "declared_modal_center": 6,
+      "analyses": {
+        "melody_bar_windows": {
+          "events": 4,
+          "frame_changes": {
+            "first_full": 1,
+            "same_both": 3,
+            "modal_only": 0,
+            "collection_only": 0,
+            "both_changed": 0
+          },
+          "written_events": [
+            {
+              "onset": 12,
+              "duration": 144,
+              "root_pc": 0,
+              "sound_pcs": [
+                0,
+                2,
+                4,
+                7,
+                9,
+                11
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "4:6@12+144|1/15(-2,-3,-4,-5,-6)"
+            },
+            {
+              "onset": 156,
+              "duration": 144,
+              "root_pc": 0,
+              "sound_pcs": [
+                0,
+                4,
+                8,
+                9,
+                11
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "4:6@156+144|1/14(0,+1,-2,-3)"
+            },
+            {
+              "onset": 300,
+              "duration": 144,
+              "root_pc": 0,
+              "sound_pcs": [
+                0,
+                2,
+                4,
+                7,
+                9,
+                11
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "4:6@300+144|1/15(-2,-3,-4,-5,-6)"
+            },
+            {
+              "onset": 444,
+              "duration": 120,
+              "root_pc": 0,
+              "sound_pcs": [
+                0,
+                8,
+                9,
+                11
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "4:6@444+120|1/13(+4,+2)"
+            }
+          ],
+          "comparators": {
+            "coordinate_sparse": {
+              "v0_12_full_event_chars": 117,
+              "v0_13_chars": 108,
+              "v0_14_chars": 108,
+              "savings_vs_v0_12_chars": 9,
+              "savings_vs_v0_13_chars": 0,
+              "transposition_invariant_bodies": 44,
+              "transposition_checks": 44,
+              "v0_14_roundtrip": true
+            },
+            "star_sparse": {
+              "v0_12_full_event_chars": 117,
+              "v0_13_chars": 108,
+              "v0_14_chars": 108,
+              "savings_vs_v0_12_chars": 9,
+              "savings_vs_v0_13_chars": 0,
+              "transposition_invariant_bodies": 0,
+              "transposition_checks": 44,
+              "v0_14_roundtrip": true
+            },
+            "relative_sparse": {
+              "v0_12_full_event_chars": 117,
+              "v0_13_chars": 108,
+              "v0_14_chars": 108,
+              "savings_vs_v0_12_chars": 9,
+              "savings_vs_v0_13_chars": 0,
+              "transposition_invariant_bodies": 44,
+              "transposition_checks": 44,
+              "v0_14_roundtrip": true
+            }
+          }
+        },
+        "score_chord_tags": {
+          "events": 9,
+          "frame_changes": {
+            "first_full": 1,
+            "same_both": 8,
+            "modal_only": 0,
+            "collection_only": 0,
+            "both_changed": 0
+          },
+          "written_events": [
+            {
+              "onset": 12,
+              "duration": 72,
+              "root_pc": 9,
+              "sound_pcs": [
+                0,
+                4,
+                9
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "4:6@12+72|6/12(-1)"
+            },
+            {
+              "onset": 84,
+              "duration": 72,
+              "root_pc": 7,
+              "sound_pcs": [
+                2,
+                7,
+                11
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "4:6@84+72|5/12"
+            },
+            {
+              "onset": 156,
+              "duration": 72,
+              "root_pc": 9,
+              "sound_pcs": [
+                0,
+                4,
+                9
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "4:6@156+72|6/12(-1)"
+            },
+            {
+              "onset": 228,
+              "duration": 72,
+              "root_pc": 4,
+              "sound_pcs": [
+                2,
+                4,
+                8,
+                11
+              ],
+              "source_point": 1,
+              "encoded_coordinate": "4:6@228+72|3/13{3=-1}"
+            }
+          ],
+          "comparators": {
+            "coordinate_sparse": {
+              "v0_12_full_event_chars": 169,
+              "v0_13_chars": 145,
+              "v0_14_chars": 145,
+              "savings_vs_v0_12_chars": 24,
+              "savings_vs_v0_13_chars": 0,
+              "transposition_invariant_bodies": 99,
+              "transposition_checks": 99,
+              "v0_14_roundtrip": true
+            },
+            "star_sparse": {
+              "v0_12_full_event_chars": 169,
+              "v0_13_chars": 145,
+              "v0_14_chars": 145,
+              "savings_vs_v0_12_chars": 24,
+              "savings_vs_v0_13_chars": 0,
+              "transposition_invariant_bodies": 0,
+              "transposition_checks": 99,
+              "v0_14_roundtrip": true
+            },
+            "relative_sparse": {
+              "v0_12_full_event_chars": 169,
+              "v0_13_chars": 145,
+              "v0_14_chars": 145,
+              "savings_vs_v0_12_chars": 24,
+              "savings_vs_v0_13_chars": 0,
+              "transposition_invariant_bodies": 99,
+              "transposition_checks": 99,
+              "v0_14_roundtrip": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "total_reduced_events": 42
+}
