@@ -3,6 +3,7 @@
 const G=globalThis.ScoreToTab,B=globalThis.CoordinateBulk;if(!B)throw Error("notation_editor_bulk.js must load before the editor UI.");
 const $=id=>document.getElementById(id),sName=['B1','B2','B3','T','A','S'],active={doc:E.createExample(),col:0,string:1};
 const assert=Boolean;let lastMessage='';
+let performanceDock=null;
 let selection=null,rangeClick=false,internalClipboard=null;
 const undoStack=[],redoStack=[],MAX_UNDO=30;
 function selectedRect(){return selection?B.range(selection.anchor.col,selection.anchor.string,selection.focus.col,selection.focus.string):B.range(active.col,active.string,active.col,active.string);}
@@ -81,8 +82,8 @@ function inspectors(){const d=active.doc,c=d.columns[active.col],n=c.notes.find(
  fingeringChoices();
  explain();
 }
-function render(){const doc=active.doc;$('score-title').value=doc.title;$('global-collection').value=String(doc.globalFrame.collection);$('global-home').value=String(doc.globalFrame.home);grid();inspectors();}
-function choose(i,str){active.col=i;active.string=str;grid();inspectors();}
+function render(){const doc=active.doc;$('score-title').value=doc.title;$('global-collection').value=String(doc.globalFrame.collection);$('global-home').value=String(doc.globalFrame.home);grid();inspectors();if(performanceDock)performanceDock.refresh();}
+function choose(i,str){active.col=i;active.string=str;grid();inspectors();if(performanceDock)performanceDock.focusColumn(i);}
 function transaction(fn,success){try{const previous=E.exportJSON(active.doc);const result=fn();if(result)active.doc=result;active.col=Math.min(active.col,active.doc.columns.length-1);
   if(E.exportJSON(active.doc)!==previous)markUndo(previous);if(selection&&selectedRect().right>=active.doc.columns.length)selection=null;
   render();flash(success||'Changes saved.','success');return true;
@@ -249,7 +250,13 @@ function install(){populate();installPerformanceImport();installBulkEditor();$('
  $('copy-preview').addEventListener('click',async()=>{const value=$('export-preview').textContent;try{await navigator.clipboard.writeText(value);flash('Copied the current text view.','success');}catch(e){flash('Clipboard not available here. Select the text preview to copy manually.','error');}});
  $('download-example').addEventListener('click',()=>{const example='e|--0-----1--\nB|--1-----1--\nG|--0-----2--\nD|--2-----3--\nA|--3--------\nE|-----------\n';download('standard_guitar_tab_example.txt','text/plain;charset=utf-8',example);});
  $('tab-source').value='e|--0-----1--\nB|--1-----1--\nG|--0-----2--\nD|--2-----3--\nA|--3--------\nE|-----------';$('chord-line').value='[C]Amazing [G]grace [Am]how sweet [F]the sound';
- render();flash('Ready: type directly into a cell, Shift-click to select a range, or copy/paste a chord. Import MIDI/MusicXML below.','success');
+ if(!globalThis.CoordinatePerformanceDock)throw Error('Synchronized performance dock script missing.');
+ performanceDock=globalThis.CoordinatePerformanceDock.mount({
+   getDoc:()=>active.doc,
+   getSelection:()=>({col:active.col,string:active.string}),
+   onFocusColumn:(col)=>{if(col!==active.col){active.col=col;grid();inspectors();}}
+ });
+ render();flash('Ready: type a fret, edit a chord, or import MIDI/MusicXML. Use section 5 to hear the updated score and watch synchronized views.','success');
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',install);else install();
 })();

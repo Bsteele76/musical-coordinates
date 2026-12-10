@@ -1,26 +1,32 @@
-# GitHub Desktop — Website Spreadsheet Editor Update
+# Install the synchronized notation-editor playback update
 
-1. Download `Musical_Coordinates_Spreadsheet_Tab_Editing_GitHub_Update.zip` and **Extract All**.
-2. In GitHub Desktop, choose `musical-coordinates` → **Repository → Show in Explorer**.
-3. Open `docs/` in the extracted package and `docs/` in the local repository.
-4. Copy these **four files** from extracted `docs/` into repository `docs/` (replace matching files):
-   - `index.html` (homepage embedded editor updated)
-   - `notation_editor.html` (standalone editor updated)
-   - `notation_editor_ui.js` (selection, clipboard, undo, range and bulk controls)
-   - `notation_editor_bulk.js` (**new**, pure operations; essential dependency)
-5. **Do not change `.git`.** Confirm GitHub Desktop shows 4 files changed/added.
-6. Summary: `Add spreadsheet-style chord and tablature block editing`.
-7. **Commit to main**, **Push origin**.
-8. Watch https://github.com/Bsteele76/musical-coordinates/actions . When green, refresh https://bsteele76.github.io/musical-coordinates/notation_editor.html with **Ctrl+F5**.
+1. Download and **Extract All** from `Musical_Coordinates_Editor_Synchronized_Performance_GitHub_Update.zip`.
+2. In GitHub Desktop select your `musical-coordinates` repository, then choose **Repository → Show in Explorer**.
+3. Open the extracted package's `docs` folder and the GitHub repository's `docs` folder.
+4. Copy **all six** files listed below into the repository's `docs` folder; preserve the exact names and replace matching files. Do **not** touch the `.git` folder.
 
-## Quick live test
+   - `index.html` (updated main-site embedded editor)
+   - `notation_editor.html` (standalone editor)
+   - `notation_editor_ui.js` (editor-to-player integration)
+   - `notation_editor_performance.js` (NEW)
+   - `notation_editor_performance_ui.js` (NEW)
+   - `planet.html` (existing synchronized globe; included for compatibility)
 
-1. Click an existing fret cell and press Escape to leave its edit field.
-2. Click **Select chord** → **Copy**.
-3. Click an empty moment (press Escape if the direct fret input appears) → **Paste copied block**. The chord's fret positions should appear.
-4. Click **Undo**, then **Redo**.
-5. Select 8 under **Insert blank moments**, then click **+ Insert after selection**.
-6. Switch to **Solfa** labels. Fret positions must remain unchanged.
-7. Download **editable JSON** to preserve durations, frames, and chord text.
+   The rest of the site and research code remain unchanged. Do not copy the root `local_qa` folder into a `tests/` folder; the Playwright browser tests are local-only.
 
-The standalone and embedded home versions were checked locally. The GitHub Actions check verifies deployment, but it is not a browser-interaction test in GitHub CI.
+5. Enter the commit summary: `Connect editable tablature to synchronized musical performance`
+6. Click **Commit to main**, then **Push origin**.
+7. Check https://github.com/Bsteele76/musical-coordinates/actions — both Lean/Python workflow and Pages deployment should be green.
+8. Open https://bsteele76.github.io/musical-coordinates/notation_editor.html and press **Ctrl+F5**. Use the top navigation **Play edited score** to jump to section 5.
+
+## Live smoke test
+
+- Play the five-column example; a beat display and note highlights should advance while the globe, belt, torus, and fretboard show the current notes.
+- Stop and change Bass 2 fret 8 to fret 10. The sounding pitch should change from F3 to G3 and should preview when **Hear edited chords** is checked.
+- Change the moment frame from `4:4` to `9:4`. The fret and sounding note should stay put while the coordinate label changes.
+- Select a note and increase its duration to 2.5 beats. Seek into the next moment; the sustained note should remain highlighted.
+- Import a MIDI or MusicXML excerpt as before, and use this same player to hear the resulting editable guitar-tab interpretation.
+
+## If something doesn't load
+
+Confirm that the new `notation_editor_performance.js` and `notation_editor_performance_ui.js` files are **alongside** `notation_editor_ui.js` inside `docs`, not inside a nested `docs/docs` folder. The globe needs `docs/planet.html`, included in the ZIP.

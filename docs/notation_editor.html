@@ -22,9 +22,23 @@
 .frame-editor .inherit-btn{border:1px solid #3b7188;background:#18354b;color:#d8eaf3;border-radius:6px;padding:4px 2px;font-size:10px}
 .frame-editor .inherit-btn:disabled{opacity:.45;cursor:default}
 .frame-editor .inherit-btn:not(:disabled):hover{background:#216480}
+
+/* Coordinate Performance Dock — the score document is the sole source of pitches and timing. */
+.mc-dock{margin-top:19px;border:1px solid #3e7790;background:linear-gradient(130deg,#112b42,#091c2e);border-radius:17px;padding:18px;box-shadow:var(--shadow)}
+.mc-dock-head{display:flex;justify-content:space-between;align-items:start;gap:14px;flex-wrap:wrap}.mc-dock-head h2{font-size:24px}.mc-dock-head p{max-width:950px}
+.mc-dock .toolbar{align-items:center}.mc-dock .btn{white-space:nowrap}.mc-dock .btn:disabled{opacity:.5;cursor:not-allowed}.mc-player-controls{border:1px solid #31586e;background:#0b2034;border-radius:11px;padding:13px;margin:14px 0}.mc-player-controls .group{min-width:105px}.mc-player-controls .group select,.mc-player-controls .group input{padding:8px}
+.mc-time{display:flex;gap:13px;align-items:center;margin-top:13px}.mc-time input{flex:1;min-width:150px;accent-color:#7ee8da}.mc-time strong{min-width:130px;text-align:right;font:700 12px/1.2 ui-monospace,monospace}
+.mc-playing-heading{box-shadow:inset 0 -4px #ffc76e!important;background:#174666!important}.mc-playing-cell{outline:3px solid #ffcf70!important;outline-offset:-4px;z-index:2;position:relative;box-shadow:0 0 16px #ffc76e44!important}.mc-play-source{font-size:12px;color:#bad0df;margin-top:8px}
+.mc-live-note-list{display:flex;flex-wrap:wrap;gap:8px;margin:13px 0}.mc-live-note{border:1px solid #456984;border-left:5px solid var(--voice);border-radius:9px;background:#102b42;padding:8px 10px;color:#eaf4fb;font-size:12px}.mc-live-note b{font-size:13px}.mc-live-note small{display:block;color:#b5c9d9}
+.mc-viewgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(310px,.85fr);gap:13px}.mc-vis-panel{border:1px solid #36536b;border-radius:12px;background:#0a1e32;padding:13px;min-width:0;overflow:hidden}.mc-vis-panel h3{margin:0 0 6px;font-size:15px}.mc-vis-panel p{font-size:11px;margin-bottom:9px}
+.mc-belt{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px}.mc-slot{padding:8px 1px;border:1px solid #36576c;border-bottom:3px solid #8fe1b9;background:#0d2b40;text-align:center;border-radius:6px;min-width:0;transition:background .12s}.mc-slot.ocean{border-bottom:3px dashed #9bbff2}.mc-slot.on{background:#174f63;box-shadow:0 0 0 2px #ffcf70 inset}.mc-slot b{font-size:11px;display:block}.mc-slot small{font-size:9px;display:block;color:#b5cbdb}.mc-slot em{display:block;color:#e8f8ff;font-size:9px;font-style:normal}
+.mc-torus{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:2px;min-width:276px}.mc-torus-cell{background:#15304a;border:1px solid #21445a;border-radius:3px;height:24px;display:grid;place-items:center;color:#869fb4;font:10px ui-monospace,monospace}.mc-torus-cell.hot{background:#2a7368;border-color:#fae19a;color:#fff;font-weight:800}.mc-torus-cell.focus{outline:2px solid #ffcf70;outline-offset:-2px}.mc-torus-cell.ocean{background:#182840}
+.mc-fret-scroll{overflow-x:auto}.mc-fret{display:grid;grid-template-columns:83px repeat(13,minmax(23px,1fr));gap:2px;min-width:425px}.mc-fret-label{font-size:10px;display:grid;place-items:center;background:#17344a;color:#c6e4ef}.mc-fret-cell{display:grid;place-items:center;min-height:27px;border:1px solid #35516b;background:#102a40;color:#8faabc;font:11px ui-monospace,monospace}.mc-fret-cell.match{background:#1b4758;color:#d3f5e8}.mc-fret-cell.played{background:#488774;border-color:#ffe3a7;color:#fff;font-weight:850;box-shadow:inset 0 0 0 2px #ffd07e}.mc-fret-cell.header{min-height:22px;background:#0a1a2c;color:#bdcde0;font-size:9px}
+.mc-planet-frame{width:100%;height:350px;border:1px solid #385873;border-radius:9px;background:#061426}.mc-globe-note{font-size:11px;color:#9ebdd1;margin-top:8px}.mc-footer-note{font-size:12px;color:#b5c6d8;padding-top:11px}
+@media(max-width:1050px){.mc-viewgrid{grid-template-columns:1fr}.mc-belt{grid-template-columns:repeat(6,minmax(0,1fr))}}@media(max-width:620px){.mc-dock{padding:12px}.mc-time{flex-wrap:wrap}.mc-time strong{width:100%;text-align:left}.mc-player-controls{padding:10px}.mc-planet-frame{height:290px}}
 </style>
 </head><body><main class="shell">
-<header><div class="brand">◎ MUSICAL COORDINATES <span class="pill">COORDINATE NOTATION EDITOR</span></div><nav><a href="index.html">Main website</a><a href="translation_lab.html">Original translator</a><a href="coordinate_bridge.html#phrase-studio">MIDI / MusicXML viewer</a><a href="planet.html">Musical Planet</a><a href="https://github.com/Bsteele76/musical-coordinates">Verified research</a></nav></header>
+<header><div class="brand">◎ MUSICAL COORDINATES <span class="pill">COORDINATE NOTATION EDITOR</span></div><nav><a href="index.html">Main website</a><a href="translation_lab.html">Original translator</a><a href="coordinate_bridge.html#phrase-studio">MIDI / MusicXML viewer</a><a href="planet.html">Musical Planet</a><a href="#coordinate-performance">Play edited score ↓</a><a href="https://github.com/Bsteele76/musical-coordinates">Verified research</a></nav></header>
 <div class="eyebrow" style="margin-top:22px">Physical position · Permanent point · Musical perspective · Harmonic construction</div>
 <h1>Enter music directly.<br>Then change the view.</h1><p class="lead">Your bass-first guitar tablature, with configurable fret and coordinate labels, conventional chords above, original construction annotations below, and collection:modal frames inherited globally or changed for a section, column, or note. <strong>Reframing changes interpretation; transposing changes pitch.</strong></p>
 <section class="panel frame-panel" aria-label="Global frame and view controls">
@@ -115,8 +129,37 @@
   </section>
  </aside>
 </div>
+<section id="coordinate-performance" class="mc-dock" aria-label="Synchronized editor and musical performance">
+ <div class="mc-dock-head"><div><div class="eyebrow">New · Live score performance</div><h2>5 · Edit it. Play it. Watch it move.</h2><p>The score above is the only source of musical data for this player. Hear exactly the string/fret notes and durations you enter. Changing a frame or label changes the coordinate view, never the audio pitch.</p></div><a class="native-link" href="coordinate_bridge.html#phrase-studio" target="_blank" rel="noopener">Open separate Performance Studio ↗</a></div>
+ <div class="mc-player-controls">
+  <div class="toolbar" style="margin-top:0" role="group" aria-label="Editor playback">
+   <button type="button" id="mc-play" class="btn gold">▶ Play score</button>
+   <button type="button" id="mc-stop" class="btn secondary">■ Stop</button>
+   <button type="button" id="mc-prev" class="btn small secondary">◀ Moment</button>
+   <button type="button" id="mc-next" class="btn small secondary">Moment ▶</button>
+   <button type="button" id="mc-audition" class="btn small">♪ Hear selected chord</button>
+   <div class="group"><label for="mc-bpm">Tempo (BPM)</label><input id="mc-bpm" type="number" min="40" max="240" step="5" value="110"></div>
+   <div class="group"><label for="mc-speed">Speed</label><select id="mc-speed"><option value="0.5">½×</option><option value="0.75">¾×</option><option value="1" selected>1×</option><option value="1.5">1½×</option><option value="2">2×</option></select></div>
+   <label class="inline-checkbox"><input type="checkbox" id="mc-sound" checked> Sound</label>
+   <label class="inline-checkbox"><input type="checkbox" id="mc-auto-audition" checked> Hear edited chords</label>
+   <label class="inline-checkbox"><input type="checkbox" id="mc-loop"> Loop</label>
+  </div>
+  <div class="mc-time"><label for="mc-scrub" class="tiny">Timeline</label><input id="mc-scrub" type="range" min="0" max="1000" step="1" value="0" aria-label="Seek across score in beats"><strong id="mc-readout">Beat 0.00</strong></div>
+  <p id="mc-play-status" class="mc-play-source" role="status" aria-live="polite">Ready to play the editable score.</p>
+ </div>
+ <div class="block-note" style="margin-top:8px"><strong id="mc-current-frame">Current view frame 4:4</strong> · <span id="mc-current-chord">Select a moment to preview.</span> <span id="mc-timing-hint"></span></div>
+ <div id="mc-live-notes" class="mc-live-note-list" aria-label="Currently sounding notes"></div>
+ <div class="mc-viewgrid">
+  <div style="display:grid;gap:13px;min-width:0"><div class="mc-vis-panel"><h3>Permanent 12-location landscape</h3><p>All sounding pitch classes shown against the active moment's collection; ocean names included.</p><div id="mc-belt" class="mc-belt"></div></div>
+   <div class="mc-vis-panel"><h3>12 × 12 wrapped coordinate grid</h3><p>Horizontal +1 semitone; downward +5 semitones. Repeated lighted tiles represent the same sounding pitch classes.</p><div id="mc-torus" class="mc-torus" aria-label="Torus coordinate pitch-class grid"></div></div>
+   <div class="mc-vis-panel"><div class="row" style="justify-content:space-between"><h3>Actual guitar fingering</h3><label class="group" for="mc-fret-window" style="font-size:11px">Fret range <select id="mc-fret-window" style="width:auto"><option value="0">0–12</option><option value="12">12–24</option></select></label></div><p>Gold = actual string/fret in the score. Teal = another playable position for the same exact sounding MIDI pitch.</p><div class="mc-fret-scroll"><div id="mc-fretboard" class="mc-fret" aria-label="Bass-first synchronized fretboard"></div></div></div>
+  </div>
+  <div class="mc-vis-panel"><h3>Live 3D Musical Planet</h3><p>The existing globe follows the moment's declared collection/home and up to three registered notes at once.</p><iframe id="mc-globe" title="3D globe following the editable score" class="mc-planet-frame" src="planet.html?embed=1&amp;collection=4&amp;home=4" loading="lazy" allow="autoplay"></iframe><p class="mc-globe-note">A globe can show up to three sounding voices in the 28–96 MIDI range. All six-string notes remain visible in the other three views. The globe uses the active <em>column</em> frame; note-specific frames appear in the note labels.</p></div>
+ </div>
+ <p class="mc-footer-note">Audio is a simple Web Audio preview, not sampled guitar tone. Overlapping sustained notes are retained; the score editor does not enforce every real-world fingering transition. If a score's timing basis is symbolic, playback treats its beat numbers as a user-editable performance timeline, not verified source rhythm. Browser playback requires a click to enable sound.</p>
+</section>
 <section class="lower">
- <div class="panel"><h2>5 · Import source material</h2><p class="tiny">Load a saved editor JSON file for exact restoration, or paste a six-line numeric standard-tuning tab to create editable columns. ASCII tab columns provide symbol order, <strong>not measured durations</strong>.</p>
+ <div class="panel"><h2>6 · Import source material</h2><p class="tiny">Load a saved editor JSON file for exact restoration, or paste a six-line numeric standard-tuning tab to create editable columns. ASCII tab columns provide symbol order, <strong>not measured durations</strong>.</p>
   <div class="block-note" style="margin-bottom:12px"><strong>New: import actual sounding notes into editable guitar tablature.</strong> Choose a local <code>.musicxml</code>, <code>.xml</code>, <code>.mid</code>, or <code>.midi</code> file. Select its parts/tracks and an excerpt. The editor suggests playable string/fret assignments; you can change any suggestion afterward. <strong>It does not infer key, modal home, or intended fingering.</strong></div>
   <div class="group"><label for="performance-file">MusicXML or MIDI score file</label><input type="file" id="performance-file" accept=".musicxml,.xml,.mid,.midi,text/xml,application/xml,audio/midi"></div>
   <div id="performance-import-panel" class="block-note" hidden style="margin:12px 0">
@@ -132,7 +175,7 @@
   <div class="group" style="margin-top:12px"><label for="chord-line">Chord line or lyrics with [C]brackets</label><textarea id="chord-line" spellcheck="false" placeholder="[C]Amazing [G]grace [Am]…"></textarea></div>
   <button id="apply-chord-line" class="btn small">Apply chords to columns</button><p class="tiny" style="margin-top:8px">Chord text is retained in the editor JSON, while the corresponding chord labels can be edited column by column. The lyric text is not re-engraved into the tablature.</p>
  </div>
- <div class="panel"><h2>6 · Save and export</h2><p class="tiny">JSON is the editable, lossless project format for the modeled fields. CSV is a row-per-note export for Excel. Text is a chosen visual rendering and cannot preserve all registered context or timing.</p>
+ <div class="panel"><h2>7 · Save and export</h2><p class="tiny">JSON is the editable, lossless project format for the modeled fields. CSV is a row-per-note export for Excel. Text is a chosen visual rendering and cannot preserve all registered context or timing.</p>
   <div class="toolbar"><button id="save-json" class="btn">Download editor JSON</button><button id="save-csv" class="btn secondary">Download note-event CSV</button><button id="save-text" class="btn secondary">Download current text view</button></div>
   <div class="group" style="margin-top:15px"><label for="export-preview">Plain text preview using the current display switches</label><pre class="codeprev" id="export-preview" tabindex="0"></pre></div>
   <div class="toolbar"><button id="copy-preview" class="btn small secondary">Copy text preview</button><button id="download-example" class="btn small ghost">Download example conventional tab</button></div>
@@ -142,5 +185,5 @@
 </section>
 <footer class="footer">Musical Coordinates · Experimental editor. Exact pitch and playable-string constraints are enforced; modal and harmonic interpretations are user-declared. The editor does not claim to infer a unique musical center from notes. GitHub source and Lean proof library: <a href="https://github.com/Bsteele76/musical-coordinates">Bsteele76/musical-coordinates</a>.</footer>
 </main>
-<script src="translation_reader.js"></script><script src="notation_editor_core.js"></script><script src="musicxml_reader.js"></script><script src="midi_reader.js"></script><script src="score_to_tab_import.js"></script><script src="notation_editor_bulk.js"></script><script src="notation_editor_ui.js"></script>
+<script src="translation_reader.js"></script><script src="notation_editor_core.js"></script><script src="musicxml_reader.js"></script><script src="midi_reader.js"></script><script src="score_to_tab_import.js"></script><script src="notation_editor_bulk.js"></script><script src="notation_editor_performance.js"></script><script src="notation_editor_performance_ui.js"></script><script src="notation_editor_ui.js"></script>
 </body></html>
