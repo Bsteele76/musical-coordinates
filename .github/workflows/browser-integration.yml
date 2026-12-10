@@ -1,0 +1,50 @@
+name: Browser integration — musical information preservation
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - 'integration/**'
+      - '.github/workflows/browser-integration.yml'
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'integration/**'
+      - '.github/workflows/browser-integration.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser-and-model:
+    name: Musical score model + Chromium user journeys
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Model-level data invariants
+        run: node --test integration/model/*.test.js
+      - name: Install isolated browser-test dependency
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+      - name: Serve the same static docs that GitHub Pages publishes
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 --directory docs > /tmp/musical-http.log 2>&1 &
+          echo $! > /tmp/musical-http.pid
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8765/notation_editor.html > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/musical-http.log
+          exit 1
+      - name: Browser-level user journeys (no network services or hardware)
+        env:
+          MC_SITE_URL: http://127.0.0.1:8765
+        run: python -m unittest discover -s integration/browser -p 'test_*.py' -v

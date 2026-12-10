@@ -178,6 +178,12 @@
 &lt;header&gt;&lt;div class=&quot;brand&quot;&gt;◎ MUSICAL COORDINATES &lt;span class=&quot;pill&quot;&gt;COORDINATE NOTATION EDITOR&lt;/span&gt;&lt;/div&gt;&lt;nav&gt;&lt;a href=&quot;index.html&quot;&gt;Main website&lt;/a&gt;&lt;a href=&quot;translation_lab.html&quot;&gt;Original translator&lt;/a&gt;&lt;a href=&quot;coordinate_bridge.html#phrase-studio&quot;&gt;MIDI / MusicXML viewer&lt;/a&gt;&lt;a href=&quot;planet.html&quot;&gt;Musical Planet&lt;/a&gt;&lt;a href=&quot;#coordinate-capture&quot;&gt;Record / Step / MIDI ↓&lt;/a&gt;&lt;a href=&quot;#coordinate-performance&quot;&gt;Play edited score ↓&lt;/a&gt;&lt;a href=&quot;https://github.com/Bsteele76/musical-coordinates&quot;&gt;Verified research&lt;/a&gt;&lt;/nav&gt;&lt;/header&gt;
 &lt;div class=&quot;eyebrow&quot; style=&quot;margin-top:22px&quot;&gt;Physical position · Permanent point · Musical perspective · Harmonic construction&lt;/div&gt;
 &lt;h1&gt;Enter music directly.&lt;br&gt;Then change the view.&lt;/h1&gt;&lt;p class=&quot;lead&quot;&gt;Your bass-first guitar tablature, with configurable fret and coordinate labels, conventional chords above, original construction annotations below, and collection:modal frames inherited globally or changed for a section, column, or note. &lt;strong&gt;Reframing changes interpretation; transposing changes pitch.&lt;/strong&gt;&lt;/p&gt;
+&lt;section class=&quot;panel&quot; id=&quot;app-workflow&quot; aria-label=&quot;Three-stage editing workflow&quot; style=&quot;margin:20px 0 16px&quot;&gt;
+ &lt;div class=&quot;eyebrow&quot;&gt;ONE EDITABLE SCORE · THREE WORK AREAS&lt;/div&gt;
+ &lt;div class=&quot;toolbar&quot; style=&quot;margin:12px 0&quot;&gt;&lt;a class=&quot;btn small&quot; href=&quot;#score-grid&quot;&gt;1 · Enter and edit music&lt;/a&gt;&lt;a class=&quot;btn small secondary&quot; href=&quot;#point-style&quot;&gt;2 · Translate and reframe&lt;/a&gt;&lt;a class=&quot;btn small secondary&quot; href=&quot;#coordinate-performance&quot;&gt;3 · Play and visualize&lt;/a&gt;&lt;/div&gt;
+ &lt;p class=&quot;tiny&quot;&gt;All three work areas use the same registered editor document. Changing the frame or display labels does not change the pitch. Editing and transposing can change sound.&lt;/p&gt;
+ &lt;div class=&quot;toolbar&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;btn small secondary&quot; id=&quot;run-score-integrity&quot;&gt;Check score consistency&lt;/button&gt;&lt;span id=&quot;score-integrity-result&quot; class=&quot;tiny&quot; role=&quot;status&quot; aria-live=&quot;polite&quot;&gt;Checks pitch, timing, fingering, and editable JSON; does not certify fidelity to an original score.&lt;/span&gt;&lt;/div&gt;
+&lt;/section&gt;
 &lt;section class=&quot;panel frame-panel&quot; aria-label=&quot;Global frame and view controls&quot;&gt;
   &lt;h2&gt;1 · Frame, transposition, and display&lt;/h2&gt;
   &lt;div class=&quot;settings-grid&quot;&gt;
@@ -1304,6 +1310,71 @@ return {parse};
  }
  return {mount};
 });
+&lt;/script&gt;&lt;script&gt;/* Musical Coordinates — v1 in-browser model-integrity audit.
+ * Checks only the editor&#x27;s modeled information, never asserts a score-source audit.
+ * Dependency-free in Node and browser; does not mutate the score.
+ */
+(function(root, factory) {
+ const api = factory(
+   typeof module === &#x27;object&#x27; &amp;&amp; module.exports ? require(&#x27;./notation_editor_core.js&#x27;) : root.CoordinateEditor,
+   typeof module === &#x27;object&#x27; &amp;&amp; module.exports ? require(&#x27;./notation_editor_performance.js&#x27;) : root.CoordinateScorePlayback
+ );
+ if (typeof module === &#x27;object&#x27; &amp;&amp; module.exports) module.exports = api;
+ if (root) root.CoordinateIntegrity = api;
+})(typeof globalThis !== &#x27;undefined&#x27; ? globalThis : this, function(E, P) {
+ &#x27;use strict&#x27;;
+ if (!E || !P) throw Error(&#x27;Load coordinate editor core and performance model before the integrity check.&#x27;);
+ const copy = o =&gt; JSON.parse(JSON.stringify(o));
+ function musicalEvents(doc) {
+   E.validate(doc);
+   return doc.columns.flatMap((col, column) =&gt; col.notes.map(n =&gt; ({
+     column, beat: col.beat, duration: n.duration,
+     midi: E.describeNote(doc, col, n).midi,
+     string: n.string, fret: n.fret
+   }))).sort((a,b) =&gt; a.beat-b.beat || a.column-b.column || a.string-b.string);
+ }
+ function soundEvents(doc) {
+   return musicalEvents(doc).map(n=&gt;[n.beat,n.duration,n.midi]);
+ }
+ function playedEvents(doc) {
+   return musicalEvents(doc).map(n=&gt;[n.column,n.beat,n.duration,n.midi,n.string,n.fret]);
+ }
+ function sameSound(before, after) { return JSON.stringify(soundEvents(before))===JSON.stringify(soundEvents(after)); }
+ function samePhysicalEvents(before, after) { return JSON.stringify(playedEvents(before))===JSON.stringify(playedEvents(after)); }
+ function verify(doc) {
+   E.validate(doc);
+   const originals=musicalEvents(doc), timeline=P.timeline(doc);
+   const errors=[], warnings=[];
+   // Verify the playback timeline is derived from, and agrees with, the editor events.
+   const expected=originals.map(n=&gt;[n.column,n.beat,n.duration,n.midi,n.string,n.fret]).sort();
+   const actual=timeline.events.map(n=&gt;[n.columnIndex,n.beat,n.duration,n.midi,n.string,n.fret]).sort();
+   if (JSON.stringify(expected)!==JSON.stringify(actual)) errors.push(&#x27;Playback timeline differs from the editable note-event data.&#x27;);
+   const byString=new Map();
+   for (const e of originals) {
+     const previous=byString.get(e.string);
+     if (previous &amp;&amp; previous.end&gt;e.beat+1e-6) warnings.push(`String ${e.string+1} still sustains at beat ${e.beat} (preceding note ends at ${Number(previous.end.toFixed(4))}).`);
+     if (!previous || e.beat+e.duration&gt;previous.end) byString.set(e.string,{end:e.beat+e.duration});
+   }
+   const serialized=E.exportJSON(doc);
+   const reopened=E.importJSON(serialized);
+   if (E.exportJSON(reopened)!==serialized) errors.push(&#x27;Editable JSON did not round-trip exactly.&#x27;);
+   if (!samePhysicalEvents(doc,reopened)) errors.push(&#x27;Sounding note or guitar position changed on JSON round-trip.&#x27;);
+   const frameOverrideCounts={column:0,note:0,section:Object.keys(doc.sectionFrames||{}).length};
+   for(const c of doc.columns) { if(c.frame)frameOverrideCounts.column++;for(const n of c.notes)if(n.frame)frameOverrideCounts.note++; }
+   return {ok:errors.length===0, modeledEvents:originals.length, moments:doc.columns.length,
+     scoreEndBeat:timeline.endBeat, frameOverrideCounts, errors, warnings,
+     sourceAudit:&#x27;NOT PERFORMED: source-score transcription, articulated notation, and real instrument performance are outside this check.&#x27;};
+ }
+ function assertSameSound(before,after,label=&#x27;Reframe&#x27;) {
+   if (!sameSound(before,after)) throw Error(`${label} unexpectedly changed the sounding note pitches or timing.`);
+   return true;
+ }
+ function assertSamePhysicalEvents(before,after,label=&#x27;Relabel/reframe&#x27;) {
+   if (!samePhysicalEvents(before,after)) throw Error(`${label} unexpectedly changed pitches, frets, strings, or timing.`);
+   return true;
+ }
+ return {verify, musicalEvents, soundEvents, playedEvents, sameSound, samePhysicalEvents, assertSameSound, assertSamePhysicalEvents};
+});
 &lt;/script&gt;&lt;script&gt;/* Browser controller for Coordinate Notation Editor. Source data stays in memory until explicit file download. */
 (()=&gt;{&#x27;use strict&#x27;;const E=globalThis.CoordinateEditor,T=globalThis.MusicalTranslate;if(!E||!T)throw Error(&#x27;Required coordinate editor modules are missing.&#x27;);
 const G=globalThis.ScoreToTab,B=globalThis.CoordinateBulk;if(!B)throw Error(&quot;notation_editor_bulk.js must load before the editor UI.&quot;);
@@ -1535,7 +1606,14 @@ function installPerformanceImport(){
    },&#x27;Source excerpt placed into editable tablature. Review suggested fingerings.&#x27;);
  });
 }
-function install(){populate();installPerformanceImport();installBulkEditor();$(&#x27;global-home&#x27;).value=&#x27;4&#x27;;$(&#x27;transpose-semitones&#x27;).value=&#x27;0&#x27;;
+function install(){populate();installPerformanceImport();installBulkEditor();
+ $(&#x27;run-score-integrity&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;{
+  const target=$(&#x27;score-integrity-result&#x27;);
+  try {const r=globalThis.CoordinateIntegrity.verify(active.doc);
+   target.textContent=(r.ok?&#x27;Model check passed&#x27;:&#x27;Model check failed&#x27;)+` · ${r.modeledEvents} notes · ${r.moments} moments · ${r.warnings.length} possible string overlap(s). `+(r.warnings.length?r.warnings.slice(0,2).join(&#x27; &#x27;):&#x27;&#x27;)+&#x27; Source-score transcription not audited.&#x27;;
+   target.style.color=r.ok&amp;&amp;!r.warnings.length?&#x27;#91eabb&#x27;:&#x27;#ffe2a1&#x27;;
+  } catch(e) {target.textContent=&#x27;Model check failed: &#x27;+e.message;target.style.color=&#x27;#ffaaaa&#x27;;}
+ });$(&#x27;global-home&#x27;).value=&#x27;4&#x27;;$(&#x27;transpose-semitones&#x27;).value=&#x27;0&#x27;;
  $(&#x27;apply-frame&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;transaction(()=&gt;E.reframeGlobal(active.doc,E.frame(Number($(&#x27;global-collection&#x27;).value),Number($(&#x27;global-home&#x27;).value))),&#x27;Global frame changed; note pitches and string/fret locations did not change. Local overrides are preserved.&#x27;));
  $(&#x27;apply-transpose&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;transaction(()=&gt;{const shift=Number($(&#x27;transpose-semitones&#x27;).value);if(shift===0)throw Error(&#x27;Select a nonzero transposition.&#x27;);const d=E.transpose(active.doc,shift,$(&#x27;rotate-frames&#x27;).checked);$(&#x27;transpose-semitones&#x27;).value=&#x27;0&#x27;;return d;},&#x27;All playable pitches transposed; string/fret assignments recomputed. Manual construction codes remain literal and may need review.&#x27;));
  for(const id of [&#x27;show-frets&#x27;,&#x27;show-locations&#x27;,&#x27;show-absolute&#x27;,&#x27;show-frames&#x27;,&#x27;show-conventional&#x27;,&#x27;show-construction&#x27;,&#x27;point-style&#x27;,&#x27;string-style&#x27;])$(id).addEventListener(&#x27;change&#x27;,()=&gt;{grid();explain();});

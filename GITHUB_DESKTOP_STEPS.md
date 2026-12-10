@@ -1,21 +1,22 @@
-# Install the live note capture update via GitHub Desktop
+# Publish Musical Coordinates — Integration & Reliability Candidate 1
 
-This update starts from the existing verified **Synchronized Coordinate Notation Editor**. It does not replace Lean modules or benchmark results.
+1. Download and **Extract All** from the ZIP.
+2. In GitHub Desktop select `musical-coordinates` → **Repository** → **Show in Explorer**.
+3. Copy the *contents* of the extracted package root into the repository root, preserving these paths:
+   - `docs/index.html` (replace)
+   - `docs/notation_editor.html` (replace)
+   - `docs/notation_editor_ui.js` (replace)
+   - `docs/notation_integrity.js` (NEW)
+   - `integration/model/score_integrity.test.js` (NEW)
+   - `integration/browser/test_site_workflows.py` (NEW)
+   - `.github/workflows/browser-integration.yml` (NEW)
+   - `docs/examples/sample_two_voice.musicxml` and `docs/examples/two_parts_tempo_chords.mid` (test fixtures; preserve their folders)
+   - `README_INTEGRATION_RELIABILITY.md` (NEW)
+   Do **not** replace/delete `.git` or any existing Lean, benchmark, `tests`, or CI files.
+4. Ensure GitHub Desktop shows changes under `docs`, `integration`, and `.github/workflows`. If hidden `.github` was missed by Windows Explorer, manually copy its new workflow file.
+5. Commit summary: **Add independent website integration and score integrity checks**
+6. Click **Commit to main**, then **Push origin**.
+7. Open https://github.com/Bsteele76/musical-coordinates/actions . Expect the existing Lean/Python workflow and Pages workflow, **plus the new separate Browser integration workflow**. The browser workflow installs Playwright in its own job; normal mathematical tests stay dependency-free.
+8. After all checks pass, press Ctrl+F5 on https://bsteele76.github.io/musical-coordinates/notation_editor.html . At the top, click **Check score consistency** and try the Enter / Translate / Play shortcuts.
 
-1. Download `Musical_Coordinates_Live_Recording_Step_Entry_and_MIDI_GitHub_Update.zip` and choose **Extract All**.
-2. In GitHub Desktop, select `Bsteele76/musical-coordinates`, then **Repository → Show in Explorer**.
-3. Open the extracted package's `docs` folder. Copy these five files into the repository's `docs` folder, preserving names:
-   - `index.html` (replace)
-   - `notation_editor.html` (replace)
-   - `notation_editor_ui.js` (replace)
-   - `notation_editor_capture_core.js` (new)
-   - `notation_editor_capture_ui.js` (new)
-4. Do not replace `.git`, the existing Lean modules, or other JavaScript modules.
-5. Commit summary: `Add live MIDI recording and step entry to coordinate notation editor`
-6. **Commit to main** → **Push origin**.
-7. Inspect https://github.com/Bsteele76/musical-coordinates/actions for green Lean/Python and Pages runs.
-8. Open https://bsteele76.github.io/musical-coordinates/notation_editor.html#coordinate-capture and hard-refresh with **Ctrl+F5**.
-9. For a hardware-free test: choose **Step entry**, click C4 and E4, click **Place chord & move to next moment**, then Play. For live capture: choose **Start recording**, press and hold A3 on the onscreen keyboard, release, Stop, and insert the recorded take into tablature.
-10. If using an external MIDI keyboard, test in Chrome/Edge over HTTPS, click Connect MIDI input, approve the browser permission, and select the correct input port. External hardware behavior has not been tested here.
-
-README and local QA files are outside `docs` and do not need to be copied to publish the site. No standalone server or packages are needed on the published GitHub Pages site.
+If one workflow fails, open the red job and share its error details. Do not replace the entire site or change other tests without diagnosing that job.

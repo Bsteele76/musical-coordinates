@@ -229,7 +229,14 @@ function installPerformanceImport(){
    },'Source excerpt placed into editable tablature. Review suggested fingerings.');
  });
 }
-function install(){populate();installPerformanceImport();installBulkEditor();$('global-home').value='4';$('transpose-semitones').value='0';
+function install(){populate();installPerformanceImport();installBulkEditor();
+ $('run-score-integrity').addEventListener('click',()=>{
+  const target=$('score-integrity-result');
+  try {const r=globalThis.CoordinateIntegrity.verify(active.doc);
+   target.textContent=(r.ok?'Model check passed':'Model check failed')+` · ${r.modeledEvents} notes · ${r.moments} moments · ${r.warnings.length} possible string overlap(s). `+(r.warnings.length?r.warnings.slice(0,2).join(' '):'')+' Source-score transcription not audited.';
+   target.style.color=r.ok&&!r.warnings.length?'#91eabb':'#ffe2a1';
+  } catch(e) {target.textContent='Model check failed: '+e.message;target.style.color='#ffaaaa';}
+ });$('global-home').value='4';$('transpose-semitones').value='0';
  $('apply-frame').addEventListener('click',()=>transaction(()=>E.reframeGlobal(active.doc,E.frame(Number($('global-collection').value),Number($('global-home').value))),'Global frame changed; note pitches and string/fret locations did not change. Local overrides are preserved.'));
  $('apply-transpose').addEventListener('click',()=>transaction(()=>{const shift=Number($('transpose-semitones').value);if(shift===0)throw Error('Select a nonzero transposition.');const d=E.transpose(active.doc,shift,$('rotate-frames').checked);$('transpose-semitones').value='0';return d;},'All playable pitches transposed; string/fret assignments recomputed. Manual construction codes remain literal and may need review.'));
  for(const id of ['show-frets','show-locations','show-absolute','show-frames','show-conventional','show-construction','point-style','string-style'])$(id).addEventListener('change',()=>{grid();explain();});

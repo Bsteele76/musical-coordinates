@@ -60,6 +60,12 @@
 <header><div class="brand">◎ MUSICAL COORDINATES <span class="pill">COORDINATE NOTATION EDITOR</span></div><nav><a href="index.html">Main website</a><a href="translation_lab.html">Original translator</a><a href="coordinate_bridge.html#phrase-studio">MIDI / MusicXML viewer</a><a href="planet.html">Musical Planet</a><a href="#coordinate-capture">Record / Step / MIDI ↓</a><a href="#coordinate-performance">Play edited score ↓</a><a href="https://github.com/Bsteele76/musical-coordinates">Verified research</a></nav></header>
 <div class="eyebrow" style="margin-top:22px">Physical position · Permanent point · Musical perspective · Harmonic construction</div>
 <h1>Enter music directly.<br>Then change the view.</h1><p class="lead">Your bass-first guitar tablature, with configurable fret and coordinate labels, conventional chords above, original construction annotations below, and collection:modal frames inherited globally or changed for a section, column, or note. <strong>Reframing changes interpretation; transposing changes pitch.</strong></p>
+<section class="panel" id="app-workflow" aria-label="Three-stage editing workflow" style="margin:20px 0 16px">
+ <div class="eyebrow">ONE EDITABLE SCORE · THREE WORK AREAS</div>
+ <div class="toolbar" style="margin:12px 0"><a class="btn small" href="#score-grid">1 · Enter and edit music</a><a class="btn small secondary" href="#point-style">2 · Translate and reframe</a><a class="btn small secondary" href="#coordinate-performance">3 · Play and visualize</a></div>
+ <p class="tiny">All three work areas use the same registered editor document. Changing the frame or display labels does not change the pitch. Editing and transposing can change sound.</p>
+ <div class="toolbar"><button type="button" class="btn small secondary" id="run-score-integrity">Check score consistency</button><span id="score-integrity-result" class="tiny" role="status" aria-live="polite">Checks pitch, timing, fingering, and editable JSON; does not certify fidelity to an original score.</span></div>
+</section>
 <section class="panel frame-panel" aria-label="Global frame and view controls">
   <h2>1 · Frame, transposition, and display</h2>
   <div class="settings-grid">
@@ -241,5 +247,5 @@
 </section>
 <footer class="footer">Musical Coordinates · Experimental editor. Exact pitch and playable-string constraints are enforced; modal and harmonic interpretations are user-declared. The editor does not claim to infer a unique musical center from notes. GitHub source and Lean proof library: <a href="https://github.com/Bsteele76/musical-coordinates">Bsteele76/musical-coordinates</a>.</footer>
 </main>
-<script src="translation_reader.js"></script><script src="notation_editor_core.js"></script><script src="musicxml_reader.js"></script><script src="midi_reader.js"></script><script src="score_to_tab_import.js"></script><script src="notation_editor_bulk.js"></script><script src="notation_editor_performance.js"></script><script src="notation_editor_performance_ui.js"></script><script src="notation_editor_capture_core.js"></script><script src="notation_editor_capture_ui.js"></script><script src="notation_editor_ui.js"></script>
+<script src="translation_reader.js"></script><script src="notation_editor_core.js"></script><script src="musicxml_reader.js"></script><script src="midi_reader.js"></script><script src="score_to_tab_import.js"></script><script src="notation_editor_bulk.js"></script><script src="notation_editor_performance.js"></script><script src="notation_editor_performance_ui.js"></script><script src="notation_editor_capture_core.js"></script><script src="notation_editor_capture_ui.js"></script><script src="notation_integrity.js"></script><script src="notation_editor_ui.js"></script>
 </body></html>
