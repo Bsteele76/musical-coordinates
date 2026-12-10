@@ -51,7 +51,7 @@
  function setFret(doc,columnIndex,stringIndex,fret,duration=1){const out=copy(validate(doc)),col=out.columns[columnIndex];if(!col||!Number.isInteger(stringIndex)||stringIndex<0||stringIndex>5)throw Error('Choose an existing column and guitar string.');const existing=col.notes.find(n=>n.string===stringIndex);
   if(fret===null||fret===''){col.notes=col.notes.filter(n=>n.string!==stringIndex);return validate(out);}
   if(!Number.isInteger(fret)||fret<0||fret>MAX_FRET)throw Error('Fret must be an integer from 0 to 24.');if(!(typeof duration==='number'&&Number.isFinite(duration)&&duration>0&&duration<=128))throw Error('Duration must be greater than zero and no more than 128 beats.');
-  if(existing){existing.fret=fret;existing.duration=duration;}else col.notes.push({string:stringIndex,fret,duration,frame:null});col.notes.sort((a,b)=>a.string-b.string);return validate(out);
+  if(existing){if(existing.source&&(existing.fret!==fret||existing.duration!==duration))existing.sourceEdited=true;existing.fret=fret;existing.duration=duration;}else col.notes.push({string:stringIndex,fret,duration,frame:null});col.notes.sort((a,b)=>a.string-b.string);return validate(out);
  }
  function addColumn(doc,afterIndex){const out=copy(validate(doc));if(out.columns.length>=MAX_COLS)throw Error('The editor is limited to 128 columns.');const prev=out.columns[afterIndex];if(!prev)throw Error('Select a column first.');const next=out.columns[afterIndex+1];let beat=prev.beat+1;if(next&&next.beat<beat)beat=(prev.beat+next.beat)/2;const c=makeColumn(beat);c.section=prev.section;c.frame=copy(prev.frame);out.columns.splice(afterIndex+1,0,c);return validate(out);}
  function removeColumn(doc,index){const out=copy(validate(doc));if(out.columns.length===1)throw Error('At least one column must remain.');if(index<0||index>=out.columns.length)throw Error('Unknown column.');out.columns.splice(index,1);return validate(out);}
@@ -63,7 +63,7 @@
  function rotateCollection(f,shift){if(!f)return null;return {...f,collection:1+mod(f.collection-1+shift,12)};}
  function transpose(doc,shift,rotateFrames){if(!Number.isInteger(shift)||Math.abs(shift)>24)throw Error('Transpose by a whole number of semitones between −24 and +24.');const out=copy(validate(doc));
   for(const col of out.columns){const targets=col.notes.map(n=>({...n,targetMidi:midi(n)+shift}));for(const x of targets)if(x.targetMidi<0||x.targetMidi>127)throw Error('Transposition exceeds the MIDI note range 0–127.');const placed=placeVoicing(targets);
-   col.notes=targets.map((n,i)=>({string:placed[i].string,fret:placed[i].fret,duration:n.duration,frame:rotateFrames?rotateCollection(n.frame,shift):n.frame})).sort((a,b)=>a.string-b.string);
+   col.notes=targets.map((n,i)=>({string:placed[i].string,fret:placed[i].fret,duration:n.duration,frame:rotateFrames?rotateCollection(n.frame,shift):n.frame,...(n.source?{source:n.source,sourceEdited:true}:{})})).sort((a,b)=>a.string-b.string);
    if(rotateFrames&&col.frame)col.frame=rotateCollection(col.frame,shift);
    if(col.standardChord.trim())try{const c=T.parseChordSymbol(col.standardChord.trim());const newRoot=T.toName(c.root+shift);const newBass=c.bass===null?'':'/'+T.toName(c.bass+shift);col.standardChord=newRoot+c.quality+newBass;}catch(e){out.history.push({kind:'unsupported-chord-transposition',column:col.id,symbol:col.standardChord});}
    if(col.constructionCode.trim()&&shift)out.history.push({kind:'manual-construction-requires-review',column:col.id,code:col.constructionCode});

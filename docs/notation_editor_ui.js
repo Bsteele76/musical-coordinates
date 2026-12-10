@@ -1,5 +1,6 @@
 /* Browser controller for Coordinate Notation Editor. Source data stays in memory until explicit file download. */
 (()=>{'use strict';const E=globalThis.CoordinateEditor,T=globalThis.MusicalTranslate;if(!E||!T)throw Error('Required coordinate editor modules are missing.');
+const G=globalThis.ScoreToTab;
 const $=id=>document.getElementById(id),sName=['B1','B2','B3','T','A','S'],active={doc:E.createExample(),col:0,string:1};
 const assert=Boolean;let lastMessage='';
 const POINT_MODES={Do:'Ionian',Re:'Dorian',Mi:'Phrygian',Fa:'Lydian',Sol:'Mixolydian',La:'Aeolian',Ti:'Locrian'};
@@ -41,7 +42,7 @@ function grid(){const doc=active.doc,v=view(),table=$('score-grid'),head=table.t
   doc.columns.forEach((col,i)=>{const td=tr.insertCell(),note=col.notes.find(n=>n.string===str),btn=node('button',null,'tabcell'+(note?'':' empty')+(active.col===i&&active.string===str?' active':''));btn.type='button';btn.dataset.col=String(i);btn.dataset.string=String(str);
    if(note){const d=E.describeNote(doc,col,note);btn.className+=' '+(d.isOcean?'ocean':'continent');const val=labelFor(d,v.labels);const parts=[];if(v.showFrets)parts.push(String(d.fret));if(v.showLocations)parts.push('('+val+')');btn.append(node('span',parts.join('')||'●','main'));if(v.showAbsolute)btn.append(node('span',d.pitch,'midi'));if(note.frame)btn.append(node('span',`note frame ${d.frame.collection}:${d.frame.home}`,'smallframe'));btn.title=`${d.pitch}; string ${str+1}, fret ${d.fret}; ${d.solfa} [${d.point}] in ${d.frame.collection}:${d.frame.home} (${d.frameOrigin})`;
    }else {btn.append(node('span','·','main'));btn.title=`Add note on ${T.stringNames[str]} in moment ${i+1}`;}
-   btn.addEventListener('click',()=>choose(i,str));td.append(btn);});
+   btn.addEventListener('click',()=>beginInlineEdit(i,str));td.append(btn);});
  }
  appendMeta('Construct.','code',v.showConstruction,(e,col)=>{e.textContent=col.constructionCode||'—';e.title='User-authored construction code retained literally.';});
  const stats=$('score-stats');stats.replaceChildren();const noteCount=doc.columns.reduce((a,c)=>a+c.notes.length,0);for(const stat of [`${doc.columns.length} moments`,`${noteCount} registered notes`,`Global ${doc.globalFrame.collection}:${doc.globalFrame.home}`,`${doc.timingBasis}`])stats.append(node('span',stat));
@@ -62,6 +63,7 @@ function inspectors(){const d=active.doc,c=d.columns[active.col],n=c.notes.find(
  if(!c.standardChord&&ch.candidate.length)el.append(node('div',`Pitch-class candidate only: ${ch.candidate.map(x=>x.symbol).join(', ')}. Not asserted as musical intent.`));
  if(c.constructionCode)el.append(node('div',`Your construction text: ${c.constructionCode} (literal; not automatically decoded).`));
  if(c.frame)el.append(node('div',`Column frame overrides inherited context to ${c.frame.collection}:${c.frame.home}.`));else if(sf)el.append(node('div',`Section “${c.section}” provides inherited frame ${sf.collection}:${sf.home}.`));
+ fingeringChoices();
  explain();
 }
 function render(){const doc=active.doc;$('score-title').value=doc.title;$('global-collection').value=String(doc.globalFrame.collection);$('global-home').value=String(doc.globalFrame.home);grid();inspectors();}
@@ -72,7 +74,91 @@ function saveSection(){transaction(()=>{const section=active.doc.columns[active.
 function saveNote(){transaction(()=>{const raw=$('note-fret').value.trim();const fret=raw===''?null:Number(raw);const duration=Number($('note-duration').value);let d=E.setFret(active.doc,active.col,active.string,fret,duration);if(fret!==null&&$('note-frame-mode').value==='explicit')d=E.setNoteFrame(d,active.col,active.string,E.frame(Number($('note-collection').value),Number($('note-home').value)));else if(fret!==null)d=E.setNoteFrame(d,active.col,active.string,null);return d;},'Note edited. Derived fret, pitch, point, and solfa displays recomputed.');}
 function download(name,blobtype,text){const b=new Blob([text],{type:blobtype}),url=URL.createObjectURL(b),a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
 function safeTitle(){return (active.doc.title||'musical-coordinates').replace(/[^a-z0-9_-]+/gi,'_').slice(0,60)||'musical-coordinates';}
-function install(){populate();$('global-home').value='4';$('transpose-semitones').value='0';
+let importedPerformance=null;
+function beginInlineEdit(colIndex,stringIndex){
+ choose(colIndex,stringIndex);
+ const btn=document.querySelector(`.tabcell[data-col="${colIndex}"][data-string="${stringIndex}"]`);
+ if(!btn)return;
+ const c=active.doc.columns[colIndex],n=c.notes.find(x=>x.string===stringIndex);
+ const wrap=node('div',null,'inline-edit-wrap'),input=node('input');input.className='cell-fret-input';input.type='text';input.inputMode='numeric';input.maxLength=2;
+ input.value=n?String(n.fret):'';input.setAttribute('aria-label',`Type fret 0 through 24 for ${T.stringNames[stringIndex]}, moment ${colIndex+1}`);input.placeholder='—';
+ wrap.append(input,node('small','Enter ↵ to save'));btn.replaceChildren(wrap);input.focus();input.select();
+ let settled=false;
+ const restore=()=>{if(settled)return;settled=true;render();};
+ const save=next=>{
+  if(settled)return;settled=true;
+  const value=input.value.trim();if(value!==''&&(!/^(?:[0-9]|1[0-9]|2[0-4])$/.test(value))){render();flash('Enter a whole fret number 0–24, or blank to clear. Nothing changed.','error');return;}
+  const duration=n?.duration||1;
+  transaction(()=>E.setFret(active.doc,colIndex,stringIndex,value===''?null:Number(value),duration),`Moment ${colIndex+1}, ${T.stringNames[stringIndex]}: ${value===''?'cleared':`fret ${value} saved`}. Point labels updated.`);
+  if(next){let c2=colIndex,s2=stringIndex;
+   if(next==='down')s2=Math.min(5,stringIndex+1);
+   if(next==='up')s2=Math.max(0,stringIndex-1);
+   if(next==='right'||next==='tab'){if(stringIndex===5){s2=0;c2=Math.min(active.doc.columns.length-1,colIndex+1);}else s2=stringIndex+1;}
+   if(next==='left'){if(stringIndex===0){s2=5;c2=Math.max(0,colIndex-1);}else s2=stringIndex-1;}
+   beginInlineEdit(c2,s2);
+  }
+ };
+ input.addEventListener('keydown',e=>{
+   if(e.key==='Escape'){e.preventDefault();restore();return;}
+   if(e.key==='Enter'){e.preventDefault();save(null);return;}
+   if(e.key==='Tab'){e.preventDefault();save('tab');return;}
+   const motion={ArrowDown:'down',ArrowUp:'up',ArrowRight:'right',ArrowLeft:'left'}[e.key];
+   if(motion){e.preventDefault();save(motion);return;}
+ });
+ input.addEventListener('blur',()=>{if(!settled)save(null);});
+}
+function fingeringChoices(){
+ const panel=$('fingering-choices');if(!panel)return;panel.replaceChildren();const c=active.doc.columns[active.col],n=c.notes.find(x=>x.string===active.string);
+ if(!n||!G)return;
+ const pitch=T.stringPitches[n.string]+n.fret;
+ for(const p of G.availablePositions(pitch)){
+  const occupied=c.notes.some(q=>q.string===p.string&&q!==n);
+  const button=node('button',`${T.stringNames[p.string]} · fret ${p.fret}${p.string===n.string?' ✓':''}`,'btn small secondary fingering-chip');button.type='button';button.disabled=p.string===n.string||occupied;
+  if(occupied)button.title='Another note occupies this string at this moment.';
+  button.addEventListener('click',()=>transaction(()=>{const result=G.moveFingering(active.doc,active.col,active.string,p.string);active.string=p.string;return result;},`Alternate guitar position chosen. Sounding ${T.midiName(pitch)} remains unchanged.`));
+  panel.append(button);
+ }
+}
+function showPerformanceGroups(parsed,filename){
+ const panel=$('performance-import-panel'),groups=$('performance-groups');groups.replaceChildren();
+ const entries=parsed.groups||[];
+ const selected=new Set(entries.map(g=>g.id));
+ const info=G.preview(parsed,selected);
+ $('performance-summary').textContent=`${filename} · ${info.noteCount} notes · ${info.onsetCount} note-onset moments · ${entries.length} source part/voice groups`;
+ for(const group of entries){const label=node('label',null,'inline-checkbox'),check=node('input');check.type='checkbox';check.value=group.id;check.checked=true;check.className='performance-group';
+   label.append(check,document.createTextNode(` ${group.name} (${group.count} notes)`));groups.append(label);}
+ $('performance-start').value='1';$('performance-start').max=String(Math.max(info.onsetCount,1));
+ $('performance-count').value=String(Math.min(32,info.onsetCount));panel.hidden=false;
+}
+function installPerformanceImport(){
+ if(!G||!globalThis.MusicalMusicXML||!globalThis.MusicalMIDI){flash('MusicXML/MIDI importer modules did not load.','error');return;}
+ $('performance-file').addEventListener('change',async()=>{
+   const file=$('performance-file').files?.[0];importedPerformance=null;$('performance-import-panel').hidden=true;
+   if(!file)return;
+   try{if(file.size>3*1024*1024)throw Error('Choose a source file no larger than 3 MB.');
+     const name=file.name.toLowerCase();let parsed;
+     if(/\.(musicxml|xml)$/.test(name))parsed=globalThis.MusicalMusicXML.parse(await file.text());
+     else if(/\.(mid|midi)$/.test(name))parsed=globalThis.MusicalMIDI.parse(await file.arrayBuffer());
+     else throw Error('Choose a .musicxml, .xml, .mid, or .midi file.');
+     importedPerformance={parsed,filename:file.name};showPerformanceGroups(parsed,file.name);
+     flash('Score read locally. Select parts/tracks and an excerpt, then click Import selected score events. Your current tab is not replaced until that succeeds.','success');
+   }catch(e){flash(`Import preview failed: ${e.message}`,'error');}
+ });
+ $('performance-import').addEventListener('click',()=>{
+   if(!importedPerformance){flash('Choose a MusicXML or MIDI file first.','error');return;}
+   const ids=Array.from(document.querySelectorAll('.performance-group:checked'),x=>x.value),start=Number($('performance-start').value)-1,count=Number($('performance-count').value);
+   transaction(()=>{
+     const {parsed,filename}=importedPerformance;
+     const converted=G.convert(parsed,ids,start,count,active.doc.globalFrame,filename);
+     active.col=0;active.string=0;
+     const clashes=converted.clashes.length;
+     const message=`Imported ${converted.totalNotes} sounding events in ${converted.onsets} onset moments. ${converted.totalOnsets-converted.onsets} source onset moments remain outside this excerpt.${clashes?` WARNING: ${clashes} potential overlapping notes on the same guitar string; review durations and fingerings.`:''}`;
+     setTimeout(()=>flash(message,clashes?'warning':'success'),0);
+     return converted.doc;
+   },'Source excerpt placed into editable tablature. Review suggested fingerings.');
+ });
+}
+function install(){populate();installPerformanceImport();$('global-home').value='4';$('transpose-semitones').value='0';
  $('apply-frame').addEventListener('click',()=>transaction(()=>E.reframeGlobal(active.doc,E.frame(Number($('global-collection').value),Number($('global-home').value))),'Global frame changed; note pitches and string/fret locations did not change. Local overrides are preserved.'));
  $('apply-transpose').addEventListener('click',()=>transaction(()=>{const shift=Number($('transpose-semitones').value);if(shift===0)throw Error('Select a nonzero transposition.');const d=E.transpose(active.doc,shift,$('rotate-frames').checked);$('transpose-semitones').value='0';return d;},'All playable pitches transposed; string/fret assignments recomputed. Manual construction codes remain literal and may need review.'));
  for(const id of ['show-frets','show-locations','show-absolute','show-frames','show-conventional','show-construction','point-style','string-style'])$(id).addEventListener('change',()=>{grid();explain();});
@@ -93,7 +179,7 @@ function install(){populate();$('global-home').value='4';$('transpose-semitones'
  $('copy-preview').addEventListener('click',async()=>{const value=$('export-preview').textContent;try{await navigator.clipboard.writeText(value);flash('Copied the current text view.','success');}catch(e){flash('Clipboard not available here. Select the text preview to copy manually.','error');}});
  $('download-example').addEventListener('click',()=>{const example='e|--0-----1--\nB|--1-----1--\nG|--0-----2--\nD|--2-----3--\nA|--3--------\nE|-----------\n';download('standard_guitar_tab_example.txt','text/plain;charset=utf-8',example);});
  $('tab-source').value='e|--0-----1--\nB|--1-----1--\nG|--0-----2--\nD|--2-----3--\nA|--3--------\nE|-----------';$('chord-line').value='[C]Amazing [G]grace [Am]how sweet [F]the sound';
- render();flash('Editable example loaded. Choose a column or note, switch labels, reframe, or transpose.','success');
+ render();flash('Ready for direct fret entry. Click a tablature cell and type, or import a MusicXML/MIDI file below.','success');
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',install);else install();
 })();

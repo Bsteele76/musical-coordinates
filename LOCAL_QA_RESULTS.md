@@ -1,13 +1,10 @@
-# Direct frame and point-name controls · test report
+# Local QA results · direct-entry web update
 
-- JS syntax check: `node --check docs/notation_editor_ui.js` and `node --check docs/notation_editor_core.js`: **passed**.
-- Chromium standalone browser test: **passed**, including 5 moment frame selectors, in-place 4:4 → 9:4 changes, modal home 4 → 6, resetting to inherited frame, and F3 pitch preservation.
-- Label switching: **passed** for `8(4)`, `8(Fa)`, `8(Lydian)`, `8(F)`.
-- Ocean node: **passed** for point 6.5 as `Li`, and original point abbreviation `ab`. Mode labels retain ocean solfa names. Point 7 is `Ti`/Locrian.
-- Note-specific override precedence over column frame: **passed**.
-- JSON export and current notation text export: **passed**.
-- Mobile document overflow check at 390px: **passed** (table scrolls horizontally inside its container).
-- Embedded homepage editor via button and `iframe srcdoc`: **passed** with the same frame and label controls.
-- No new Lean proofs; existing mathematical research files were not modified.
+- `node local_qa/score_to_tab_check.js`: **PASS**. Event counts, exact sounding pitch reconstruction, overlapping onset grouping, alternate string/fret mapping, editability, rejection of unplayable and >6-note chords.
+- `node local_qa/editor_regression.js`: **PASS**. Original frames, global/section/note overrides, note editing, transposition, chord labels, export and JSON round-trip.
+- `node local_qa/translation_regression.js`: **PASS**. Original solfa/ocean vocabulary, mapping, tab parsing, chord translation and error handling.
+- `python local_qa/browser_check.py`: **PASS**. Desktop direct cell input (0–24), Enter / Tab / Escape, derived location labels, collection reframe, MusicXML import, MIDI import, selectable groups, note edit after import, alternate playable position, JSON download, responsive layout, and embedded-homepage direct entry and MIDI import.
+- All JavaScript modules: `node --check`: **PASS**.
+- GitHub Actions and published browser behavior: **awaiting deployment**. This update changes website code only and adds no Lean theorem.
 
-Tests were run locally against the exact files in this package. GitHub Pages deployment needs the user's normal GitHub Desktop commit/push and Actions verification.
+Caveats: only selected events are modeled; notation beyond the editor's documented scope is not preserved; imported string assignments are suggestions; overlap across successive onset moments can make a suggested string sequence physically impossible without a different arrangement.
