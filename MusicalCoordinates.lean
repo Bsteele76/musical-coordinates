@@ -25,3 +25,5 @@ import MusicalCoordinates.VoiceRelativeReuse
 import MusicalCoordinates.LongFormBenchmarks
 
 import MusicalCoordinates.PublishedPolyphony
+
+import MusicalCoordinates.IndependentScores

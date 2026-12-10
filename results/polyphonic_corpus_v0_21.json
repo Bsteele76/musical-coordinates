@@ -1,0 +1,156 @@
+{
+  "version": "0.21",
+  "work_count": 3,
+  "new_source_scores": [
+    "bwv510_two_staff_excerpt",
+    "bwv347_four_part_excerpt"
+  ],
+  "voice_counts": {
+    "bwv269_four_part_full": 4,
+    "bwv510_two_staff_excerpt": 2,
+    "bwv347_four_part_excerpt": 4
+  },
+  "score_derived_model_note_events": 254,
+  "per_work": {
+    "bwv269_four_part_full": {
+      "events": 223,
+      "voices": 4,
+      "duration_ticks": 3024,
+      "cross_voice_overlap_pairs": 409,
+      "midi_pitch_classes": 8,
+      "chromatic_outsiders": 1,
+      "chars": {
+        "absolute_midi": 5378,
+        "coordinate": 5623,
+        "modal_relative": 5623,
+        "voice_delta_absolute": 5352,
+        "voice_delta_coordinate": 5357,
+        "voice_delta_modal_relative": 5357,
+        "compact_json_absolute": 6491
+      },
+      "coordinate_delta_savings_percent": 4.731,
+      "optimized_absolute_delta_advantage_chars": 5
+    },
+    "bwv510_two_staff_excerpt": {
+      "events": 15,
+      "voices": 2,
+      "duration_ticks": 768,
+      "cross_voice_overlap_pairs": 8,
+      "midi_pitch_classes": 6,
+      "chromatic_outsiders": 0,
+      "chars": {
+        "absolute_midi": 332,
+        "coordinate": 348,
+        "modal_relative": 348,
+        "voice_delta_absolute": 331,
+        "voice_delta_coordinate": 333,
+        "voice_delta_modal_relative": 333,
+        "compact_json_absolute": 406
+      },
+      "coordinate_delta_savings_percent": 4.31,
+      "optimized_absolute_delta_advantage_chars": 2
+    },
+    "bwv347_four_part_excerpt": {
+      "events": 16,
+      "voices": 4,
+      "duration_ticks": 192,
+      "cross_voice_overlap_pairs": 24,
+      "midi_pitch_classes": 7,
+      "chromatic_outsiders": 0,
+      "chars": {
+        "absolute_midi": 344,
+        "coordinate": 361,
+        "modal_relative": 361,
+        "voice_delta_absolute": 339,
+        "voice_delta_coordinate": 343,
+        "voice_delta_modal_relative": 343,
+        "compact_json_absolute": 423
+      },
+      "coordinate_delta_savings_percent": 4.986,
+      "optimized_absolute_delta_advantage_chars": 4
+    }
+  },
+  "totals": {
+    "absolute_midi": 6054,
+    "coordinate": 6332,
+    "modal_relative": 6332,
+    "voice_delta_absolute": 6022,
+    "voice_delta_coordinate": 6033,
+    "voice_delta_modal_relative": 6033,
+    "compact_json_absolute": 7320
+  },
+  "analyst_modal_pivot_stress_cases": {
+    "bwv269_four_part_full": {
+      "events": 223,
+      "voices": 4,
+      "duration_ticks": 3024,
+      "cross_voice_overlap_pairs": 409,
+      "midi_pitch_classes": 8,
+      "chromatic_outsiders": 1,
+      "chars": {
+        "absolute_midi": 5490,
+        "coordinate": 5735,
+        "modal_relative": 5737,
+        "voice_delta_absolute": 5464,
+        "voice_delta_coordinate": 5469,
+        "voice_delta_modal_relative": 5469,
+        "compact_json_absolute": 6491
+      },
+      "coordinate_delta_savings_percent": 4.638,
+      "optimized_absolute_delta_advantage_chars": 5
+    },
+    "bwv510_two_staff_excerpt": {
+      "events": 15,
+      "voices": 2,
+      "duration_ticks": 768,
+      "cross_voice_overlap_pairs": 8,
+      "midi_pitch_classes": 6,
+      "chromatic_outsiders": 0,
+      "chars": {
+        "absolute_midi": 346,
+        "coordinate": 362,
+        "modal_relative": 364,
+        "voice_delta_absolute": 345,
+        "voice_delta_coordinate": 347,
+        "voice_delta_modal_relative": 347,
+        "compact_json_absolute": 406
+      },
+      "coordinate_delta_savings_percent": 4.144,
+      "optimized_absolute_delta_advantage_chars": 2
+    },
+    "bwv347_four_part_excerpt": {
+      "events": 16,
+      "voices": 4,
+      "duration_ticks": 192,
+      "cross_voice_overlap_pairs": 24,
+      "midi_pitch_classes": 7,
+      "chromatic_outsiders": 0,
+      "chars": {
+        "absolute_midi": 350,
+        "coordinate": 367,
+        "modal_relative": 367,
+        "voice_delta_absolute": 345,
+        "voice_delta_coordinate": 349,
+        "voice_delta_modal_relative": 349,
+        "compact_json_absolute": 423
+      },
+      "coordinate_delta_savings_percent": 4.905,
+      "optimized_absolute_delta_advantage_chars": 4
+    }
+  },
+  "limitations": [
+    "Two new short PDF-based transcriptions await external note-by-note audit and may contain transcription errors.",
+    "v0.20 BWV269 transcription has not been independently note-audited either.",
+    "BWV510 is two independent staves, not an SATB arrangement; BWV347 and BWV269 use four voices.",
+    "The modeled score events omit rests, ornamentation, voices-as-engraved distinctions, fermatas, repeat structure, notation spelling, tempo, and articulation.",
+    "Channels, velocities, modal centers, source perspectives, and note identifiers are analytical metadata, not authored historical evidence.",
+    "The modal-pivot stress cases were created by this study; do not count them as new score sources.",
+    "MIDI-style in this test refers to ASCII MIDI pitch-number text; not the binary Standard MIDI File container.",
+    "All codings round-trip the same ten numeric fields, but not every aspect of the source score.",
+    "Comparisons are not against fully optimized MusicXML, MIDI, entropy coders, or adaptive compressors.",
+    "The three works are all Bach chorale settings, so the sample is not genre-diverse.",
+    "No human learning superiority or unique compression advantage is established.",
+    "Lean proofs address typed-event transformations and structural invariants, not manual transcription correctness."
+  ],
+  "lean_status": "proof candidate; must compile in GitHub to count as verified"
+}

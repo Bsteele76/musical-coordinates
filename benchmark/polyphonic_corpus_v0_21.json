@@ -1,0 +1,203 @@
+{
+  "version": "0.21",
+  "scope": "Two small manually normalized printed-score pilot excerpts plus the existing BWV269 normalized printed source from v0.20",
+  "warning": "Printed-score transcriptions are not yet independently note-for-note audited. Ten-field round-trip is a software guarantee only after extraction, not a claim that the PDF has been reproduced accurately.",
+  "source_count": 3,
+  "new_pilots": {
+    "bwv510_two_staff_excerpt": {
+      "work": "J. S. Bach — Gib dich zufrieden und sei stille, BWV 510, F-major setting",
+      "source_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV510/BWV-510/BWV-510-a4.pdf",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1006",
+      "licence": "Public Domain (Mutopia typesetter and source edition)",
+      "excerpt": "Printed opening system, four consecutive full bars after initial partial bar; treble and bass staves only",
+      "key_signature": "one flat; F major",
+      "collection_pc": 5,
+      "modal_center": 1,
+      "source_kind": "printed-score manual transcription, NOT independently note-audited",
+      "quarter_ticks": 48,
+      "voices": {
+        "Treble": [
+          [
+            0,
+            96,
+            70
+          ],
+          [
+            96,
+            96,
+            72
+          ],
+          [
+            192,
+            96,
+            74
+          ],
+          [
+            288,
+            96,
+            70
+          ],
+          [
+            384,
+            96,
+            76
+          ],
+          [
+            480,
+            96,
+            74
+          ],
+          [
+            576,
+            192,
+            72
+          ]
+        ],
+        "Bass": [
+          [
+            0,
+            96,
+            53
+          ],
+          [
+            96,
+            96,
+            50
+          ],
+          [
+            192,
+            96,
+            45
+          ],
+          [
+            288,
+            96,
+            41
+          ],
+          [
+            384,
+            96,
+            46
+          ],
+          [
+            480,
+            96,
+            41
+          ],
+          [
+            576,
+            96,
+            41
+          ],
+          [
+            672,
+            96,
+            50
+          ]
+        ]
+      }
+    },
+    "bwv347_four_part_excerpt": {
+      "work": "J. S. Bach — Ich dank dir, lieber Herre, BWV 347",
+      "source_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV347/bwv347/bwv347-a4.pdf",
+      "source_page": "https://www.mutopiaproject.org/ftp/BachJS/BWV347/bwv347/",
+      "licence": "Public Domain (Mutopia typesetter Laurent Ducos)",
+      "excerpt": "Opening system, first complete bar following pickup; four contrapuntal lines carried on a grand staff",
+      "key_signature": "three sharps; A major",
+      "collection_pc": 9,
+      "modal_center": 1,
+      "source_kind": "printed-score manual pilot, NOT independently note-audited",
+      "quarter_ticks": 48,
+      "voices": {
+        "Upper1": [
+          [
+            0,
+            48,
+            69
+          ],
+          [
+            48,
+            48,
+            69
+          ],
+          [
+            96,
+            48,
+            69
+          ],
+          [
+            144,
+            48,
+            71
+          ]
+        ],
+        "Upper2": [
+          [
+            0,
+            48,
+            64
+          ],
+          [
+            48,
+            48,
+            64
+          ],
+          [
+            96,
+            48,
+            64
+          ],
+          [
+            144,
+            48,
+            66
+          ]
+        ],
+        "Lower1": [
+          [
+            0,
+            48,
+            57
+          ],
+          [
+            48,
+            48,
+            57
+          ],
+          [
+            96,
+            48,
+            56
+          ],
+          [
+            144,
+            48,
+            54
+          ]
+        ],
+        "Lower2": [
+          [
+            0,
+            48,
+            50
+          ],
+          [
+            48,
+            48,
+            47
+          ],
+          [
+            96,
+            48,
+            49
+          ],
+          [
+            144,
+            48,
+            50
+          ]
+        ]
+      }
+    }
+  }
+}
