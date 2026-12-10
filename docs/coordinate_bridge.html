@@ -64,6 +64,35 @@ header{display:flex;align-items:center;justify-content:space-between;gap:13px;fl
 @media(max-width:1000px){.studio-layout{grid-template-columns:1fr}.studio-planet-box iframe{height:355px}}
 @media(max-width:520px){.studio-timeline{gap:3px}.timeline-beat{min-height:55px;font-size:10px;padding:6px 0}.timeline-beat strong{font-size:12px}.studio-options{grid-template-columns:1fr 1fr}.studio-planet-box iframe{height:240px}}
 @media(prefers-reduced-motion:reduce){.phrase-visible{animation:none}}
+
+/* Local MIDI-file Performance Studio: no uploads, external scripts or network dependencies. */
+.midi-import-panel{background:linear-gradient(135deg,#092f42,#0b233a);border:1px solid #3c8e9b;border-radius:13px;padding:15px;margin:2px 0 16px}
+.midi-import-panel h3{font-size:15px;margin:0 0 6px;color:#e7fcff}
+.midi-import-panel p{font-size:12px;color:#b7d8e2;line-height:1.55;margin:0 0 10px}
+.midi-import-panel input[type=file]{display:block;width:100%;font-size:12px;color:#e4f3ff;border:1px dashed #5b98a2;border-radius:10px;padding:10px;background:#0a1d32;cursor:pointer}
+.midi-import-panel input::file-selector-button{background:#236c79;color:#fff;border:0;border-radius:6px;padding:8px 11px;cursor:pointer;font-weight:750;margin-right:9px}
+.midi-file-status{font-size:12px;color:#b9dce6;margin-top:9px;line-height:1.45}
+.midi-file-status.error{color:#ffadac}
+.midi-file-status.good{color:#a8f4c9}
+.midi-session[hidden],.studio-example-controls[hidden]{display:none!important}
+.midi-session{border:1px solid #325c78;border-radius:12px;padding:12px 13px;background:#0a1b30;margin-bottom:15px}
+.midi-stats{font-size:12px;color:#a7dce8;margin:2px 0 11px}
+.midi-parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:6px;margin:5px 0 10px;max-height:145px;overflow:auto}
+.midi-part{display:flex;align-items:center;gap:7px;background:#0e3045;border-radius:7px;padding:7px 8px;font-size:11px;color:#ecf8fc;cursor:pointer}
+.midi-part input{accent-color:#6de7d4}
+.midi-controls{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:11px 0}
+.midi-controls button{border:1px solid #49839c;border-radius:8px;background:#1b4b69;color:#fff;padding:7px 10px;font-weight:750;min-height:36px;cursor:pointer}
+.midi-controls button.gold{background:#ab732b;border-color:#eac273}
+.midi-controls select{background:#092b40;color:#f9ffff;border:1px solid #49839c;border-radius:7px;padding:7px;min-height:36px}
+.midi-position{display:block;width:100%;accent-color:#75d9e4;cursor:pointer}
+.midi-clock{display:flex;justify-content:space-between;font-size:11px;color:#afd1e1;font-variant-numeric:tabular-nums}
+.midi-hint{font-size:11px;line-height:1.4;color:#9cbdcc;margin-top:8px}
+.midi-voice-more{font-size:12px;color:#a2c7d4;margin-top:7px}
+.midi-roll{padding:9px;margin:12px 0 0}
+.midi-roll svg{width:100%;height:auto;display:block;min-height:110px}
+.midi-roll-title{font-size:11px;font-weight:750;color:#e3faff;display:flex;justify-content:space-between;gap:6px}
+
+@media(max-width:520px){.midi-import-panel{padding:11px}.midi-controls button{padding:7px 8px}.midi-parts{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -74,16 +103,35 @@ header{display:flex;align-items:center;justify-content:space-between;gap:13px;fl
 <div class="frame-summary"><div><div id="frame-text" class="frame-text">4:6 · C collection · Aeolian home</div><div id="home-pitch" class="secondary">Home is a selected point, not a renaming of all seven places.</div></div><div class="actions"><button id="example-minor" class="mini">Example: 4:6</button><button id="example-dorian" class="mini">Example: 6:2</button><button id="share" class="mini">Copy this state</button></div></div></section>
 
 <section class="panel" id="phrase-studio" aria-labelledby="phrase-title">
- <div class="tools-head"><div><div class="eyebrow">New · Animated teaching laboratory</div><h2 id="phrase-title">Performance Studio · follow multiple voices</h2><p>Play original instructional phrases. Watch each voice's exact MIDI pitch move across the 3D star rings, fixed-address belt, wrapped 12×12 torus, and guitar fretboard. Every view shares the same collection and independently selected home.</p></div><span class="pill">Play · pause · step · hear</span></div>
+ <div class="tools-head"><div><div class="eyebrow">New · Animated teaching laboratory</div><h2 id="phrase-title">Performance Studio · follow multiple voices</h2><p>Import a MIDI file from your computer, or play original instructional phrases. Watch each voice's exact MIDI pitch move across the 3D star rings, fixed-address belt, wrapped 12×12 torus, and guitar fretboard. Every view shares the same collection and independently selected home.</p></div><span class="pill">Play · pause · step · hear</span></div>
  <div class="studio-layout">
   <div>
+   <section class="midi-import-panel" aria-label="Local Standard MIDI File import">
+    <h3>Import your own MIDI phrase</h3>
+    <p>Open a Standard MIDI File (.mid/.midi) locally in this browser. Nothing is uploaded. Supports type 0/1 files, independent tracks/channels, overlapping notes, note-off durations and tempo changes. Musical collection and modal home remain your choices.</p>
+    <label for="midi-import-file" class="tempo-label">Choose a MIDI file</label>
+    <input id="midi-import-file" type="file" accept=".mid,.midi,audio/midi,audio/x-midi" aria-describedby="midi-import-status">
+    <div id="midi-import-status" class="midi-file-status" role="status">Built-in lessons are ready. Choose a MIDI file to switch to imported performance.</div>
+   </section>
+   <section class="midi-session" id="midi-session" hidden aria-label="Imported MIDI player">
+    <div class="midi-stats" id="midi-stats"></div>
+    <label class="tempo-label">Parts to display and hear (MIDI track + channel)</label><div id="midi-parts" class="midi-parts"></div>
+    <div class="midi-controls"><button id="midi-play" class="gold">▶ Play MIDI</button><button id="midi-back">◀ Onset</button><button id="midi-forward">Onset ▶</button><button id="midi-reset">↺ Start</button><button id="midi-exit">Back to lessons</button><label for="midi-speed" class="tempo-label" style="margin:0">Speed</label><select id="midi-speed" aria-label="Imported MIDI playback speed"><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></div>
+    <input id="midi-position" class="midi-position" type="range" min="0" max="1000" step="1" value="0" aria-label="Seek imported MIDI playback">
+    <div class="midi-clock"><span id="midi-current">00:00.00</span><span id="midi-total">00:00.00</span></div>
+    <div class="studio-chart midi-roll"><div class="midi-roll-title"><span>Imported notes · exact pitch, onset and note-off</span><span id="midi-roll-status">Time-scaled</span></div><svg id="midi-roll" viewBox="0 0 560 175" role="img" aria-label="Time-scaled piano roll of imported MIDI note events"></svg></div>
+    <div class="midi-hint">True onset and release times are honored. The sound is a browser synthesizer, not the original MIDI instrument patch. Sound and Repeat toggles below apply here too. Notes outside the globe's 28–96 MIDI range remain visible on the coordinate belt.</div>
+   </section>
+   <div id="studio-example-controls" class="studio-example-controls">
    <div class="studio-options"><div><label for="studio-preset">Phrase pattern</label><select id="studio-preset"><option value="contrary">Contrary motion · two voices</option><option value="home-drift">Changing modal home · stationary bass</option><option value="three">Three independent voices</option><option value="chromatic">Chromatic oceans · two voices</option></select></div><div><label for="studio-bpm">Tempo · <span id="studio-bpm-value">92</span> BPM</label><input type="range" min="48" max="170" step="2" value="92" id="studio-bpm"></div></div>
    <div class="studio-actions"><button id="studio-play" class="gold" aria-label="Play phrase">▶ Play</button><button id="studio-prev" aria-label="Previous beat">◀ Step</button><button id="studio-next" aria-label="Next beat">Step ▶</button><button id="studio-stop" aria-label="Reset phrase to first beat">↺ Start over</button></div>
+   </div>
    <div class="studio-toggles"><label><input type="checkbox" id="studio-loop" checked> Repeat phrase</label><label><input type="checkbox" id="studio-sound" checked> Sound on</label></div>
    <div class="studio-live"><div class="studio-now" id="studio-now" aria-live="polite">Beat 1 of 8</div><div id="studio-description" class="studio-status"></div><div id="studio-voice-list" class="studio-voice-list"></div></div>
-   <div class="studio-timeline" id="studio-timeline" role="group" aria-label="Choose a beat in the phrase"></div>
+   <div id="studio-lesson-visuals"><div class="studio-timeline" id="studio-timeline" role="group" aria-label="Choose a beat in the phrase"></div>
    <div class="studio-chart"><div class="studio-chart-label"><span>Exact-pitch voice trajectories · time →</span><span id="studio-chart-status">Paused</span></div><svg id="studio-chart" viewBox="0 0 560 176" role="img" aria-label="Graph of voice pitches over eight beats"><g id="studio-chart-static"></g><g id="studio-chart-cursors"></g></svg></div>
    <p class="studio-footnote">The demonstrations are newly composed exercises, not transcriptions. Glow on the torus shows all equivalent locations of a pitch class; guitar glow shows exact MIDI matches at every playable position. Lines between notes visualize motion, not an audible glissando. Frame/home changes by themselves do not retune a MIDI note.</p>
+   </div>
   </div>
   <div><div class="studio-planet-box"><iframe id="studio-planet" src="planet.html?embed=1&amp;collection=4&amp;home=1" title="Live musical globe synchronized with the phrase" loading="eager"></iframe><div class="studio-planet-caption"><span>Live 3D Musical Planet · follows the current voices</span><a id="studio-open-planet" href="planet.html?collection=4&amp;home=1" target="_blank" rel="noopener">Open full globe ↗</a></div></div><p class="studio-footnote">In the 3D view, colored rings mark the exact sounding notes. The translucent path animates travel between discrete note events; the fixed chromatic stars do not rotate. Dragging the camera inside the globe changes only the viewpoint.</p></div>
  </div>
@@ -98,6 +146,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:13px;fl
 </div>
 <div class="footer"><div class="warning"><strong>Scope:</strong> This is a new, interactive educational implementation of the project's coordinate rules, not a claim that the original external torus/fretboard applications were modified. The grid wraps modulo 12; the fretboard and voice data retain exact octave. No human-learning advantage is claimed.</div><p style="margin-top:14px">Musical Coordinates · static HTML / CSS / JavaScript · offline-capable (Web Audio requires an interaction and browser support). Developed for public exploration of the user's musical geography research.</p></div>
 </main>
+<script src="midi_reader.js"></script>
 <script>
 (()=>{'use strict';
 const $=id=>document.getElementById(id); const mod=(v,n)=>((v%n)+n)%n;
@@ -119,10 +168,10 @@ const phrasePresets={
 };
 const studio={preset:'contrary',step:0,progress:0,running:false,startedAt:0,raf:0,beatMs:60000/92,globeReady:false};
 const studioPreset=()=>phrasePresets[studio.preset];
-const studioNotes=(step=studio.step)=>studioPreset().voices.map((v,i)=>({name:v.name,color:v.color,index:i,midi:v.pitches[step]+12*state.register,previous:v.pitches[Math.max(0,step-1)]+12*state.register}));
+const studioNotes=(step=studio.step)=>studio.preset==='imported'?midiVoicesAt(midi.positionMs):studioPreset().voices.map((v,i)=>({name:v.name,color:v.color,index:i,midi:v.pitches[step]+12*state.register,previous:v.pitches[Math.max(0,step-1)]+12*state.register}));
 const studioHome=(step=studio.step)=>studioPreset().homes?.[step]??studioPreset().home;
 const voiceMarks=(pc, exact=false)=>studioNotes().filter(v=>exact?v.midi===pc:pcForMidi(v.midi)===pc);
-function addVoiceMarks(button,matches){if(!matches.length)return;button.classList.add('phrase-visible');const group=document.createElement('span');group.className='phrase-mark';for(const v of matches){const dot=document.createElement('i');dot.style.setProperty('--voice-color',v.color);dot.title=`${v.name}: ${noteName(v.midi)}`;group.append(dot);}button.append(group);}
+function addVoiceMarks(button,matches){if(!matches.length)return;button.classList.add('phrase-visible');const group=document.createElement('span');group.className='phrase-mark';for(const v of matches.slice(0,5)){const dot=document.createElement('i');dot.style.setProperty('--voice-color',v.color);dot.title=`${v.name}: ${noteName(v.midi)}`;group.append(dot);}button.append(group);}
 
 const noteName=(midi)=>chroma[mod(midi-57,12)]+(Math.floor(midi/12)-1);
 const pcForMidi=(midi)=>mod(midi-57,12);
@@ -180,16 +229,16 @@ function studioPlayNotes(){if(!$('studio-sound').checked)return;
    gain.gain.setValueAtTime(.0001,start);gain.gain.exponentialRampToValueAtTime(target,start+.028);gain.gain.setValueAtTime(target*.85,start+Math.max(.06,duration-.11));gain.gain.exponentialRampToValueAtTime(.0001,start+duration);
    oscillator.connect(gain).connect(audio.destination);oscillator.start(start);oscillator.stop(start+duration+.03);studioOscillators.add(oscillator);oscillator.addEventListener('ended',()=>studioOscillators.delete(oscillator));});
  }catch(e){$('studio-sound').checked=false;$('studio-description').textContent='Sound is unavailable in this browser; visual animation still works.';}}
-function pauseStudio(){if(studio.running){studio.running=false;cancelAnimationFrame(studio.raf);studio.raf=0;}studioStopSounds();$('studio-play').textContent='▶ Play';$('studio-play').setAttribute('aria-label','Play phrase');$('studio-chart-status').textContent='Paused';}
+function pauseStudio(){if(studio.preset==='imported'&&midi.playing)midiPause();if(studio.running){studio.running=false;cancelAnimationFrame(studio.raf);studio.raf=0;}studioStopSounds();$('studio-play').textContent='▶ Play';$('studio-play').setAttribute('aria-label','Play phrase');$('studio-chart-status').textContent='Paused';}
 function studioAdvance(delta,allowWrap=true){const len=studioPreset().voices[0].pitches.length;const next=studio.step+delta;
  if(!allowWrap&&(next<0||next>=len))return false;
  studio.step=mod(next,len);studio.progress=0;
  if(studioPreset().homes)state.home=studioHome();
  render();renderStudio();studioSendGlobe();return true;}
 function studioSetStep(step){pauseStudio();studio.step=Math.max(0,Math.min(studioPreset().voices[0].pitches.length-1,step));studio.progress=0;if(studioPreset().homes)state.home=studioHome();render();renderStudio();studioSendGlobe();}
-function studioLoadPreset(which){pauseStudio();if(!phrasePresets[which])return;studio.preset=which;studio.step=0;studio.progress=0;
+function studioLoadPreset(which){pauseStudio();if(!phrasePresets[which])return; if(studio.preset==='imported'){midiPause();$('midi-session').hidden=true;$('studio-example-controls').hidden=false;$('studio-lesson-visuals').hidden=false;}studio.preset=which;studio.step=0;studio.progress=0;
  state.collection=studioPreset().collection;state.home=studioHome(0);for(const key of eventOrder)state.notes[key]-=12*state.register;state.register=0;render();renderStudio();studioSendGlobe();}
-function studioFramePayload(){const voices=studioNotes();return {type:'mc:performance-frame',collection:state.collection,home:state.home,register:state.register,
+function studioFramePayload(){if(studio.preset==='imported'){const voices=studioNotes().filter(v=>v.midi>=28&&v.midi<=96).slice(0,3);return {type:'mc:performance-frame',collection:state.collection,home:state.home,register:state.register,voices:voices.map(v=>({name:v.name,color:v.color,midi:v.midi,from:v.midi,to:v.midi})),progress:0};}const voices=studioNotes();return {type:'mc:performance-frame',collection:state.collection,home:state.home,register:state.register,
   voices:voices.map((v,i)=>({name:v.name,color:v.color,midi:v.midi,from:v.midi,to:studioPreset().voices[i].pitches[(studio.step===studioPreset().voices[i].pitches.length-1 && !$('studio-loop').checked)?studio.step:(studio.step+1)%studioPreset().voices[i].pitches.length]+12*state.register})),
   progress:studio.progress};}
 let lastPlanetMessage=0;
@@ -224,7 +273,7 @@ function renderStudioProgress(){const preset=studioPreset(),geom=chartGeometry()
  for(const voice of preset.voices){const a=voice.pitches[studio.step]+12*state.register,b=voice.pitches[toward]+12*state.register;
   const circle=document.createElementNS(svgNS,'circle');circle.setAttribute('cx',x);circle.setAttribute('cy',geom.y(a+(b-a)*studio.progress));circle.setAttribute('r',7);circle.setAttribute('fill',voice.color);circle.setAttribute('stroke','#eefaff');circle.setAttribute('stroke-width','2');cursors.append(circle);}
  document.querySelectorAll('.timeline-beat').forEach((b,i)=>b.style.setProperty('--beat-progress',i===studio.step?studio.progress:0));}
-function renderStudio(){const preset=studioPreset();$('studio-preset').value=studio.preset;
+function renderStudio(){if(studio.preset==='imported'){midiRender();return;}const preset=studioPreset();$('studio-preset').value=studio.preset;
  $('studio-now').textContent=`Beat ${studio.step+1} of ${preset.voices[0].pitches.length} · ${state.collection}:${state.home}`;
  $('studio-description').textContent=preset.description;
  const list=$('studio-voice-list');list.replaceChildren();for(const v of studioNotes()){const row=document.createElement('div');row.className='studio-voice';const stripe=document.createElement('span');stripe.className='voice-stripe';stripe.style.setProperty('--voice-color',v.color);
@@ -233,7 +282,7 @@ function renderStudio(){const preset=studioPreset();$('studio-preset').value=stu
  const timeline=$('studio-timeline');timeline.replaceChildren();for(let i=0;i<preset.voices[0].pitches.length;i++){const b=document.createElement('button');b.type='button';b.className='timeline-beat'+(i===studio.step?' active':'');b.setAttribute('aria-label',`Select beat ${i+1}`);b.setAttribute('aria-current',i===studio.step?'step':'false');b.innerHTML=`<strong>${i+1}</strong><span>${preset.voices.map(v=>noteName(v.pitches[i]+12*state.register)).join(' · ')}</span>`;b.addEventListener('click',()=>studioSetStep(i));timeline.append(b);}
  $('studio-bpm-value').textContent=$('studio-bpm').value;
  studioChart();}
-$('studio-preset').addEventListener('change',e=>studioLoadPreset(e.target.value));
+$('studio-preset').addEventListener('change',e=>{if(e.target.value==='imported'&&midi.song){midiMode();return;}studioLoadPreset(e.target.value)});
 $('studio-bpm').addEventListener('input',e=>{const old=studio.beatMs;studio.beatMs=60000/Number(e.target.value);$('studio-bpm-value').textContent=e.target.value;if(studio.running)studio.startedAt=performance.now()-(performance.now()-studio.startedAt)*studio.beatMs/old;});
 $('studio-play').addEventListener('click',studioPlayPause);
 $('studio-prev').addEventListener('click',()=>studioSetStep(mod(studio.step-1,8)));
@@ -242,6 +291,93 @@ $('studio-stop').addEventListener('click',()=>studioSetStep(0));
 $('studio-loop').addEventListener('change',()=>{renderStudioProgress();});
 $('studio-planet').addEventListener('load',()=>{studio.globeReady=true;studioSendGlobe(true);});
 window.addEventListener('pagehide',pauseStudio);document.addEventListener('visibilitychange',()=>{if(document.hidden)pauseStudio();});
+
+
+// Imported MIDI playback shares the existing exact-pitch visualizations; its note-event engine is separate.
+const midi={song:null,filename:'',positionMs:0,playing:false,startedAt:0,raf:0,lastRender:0,selected:new Set(),active:[],scheduleCursor:0,audioStart:0,audioSources:new Set(),speed:1};
+const midiColors=['#39e4c5','#ffd076','#e694f7','#7cc6ff','#f48f91','#c9ed73','#70b7ec','#ff9ee5'];
+function midiFormatTime(ms){const cent=Math.floor((ms%1000)/10),s=Math.floor(ms/1000);return `${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}.${String(cent).padStart(2,'0')}`;}
+function midiGroupId(note){return `${note.track}:${note.channel}`;}
+function midiChosenNotes(){return midi.song?midi.song.notes.filter(n=>midi.selected.has(midiGroupId(n))):[];}
+function midiVoicesAt(position){if(!midi.song)return [];const matches=[];for(const note of midi.song.notes){if(note.onsetMs>position+0.00001)break;if(note.releaseMs>position&&midi.selected.has(midiGroupId(note))){const group=midi.song.groups.find(g=>g.id===midiGroupId(note));const color=midiColors[(note.track*3+note.channel)%midiColors.length];matches.push({name:group?.name||'Part',color,index:note.id,midi:note.pitch+12*state.register,previous:note.pitch+12*state.register,velocity:note.velocity,releaseMs:note.releaseMs,fromMidi:true});}}
+ return matches.sort((a,b)=>a.midi-b.midi||a.index-b.index);}
+function midiRender(){if(!midi.song)return;const voices=midiVoicesAt(midi.positionMs);midi.active=voices;
+ $('studio-now').textContent=`${midiFormatTime(midi.positionMs)} of ${midiFormatTime(midi.song.durationMs)} · ${state.collection}:${state.home}`;
+ $('studio-description').textContent=`${midi.filename} · ${voices.length} sounding note${voices.length===1?'':'s'} now · ${midi.selected.size} part(s) selected`;
+ const list=$('studio-voice-list');list.replaceChildren();for(const v of voices.slice(0,12)){const row=document.createElement('div');row.className='studio-voice';const stripe=document.createElement('span');stripe.className='voice-stripe';stripe.style.setProperty('--voice-color',v.color);const label=document.createElement('span');label.textContent=`${v.name} · ${noteName(v.midi)} · ${wrapOffset(pcForMidi(v.midi))}`;const travel=document.createElement('span');travel.className='voice-delta';travel.textContent=`v${v.velocity} · ${Math.max(0,((v.releaseMs-midi.positionMs)/1000)).toFixed(2)}s left`;row.append(stripe,label,travel);list.append(row);}
+ if(voices.length>12){const more=document.createElement('div');more.className='midi-voice-more';more.textContent=`+ ${voices.length-12} more sounding notes`;list.append(more)}
+ if(!voices.length){const rest=document.createElement('div');rest.className='midi-voice-more';rest.textContent='Rest · no selected notes sounding at this instant';list.append(rest)}
+ $('midi-position').value=String(Math.min(1000,Math.round(1000*midi.positionMs/Math.max(1,midi.song.durationMs))));
+ $('midi-current').textContent=midiFormatTime(midi.positionMs);$('midi-total').textContent=midiFormatTime(midi.song.durationMs);
+ $('midi-play').textContent=midi.playing?'❚❚ Pause MIDI':'▶ Play MIDI';
+ midiRenderPianoRoll();
+ $('studio-chart-status').textContent=midi.playing?'Playing imported MIDI':'MIDI paused';
+}
+function midiRenderPianoRoll(){
+ const svg=$('midi-roll');svg.replaceChildren();if(!midi.song)return;
+ const ns='http://www.w3.org/2000/svg';const make=(tag,attributes,label)=>{const el=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attributes))el.setAttribute(k,String(v));if(label!==undefined)el.textContent=label;svg.append(el);return el;};
+ const duration=Math.max(1,midi.song.durationMs),span=Math.min(10000,duration),left=Math.max(0,Math.min(duration-span,midi.positionMs-0.25*span));
+ const right=left+span,notes=midiChosenNotes().filter(n=>n.releaseMs>=left&&n.onsetMs<=right);
+ let low=48,high=72;
+ if(notes.length){low=Math.max(0,Math.min(...notes.map(n=>n.pitch))-2);high=Math.min(127,Math.max(...notes.map(n=>n.pitch))+2);}
+ if(high-low<12){const mid=(low+high)/2;low=Math.max(0,Math.floor(mid-6));high=Math.min(127,Math.ceil(mid+6));}
+ const x=ms=>40+500*(ms-left)/span,y=m=>151-(m-low)/(high-low)*129;
+ for(let i=0;i<5;i++){const tick=left+span*i/4,px=x(tick);make('line',{x1:px,y1:9,x2:px,y2:156,stroke:'#33536e','stroke-width':1,'stroke-dasharray':'3 4'});make('text',{x:px,y:171,fill:'#a4c5d8','text-anchor':'middle','font-size':10},midiFormatTime(tick));}
+ for(let i=0;i<4;i++){const note=low+(high-low)*i/3,py=y(note);make('line',{x1:36,y1:py,x2:544,y2:py,stroke:'#24455e','stroke-width':1});make('text',{x:2,y:py+3,fill:'#9ac4d9','font-size':10},noteName(Math.round(note)));}
+ let count=0;for(const note of notes){if(count++>=250)break;const px=x(Math.max(note.onsetMs,left)),r=x(Math.min(right,Math.max(note.releaseMs,note.onsetMs+4))),py=y(note.pitch)-3;
+ const group=midi.song.groups.find(g=>g.id===midiGroupId(note));const color=midiColors[(note.track*3+note.channel)%midiColors.length];const rect=make('rect',{x:px,y:py,width:Math.max(2,r-px),height:6.7,rx:2,fill:color,opacity:note.onsetMs<=midi.positionMs&&note.releaseMs>midi.positionMs?1:.68});const title=document.createElementNS(ns,'title');title.textContent=`${group?.name||'Part'} · ${noteName(note.pitch)} · ${midiFormatTime(note.onsetMs)}–${midiFormatTime(note.releaseMs)}`;rect.append(title);}
+ const marker=x(midi.positionMs);make('line',{x1:marker,y1:8,x2:marker,y2:158,stroke:'#fff7c9','stroke-width':2.2});
+ $('midi-roll-status').textContent=`${midiFormatTime(left)}–${midiFormatTime(right)}${notes.length>250?' · first 250 notes shown':''}`;
+}
+function midiStopSounds(){for(const source of midi.audioSources){try{source.stop()}catch(_){}}midi.audioSources.clear();}
+function midiPause(){if(midi.playing){midi.positionMs=Math.min(midi.song.durationMs,Math.max(0,(performance.now()-midi.startedAt)*midi.speed));midi.playing=false;cancelAnimationFrame(midi.raf);midi.raf=0;}midiStopSounds();midiRender();}
+function midiSeek(position){const was=midi.playing;if(was)midiPause();midi.positionMs=Math.max(0,Math.min(midi.song.durationMs,position));render();midiRender();studioSendGlobe(true);if(was)midiPlay();}
+function midiPartList(){const parts=$('midi-parts');parts.replaceChildren();for(const g of midi.song.groups){const label=document.createElement('label');label.className='midi-part';const check=document.createElement('input');check.type='checkbox';check.checked=midi.selected.has(g.id);check.addEventListener('change',()=>{midiPause();if(check.checked)midi.selected.add(g.id);else midi.selected.delete(g.id);render();midiRender();studioSendGlobe(true)});const t=document.createElement('span');t.textContent=`${g.name} (${g.count})`;label.append(check,t);parts.append(label);}}
+function midiMode(){if(!midi.song)return;pauseStudio();studio.preset='imported';studio.step=0;studio.progress=0;$('studio-example-controls').hidden=true;$('studio-lesson-visuals').hidden=true;$('midi-session').hidden=false;
+ let opt=$('studio-preset').querySelector('option[value="imported"]');if(!opt){opt=new Option('Imported MIDI file','imported');$('studio-preset').append(opt);}
+ $('studio-preset').value='imported';midiPartList();render();midiRender();studioSendGlobe(true);}
+function midiPreviewSound(note, start, end, index){if(!audio||!$('studio-sound').checked||index>=48)return;
+ const now=audio.currentTime,from=Math.max(now+.006,start),to=Math.max(from+.025,end);if(to<=from+.02)return;
+ const osc=audio.createOscillator(),gain=audio.createGain();osc.type=note.channel===9?'triangle':index%2?'sine':'triangle';osc.frequency.setValueAtTime(440*Math.pow(2,(note.pitch+12*state.register-69)/12),from);
+ const amp=Math.min(.035,.7/Math.max(8,midi.active.length+2));gain.gain.setValueAtTime(.0001,from);gain.gain.linearRampToValueAtTime(amp,from+.018);gain.gain.setValueAtTime(amp,Math.max(from+.022,to-.045));gain.gain.exponentialRampToValueAtTime(.0001,to);
+ osc.connect(gain).connect(audio.destination);osc.start(from);osc.stop(to+.02);midi.audioSources.add(osc);osc.addEventListener('ended',()=>midi.audioSources.delete(osc));}
+function midiSchedule(){if(!audio||!$('studio-sound').checked)return;const now=audio.currentTime,lookahead=now+.14;
+ while(midi.scheduleCursor<midi.song.notes.length){const note=midi.song.notes[midi.scheduleCursor],start=midi.audioStart+note.onsetMs/(1000*midi.speed);
+  if(start>lookahead)break;
+  midi.scheduleCursor++;
+  if(!midi.selected.has(midiGroupId(note)))continue;
+  const end=midi.audioStart+note.releaseMs/(1000*midi.speed);
+  if(end<=now+.005)continue;
+  midiPreviewSound(note,start,end,midi.audioSources.size);
+ }}
+function midiTick(ts){if(!midi.playing)return;const pos=Math.max(0,(ts-midi.startedAt)*midi.speed);midi.positionMs=Math.min(midi.song.durationMs,pos);
+ midiSchedule();if(ts-midi.lastRender>85||pos>=midi.song.durationMs){midi.lastRender=ts;render();midiRender();studioSendGlobe(true);}
+ if(pos>=midi.song.durationMs){const loop=$('studio-loop').checked;midiPause();if(loop){midi.positionMs=0;midiPlay();}else{midi.positionMs=midi.song.durationMs;render();midiRender();studioSendGlobe(true);}return;}
+ midi.raf=requestAnimationFrame(midiTick);}
+function midiPlay(){if(!midi.song)return;if(midi.playing){midiPause();return;}
+ if(midi.positionMs>=midi.song.durationMs-.001)midi.positionMs=0;
+ midi.speed=Number($('midi-speed').value)||1;midi.playing=true;midi.startedAt=performance.now()-midi.positionMs/midi.speed;midi.lastRender=0;
+ midi.scheduleCursor=0;while(midi.scheduleCursor<midi.song.notes.length&&midi.song.notes[midi.scheduleCursor].onsetMs<midi.positionMs-.01)midi.scheduleCursor++;
+ if($('studio-sound').checked){try{audio=audio||new(window.AudioContext||window.webkitAudioContext)();if(audio.state==='suspended')audio.resume();midi.audioStart=audio.currentTime-midi.positionMs/(1000*midi.speed);midiSchedule();
+  for(const note of midi.song.notes){if(note.onsetMs>midi.positionMs)break;if(note.releaseMs>midi.positionMs&&midi.selected.has(midiGroupId(note)))midiPreviewSound(note,audio.currentTime+.007,midi.audioStart+note.releaseMs/(1000*midi.speed),midi.audioSources.size);}
+ }catch(e){$('studio-sound').checked=false;$('midi-import-status').textContent='Visual playback works, but your browser could not start audio.';}}
+ midiRender();midi.raf=requestAnimationFrame(midiTick);}
+function midiStep(direction){if(!midi.song)return;const points=Array.from(new Set(midiChosenNotes().map(n=>n.onsetMs))).sort((a,b)=>a-b);let next=direction>0?midi.song.durationMs:0;
+ if(direction>0){for(const p of points){if(p>midi.positionMs+.5){next=p;break;}}}else{for(let i=points.length-1;i>=0;i--){if(points[i]<midi.positionMs-.5){next=points[i];break;}}}
+ midiSeek(next);}
+$('midi-import-file').addEventListener('change',async e=>{const file=e.target.files?.[0];if(!file)return;const status=$('midi-import-status');status.className='midi-file-status';status.textContent='Reading MIDI file locally…';try{
+ const buf=await file.arrayBuffer();const parsed=window.MusicalMIDI.parse(buf);
+ if(studio.preset==='imported')midiPause();else pauseStudio();midi.song=parsed;midi.filename=file.name.slice(0,120);midi.positionMs=0;midi.selected=new Set(parsed.groups.map(x=>x.id));
+ status.className='midi-file-status good';status.textContent=`Loaded ${file.name}: ${parsed.notes.length} notes, ${parsed.groups.length} MIDI parts, ${parsed.tempoMap.length-1} explicit tempo changes. ${parsed.warnings.join(' ')}`;
+ $('midi-stats').textContent=`${parsed.format===0?'SMF type 0':'SMF type 1'} · ${parsed.ppq} ticks/quarter · ${parsed.tracks.length} track(s) · ${parsed.notes.length} sounding note events · ${midiFormatTime(parsed.durationMs)}`;
+ midiMode();
+ }catch(error){status.className='midi-file-status error';status.textContent=`Could not import MIDI: ${String(error?.message||error)}`;}
+});
+$('midi-play').addEventListener('click',midiPlay);$('midi-exit').addEventListener('click',()=>studioLoadPreset('contrary'));
+$('midi-back').addEventListener('click',()=>midiStep(-1));$('midi-forward').addEventListener('click',()=>midiStep(1));$('midi-reset').addEventListener('click',()=>midiSeek(0));
+$('midi-position').addEventListener('input',e=>{if(midi.song)midiSeek(Number(e.target.value)/1000*midi.song.durationMs)});
+$('midi-speed').addEventListener('change',()=>{if(midi.song){const was=midi.playing;midiPause();midi.speed=Number($('midi-speed').value)||1;if(was)midiPlay();}});
+$('studio-sound').addEventListener('change',()=>{if(studio.preset==='imported'&&midi.playing){const was=midi.playing;midiPause();if(was)midiPlay();}});
 
 fromUrl();studioLoadPreset(studio.preset);
 })();
