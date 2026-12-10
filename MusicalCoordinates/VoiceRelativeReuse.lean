@@ -1,6 +1,6 @@
 import MusicalCoordinates.RegisteredEvents
 import MusicalCoordinates.PermanentAddressReuse
-import Mathlib.Tactic.Omega
+import Lean.Elab.Tactic.Omega
 
 /-!
 # v0.18 — voice-relative pitch transport and stable-point reuse
