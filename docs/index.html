@@ -61,11 +61,23 @@
 .preview-head .planet-fullscreen-button:hover{background:#235776}
 .preview-frame:fullscreen{width:100vw;height:100vh;border:0;border-radius:0}
 #planet-preview{scroll-margin-top:12px}
+
+/* Synchronized workbench feature — original research and planet styles remain unchanged. */
+.bridge-feature{display:grid;grid-template-columns:minmax(220px,.78fr) minmax(0,1.22fr);background:linear-gradient(120deg,#0b2e42,#10213c 68%);border:1px solid #3d7187;border-radius:23px;overflow:hidden;min-height:260px;margin-top:15px}
+.bridge-image{display:grid;place-items:center;position:relative;min-height:240px;background:radial-gradient(ellipse at 50% 60%,#255168aa,transparent 63%),#0b1a31}
+.bridge-ring{position:relative;width:195px;height:195px;border-radius:50%;border:3px solid #8fcfe9;box-shadow:inset 0 0 0 19px #0a2138,0 0 24px #32889f50;transform:rotate(-14deg)}
+.bridge-ring:before{content:'';position:absolute;inset:24px;border-radius:50%;border:2px dashed #6ac5bc80}
+.bridge-ring span{position:absolute;font-weight:800;font-size:12px;color:#effbff;text-shadow:0 2px 4px #001;}
+.bridge-ring span:nth-child(1){top:-9px;left:44%}.bridge-ring span:nth-child(2){top:12%;right:-7%}.bridge-ring span:nth-child(3){top:64%;right:-8%}.bridge-ring span:nth-child(4){bottom:-9px;left:47%}.bridge-ring span:nth-child(5){top:64%;left:-11%}.bridge-ring span:nth-child(6){top:23%;left:-11%}.bridge-ring span:nth-child(7){top:7%;left:10%}
+.bridge-feature-copy{padding:30px;display:flex;flex-direction:column;justify-content:center;align-items:start}
+.bridge-feature-copy h3{font-size:clamp(1.35rem,3vw,2rem);margin:9px 0}.bridge-feature-copy p{max-width:670px}
+.bridge-feature-copy .action-link{width:auto;max-width:100%;margin:8px 0 13px}
+@media(max-width:720px){.bridge-feature{grid-template-columns:1fr}.bridge-image{min-height:205px}.bridge-feature-copy{padding:22px}}
 </style>
 </head>
 <body>
 <div class="shell">
-<header class="top"><div class="brand"><span class="sig">◎</span> MUSICAL COORDINATES <span class="pill">RESEARCH + INTERACTIVE LABS</span></div><nav class="site-nav" aria-label="Site navigation"><a href="#labs">Explore labs</a><a href="#planet-preview">3D globe</a><a href="#research-status">Research</a><a href="#guided-demo">Guided demo</a><a class="primary-link" href="https://github.com/Bsteele76/musical-coordinates" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></nav></header>
+<header class="top"><div class="brand"><span class="sig">◎</span> MUSICAL COORDINATES <span class="pill">RESEARCH + INTERACTIVE LABS</span></div><nav class="site-nav" aria-label="Site navigation"><a href="#labs">Explore labs</a><a href="#coordinate-bridge">Connected workbench</a><a href="#planet-preview">3D globe</a><a href="#research-status">Research</a><a href="#guided-demo">Guided demo</a><a class="primary-link" href="https://github.com/Bsteele76/musical-coordinates" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></nav></header>
 <div class="hero"><div class="eyebrow">Seven permanent points · twelve collections · independent modal center</div><h1>One musical landscape.<br>Many ways to explore it.</h1><p class="mission">Explore the same musical geography through a 3D planet, a wrapped torus, and a coordinate fretboard. Then inspect the mathematical proofs and benchmarks behind the Musical Coordinates research.</p><span class="tiny">An experimental music-theory framework. Specific mathematical statements have machine-checked proofs; learning-speed advantages and universal notation efficiency have not been established.</span><div class="anchor-links"><a href="#labs">Explore the three labs ↓</a><a href="#planet-preview">Try the 3D globe ↓</a><a href="#guided-demo">Learn with the six-chapter tour ↓</a></div></div>
 
 <section class="feature-section" id="labs" aria-labelledby="labs-title">
@@ -85,6 +97,24 @@
     </article>
   </div>
 </section>
+
+<section id="coordinate-bridge" class="feature-section" aria-labelledby="bridge-main-title">
+  <div class="section-top"><div><div class="section-kicker">A common coordinate frame</div>
+    <h2 id="bridge-main-title">Move a note through three views—without renaming the place.</h2>
+    <p>Try the new interactive workbench: one collection and one modal home govern the fixed-point belt, unfolded torus, and guitar layout. Two independent voices preserve exact pitches and show signed moves, including octave changes.</p>
+  </div></div>
+  <div class="bridge-feature">
+    <div class="bridge-image" aria-hidden="true"><div class="bridge-ring"><span>Do</span><span>Re</span><span>Mi</span><span>Fa</span><span>Sol</span><span>La</span><span>Ti</span></div></div>
+    <div class="bridge-feature-copy">
+      <div class="section-kicker">Interactive · browser-based · no installation</div>
+      <h3>A single set of coordinates</h3>
+      <p>Choose <strong>4:6</strong> for C collection / Aeolian home. Watch the 12-place belt, 12×12 torus and a six-string fretboard update together. Select a note on any view and hear the two-voice movement.</p>
+      <a class="action-link" href="coordinate_bridge.html">Open the connected coordinate workbench <span aria-hidden="true">↗</span></a>
+      <p class="tiny">The three displays in this workbench are synchronized. The separate hosted Torus Lab and Fretboard prototypes remain independently operated.</p>
+    </div>
+  </div>
+</section>
+
 <section class="feature-section" id="planet-preview" aria-labelledby="planet-preview-title">
  <div class="section-top"><div><div class="section-kicker">Interactive preview</div><h2 id="planet-preview-title">Rotate the planet without moving its landmarks</h2><p>Rotate the collection beneath fixed pitch stars, move your camera independently, and hear musical locations. This is your original orbitable globe, preserved as a standalone lab.</p></div></div>
  <div class="preview-shell"><div class="preview-head"><h3>Musical Planet — 3D Orbit &amp; Octave Observatory</h3><button type="button" class="planet-fullscreen-button" id="planet-fullscreen">Expand globe to full screen ⤢</button></div><iframe id="embedded-planet" class="preview-frame" srcdoc="&lt;!doctype html&gt;
@@ -341,7 +371,7 @@ createLocations();createLegend();syncCamera();updateUI();requestAnimationFrame(a
  <div class="research-grid">
   <article class="research-card"><h3>Formal Lean proofs</h3><p>Signed distances, reference-frame relationships, construction preservation, and the defined relabeling-cost results. See the exact theorem statements and the current workflow status.</p><a href="https://github.com/Bsteele76/musical-coordinates/actions" target="_blank" rel="noopener noreferrer">See GitHub verification ↗</a></article>
   <article class="research-card"><h3>Measured efficiency results</h3><p>Compare equal-information encodings. In several registered-note and polyphony benchmarks, optimized absolute-MIDI text is slightly shorter; voice-relative compression still benefits the coordinate baseline.</p><a href="https://github.com/Bsteele76/musical-coordinates" target="_blank" rel="noopener noreferrer">Explore code and benchmarks ↗</a></article>
-  <article class="research-card"><h3>Versions and reproducibility</h3><p>The v0.5.2 release is a historical snapshot. Later research lives on the repository’s main branch. The latest verification confirmed in this conversation was v0.20; the v0.21 package still requires confirmation.</p><a href="https://github.com/Bsteele76/musical-coordinates/releases" target="_blank" rel="noopener noreferrer">Browse GitHub releases ↗</a></article>
+  <article class="research-card"><h3>Versions and reproducibility</h3><p>The v0.5.2 release is a historical snapshot. Later research lives on the repository’s main branch. Version 0.21 was confirmed green in GitHub Actions (commit 1b484b2); later website repairs also deployed successfully.</p><a href="https://github.com/Bsteele76/musical-coordinates/releases" target="_blank" rel="noopener noreferrer">Browse GitHub releases ↗</a></article>
  </div>
  <div class="proof-scope"><strong>Research status:</strong> An automated green build establishes that the encoded statements compile and the configured tests pass. It does not independently audit transcription accuracy, measure human learning, or prove universal superiority over conventional notation. Consult GitHub Actions for the current live status.</div>
 </section>
