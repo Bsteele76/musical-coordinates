@@ -1,10 +1,15 @@
-# Local QA results · direct-entry web update
+# Spreadsheet Editor — Local QA
 
-- `node local_qa/score_to_tab_check.js`: **PASS**. Event counts, exact sounding pitch reconstruction, overlapping onset grouping, alternate string/fret mapping, editability, rejection of unplayable and >6-note chords.
-- `node local_qa/editor_regression.js`: **PASS**. Original frames, global/section/note overrides, note editing, transposition, chord labels, export and JSON round-trip.
-- `node local_qa/translation_regression.js`: **PASS**. Original solfa/ocean vocabulary, mapping, tab parsing, chord translation and error handling.
-- `python local_qa/browser_check.py`: **PASS**. Desktop direct cell input (0–24), Enter / Tab / Escape, derived location labels, collection reframe, MusicXML import, MIDI import, selectable groups, note edit after import, alternate playable position, JSON download, responsive layout, and embedded-homepage direct entry and MIDI import.
-- All JavaScript modules: `node --check`: **PASS**.
-- GitHub Actions and published browser behavior: **awaiting deployment**. This update changes website code only and adds no Lean theorem.
+Completed against files in this update package, 2026-12-10.
 
-Caveats: only selected events are modeled; notation beyond the editor's documented scope is not preserved; imported string assignments are suggestions; overlap across successive onset moments can make a suggested string sequence physically impossible without a different arrangement.
+- PASS: `node --check docs/notation_editor_bulk.js` and `node --check docs/notation_editor_ui.js`.
+- PASS: 11 new bulk-editor core tests: rectangular copy, metadata preservation, fret-only TSV, atomic paste, selective clearing, long passage extension, moment duplication, strict bounds, Solfa reframing and JSON round-trip.
+- PASS: Existing editor core regression.
+- PASS: Score-to-guitar conversion regression.
+- PASS: Original translation logic regression.
+- PASS: Standalone Playwright browser test: rectangular select/copy/paste, TSV paste, chord duplication, eight-moment insertion, undo/redo, fret direct editing, JSON export, desktop and mobile.
+- PASS: Homepage embedded editor Playwright browser test: copy/paste, undo/redo and MIDI import.
+- PASS: Earlier direct-entry browser regression: MIDI/MusicXML import, refingering, input keyboard navigation, JSON, embedded homepage and mobile.
+- PASS: One-off manual browser test of Shift-click range selection immediately after an inline fret edit.
+
+Notes: Tests were executed locally, *not* in GitHub Actions. The package touches only website files, no Lean proofs. Browser-only QA remains outside the repository's standard Python test-discovery folder.
