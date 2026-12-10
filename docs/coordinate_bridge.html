@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="One shared Musical Coordinates frame across a 12-location belt, unfolded 12×12 torus, guitar fretboard, and two-voice motion.">
-<title>Musical Coordinates · Connected Coordinate Workbench</title>
+<meta name="description" content="Animated voice leading across Musical Coordinates: a live 3D musical planet, a 144-cell torus, guitar fretboard, and two- or three-voice score timeline.">
+<title>Musical Coordinates · Connected Workbench & Phrase Studio</title>
 <style>
 :root{color-scheme:dark;--bg:#071327;--panel:#10233d;--panel2:#132e48;--edge:#335777;--ink:#edf6ff;--muted:#b1c6d9;--cyan:#6be5ed;--gold:#ffd47b;--lime:#beef6e}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% -10%,#19416b 0,#08172b 50%,#071327 100%);color:var(--ink);font:15px/1.5 system-ui,Segoe UI,Arial,sans-serif}
@@ -23,19 +23,76 @@ header{display:flex;align-items:center;justify-content:space-between;gap:13px;fl
 .key{display:inline-block;width:10px;height:10px;border-radius:100%;background:#23d5b8;margin-right:5px}.key.high{background:#ffc766}.explain{font-size:12px;color:#b4c9dc;margin-top:12px}.links{display:flex;gap:9px;flex-wrap:wrap}.footer{border-top:1px solid #2a4664;padding-top:17px;font-size:12px;color:#a5b9ce;margin-top:24px}.warning{border-left:3px solid #e3b563;background:#1e2a3d;padding:11px 14px;font-size:12px;color:#e0e6ef;border-radius:5px}
 @media(max-width:880px){.columns{grid-template-columns:1fr}.full{grid-column:auto}.belt{grid-template-columns:repeat(6,minmax(0,1fr))}.controls{grid-template-columns:1fr 1fr}.controls .control:last-child{grid-column:1/-1}}
 @media(max-width:520px){main{padding:16px 11px 40px}.panel{padding:14px}.belt{grid-template-columns:repeat(4,minmax(0,1fr))}.belt-item{min-height:84px}.move-grid{grid-template-columns:1fr}.frame-text{font-size:19px}}
+
+/* Performance Studio: original instructional patterns, synchronized across all four views. */
+#phrase-studio{margin-top:17px;scroll-margin-top:12px}
+.studio-layout{display:grid;grid-template-columns:minmax(300px,.92fr) minmax(0,1.08fr);gap:18px;align-items:start}
+.studio-options{display:grid;grid-template-columns:1fr 110px;gap:10px;margin-bottom:11px}
+.studio-options label,.tempo-label{display:block;font-size:12px;font-weight:760;color:#bdd4e8;margin:0 0 5px}
+.studio-options select{width:100%;height:41px;background:#091e34;color:#f0faff;border:1px solid #4c7393;border-radius:9px;padding:7px}
+.studio-actions{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}
+.studio-actions button{border:1px solid #4b7696;border-radius:9px;background:#1a4261;color:#f4fbff;min-height:40px;padding:6px 11px;font-weight:800}
+.studio-actions button:disabled{opacity:.42;cursor:not-allowed}.studio-actions button.gold{background:#ac732b;border-color:#edc16c}
+.studio-options input[type=range]{width:100%;accent-color:#68e3dc}
+.studio-toggles{display:flex;flex-wrap:wrap;gap:16px;font-size:12px;color:#c7dcf0;margin:8px 0 13px}
+.studio-toggles label{display:flex;align-items:center;gap:7px;cursor:pointer}
+.studio-live{background:#091d33;border:1px solid #40607c;border-radius:12px;padding:12px 14px;margin-top:10px}
+.studio-now{font-weight:900;font-size:20px;color:#f3fcff}.studio-now small{font-size:12px;color:#a8cbdd}
+.studio-status{font-size:12px;color:#a9c9dc;margin-top:5px}
+.studio-voice-list{display:grid;gap:7px;margin-top:11px}
+.studio-voice{display:grid;grid-template-columns:12px 1fr auto;align-items:center;gap:8px;font-size:12px;border-radius:8px;background:#112e47;padding:7px 9px}
+.studio-voice .voice-stripe{width:7px;height:26px;border-radius:4px;background:var(--voice-color)}
+.studio-voice strong{color:#fff}.studio-voice .voice-delta{color:#c4d6e6;font-variant-numeric:tabular-nums}
+.studio-timeline{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;margin:12px 0 4px}
+.timeline-beat{border:1px solid #41607d;border-radius:9px;background:#0b2339;color:#deefff;text-align:center;min-height:64px;padding:7px 2px;font-size:11px;cursor:pointer;position:relative}
+.timeline-beat strong{display:block;font-size:14px;color:#fff}.timeline-beat span{display:block;font-size:10px;color:#a5bed5;line-height:1.35}
+.timeline-beat.active{background:#215b69;border-color:#67e7da;box-shadow:0 0 0 2px #5bd7cf45}
+.timeline-beat.active:after{content:"";position:absolute;bottom:0;left:0;height:4px;width:calc(100% * var(--beat-progress,0));background:#ffe49c;border-radius:0 0 0 8px}
+.studio-chart{border-radius:13px;border:1px solid #304f70;background:radial-gradient(ellipse at 48% 15%,#163b58,#081d35);padding:11px;margin-top:14px}
+.studio-chart svg{display:block;width:100%;height:auto;min-height:155px;overflow:visible}
+.studio-chart-label{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:11px;color:#aaccdf;margin-bottom:3px}
+.studio-footnote{font-size:11px;color:#adbed3;margin-top:10px;line-height:1.48}
+.studio-planet-box{background:#07192c;border:1px solid #315876;border-radius:15px;overflow:hidden}
+.studio-planet-box iframe{display:block;width:100%;height:343px;border:0;background:#081628}
+.studio-planet-caption{padding:9px 12px;font-size:11px;color:#aec9d9;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.studio-planet-caption a{font-weight:750}
+.phrase-mark{position:absolute;bottom:2px;right:3px;display:flex;gap:2px;pointer-events:none}
+.phrase-mark i{width:8px;height:8px;border-radius:50%;background:var(--voice-color);border:1px solid #071c30;box-shadow:0 0 5px var(--voice-color)}
+.torus-cell .phrase-mark{top:2px;bottom:auto}.g-fret .phrase-mark{top:2px;bottom:auto;right:2px}
+.phrase-visible{animation:phrase-flash .42s ease-out}
+@keyframes phrase-flash{from{filter:brightness(1.7)}to{filter:brightness(1)}}
+@media(max-width:1000px){.studio-layout{grid-template-columns:1fr}.studio-planet-box iframe{height:355px}}
+@media(max-width:520px){.studio-timeline{gap:3px}.timeline-beat{min-height:55px;font-size:10px;padding:6px 0}.timeline-beat strong{font-size:12px}.studio-options{grid-template-columns:1fr 1fr}.studio-planet-box iframe{height:240px}}
+@media(prefers-reduced-motion:reduce){.phrase-visible{animation:none}}
 </style>
 </head>
 <body>
 <main>
-<header><div class="brand">◎ MUSICAL COORDINATES <span class="pill">CONNECTED WORKBENCH</span></div><nav><a href="index.html#labs">Main website</a><a href="index.html#planet-preview">3D Globe</a><a href="https://github.com/Bsteele76/musical-coordinates">Research source</a></nav></header>
-<section class="hero"><div class="eyebrow">Three musical dials · One consistent language</div><h1>Keep the locations.<br>Move the frame.</h1><p>Every view below shares the same collection, independent modal home, and registered MIDI pitches. Click the 12-location belt, a torus cell or a guitar fret to change the selected voice event. Fixed solfa points do not get renamed.</p></section>
+<header><div class="brand">◎ MUSICAL COORDINATES <span class="pill">CONNECTED WORKBENCH</span></div><nav><a href="#phrase-studio">Play a phrase</a><a href="index.html#labs">Main website</a><a href="index.html#planet-preview">3D Globe</a><a href="https://github.com/Bsteele76/musical-coordinates">Research source</a></nav></header>
+<section class="hero"><div class="eyebrow">Three musical dials · One consistent language</div><h1>Keep the locations.<br>Move the frame.</h1><p>Every view below shares the same collection, independent modal home, and registered MIDI pitches. Click the 12-location belt, a torus cell or a guitar fret to change the selected voice event. Or play a full phrase in the synchronized Performance Studio. Fixed solfa points do not get renamed.</p></section>
 <section class="panel" aria-label="Coordinate frame controls"><div class="controls"><div class="control"><label for="collection">Collection reference · clock 1–12</label><select id="collection"></select></div><div class="control"><label for="home">Independent modal center · 1–7</label><select id="home"></select></div><div class="control"><label for="register">Register lift · exact pitches</label><select id="register"><option value="-1">−1 octave (all four notes)</option><option value="0" selected>0 octaves (original pitches)</option><option value="1">+1 octave (all four notes)</option></select></div></div>
 <div class="frame-summary"><div><div id="frame-text" class="frame-text">4:6 · C collection · Aeolian home</div><div id="home-pitch" class="secondary">Home is a selected point, not a renaming of all seven places.</div></div><div class="actions"><button id="example-minor" class="mini">Example: 4:6</button><button id="example-dorian" class="mini">Example: 6:2</button><button id="share" class="mini">Copy this state</button></div></div></section>
+
+<section class="panel" id="phrase-studio" aria-labelledby="phrase-title">
+ <div class="tools-head"><div><div class="eyebrow">New · Animated teaching laboratory</div><h2 id="phrase-title">Performance Studio · follow multiple voices</h2><p>Play original instructional phrases. Watch each voice's exact MIDI pitch move across the 3D star rings, fixed-address belt, wrapped 12×12 torus, and guitar fretboard. Every view shares the same collection and independently selected home.</p></div><span class="pill">Play · pause · step · hear</span></div>
+ <div class="studio-layout">
+  <div>
+   <div class="studio-options"><div><label for="studio-preset">Phrase pattern</label><select id="studio-preset"><option value="contrary">Contrary motion · two voices</option><option value="home-drift">Changing modal home · stationary bass</option><option value="three">Three independent voices</option><option value="chromatic">Chromatic oceans · two voices</option></select></div><div><label for="studio-bpm">Tempo · <span id="studio-bpm-value">92</span> BPM</label><input type="range" min="48" max="170" step="2" value="92" id="studio-bpm"></div></div>
+   <div class="studio-actions"><button id="studio-play" class="gold" aria-label="Play phrase">▶ Play</button><button id="studio-prev" aria-label="Previous beat">◀ Step</button><button id="studio-next" aria-label="Next beat">Step ▶</button><button id="studio-stop" aria-label="Reset phrase to first beat">↺ Start over</button></div>
+   <div class="studio-toggles"><label><input type="checkbox" id="studio-loop" checked> Repeat phrase</label><label><input type="checkbox" id="studio-sound" checked> Sound on</label></div>
+   <div class="studio-live"><div class="studio-now" id="studio-now" aria-live="polite">Beat 1 of 8</div><div id="studio-description" class="studio-status"></div><div id="studio-voice-list" class="studio-voice-list"></div></div>
+   <div class="studio-timeline" id="studio-timeline" role="group" aria-label="Choose a beat in the phrase"></div>
+   <div class="studio-chart"><div class="studio-chart-label"><span>Exact-pitch voice trajectories · time →</span><span id="studio-chart-status">Paused</span></div><svg id="studio-chart" viewBox="0 0 560 176" role="img" aria-label="Graph of voice pitches over eight beats"><g id="studio-chart-static"></g><g id="studio-chart-cursors"></g></svg></div>
+   <p class="studio-footnote">The demonstrations are newly composed exercises, not transcriptions. Glow on the torus shows all equivalent locations of a pitch class; guitar glow shows exact MIDI matches at every playable position. Lines between notes visualize motion, not an audible glissando. Frame/home changes by themselves do not retune a MIDI note.</p>
+  </div>
+  <div><div class="studio-planet-box"><iframe id="studio-planet" src="planet.html?embed=1&amp;collection=4&amp;home=1" title="Live musical globe synchronized with the phrase" loading="eager"></iframe><div class="studio-planet-caption"><span>Live 3D Musical Planet · follows the current voices</span><a id="studio-open-planet" href="planet.html?collection=4&amp;home=1" target="_blank" rel="noopener">Open full globe ↗</a></div></div><p class="studio-footnote">In the 3D view, colored rings mark the exact sounding notes. The translucent path animates travel between discrete note events; the fixed chromatic stars do not rotate. Dragging the camera inside the globe changes only the viewpoint.</p></div>
+ </div>
+</section>
 <div class="columns">
 <section class="panel full" aria-labelledby="belt-title"><div class="tools-head"><div><div class="eyebrow">The rotating planet belt</div><h2 id="belt-title">Seven fixed continents · five oceans</h2><p>Collection rotation changes which absolute pitches lie beneath the permanent local addresses. Changing the modal center moves only the golden home marker.</p></div><span class="pill">Click a location to change the selected voice pitch class</span></div><div id="belt" class="belt"></div></section>
 <section class="panel full" aria-labelledby="voices-title"><div class="tools-head"><div><div class="eyebrow">Two separate sounding voices</div><h2 id="voices-title">Voice-leading experiment</h2><p>Choose which event to edit, then click one of the three spatial views. The instrument chooses an exact pitch; a belt or torus click chooses a pitch class and uses the nearest octave.</p></div></div><div class="voice-row"><button class="voice-choice" data-event="lowStart">Lower · start</button><button class="voice-choice" data-event="lowEnd">Lower · destination</button><button class="voice-choice" data-event="highStart">Upper · start</button><button class="voice-choice" data-event="highEnd">Upper · destination</button><button id="play" class="mini gold">▶ Hear both voices</button><button id="reset" class="mini">Reset voices</button></div><div class="move-grid"><div class="move low" id="low-readout"></div><div class="move high" id="high-readout"></div></div><p class="explain">Signed movements count semitones and preserve octave/register. The home dial changes the interpretation, not the sounding pitches. Fret positions mark exact sounding notes when they fall on the displayed 0–12-fret range.</p></section>
-<section class="panel" aria-labelledby="torus-title"><div class="tools-head"><div><div class="eyebrow">Unwrap the torus</div><h2 id="torus-title">12 × 12 coordinate grid</h2><p>Across = +1 semitone. Down = +5 semitones (ascending fourth). Every cell obeys p(x,y) = origin + x + 5y (mod 12). Opposite edges repeat.</p></div></div><div class="torus-scroll"><div id="torus-grid" class="torus-grid" role="group" aria-label="12 by 12 modular pitch-class grid"></div></div><p class="explain">Each pitch class appears twelve times on this grid. The duplicates are deliberate: these are 144 coordinate addresses, not 144 distinct pitch classes.</p></section>
-<section class="panel" aria-labelledby="guitar-title"><div class="tools-head"><div><div class="eyebrow">The instrument</div><h2 id="guitar-title">Six-string coordinate fretboard</h2><p>Actual standard guitar tuning, open strings through fret 12. String roles are shown alongside conventional tuning. Click a fret to select an exact MIDI pitch.</p></div></div><div class="guitar-scroll"><div id="guitar" class="guitar" role="group" aria-label="Six string guitar fretboard, frets zero through twelve"></div></div><p class="explain"><span class="key"></span> Lower voice &nbsp;&nbsp; <span class="key high"></span> Upper voice &nbsp;&nbsp; Golden border = modal-home pitch class. Notes outside this fret range are still shown in the voice readout.</p></section>
+<section class="panel" aria-labelledby="torus-title"><div class="tools-head"><div><div class="eyebrow">Unwrap the torus</div><h2 id="torus-title">12 × 12 coordinate grid</h2><p>Across = +1 semitone. Down = +5 semitones (ascending fourth). Every cell obeys p(x,y) = origin + x + 5y (mod 12). Opposite edges repeat.</p></div></div><div class="torus-scroll"><div id="torus-grid" class="torus-grid" role="group" aria-label="12 by 12 modular pitch-class grid"></div></div><p class="explain">Each pitch class appears twelve times on this grid. The duplicates are deliberate: these are 144 coordinate addresses, not 144 distinct pitch classes. Colored glowing dots follow the Performance Studio voices.</p></section>
+<section class="panel" aria-labelledby="guitar-title"><div class="tools-head"><div><div class="eyebrow">The instrument</div><h2 id="guitar-title">Six-string coordinate fretboard</h2><p>Actual standard guitar tuning, open strings through fret 12. String roles are shown alongside conventional tuning. Click a fret to select an exact MIDI pitch.</p></div></div><div class="guitar-scroll"><div id="guitar" class="guitar" role="group" aria-label="Six string guitar fretboard, frets zero through twelve"></div></div><p class="explain"><span class="key"></span> Lower voice &nbsp;&nbsp; <span class="key high"></span> Upper voice &nbsp;&nbsp; Golden border = modal-home pitch class. Notes outside this fret range are still shown in the voice readout. Colored dots indicate the active phrase voices.</p></section>
 <section class="panel full"><div class="tools-head"><div><div class="eyebrow">Carry the frame forward</div><h2>Open the original laboratories</h2><p>Use the live frame in the 3D globe, or explore the separate torus and fretboard prototypes. Those two external prototypes currently maintain their own controls and do not receive this page's state.</p></div></div>
 <div class="links"><a id="open-globe" class="mini gold" href="planet.html">Open 3D globe at this frame ↗</a><a class="mini" href="https://solfa-torus-lab.bsteele90779.chatgpt.site/" target="_blank" rel="noopener noreferrer">Original Solfa Torus Lab ↗</a><a class="mini" href="https://musical-coordinate-fretboard.bsteele90779.chatgpt.site/" target="_blank" rel="noopener noreferrer">Original Coordinate Fretboard ↗</a><a class="mini" href="index.html#research-status">Lean/Python evidence ↗</a></div></section>
 </div>
@@ -52,6 +109,21 @@ const stringInfo=[{label:'Soprano',tune:'E4 · string 1',midi:64},{label:'Alto',
 const notes0={lowStart:57,lowEnd:55,highStart:64,highEnd:65};
 const state={collection:4,home:6,register:0,selected:'lowEnd',notes:{...notes0}};
 const eventOrder=['lowStart','lowEnd','highStart','highEnd'];
+
+// Source-original educational patterns: MIDI numbers, with optional per-beat home (stable point identities).
+const phrasePresets={
+ contrary:{name:'Contrary motion',collection:4,home:1,description:'Two voices move in opposite directions while keeping their permanent points.',voices:[{name:'Lower',color:'#39e4c5',pitches:[48,50,52,53,55,53,50,48]},{name:'Upper',color:'#ffd076',pitches:[64,62,60,59,57,59,62,64]}]},
+ 'home-drift':{name:'Changing modal home',collection:4,home:6,description:'The bass sustains A3 while the modal-home marker moves. Its MIDI pitch never changes.',homes:[6,6,1,1,2,2,6,6],voices:[{name:'Bass',color:'#39e4c5',pitches:[57,57,57,57,57,57,57,57]},{name:'Melody',color:'#ffd076',pitches:[64,65,67,69,71,69,67,64]}]},
+ three:{name:'Three-voice counterpoint',collection:4,home:1,description:'Three independently registered parts. Watch their different directed steps.',voices:[{name:'Bass',color:'#39e4c5',pitches:[48,50,52,53,55,53,50,48]},{name:'Middle',color:'#e694f7',pitches:[55,57,59,60,59,57,55,55]},{name:'Upper',color:'#ffd076',pitches:[64,65,67,69,67,65,64,64]}]},
+ chromatic:{name:'Chromatic oceans',collection:4,home:6,description:'F♯ and C♯ can fall on ocean positions in this collection. The exact sounding pitches remain distinct.',voices:[{name:'Lower',color:'#39e4c5',pitches:[52,53,54,55,57,55,54,52]},{name:'Upper',color:'#ffd076',pitches:[60,61,62,64,66,64,62,60]}]}
+};
+const studio={preset:'contrary',step:0,progress:0,running:false,startedAt:0,raf:0,beatMs:60000/92,globeReady:false};
+const studioPreset=()=>phrasePresets[studio.preset];
+const studioNotes=(step=studio.step)=>studioPreset().voices.map((v,i)=>({name:v.name,color:v.color,index:i,midi:v.pitches[step]+12*state.register,previous:v.pitches[Math.max(0,step-1)]+12*state.register}));
+const studioHome=(step=studio.step)=>studioPreset().homes?.[step]??studioPreset().home;
+const voiceMarks=(pc, exact=false)=>studioNotes().filter(v=>exact?v.midi===pc:pcForMidi(v.midi)===pc);
+function addVoiceMarks(button,matches){if(!matches.length)return;button.classList.add('phrase-visible');const group=document.createElement('span');group.className='phrase-mark';for(const v of matches){const dot=document.createElement('i');dot.style.setProperty('--voice-color',v.color);dot.title=`${v.name}: ${noteName(v.midi)}`;group.append(dot);}button.append(group);}
+
 const noteName=(midi)=>chroma[mod(midi-57,12)]+(Math.floor(midi/12)-1);
 const pcForMidi=(midi)=>mod(midi-57,12);
 const origin=()=>state.collection-1;
@@ -68,26 +140,27 @@ function fromUrl(){const q=new URLSearchParams(location.search);const col=Number
 }
 for(let i=1;i<=12;i++){const el=document.createElement('option');el.value=i;el.textContent=`${i} · ${chroma[i-1]}`;$('collection').append(el);}
 for(let i=1;i<=7;i++){const el=document.createElement('option');el.value=i;el.textContent=`${i} · ${names[i-1]} / ${modes[i-1]}`;$('home').append(el);}
-function setPc(key,pc){state.notes[key]=nearestPitch(pc,state.notes[key]);render();}
-function moveFrames(change){if(change.collection!==undefined)state.collection=change.collection;if(change.home!==undefined)state.home=change.home;
+function setPc(key,pc){pauseStudio();state.notes[key]=nearestPitch(pc,state.notes[key]);render();}
+function moveFrames(change){pauseStudio();if(change.collection!==undefined)state.collection=change.collection;if(change.home!==undefined)state.home=change.home;
  if(change.register!==undefined){const diff=change.register-state.register;state.register=change.register;for(const k of eventOrder)state.notes[k]+=diff*12;}
- render();}
-function editMidi(value){state.notes[state.selected]=value;render();}
+ render();renderStudio();studioSendGlobe(true);}
+function editMidi(value){pauseStudio();state.notes[state.selected]=value;render();}
 function buildBelt(){const belt=$('belt');belt.replaceChildren();for(let i=0;i<12;i++){const pc=mod(origin()+i,12),slot=slots[i];const btn=document.createElement('button');btn.type='button';btn.className='belt-item';btn.style.setProperty('--point-color',slot.color);if(pc===homePc())btn.classList.add('home');if(pc===eventPc(state.selected))btn.classList.add('active');btn.title=`${slot.sol} · ${chroma[pc]} · select for ${state.selected}`;
  const sol=document.createElement('span');sol.className='sol'+(slot.point?'':' ocean');sol.textContent=slot.point?`${slot.point} ${slot.sol}`:'ocean';btn.append(sol);const pitch=document.createElement('span');pitch.className='pitch';pitch.textContent=chroma[pc];btn.append(pitch);
- const dots=document.createElement('span');dots.className='dots';const markLow=['lowStart','lowEnd'].some(k=>eventPc(k)===pc),markHigh=['highStart','highEnd'].some(k=>eventPc(k)===pc);if(markLow){const dot=document.createElement('i');dot.className='dot';dots.append(dot);}if(markHigh){const dot=document.createElement('i');dot.className='dot high';dots.append(dot);}btn.append(dots);btn.setAttribute('aria-label',`${slot.sol}, pitch ${chroma[pc]}`);btn.addEventListener('click',()=>setPc(state.selected,pc));belt.append(btn);}}
+ const dots=document.createElement('span');dots.className='dots';const markLow=['lowStart','lowEnd'].some(k=>eventPc(k)===pc),markHigh=['highStart','highEnd'].some(k=>eventPc(k)===pc);if(markLow){const dot=document.createElement('i');dot.className='dot';dots.append(dot);}if(markHigh){const dot=document.createElement('i');dot.className='dot high';dots.append(dot);}btn.append(dots);addVoiceMarks(btn,voiceMarks(pc));btn.setAttribute('aria-label',`${slot.sol}, pitch ${chroma[pc]}`);btn.addEventListener('click',()=>setPc(state.selected,pc));belt.append(btn);}}
 function buildGrid(){const g=$('torus-grid');g.replaceChildren();function header(t){const span=document.createElement('div');span.className='torus-header';span.textContent=t;g.append(span)}header('y/x');for(let x=0;x<12;x++)header('+'+x);
- for(let y=0;y<12;y++){header('+'+y);for(let x=0;x<12;x++){const pc=mod(origin()+x+5*y,12),slot=slots[slotForPc(pc)],b=document.createElement('button');b.type='button';b.className='torus-cell';if(!slot.point)b.classList.add('ocean');if(pc===homePc())b.classList.add('home');if(pc===eventPc(state.selected))b.classList.add('active');b.style.setProperty('--point-color',slot.color);b.title=`x=${x}, y=${y} · ${chroma[pc]} · ${slot.sol}`;b.setAttribute('aria-label',`${x},${y}: ${chroma[pc]}, ${slot.sol}`);const swatch=document.createElement('span');swatch.className='swatch';b.append(swatch);const lab=document.createElement('span');lab.textContent=slot.point?slot.sol:chroma[pc];b.append(lab);b.addEventListener('click',()=>setPc(state.selected,pc));g.append(b);}}}
+ for(let y=0;y<12;y++){header('+'+y);for(let x=0;x<12;x++){const pc=mod(origin()+x+5*y,12),slot=slots[slotForPc(pc)],b=document.createElement('button');b.type='button';b.className='torus-cell';if(!slot.point)b.classList.add('ocean');if(pc===homePc())b.classList.add('home');if(pc===eventPc(state.selected))b.classList.add('active');b.style.setProperty('--point-color',slot.color);b.title=`x=${x}, y=${y} · ${chroma[pc]} · ${slot.sol}`;b.setAttribute('aria-label',`${x},${y}: ${chroma[pc]}, ${slot.sol}`);const swatch=document.createElement('span');swatch.className='swatch';b.append(swatch);const lab=document.createElement('span');lab.textContent=slot.point?slot.sol:chroma[pc];b.append(lab);addVoiceMarks(b,voiceMarks(pc));b.addEventListener('click',()=>setPc(state.selected,pc));g.append(b);}}}
 function buildGuitar(){const g=$('guitar');g.replaceChildren();const stub=document.createElement('span');stub.className='g-fret-head';stub.textContent='STRING ↓ / FRET →';g.append(stub);for(let f=0;f<=12;f++){const e=document.createElement('span');e.className='g-fret-head';e.textContent=f;g.append(e)}
  for(const str of stringInfo){const l=document.createElement('div');l.className='g-string';l.innerHTML=`<strong>${str.label}</strong><small>${str.tune}</small>`;g.append(l);for(let fret=0;fret<=12;fret++){const midi=str.midi+fret,pc=pcForMidi(midi),slot=slots[slotForPc(pc)],btn=document.createElement('button');btn.type='button';btn.className='g-fret';if(!slot.point)btn.classList.add('ocean');if(pc===homePc())btn.classList.add('home');if(['lowStart','lowEnd'].some(k=>state.notes[k]===midi))btn.classList.add('low');if(['highStart','highEnd'].some(k=>state.notes[k]===midi))btn.classList.add('high');if(state.notes[state.selected]===midi)btn.classList.add('selected');btn.setAttribute('aria-label',`${str.label} fret ${fret}: ${noteName(midi)}, ${slot.sol}`);btn.title=`${str.label}, fret ${fret} · MIDI ${midi}`;
- const p=document.createElement('span');p.textContent=noteName(midi);const under=document.createElement('span');under.className='under';under.textContent=slot.point?slot.sol:'ocean';btn.append(p,under);btn.addEventListener('click',()=>editMidi(midi));g.append(btn);}}}
+ const p=document.createElement('span');p.textContent=noteName(midi);const under=document.createElement('span');under.className='under';under.textContent=slot.point?slot.sol:'ocean';btn.append(p,under);addVoiceMarks(btn,voiceMarks(midi,true));btn.addEventListener('click',()=>editMidi(midi));g.append(btn);}}}
 function voiceReadout(prefix,title){const a=state.notes[prefix+'Start'],b=state.notes[prefix+'End'],d=b-a;$(prefix+'-readout').innerHTML=`<h3>${title}</h3><div class="big">${noteName(a)} → ${noteName(b)}</div><div class="delta">${d===0?'0':(d>0?'+':'')+d} semitones · ${d<0?'down':d>0?'up':'repeat'}</div><div class="mini-line">${wrapOffset(eventPc(prefix+'Start'))} → ${wrapOffset(eventPc(prefix+'End'))} · MIDI ${a} → ${b}</div>`;}
 function render(){ $('collection').value=state.collection;$('home').value=state.home;$('register').value=state.register;
  $('frame-text').textContent=`${state.collection}:${state.home} · ${chroma[state.collection-1]} collection · ${modes[state.home-1]} home`;
  const m=57+origin()+offsets[state.home-1];$('home-pitch').textContent=`Home marker: ${names[state.home-1]} (${noteName(m)} in the reference register). Same seven point names at every home.`;
  for(const b of document.querySelectorAll('.voice-choice')){const on=b.dataset.event===state.selected;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));}
  buildBelt();buildGrid();buildGuitar();voiceReadout('low','Lower voice');voiceReadout('high','Upper voice');
- $('open-globe').href=`planet.html?collection=${state.collection}&home=${state.home}&register=${state.register}`;}
+ $('open-globe').href=`planet.html?collection=${state.collection}&home=${state.home}&register=${state.register}`;
+ $('studio-open-planet').href=`planet.html?collection=${state.collection}&home=${state.home}&register=${state.register}`;}
 $('collection').addEventListener('change',e=>moveFrames({collection:+e.target.value}));$('home').addEventListener('change',e=>moveFrames({home:+e.target.value}));$('register').addEventListener('change',e=>moveFrames({register:+e.target.value}));
 for(const b of document.querySelectorAll('.voice-choice'))b.addEventListener('click',()=>{state.selected=b.dataset.event;render()});
 $('example-minor').addEventListener('click',()=>moveFrames({collection:4,home:6}));$('example-dorian').addEventListener('click',()=>moveFrames({collection:6,home:2}));
@@ -96,7 +169,81 @@ $('share').addEventListener('click',async()=>{const q=new URLSearchParams({colle
 let audio;
 function tone(midi,at,sec){const ac=audio;const osc=ac.createOscillator(),gain=ac.createGain();osc.type='triangle';osc.frequency.setValueAtTime(440*Math.pow(2,(midi-69)/12),at);gain.gain.setValueAtTime(.0001,at);gain.gain.exponentialRampToValueAtTime(.09,at+.035);gain.gain.setValueAtTime(.07,at+sec-.13);gain.gain.exponentialRampToValueAtTime(.0001,at+sec);osc.connect(gain).connect(ac.destination);osc.start(at);osc.stop(at+sec+.02)}
 $('play').addEventListener('click',()=>{try{audio=audio||new(window.AudioContext||window.webkitAudioContext)();if(audio.state==='suspended')audio.resume();const t=audio.currentTime+.06;tone(state.notes.lowStart,t,.55);tone(state.notes.highStart,t,.55);tone(state.notes.lowEnd,t+.75,.8);tone(state.notes.highEnd,t+.75,.8);}catch(e){$('play').textContent='Audio unavailable';}});
-fromUrl();render();
+
+// Animation and exact-pitch audio. No external libraries or network calls required.
+let studioOscillators=new Set();
+function studioStopSounds(){for(const source of studioOscillators){try{source.stop();}catch(e){}}studioOscillators.clear();}
+function studioPlayNotes(){if(!$('studio-sound').checked)return;
+ try{audio=audio||new(window.AudioContext||window.webkitAudioContext)();if(audio.state==='suspended')audio.resume();
+  const start=audio.currentTime+.012,duration=Math.max(.16,studio.beatMs/1000*.84);
+  studioNotes().forEach((voice,i)=>{const oscillator=audio.createOscillator(),gain=audio.createGain();oscillator.type=i===0?'sine':i===1?'triangle':'sine';oscillator.frequency.value=440*Math.pow(2,(voice.midi-69)/12);const target=.045/(1+0.22*i);
+   gain.gain.setValueAtTime(.0001,start);gain.gain.exponentialRampToValueAtTime(target,start+.028);gain.gain.setValueAtTime(target*.85,start+Math.max(.06,duration-.11));gain.gain.exponentialRampToValueAtTime(.0001,start+duration);
+   oscillator.connect(gain).connect(audio.destination);oscillator.start(start);oscillator.stop(start+duration+.03);studioOscillators.add(oscillator);oscillator.addEventListener('ended',()=>studioOscillators.delete(oscillator));});
+ }catch(e){$('studio-sound').checked=false;$('studio-description').textContent='Sound is unavailable in this browser; visual animation still works.';}}
+function pauseStudio(){if(studio.running){studio.running=false;cancelAnimationFrame(studio.raf);studio.raf=0;}studioStopSounds();$('studio-play').textContent='▶ Play';$('studio-play').setAttribute('aria-label','Play phrase');$('studio-chart-status').textContent='Paused';}
+function studioAdvance(delta,allowWrap=true){const len=studioPreset().voices[0].pitches.length;const next=studio.step+delta;
+ if(!allowWrap&&(next<0||next>=len))return false;
+ studio.step=mod(next,len);studio.progress=0;
+ if(studioPreset().homes)state.home=studioHome();
+ render();renderStudio();studioSendGlobe();return true;}
+function studioSetStep(step){pauseStudio();studio.step=Math.max(0,Math.min(studioPreset().voices[0].pitches.length-1,step));studio.progress=0;if(studioPreset().homes)state.home=studioHome();render();renderStudio();studioSendGlobe();}
+function studioLoadPreset(which){pauseStudio();if(!phrasePresets[which])return;studio.preset=which;studio.step=0;studio.progress=0;
+ state.collection=studioPreset().collection;state.home=studioHome(0);for(const key of eventOrder)state.notes[key]-=12*state.register;state.register=0;render();renderStudio();studioSendGlobe();}
+function studioFramePayload(){const voices=studioNotes();return {type:'mc:performance-frame',collection:state.collection,home:state.home,register:state.register,
+  voices:voices.map((v,i)=>({name:v.name,color:v.color,midi:v.midi,from:v.midi,to:studioPreset().voices[i].pitches[(studio.step===studioPreset().voices[i].pitches.length-1 && !$('studio-loop').checked)?studio.step:(studio.step+1)%studioPreset().voices[i].pitches.length]+12*state.register})),
+  progress:studio.progress};}
+let lastPlanetMessage=0;
+function studioSendGlobe(force=false){const iframe=$('studio-planet');if(!iframe.contentWindow||!studio.globeReady)return;const now=performance.now();if(!force&&now-lastPlanetMessage<33)return;lastPlanetMessage=now;
+ iframe.contentWindow.postMessage(studioFramePayload(),location.protocol==='file:'||location.origin==='null'?'*':location.origin);}
+function studioTick(ts){if(!studio.running)return;
+ if(!studio.startedAt)studio.startedAt=ts;
+ let elapsed=ts-studio.startedAt,beats=0;
+ while(elapsed>=studio.beatMs&&beats<32){studio.startedAt+=studio.beatMs;elapsed=ts-studio.startedAt;beats++;
+  if(studio.step===studioPreset().voices[0].pitches.length-1 && !$('studio-loop').checked){pauseStudio();studio.progress=1;renderStudioProgress();studioSendGlobe(true);return;}
+  studioAdvance(1);studioPlayNotes();}
+ studio.progress=Math.max(0,Math.min(1,elapsed/studio.beatMs));renderStudioProgress();studioSendGlobe();studio.raf=requestAnimationFrame(studioTick);}
+function studioPlayPause(){if(studio.running){pauseStudio();return;}
+ if(studio.step===studioPreset().voices[0].pitches.length-1&&!$('studio-loop').checked){studioAdvance(1);}
+ studio.beatMs=60000/Number($('studio-bpm').value);studio.running=true;studio.startedAt=0;
+ $('studio-play').textContent='❚❚ Pause';$('studio-play').setAttribute('aria-label','Pause phrase');$('studio-chart-status').textContent='Playing';studioPlayNotes();studio.raf=requestAnimationFrame(studioTick);}
+function chartGeometry(){const preset=studioPreset();const pitches=preset.voices.flatMap(v=>v.pitches).map(n=>n+12*state.register),lo=Math.min(...pitches)-2,hi=Math.max(...pitches)+2;
+ const x=i=>38+i*(498/7), y=m=>148-(m-lo)/(hi-lo)*121;return {x,y,lo,hi};}
+function studioChart(){const preset=studioPreset(),geom=chartGeometry(),svgNS='http://www.w3.org/2000/svg';
+ const layer=$('studio-chart-static');layer.replaceChildren();const make=(tag,attrs,text)=>{const el=document.createElementNS(svgNS,tag);for(const [key,val] of Object.entries(attrs))el.setAttribute(key,String(val));if(text!=null)el.textContent=text;return el;};
+ for(let i=0;i<8;i++){const x=geom.x(i);layer.append(make('line',{x1:x,y1:12,x2:x,y2:156,stroke:'#41617c','stroke-dasharray':'3 5','stroke-width':1}));layer.append(make('text',{x,y:170,fill:'#9dbed5','text-anchor':'middle','font-size':10},String(i+1)));}
+ for(let i=0;i<4;i++){const midi=Math.round(geom.lo+(geom.hi-geom.lo)*i/3),y=geom.y(midi);layer.append(make('line',{x1:30,y1:y,x2:547,y2:y,stroke:'#28445c','stroke-width':1}));layer.append(make('text',{x:2,y:y+3,fill:'#8cb0c8','font-size':10},noteName(midi)));}
+ for(const voice of preset.voices){const points=voice.pitches.map((p,i)=>`${geom.x(i)},${geom.y(p+12*state.register)}`).join(' ');
+  layer.append(make('polyline',{points,fill:'none',stroke:voice.color,'stroke-width':2.9,'stroke-linejoin':'round','stroke-linecap':'round',opacity:.8}));
+  voice.pitches.forEach((p,i)=>layer.append(make('circle',{cx:geom.x(i),cy:geom.y(p+12*state.register),r:3,fill:voice.color,opacity:.75})));}
+ renderStudioProgress();}
+function renderStudioProgress(){const preset=studioPreset(),geom=chartGeometry(),svgNS='http://www.w3.org/2000/svg',cursors=$('studio-chart-cursors');cursors.replaceChildren();
+ const next=studio.step===7&&!$('studio-loop').checked?studio.step:mod(studio.step+1,8);
+ // Between the last beat and the first, retain the current position until the repeat begins.
+ const toward=next<studio.step?studio.step:next;
+ const x=geom.x(studio.step)+(geom.x(toward)-geom.x(studio.step))*studio.progress;
+ for(const voice of preset.voices){const a=voice.pitches[studio.step]+12*state.register,b=voice.pitches[toward]+12*state.register;
+  const circle=document.createElementNS(svgNS,'circle');circle.setAttribute('cx',x);circle.setAttribute('cy',geom.y(a+(b-a)*studio.progress));circle.setAttribute('r',7);circle.setAttribute('fill',voice.color);circle.setAttribute('stroke','#eefaff');circle.setAttribute('stroke-width','2');cursors.append(circle);}
+ document.querySelectorAll('.timeline-beat').forEach((b,i)=>b.style.setProperty('--beat-progress',i===studio.step?studio.progress:0));}
+function renderStudio(){const preset=studioPreset();$('studio-preset').value=studio.preset;
+ $('studio-now').textContent=`Beat ${studio.step+1} of ${preset.voices[0].pitches.length} · ${state.collection}:${state.home}`;
+ $('studio-description').textContent=preset.description;
+ const list=$('studio-voice-list');list.replaceChildren();for(const v of studioNotes()){const row=document.createElement('div');row.className='studio-voice';const stripe=document.createElement('span');stripe.className='voice-stripe';stripe.style.setProperty('--voice-color',v.color);
+  const label=document.createElement('span');const delta=v.midi-v.previous;const ref=wrapOffset(pcForMidi(v.midi));label.innerHTML=`<strong>${v.name}</strong> · ${noteName(v.midi)} · ${ref}`;
+  const travel=document.createElement('span');travel.className='voice-delta';travel.textContent=(studio.step?'': 'start · ')+(delta>0?'+':'')+delta+' semitones';row.append(stripe,label,travel);list.append(row);}
+ const timeline=$('studio-timeline');timeline.replaceChildren();for(let i=0;i<preset.voices[0].pitches.length;i++){const b=document.createElement('button');b.type='button';b.className='timeline-beat'+(i===studio.step?' active':'');b.setAttribute('aria-label',`Select beat ${i+1}`);b.setAttribute('aria-current',i===studio.step?'step':'false');b.innerHTML=`<strong>${i+1}</strong><span>${preset.voices.map(v=>noteName(v.pitches[i]+12*state.register)).join(' · ')}</span>`;b.addEventListener('click',()=>studioSetStep(i));timeline.append(b);}
+ $('studio-bpm-value').textContent=$('studio-bpm').value;
+ studioChart();}
+$('studio-preset').addEventListener('change',e=>studioLoadPreset(e.target.value));
+$('studio-bpm').addEventListener('input',e=>{const old=studio.beatMs;studio.beatMs=60000/Number(e.target.value);$('studio-bpm-value').textContent=e.target.value;if(studio.running)studio.startedAt=performance.now()-(performance.now()-studio.startedAt)*studio.beatMs/old;});
+$('studio-play').addEventListener('click',studioPlayPause);
+$('studio-prev').addEventListener('click',()=>studioSetStep(mod(studio.step-1,8)));
+$('studio-next').addEventListener('click',()=>studioSetStep(mod(studio.step+1,8)));
+$('studio-stop').addEventListener('click',()=>studioSetStep(0));
+$('studio-loop').addEventListener('change',()=>{renderStudioProgress();});
+$('studio-planet').addEventListener('load',()=>{studio.globeReady=true;studioSendGlobe(true);});
+window.addEventListener('pagehide',pauseStudio);document.addEventListener('visibilitychange',()=>{if(document.hidden)pauseStudio();});
+
+fromUrl();studioLoadPreset(studio.preset);
 })();
 </script>
 </body></html>

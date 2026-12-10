@@ -28,6 +28,16 @@ header{display:flex;justify-content:space-between;align-items:start;gap:20px;mar
 .footer{color:#839aaf;font-size:12px;text-align:center;padding:16px 7px 4px}
 @media(max-width:1000px){.layout{grid-template-columns:1fr}.side{display:grid;grid-template-columns:1fr 1fr}.audio{min-width:0}.viewpanel{padding:10px}.note-bubble{top:18px}.locations{grid-template-columns:repeat(6,1fr)}}
 @media(max-width:640px){.shell{padding:13px 10px 20px}.side{grid-template-columns:1fr}.plot-head{flex-wrap:wrap}.hint{font-size:11px}.locations{grid-template-columns:repeat(4,1fr)}.location{min-height:69px}.pill{display:none}.note-bubble{top:5px;right:2px;padding:5px 8px}.note-bubble .main{font-size:17px}.note-bubble .sub{font-size:10px}.btnrow{gap:4px}.btn{font-size:12px;padding:9px 3px}.legend{gap:5px}.legend .item{font-size:10px}}
+
+/* Optional embedded viewport for the synchronized phrase studio; standalone globe is unchanged. */
+body.embedded{background:#07192c;overflow:hidden}
+body.embedded .shell{max-width:none;padding:0}
+body.embedded header,body.embedded .plot-head,body.embedded .legend,body.embedded .smallprint,body.embedded .side,body.embedded .strip,body.embedded .footer{display:none!important}
+body.embedded .layout{display:block}
+body.embedded .viewpanel{padding:0;border:none;background:transparent;border-radius:0;box-shadow:none}
+body.embedded .plot{width:100%;max-width:none;aspect-ratio:1000 / 640}
+body.embedded .note-bubble{display:none!important}
+body.embedded .note-bubble .main{font-size:19px}
 </style>
 </head>
 <body>
@@ -108,6 +118,8 @@ const shellCols={2:'#6884b1',3:'#54b7cf',4:'#a1e5ee',5:'#e0b5fa',6:'#ffc47b'};
 let travel=0,focus=0,rotation=0,expansion=25,mode='shells',showLabels=true,showStarNames=true,autoSound=true;
 let viewAz=0.24,viewElev=52*Math.PI/180,viewZoom=1;
 let hovering=null,targets=[],lastNotes=[],activeMidi=57,hoverPoint=null;
+let externalPhrase=null;
+if(new URLSearchParams(window.location.search).get('embed')==='1')document.body.classList.add('embedded');
 let audio=null,drone=null,droneMidi=null,elapsed=0,last=performance.now();
 const clamp=(v,lo,hi)=>Math.max(lo,Math.min(hi,v));
 const mod=(n,m)=>((n%m)+m)%m;
@@ -202,7 +214,28 @@ function drawLift(){const star=starLocation(currentMidi()),selected=globeSpot(fo
  polyline([start,star],'#ffe7a6',1.5,.75,true);}
 function drawLabels(){ctx.save();ctx.textAlign='left';ctx.fillStyle='#a4c0d9';ctx.font='700 13px system-ui';ctx.fillText('STAR RINGS  ·  fixed absolute pitches',25,34);ctx.font='12px system-ui';ctx.fillStyle='#8facbf';ctx.fillText('Drag sideways to orbit · drag up to view from the pole',25,52);
  ctx.textAlign='right';ctx.font='700 12px system-ui';ctx.fillStyle='#95d7e8';ctx.fillText('SOLFA PLANET  ·  7 continents + 5 oceans',973,573);ctx.font='12px system-ui';ctx.fillStyle='#8eafc3';ctx.fillText('Rotate collection with ±1 · preserve coordinate identities',973,591);ctx.restore()}
-function draw(){targets=[];drawSpace();drawOrbits(false);drawStarNodes(false);globe();drawOrbits(true);drawStarNodes(true);drawLift();drawLabels();}
+
+function drawExternalPhrase(){if(!externalPhrase?.voices?.length)return;
+ const progress=Math.max(0,Math.min(1,Number(externalPhrase.progress)||0));
+ for(const voice of externalPhrase.voices){const a=starLocation(voice.from),b=starLocation(voice.to);const x=a.x+(b.x-a.x)*progress,y=a.y+(b.y-a.y)*progress;
+  polyline([a,b],voice.color,2,.38,true);
+  ctx.save();ctx.beginPath();ctx.arc(x,y,12,0,TAU);ctx.fillStyle='#071526bb';ctx.fill();ctx.lineWidth=3.7;ctx.strokeStyle=voice.color;ctx.stroke();ctx.beginPath();ctx.arc(x,y,4.5,0,TAU);ctx.fillStyle=voice.color;ctx.fill();ctx.restore();
+  label(x,y-19,voice.name+': '+pitchInfo(voice.from).name,{size:12,color:'#ffffff',outline:3});
+ }
+}
+window.addEventListener('message',event=>{
+ if(event.source!==window.parent || (location.protocol!=='file:'&&location.origin!=='null'&&event.origin!==location.origin))return;
+ const msg=event.data;if(!msg||msg.type!=='mc:performance-frame'||!Array.isArray(msg.voices))return;
+ if(!Number.isInteger(msg.collection)||msg.collection<1||msg.collection>12||!Number.isInteger(msg.home)||msg.home<1||msg.home>7)return;
+ if(msg.voices.length>3)return;
+ const valid=msg.voices.every(v=>Number.isInteger(v.midi)&&Number.isInteger(v.from)&&Number.isInteger(v.to)&&v.midi>=28&&v.midi<=96&&v.from>=28&&v.from<=96&&v.to>=28&&v.to<=96&&/^#[0-9a-fA-F]{6}$/.test(v.color));
+ if(!valid)return;
+ const registeredOctave=Number.isInteger(msg.register)&&msg.register>=-1&&msg.register<=1?msg.register:0;const newTravel=msg.collection-1+12*registeredOctave;const newFocus=[0,2,4,5,7,9,11][msg.home-1];
+ if(travel!==newTravel||focus!==newFocus){travel=newTravel;focus=newFocus;updateUI();}
+ externalPhrase={voices:msg.voices.map(v=>({name:String(v.name).slice(0,24),color:v.color,midi:v.midi,from:v.from,to:v.to})),progress:Number(msg.progress)||0};
+});
+
+function draw(){targets=[];drawSpace();drawOrbits(false);drawStarNodes(false);globe();drawOrbits(true);drawStarNodes(true);drawLift();drawExternalPhrase();drawLabels();}
 function animate(time){let dt=Math.min(80,time-last);last=time;let delta=travel-rotation;rotation+=delta*(1-Math.pow(.00013,dt/1000));if(Math.abs(delta)<.00005)rotation=travel;elapsed+=dt;draw();requestAnimationFrame(animate)}
 function mouseXY(evt){const rect=canvas.getBoundingClientRect();return {x:(evt.clientX-rect.left)*W/rect.width,y:(evt.clientY-rect.top)*H/rect.height};}
 function hitAt(x,y){let hits=targets.map(t=>({t,d:Math.hypot(t.x-x,t.y-y)})).filter(v=>v.d<v.t.r);hits.sort((a,b)=>{if(a.t.type!==b.t.type)return a.t.type==='planet'?-1:1;return a.d-b.d});return hits.length?hits[0].t:null;}

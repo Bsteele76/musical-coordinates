@@ -1,23 +1,35 @@
-# Musical Coordinates — Connected Coordinate Workbench Update
+# Musical Coordinates — Animated Voice-Leading Performance Studio
 
-The package contains three website files (no Lean/Python files are replaced):
-- `docs/index.html`: adds a prominent Connected Workbench panel and navigation, corrects the v0.21 verification status, preserves the original six-chapter research tutorial and the embedded globe.
-- `docs/coordinate_bridge.html`: new synchronized three-view interactive demonstration (12-location belt, 12×12 torus grid, 6-string fretboard), two voices, signed semitone changes and playback.
-- `docs/planet.html`: retains the original 3D globe and adds optional `?collection=4&home=6&register=0` initial-frame parameters so the workbench can open the globe in a matching frame.
+## Publish with GitHub Desktop (website-only update)
 
-## GitHub Desktop upload
-1. Download the ZIP and choose **Extract All**.
-2. Open the `musical-coordinates` repository in GitHub Desktop, then Repository → Show in Explorer.
-3. In the extracted ZIP, open `docs` and copy all three HTML files into your repository's `docs` folder. Choose **Replace** for `index.html` and `planet.html`.
-4. Summary: `Add connected coordinate workbench across globe torus and fretboard`.
-5. Commit to main and **Push origin**.
-6. Wait for GitHub Pages deployment, then refresh https://bsteele76.github.io/musical-coordinates/ using Ctrl+F5.
-7. Click **Connected workbench** and try: choose 4:6 or 6:2, choose a voice event, click a fret or torus cell, play the voices, then click **Open 3D globe at this frame**.
+1. Download `Musical_Coordinates_Animated_Voice_Leading_Studio_GitHub_Update.zip` and choose **Extract All**.
+2. Open GitHub Desktop and select **Bsteele76 / musical-coordinates**.
+3. Select **Repository → Show in Explorer**.
+4. Open the repository's `docs` folder.
+5. Open the extracted ZIP's `docs` folder.
+6. Copy these **three files** into your repository's `docs` folder, replacing the matching files:
+   - `index.html`
+   - `coordinate_bridge.html`
+   - `planet.html`
+7. Do not modify the `.git` directory or the repository's Lean/Python code.
+8. GitHub Desktop should show **three modified files** (assuming no concurrent edits).
+9. Enter this commit summary:
+   `Add animated multi-voice phrase studio across musical coordinate views`
+10. Select **Commit to main**, then **Push origin**.
+11. Check https://github.com/Bsteele76/musical-coordinates/actions for green workflow results and Pages deployment.
+12. Open https://bsteele76.github.io/musical-coordinates/coordinate_bridge.html#phrase-studio and press **Ctrl+F5** once if your browser cached an older page.
 
-## Expected boundaries
-- Original ChatGPT-hosted Solfa Torus Lab and Coordinate Fretboard are linked but not modified, and their settings do **not** synchronize automatically with this new page.
-- New workbench contains its own internally synchronized three-view explanation implementing the project's stated coordinate rules.
-- The 12x12 torus is mathematically a modulo-12 grid (one semitone horizontally, five semitones down); it is not a literal 3D torus rendering.
-- Collection and modal-center changes do not change the 4 registered pitches; register changes shift all four by ±12 MIDI semitones.
-- The original research tutorial is retained as a historical instructional snapshot; newer Lean modules live in main.
-- The links and HTML behavior were locally browser-tested. The live GitHub Pages publishing result requires the GitHub Actions run and a user-side check.
+## Try the new studio
+
+- Start with **Contrary motion** and click **Play**. The 3D globe, 12-location belt, torus grid, guitar fretboard, and pitch graph should follow the same two sounding voices.
+- Switch to **Changing modal home**. Step from beat 2 to beat 3: the clock stays at collection 4, the selected home changes from Aeolian (6) to Ionian (1), and the lower voice stays A3.
+- Select **Three independent voices**. Observe three different colored pitch trajectories.
+- Select **Chromatic oceans**, then step to beat 3. The display should identify some notes as ocean coordinates in collection 4.
+- Try **Tempo**, **Repeat**, and **Sound on**. Sound requires a user gesture and a browser with Web Audio.
+- Open the full standalone globe to confirm the original planet controls still work.
+
+## Scope and limitations
+
+These are original educational sequences, not transcribed historical compositions. The 3D link, torus, fretboard, and 12-location belt share an explicitly selected collection, home marker, and sounding note-event data inside the **Connected Workbench**. The two separate externally hosted torus and fretboard prototypes remain linked, not directly synchronized. The animated lines interpolate visual positions between discrete note events; they do not imply an audible glissando.
+
+This update adds no new Lean theorems or benchmark results and does not publish a new GitHub release tag. A green Actions run verifies the repository workflow and deployment; it does not replace a quick visual/audio check on the public website.
