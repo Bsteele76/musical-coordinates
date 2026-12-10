@@ -1,32 +1,41 @@
-# Musical Coordinates v0.15 — Lean proof repair
+# Musical Coordinates v0.17 — Lean recursion-depth repair
 
-## Issue
-The v0.15 Lean job failed in `MusicalCoordinates/RealPassageReductions.lean` on theorem `repeated_frame_reuses_header`. The original proof used:
+## Problem shown in GitHub Actions
 
-```lean
-exact V14.same_frame_inherits_both _
-```
+- Python job: passed.
+- Lean job: failed in `MusicalCoordinates/PermanentAddressReuse.lean` at the original line 120.
+- Error: `maximum recursion depth has been reached` while proving
+  `materialized_degree_relabels_count` with one large `decide`.
 
-Lean cannot infer the intended concrete event from this placeholder in the provided proof context.
+## What changed
 
-## Change
-The replacement file supplies the exact typed event to the pre-existing v0.14 theorem:
+This package replaces only `MusicalCoordinates/PermanentAddressReuse.lean`.
+It keeps the original definition of `materializedDegreeRelabels` and the
+294-relabel theorem statement unchanged. The replacement proof is factored:
 
-```lean
-exact V14.same_frame_inherits_both (⟨(c, m), payload⟩ : ReducedEvent)
-```
+1. Show that for any distinct modal centers, all seven point labels change.
+2. Show every listed transition has distinct centers.
+3. Apply `List.length_flatMap`, then add the seven relabels over 42 transitions.
 
-The event's `frame` and `payload` projections definitionally reduce to `(c, m)` and `payload`, matching the goal.
+No `sorry`, `admit`, axiom, or benchmark-definition modification is introduced.
 
-## Upload with GitHub Desktop
-1. Extract this ZIP (do not copy the ZIP file into your repository).
-2. Open GitHub Desktop, select **musical-coordinates**, and choose **Repository → Show in Explorer**.
-3. Copy the extracted file `MusicalCoordinates/RealPassageReductions.lean` to the *same relative path* in your repository, replacing the old file. Don't touch `.git`.
-4. Return to GitHub Desktop. You should see **one changed source file**.
-5. Enter the Summary **Fix v0.15 Lean event theorem application**. Click **Commit 1 file to main**, followed by **Push origin**.
-6. Open https://github.com/Bsteele76/musical-coordinates/actions and check that both Lean and Python jobs pass.
+## Upload steps
+
+1. Extract the ZIP (do not upload the ZIP as the source replacement).
+2. In GitHub Desktop, choose the `musical-coordinates` repository.
+3. Click **Repository → Show in Explorer**.
+4. Copy `MusicalCoordinates/PermanentAddressReuse.lean` from the extracted ZIP
+   into the identically named `MusicalCoordinates` subfolder of the repository.
+5. Choose **Replace the file in the destination**. Leave `.git` untouched.
+6. In GitHub Desktop, check that only this Lean file changed.
+7. Commit with summary `Fix v0.17 Lean relabel-count proof depth` and **Push origin**.
+8. Open https://github.com/Bsteele76/musical-coordinates/actions and check the
+   new Lean and Python jobs.
 
 ## Verification status
-- Original v0.15 Python project tests rerun locally: **53 passed**.
-- The Lean proof fix is a carefully scoped source correction based on the GitHub error. A Lean compiler is not available in this environment; the replacement module **still needs GitHub compilation**. Do not claim verified success until the GitHub job turns green.
-- This package changes no Python or benchmark data; no new numerical performance claim is made.
+
+The existing available v0.16 and v0.17 Python tests passed locally
+(33 passed and 42 additional subtests). This replacement Lean proof was
+**not compiled locally** because the Lean toolchain is unavailable in this
+runtime. GitHub Actions is the definitive check. If it reports another
+error, inspect the first error (not just the bottom summary).

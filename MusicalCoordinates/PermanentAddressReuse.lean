@@ -114,10 +114,49 @@ def materializedDegreeRelabels : Nat :=
     allPoints.filter (fun point =>
       relativeDegree point centers.1 != relativeDegree point centers.2))).length
 
-/-- All seven labels change in each of the 42 specified transitions. -/
+/-- A changed home changes all seven labels: prove this once, without
+expanding the 42-transition aggregate into one enormous Boolean decision. -/
+private theorem relabels_per_changed_center (oldCenter newCenter : Point)
+    (h : oldCenter ≠ newCenter) :
+    (allPoints.filter (fun point =>
+      relativeDegree point oldCenter != relativeDegree point newCenter)).length = 7 := by
+  have hkeep :
+      allPoints.filter (fun point =>
+        relativeDegree point oldCenter != relativeDegree point newCenter) =
+          allPoints := by
+    apply List.filter_eq_self.mpr
+    intro point _
+    exact (bne_iff_ne).2
+      (relative_degree_changes_when_center_changes point oldCenter newCenter h)
+  rw [hkeep]
+  decide
+
+/-- The enumerated list contains only genuinely different home locations. -/
+private theorem transition_centers_differ :
+    ∀ centers : Point × Point,
+      centers ∈ modalTransitions → centers.1 ≠ centers.2 := by
+  decide
+
+/-- All seven labels change in each of the 42 specified transitions.
+We sum a seven-element count per transition instead of asking `decide` to
+normalize all 294 list entries at once. -/
 theorem materialized_degree_relabels_count :
     materializedDegreeRelabels = 294 := by
-  decide
+  calc
+    materializedDegreeRelabels =
+        (modalTransitions.map (fun centers =>
+          (allPoints.filter (fun point =>
+            relativeDegree point centers.1 !=
+              relativeDegree point centers.2)).length)).sum := by
+      simp only [materializedDegreeRelabels, List.length_flatMap]
+    _ = (modalTransitions.map (fun _ => (7 : Nat))).sum := by
+      apply congrArg List.sum
+      apply List.map_congr_left
+      intro centers hc
+      exact relabels_per_changed_center centers.1 centers.2
+        (transition_centers_differ centers hc)
+    _ = 294 := by
+      simp [List.map_const, List.sum_const_nat, modal_transition_count]
 
 /-- Stable point labels are not rewritten when the selected home moves. -/
 def stablePointRelabels : Nat :=
