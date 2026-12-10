@@ -3,7 +3,7 @@
 const G=globalThis.ScoreToTab,B=globalThis.CoordinateBulk;if(!B)throw Error("notation_editor_bulk.js must load before the editor UI.");
 const $=id=>document.getElementById(id),sName=['B1','B2','B3','T','A','S'],active={doc:E.createExample(),col:0,string:1};
 const assert=Boolean;let lastMessage='';
-let performanceDock=null;
+let performanceDock=null,captureDock=null;
 let selection=null,rangeClick=false,internalClipboard=null;
 const undoStack=[],redoStack=[],MAX_UNDO=30;
 function selectedRect(){return selection?B.range(selection.anchor.col,selection.anchor.string,selection.focus.col,selection.focus.string):B.range(active.col,active.string,active.col,active.string);}
@@ -256,7 +256,15 @@ function install(){populate();installPerformanceImport();installBulkEditor();$('
    getSelection:()=>({col:active.col,string:active.string}),
    onFocusColumn:(col)=>{if(col!==active.col){active.col=col;grid();inspectors();}}
  });
- render();flash('Ready: type a fret, edit a chord, or import MIDI/MusicXML. Use section 5 to hear the updated score and watch synchronized views.','success');
+ if(!globalThis.CoordinateCaptureDock)throw Error('Note capture module did not load.');
+ captureDock=globalThis.CoordinateCaptureDock.mount({
+   getDoc:()=>active.doc,
+   getSelection:()=>({col:active.col,string:active.string}),
+   applyChange:(factory,message)=>transaction(()=>factory(active.doc),message),
+   focusColumn:(col)=>choose(col,active.string),
+   pausePlayback:(message)=>performanceDock.pause(message)
+ });
+ render();flash('Ready: type a fret, edit a chord, or import MIDI/MusicXML. Use section 5 to record/step-enter notes and section 6 to hear the updated score and watch synchronized views.','success');
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',install);else install();
 })();
