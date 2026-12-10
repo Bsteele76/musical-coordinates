@@ -1,12 +1,13 @@
-# Local QA results — MIDI Performance Studio
+# Direct frame and point-name controls · test report
 
-- **Node parser test: PASS.** Valid type 0 and type 1, tempo change at tick 480, 4 concurrent/overlapping note events across two selected parts, zero-velocity note-off, running status, exact onset and release timestamps, rejection of unsupported type 2/SMPTE/truncated/oversized files.
-- **Chromium desktop 1440×900: PASS.** Local file import, metadata display, 2 selected MIDI parts, simultaneous chord tones, piano roll, time slider, step forward/backward between note onsets, tempo-aware seeking, sound-enabled play/pause, audio-disabled visual animation, playback-speed selection, repeat control presence, part filtering, manual mode/collection changes, malformed MIDI errors, restore four original lessons, no JavaScript page exceptions or horizontal viewport overflow.
-- **Chromium mobile 390×844: PASS.** Same UI workflow with no viewport overflow or JavaScript exceptions.
-- **Legacy research page: PASS.** Six-chapter tutorial still switches between tabs, local website navigation reflects the new MIDI import.
-- **Existing 3D globe: PASS.** Iframe loaded and earlier tests verified frame communication; imported notes pass through the same known three-voice message format, with only the supported pitch/range subset displayed.
-- **ZIP integrity:** checked after building.
+- JS syntax check: `node --check docs/notation_editor_ui.js` and `node --check docs/notation_editor_core.js`: **passed**.
+- Chromium standalone browser test: **passed**, including 5 moment frame selectors, in-place 4:4 → 9:4 changes, modal home 4 → 6, resetting to inherited frame, and F3 pitch preservation.
+- Label switching: **passed** for `8(4)`, `8(Fa)`, `8(Lydian)`, `8(F)`.
+- Ocean node: **passed** for point 6.5 as `Li`, and original point abbreviation `ab`. Mode labels retain ocean solfa names. Point 7 is `Ti`/Locrian.
+- Note-specific override precedence over column frame: **passed**.
+- JSON export and current notation text export: **passed**.
+- Mobile document overflow check at 390px: **passed** (table scrolls horizontally inside its container).
+- Embedded homepage editor via button and `iframe srcdoc`: **passed** with the same frame and label controls.
+- No new Lean proofs; existing mathematical research files were not modified.
 
-## Not covered
-
-Full General MIDI hardware rendering, pedal-sustain expressivity, MusicXML, arbitrary live audio recognition, all web browsers, and full real-world-file corpus testing. GitHub CI still needs to run after upload; passing browser tests do not equal production deployment verification.
+Tests were run locally against the exact files in this package. GitHub Pages deployment needs the user's normal GitHub Desktop commit/push and Actions verification.

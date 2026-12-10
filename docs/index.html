@@ -74,11 +74,22 @@
 .bridge-feature-copy .action-link{width:auto;max-width:100%;margin:8px 0 13px}
 @media(max-width:720px){.bridge-feature{grid-template-columns:1fr}.bridge-image{min-height:205px}.bridge-feature-copy{padding:22px}}
 </style>
+
+<style id="inline-notation-tools-style">
+.inline-notation-tool{display:none;scroll-margin-top:20px;border:1px solid #355674;border-radius:18px;margin:22px 0;padding:23px;background:#102641}
+.inline-notation-tool:target{display:block}
+.inline-notation-tool h2{font-size:clamp(1.55rem,3vw,2.3rem);margin:4px 0 10px}
+.inline-notation-tool .embedded-tool-note{margin-bottom:12px;max-width:890px}
+.inline-notation-tool .embedded-lab-frame{display:block;box-sizing:border-box;width:100%;height:870px;border:2px solid #456e8d;border-radius:14px;background:#071524}
+.inline-notation-tool .standalone-link{display:inline-block;margin:12px 8px 5px 0;padding:9px 14px;border:1px solid #4f9aaf;border-radius:10px;color:#b9f4ff}
+.inline-notation-tool .close-inline{display:inline-block;margin:12px 0 4px;color:#e3dbad}
+@media(max-width:700px){.inline-notation-tool{padding:12px}.inline-notation-tool .embedded-lab-frame{height:800px}}
+</style>
 </head>
 <body>
 <div class="shell">
-<header class="top"><div class="brand"><span class="sig">◎</span> MUSICAL COORDINATES <span class="pill">RESEARCH + INTERACTIVE LABS</span></div><nav class="site-nav" aria-label="Site navigation"><a href="#labs">Explore labs</a><a href="coordinate_bridge.html#phrase-studio">Import & play MIDI</a><a href="#coordinate-bridge">Connected workbench</a><a href="#planet-preview">3D globe</a><a href="#research-status">Research</a><a href="#guided-demo">Guided demo</a><a class="primary-link" href="https://github.com/Bsteele76/musical-coordinates" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></nav></header>
-<div class="hero"><div class="eyebrow">Seven permanent points · twelve collections · independent modal center</div><h1>One musical landscape.<br>Many ways to explore it.</h1><p class="mission">Explore the same musical geography through a 3D planet, a wrapped torus, and a coordinate fretboard. Then inspect the mathematical proofs and benchmarks behind the Musical Coordinates research.</p><span class="tiny">An experimental music-theory framework. Specific mathematical statements have machine-checked proofs; learning-speed advantages and universal notation efficiency have not been established.</span><div class="anchor-links"><a href="coordinate_bridge.html#phrase-studio">Import your MIDI or play a phrase ↗</a><a href="#labs">Explore the three labs ↓</a><a href="#planet-preview">Try the 3D globe ↓</a><a href="#guided-demo">Learn with the six-chapter tour ↓</a></div></div>
+<header class="top"><div class="brand"><span class="sig">◎</span> MUSICAL COORDINATES <span class="pill">RESEARCH + INTERACTIVE LABS</span></div><nav class="site-nav" aria-label="Site navigation"><a href="#labs">Explore labs</a><a href="coordinate_bridge.html#phrase-studio">Import MIDI / MusicXML</a><a href="#notation-editor-inline">Notation editor</a><a href="#translator-inline">Translate tab & chords</a><a href="#coordinate-bridge">Connected workbench</a><a href="#planet-preview">3D globe</a><a href="#research-status">Research</a><a href="#guided-demo">Guided demo</a><a class="primary-link" href="https://github.com/Bsteele76/musical-coordinates" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></nav></header>
+<div class="hero"><div class="eyebrow">Seven permanent points · twelve collections · independent modal center</div><h1>One musical landscape.<br>Many ways to explore it.</h1><p class="mission">Explore the same musical geography through a 3D planet, a wrapped torus, and a coordinate fretboard. Then inspect the mathematical proofs and benchmarks behind the Musical Coordinates research.</p><span class="tiny">An experimental music-theory framework. Specific mathematical statements have machine-checked proofs; learning-speed advantages and universal notation efficiency have not been established.</span><div class="anchor-links"><a href="coordinate_bridge.html#phrase-studio">Import MIDI or MusicXML ↗</a><a href="#notation-editor-inline">Edit coordinate tablature ↗</a><a href="#translator-inline">Flip and translate guitar tablature ↗</a><a href="#labs">Explore the three labs ↓</a><a href="#planet-preview">Try the 3D globe ↓</a><a href="#guided-demo">Learn with the six-chapter tour ↓</a></div></div>
 
 <section class="feature-section" id="labs" aria-labelledby="labs-title">
   <div class="section-top"><div><div class="section-kicker">Choose your perspective</div><h2 id="labs-title">Three connected musical laboratories</h2><p>One mathematical language, three complementary visualizations. Rotate a collection, move the modal center independently, then follow distances through the same landscape.</p></div></div>
@@ -96,6 +107,652 @@
       <div class="lab-card-body"><h3>Coordinate Fretboard</h3><p>Connect the permanent musical landscape to guitar positions, distances, chord shapes, and voice motion across strings and registers.</p><small>Existing hosted ChatGPT prototype · linked without changing it</small><a class="action-link secondary" href="https://musical-coordinate-fretboard.bsteele90779.chatgpt.site/" target="_blank" rel="noopener noreferrer">Open the fretboard <span aria-hidden="true">↗</span></a></div>
     </article>
   </div>
+</section>
+
+<section class="feature-section" id="translation" aria-labelledby="translation-title"><div class="section-top"><div><div class="section-kicker">Convert between familiar music languages and permanent coordinates</div><h2 id="translation-title">Translation Lab: turn guitar tab right-side-up</h2><p>Start with six-line ASCII guitar tablature and conventional chord symbols. Show the heavy E string at the top, use Bass 1 / Bass 2 / Bass 3 / Tenor / Alto / Soprano, select the collection and modal home independently, and display frets, stable point numbers, or Do–De–Re–Ri–Mi–Fa–Fo–Sol–Sa–La–Li–Ti labels. Transpose notes and chords while preserving exact pitches within the explicitly supported syntax.</p></div></div><div class="bridge-feature"><div class="bridge-feature-copy"><div class="section-kicker">Interactive · local browser calculation</div><h3>String, fret, location, and construction</h3><p>Compare a familiar chord spelling with its permanent-coordinate root and exact semitone construction. A dedicated translation page also explains when transposition changes pitch versus when the coordinate frame is simply reoriented.</p><a class="action-link" href="#notation-editor-inline">Open the editable coordinate notation workbench <span aria-hidden="true">↗</span></a><p class="tiny">Choose fret/point/solfa views, override frames per moment or note, preserve chord construction annotations, and download an editable JSON file.</p><a class="action-link secondary" href="#translator-inline">Open the original tablature and chord translator <span aria-hidden="true">↗</span></a><p class="tiny">Pilot handles numeric six-line standard-tuning tabs and a defined list of chord symbols. Unsupported articulations and harmonic qualities are identified rather than discarded.</p></div><div class="bridge-feature-copy"><div class="section-kicker">A twelve-location musical vocabulary</div><h3>Do · De · Re · Ri · Mi · Fa · Fo · Sol · Sa · La · Li · Ti</h3><p>The seven continent names stay permanent. Ocean positions now have explicit names too. The user-selected modal home is an independent setting; octave and exact pitch remain separate.</p><a class="action-link secondary" href="coordinate_bridge.html#phrase-studio">Import a written MusicXML score <span aria-hidden="true">↗</span></a></div></div></section>
+
+
+<section class="feature-section inline-notation-tool" id="notation-editor-inline" aria-labelledby="notation-editor-inline-title">
+  <div class="section-kicker">Works directly inside this homepage · no second file needed</div>
+  <h2 id="notation-editor-inline-title">Editable Coordinate Notation Workbench</h2>
+  <p class="embedded-tool-note">Your bass-first guitar tablature, note and fret display switches, global/section/column/event frames, transposition, and JSON/CSV export. This is a self-contained copy of the full editor, so the first button works even if the standalone file was missed during upload.</p>
+  <iframe class="embedded-lab-frame" title="Editable Coordinate Notation Workbench" srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;Coordinate Notation Editor · Musical Coordinates&lt;/title&gt;&lt;meta name=&quot;description&quot; content=&quot;Edit upside-corrected guitar tablature with independent collection, modal home, solfa/ocean labels, physical fret positions and explicit chord construction annotations.&quot;&gt;
+&lt;style&gt;
+:root{color-scheme:dark;--bg:#071426;--panel:#10233d;--panel2:#152d48;--line:#2b4b67;--text:#f1f7ff;--sub:#b2c6da;--cyan:#71dae7;--gold:#ffcd70;--green:#75dbc0;--danger:#ffc6b9;--shadow:0 16px 36px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -25%,#25486e 0,#091b30 55%,var(--bg) 85%);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--text)}.shell{max-width:1550px;margin:auto;padding:22px 23px 60px}header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;border-bottom:1px solid var(--line);padding-bottom:16px}.brand{font-weight:850;letter-spacing:.08em;font-size:13px;color:#b8eff4}nav{display:flex;flex-wrap:wrap;gap:13px;font-size:13px}a{color:#a5e7f4}h1{font-size:clamp(29px,4.4vw,54px);line-height:1.1;letter-spacing:-.045em;margin:23px 0 10px}h2{font-size:20px;letter-spacing:-.02em;margin:0 0 9px}h3{font-size:16px;margin:0 0 10px}p{color:var(--sub);margin:0 0 12px}.lead{max-width:970px;font-size:15px}.eyebrow{color:var(--green);font-size:11px;letter-spacing:.18em;font-weight:850;text-transform:uppercase}.pill{border-radius:99px;border:1px solid #38737e;color:#a9f4f0;padding:3px 9px;font-size:10px;letter-spacing:.05em}.panel{background:linear-gradient(145deg,#112943,#0d2037);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);min-width:0}button,input,textarea,select{font:inherit}button,select{cursor:pointer}input,select,textarea{background:#081a2c;color:var(--text);border:1px solid #47708a;border-radius:9px;padding:10px 10px;max-width:100%;width:100%}textarea{font:13px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;resize:vertical;min-height:102px}input[type=checkbox]{width:auto;accent-color:#55c8d4}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.btn{border:1px solid #4c88a5;border-radius:10px;background:#205e7e;color:#fff;padding:10px 14px;font-weight:800;font-size:13px;white-space:normal}.btn:hover{background:#297e9f}.btn.secondary{background:#16364e}.btn.gold{border-color:#c59747;background:#795519}.btn.danger{background:#5d2c35;border-color:#ab6673}.btn.ghost{background:transparent}.btn.small{padding:7px 9px;font-size:12px}.btn:disabled{cursor:default;opacity:.4}.toolbar{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.group{display:grid;gap:6px;min-width:0}.group&gt;label{color:var(--sub);font-weight:720;font-size:12px}.frame-panel{margin:19px 0 14px}.settings-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:12px 0}.inline-checkbox{display:flex;gap:7px;align-items:center;color:#e0eef9;font-size:13px}.notebox{background:#081d32;border:1px solid #3e6179;border-radius:10px;padding:10px 13px;color:#c4dcea;font-size:12px}.notebox.warning{border-color:#9f7451;color:#ffe0aa}.notebox.error{border-color:#ab5967;color:var(--danger)}.notebox.success{border-color:#328a78;color:#c1f9dc}.legend{display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--sub)}.dot{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:5px}.grid-layout{display:grid;grid-template-columns:minmax(0,1fr) 334px;gap:15px;align-items:start}.notation-grid-wrap{overflow-x:auto;border:1px solid #31536f;border-radius:12px;background:#0b1b30;scrollbar-color:#4b6a81 #142b43}.notetable{border-collapse:separate;border-spacing:0;min-width:770px;width:100%;font-size:13px;table-layout:fixed}.notetable th,.notetable td{border-bottom:1px solid #29455e;border-right:1px solid #29455e;padding:0;text-align:center;min-width:120px}.notetable thead th{background:#102a43}.notetable .rowlabel{position:sticky;left:0;z-index:2;width:100px;min-width:100px;max-width:100px;background:#0a182b;font-weight:800;color:#e7f2ff;text-align:left;padding:9px 9px;white-space:nowrap}.notetable thead .rowlabel{z-index:4}.notetable .rowlabel.bass{color:#82dfcb}.notetable tr:last-child td,.notetable tr:last-child th{border-bottom:0}.col-head{display:block;width:100%;padding:9px 5px;background:transparent;border:0;color:#e9f6ff;min-height:56px;font-weight:850}.col-head small{display:block;font-size:11px;color:#a3bccf;font-weight:500}.col-head.active{background:#16516e;color:#fff}.meta{padding:7px 6px;min-height:34px;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta .source{color:#8daebf;font-size:10px;margin-left:4px}.meta.chord{font-weight:850;color:#ffe09b}.meta.code{color:#b0ecce;font:700 12px/1.5 ui-monospace,Consolas,monospace}.tabcell{border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:100%;min-height:65px;padding:8px 4px;background:#0e2439;color:#cfe3f2;font-weight:850}.tabcell:hover{background:#203d55}.tabcell.active{outline:3px solid var(--gold);outline-offset:-4px;position:relative;z-index:1}.tabcell.empty{color:#5b8298;font-weight:500;font-size:20px}.tabcell .main{font:850 16px/1.3 ui-monospace,Consolas,monospace;letter-spacing:-.025em}.tabcell .midi{font-size:10px;opacity:.83;font-weight:600}.tabcell.ocean{border-bottom:3px dashed #9fd5ff}.tabcell.continent{border-bottom:3px solid #8ce1b8}.tabcell.ocean .main{color:#b6dcff}.tabcell.continent .main{color:#d3ffec}.tabcell .smallframe{color:#a6c7eb;font-size:9px;font-weight:600}.notetable tr:nth-child(even) .tabcell{background:#122a42}.notetable tr:nth-child(even) .tabcell.active{background:#23445b}.stats{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0 0;font-size:12px;color:var(--sub)}.stats span{padding:5px 8px;border:1px solid #325670;border-radius:99px}.inspector{display:flex;flex-direction:column;gap:13px}.inspector .panel{padding:15px}.form-two{display:grid;grid-template-columns:1fr 1fr;gap:9px}.inspector input,.inspector select{padding:8px}.selection{border-left:3px solid var(--gold);padding-left:10px;font-weight:850;color:#ffda91;margin-bottom:10px}.mini-row{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}.footnote{font-size:12px;color:var(--sub);line-height:1.55}.lower{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:16px}.filebtn{position:relative}.muted{color:var(--sub)}.spacer{flex:1}.tiny{font-size:11px;color:var(--sub)}.block-note{padding:11px 12px;border-radius:10px;background:#091c31;border:1px solid #335874;color:#d5e9f5;font-size:12px}.native-link{font-weight:750}.codeprev{max-height:220px;overflow:auto;font:12px/1.65 ui-monospace,Consolas,monospace;background:#08192b;color:#d5eeed;border:1px solid #3b5a72;padding:11px;border-radius:10px;white-space:pre}.grid-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}.grid-head&gt;p{max-width:600px}.footer{margin-top:22px;border-top:1px solid var(--line);padding-top:15px;font-size:12px;color:var(--sub)}
+@media(max-width:1200px){.settings-grid{grid-template-columns:repeat(3,1fr)}}@media(max-width:900px){.grid-layout{grid-template-columns:1fr}.inspector{display:grid;grid-template-columns:1fr 1fr}.lower{grid-template-columns:1fr 1fr}}@media(max-width:600px){.shell{padding:12px 11px 34px}.panel{padding:12px}.settings-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-layout,.lower,.inspector{grid-template-columns:1fr}.toolbar{gap:6px}.btn{padding:8px 10px;font-size:12px}.notetable th,.notetable td{min-width:105px}.notetable .rowlabel{min-width:76px;width:76px;max-width:76px;font-size:11px}h1{font-size:30px}}
+
+.immediate-editor-controls{border:1px solid #4a7793;background:#08243b;border-radius:12px;padding:13px;margin:13px 0 12px}
+.immediate-buttons{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.immediate-buttons strong{margin-right:4px;color:#dcf9f6}
+.immediate-buttons .btn{background:#16394f;border-color:#497289}
+.immediate-buttons .btn[aria-pressed=&quot;true&quot;]{background:#167b82;border-color:#6af1dd;color:#fff;box-shadow:0 0 0 2px #6af1dd33}
+.quick-help{font-size:12px;color:#bcd8e5;margin-top:9px;line-height:1.55}
+.frame-editor{display:flex;flex-direction:column;gap:3px;align-items:stretch;padding:7px 6px;min-width:0}
+.frame-editor .frame-code{font:850 15px/1.2 ui-monospace,Consolas,monospace;color:#ffe09b;align-self:center}
+.frame-editor .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px}
+.frame-editor select{width:100%;min-width:0;font-size:11px;padding:5px 1px;border-radius:6px;background:#0c3045;color:#edfcff}
+.frame-editor .source{font-size:10px;color:#a9c6d9}
+.frame-editor .inherit-btn{border:1px solid #3b7188;background:#18354b;color:#d8eaf3;border-radius:6px;padding:4px 2px;font-size:10px}
+.frame-editor .inherit-btn:disabled{opacity:.45;cursor:default}
+.frame-editor .inherit-btn:not(:disabled):hover{background:#216480}
+&lt;/style&gt;
+&lt;/head&gt;&lt;body&gt;&lt;main class=&quot;shell&quot;&gt;
+&lt;header&gt;&lt;div class=&quot;brand&quot;&gt;◎ MUSICAL COORDINATES &lt;span class=&quot;pill&quot;&gt;COORDINATE NOTATION EDITOR&lt;/span&gt;&lt;/div&gt;&lt;nav&gt;&lt;a href=&quot;index.html&quot;&gt;Main website&lt;/a&gt;&lt;a href=&quot;translation_lab.html&quot;&gt;Original translator&lt;/a&gt;&lt;a href=&quot;coordinate_bridge.html#phrase-studio&quot;&gt;MIDI / MusicXML viewer&lt;/a&gt;&lt;a href=&quot;planet.html&quot;&gt;Musical Planet&lt;/a&gt;&lt;a href=&quot;https://github.com/Bsteele76/musical-coordinates&quot;&gt;Verified research&lt;/a&gt;&lt;/nav&gt;&lt;/header&gt;
+&lt;div class=&quot;eyebrow&quot; style=&quot;margin-top:22px&quot;&gt;Physical position · Permanent point · Musical perspective · Harmonic construction&lt;/div&gt;
+&lt;h1&gt;One score. Change the view,&lt;br&gt;not the music.&lt;/h1&gt;&lt;p class=&quot;lead&quot;&gt;Your bass-first guitar tablature, with configurable fret and coordinate labels, conventional chords above, original construction annotations below, and collection:modal frames inherited globally or changed for a section, column, or note. &lt;strong&gt;Reframing changes interpretation; transposing changes pitch.&lt;/strong&gt;&lt;/p&gt;
+&lt;section class=&quot;panel frame-panel&quot; aria-label=&quot;Global frame and view controls&quot;&gt;
+  &lt;h2&gt;1 · Frame, transposition, and display&lt;/h2&gt;
+  &lt;div class=&quot;settings-grid&quot;&gt;
+   &lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;global-collection&quot;&gt;Global collection (1–12)&lt;/label&gt;&lt;select id=&quot;global-collection&quot;&gt;&lt;/select&gt;&lt;/div&gt;
+   &lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;global-home&quot;&gt;Global modal home (1–7)&lt;/label&gt;&lt;select id=&quot;global-home&quot;&gt;&lt;/select&gt;&lt;/div&gt;
+   &lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;transpose-semitones&quot;&gt;Pitch transposition&lt;/label&gt;&lt;select id=&quot;transpose-semitones&quot;&gt;&lt;/select&gt;&lt;/div&gt;
+   &lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;point-style&quot;&gt;Musical point names&lt;/label&gt;&lt;select id=&quot;point-style&quot;&gt;&lt;option value=&quot;number&quot;&gt;Permanent numbers&lt;/option&gt;&lt;option value=&quot;solfa&quot;&gt;Do · De · Re · Ri … (ocean names included)&lt;/option&gt;&lt;option value=&quot;mode&quot;&gt;Greek modal-point labels · oceans retain names&lt;/option&gt;&lt;option value=&quot;symbol&quot;&gt;Original point abbreviations (D, cd, R, de … T)&lt;/option&gt;&lt;option value=&quot;absolute&quot;&gt;Absolute note letters&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+   &lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;string-style&quot;&gt;String names&lt;/label&gt;&lt;select id=&quot;string-style&quot;&gt;&lt;option value=&quot;coordinate&quot;&gt;B1 · B2 · B3 · T · A · S&lt;/option&gt;&lt;option value=&quot;standard&quot;&gt;E2 · A2 · D3 · G3 · B3 · E4&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+   &lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;score-title&quot;&gt;Score title&lt;/label&gt;&lt;input id=&quot;score-title&quot; maxlength=&quot;110&quot; spellcheck=&quot;false&quot; aria-label=&quot;Score title&quot;/&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;toolbar&quot;&gt;&lt;button id=&quot;apply-frame&quot; class=&quot;btn gold&quot;&gt;Reframe globally · keep pitches&lt;/button&gt;&lt;label class=&quot;inline-checkbox&quot;&gt;&lt;input type=&quot;checkbox&quot; id=&quot;rotate-frames&quot; checked&gt; Rotate all declared collections with transposition&lt;/label&gt;&lt;button id=&quot;apply-transpose&quot; class=&quot;btn&quot;&gt;Transpose actual pitches&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;toolbar&quot; role=&quot;group&quot; aria-label=&quot;Notation visibility&quot;&gt;
+    &lt;label class=&quot;inline-checkbox&quot;&gt;&lt;input id=&quot;show-frets&quot; type=&quot;checkbox&quot; checked&gt; Frets&lt;/label&gt;
+    &lt;label class=&quot;inline-checkbox&quot;&gt;&lt;input id=&quot;show-locations&quot; type=&quot;checkbox&quot; checked&gt; Points&lt;/label&gt;
+    &lt;label class=&quot;inline-checkbox&quot;&gt;&lt;input id=&quot;show-absolute&quot; type=&quot;checkbox&quot;&gt; Absolute pitch&lt;/label&gt;
+    &lt;label class=&quot;inline-checkbox&quot;&gt;&lt;input id=&quot;show-frames&quot; type=&quot;checkbox&quot; checked&gt; Frame headings&lt;/label&gt;
+    &lt;label class=&quot;inline-checkbox&quot;&gt;&lt;input id=&quot;show-conventional&quot; type=&quot;checkbox&quot; checked&gt; Standard chords&lt;/label&gt;
+    &lt;label class=&quot;inline-checkbox&quot;&gt;&lt;input id=&quot;show-construction&quot; type=&quot;checkbox&quot; checked&gt; Construction codes&lt;/label&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;legend&quot; style=&quot;margin-top:12px&quot;&gt;&lt;span&gt;&lt;i class=&quot;dot&quot; style=&quot;background:#8de3bd&quot;&gt;&lt;/i&gt; Seven continents: Do, Re, Mi, Fa, Sol, La, Ti&lt;/span&gt;&lt;span&gt;&lt;i class=&quot;dot&quot; style=&quot;background:#9ec8ff&quot;&gt;&lt;/i&gt; Five oceans: De, Ri, Fo, Sa, Li&lt;/span&gt;&lt;span&gt;Global → section → column → individual note frame precedence&lt;/span&gt;&lt;/div&gt;
+  &lt;div id=&quot;status&quot; class=&quot;notebox&quot; role=&quot;status&quot; aria-live=&quot;polite&quot; style=&quot;margin-top:12px&quot;&gt;Editor ready. Select a tablature cell to edit.&lt;/div&gt;
+&lt;/section&gt;
+&lt;div class=&quot;grid-layout&quot;&gt;
+ &lt;section class=&quot;panel&quot; aria-labelledby=&quot;notation-title&quot;&gt;&lt;div class=&quot;grid-head&quot;&gt;&lt;div&gt;&lt;h2 id=&quot;notation-title&quot;&gt;2 · Right-side-up coordinate tablature&lt;/h2&gt;&lt;p class=&quot;tiny&quot;&gt;Bass 1 (heavy E) is always on top. Click a note or empty cell to edit its fret, duration, or frame. Click a column heading to edit the chord and frame.&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;row&quot;&gt;&lt;button id=&quot;add-column&quot; class=&quot;btn small&quot;&gt;+ Column&lt;/button&gt;&lt;button id=&quot;duplicate-column&quot; class=&quot;btn small secondary&quot;&gt;Duplicate&lt;/button&gt;&lt;button id=&quot;remove-column&quot; class=&quot;btn small danger&quot;&gt;Remove&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;
+ &lt;div class=&quot;immediate-editor-controls&quot; aria-label=&quot;Quick label and frame controls&quot;&gt;
+  &lt;div class=&quot;immediate-buttons&quot;&gt;&lt;strong&gt;Show each point as:&lt;/strong&gt;
+    &lt;button type=&quot;button&quot; class=&quot;btn small&quot; data-point-view=&quot;number&quot;&gt;Numbers (8/4)&lt;/button&gt;
+    &lt;button type=&quot;button&quot; class=&quot;btn small&quot; data-point-view=&quot;solfa&quot;&gt;Solfa (8/Fa)&lt;/button&gt;
+    &lt;button type=&quot;button&quot; class=&quot;btn small&quot; data-point-view=&quot;mode&quot;&gt;Mode names (8/Lydian)&lt;/button&gt;
+    &lt;button type=&quot;button&quot; class=&quot;btn small&quot; data-point-view=&quot;symbol&quot;&gt;Point codes (8/F)&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;quick-help&quot;&gt;&lt;strong&gt;Change 4:4 or 9:4:&lt;/strong&gt; use the two dropdowns directly in the &lt;strong&gt;Frame&lt;/strong&gt; row below each moment. Changes apply immediately to that column. Use &lt;strong&gt;↶ Inherit&lt;/strong&gt; to return to the section/global frame. Neither choice changes the physical fret or sounding note.&lt;/div&gt;
+  &lt;div class=&quot;quick-help&quot;&gt;Point 4 = &lt;b&gt;Fa = Lydian&lt;/b&gt;; point 3 = Mi = Phrygian; point 6.5 = &lt;b&gt;Li (ocean)&lt;/b&gt;; point 7 = Ti = Locrian. The modal &lt;em&gt;home&lt;/em&gt; setting is separate from a note&#x27;s permanent point name.&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class=&quot;notation-grid-wrap&quot;&gt;&lt;table id=&quot;score-grid&quot; class=&quot;notetable&quot; aria-label=&quot;Editable bass-first guitar tablature&quot;&gt;&lt;thead&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+ &lt;div id=&quot;score-stats&quot; class=&quot;stats&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;
+ &lt;div id=&quot;selected-description&quot; class=&quot;notebox&quot; style=&quot;margin-top:13px&quot;&gt;&lt;/div&gt;
+ &lt;/section&gt;
+ &lt;aside class=&quot;inspector&quot;&gt;
+  &lt;section class=&quot;panel&quot; aria-labelledby=&quot;column-inspector-title&quot;&gt;&lt;h3 id=&quot;column-inspector-title&quot;&gt;3 · Selected column and chords&lt;/h3&gt;&lt;div class=&quot;selection&quot; id=&quot;column-selection&quot;&gt;Column 1&lt;/div&gt;
+   &lt;div class=&quot;form-two&quot;&gt;&lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;col-beat&quot;&gt;Beat onset&lt;/label&gt;&lt;input id=&quot;col-beat&quot; type=&quot;number&quot; min=&quot;0&quot; step=&quot;0.25&quot;&gt;&lt;/div&gt;&lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;col-section&quot;&gt;Section label&lt;/label&gt;&lt;input id=&quot;col-section&quot; maxlength=&quot;80&quot; placeholder=&quot;Verse A&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+   &lt;div class=&quot;group&quot; style=&quot;margin-top:8px&quot;&gt;&lt;label for=&quot;col-standard&quot;&gt;Conventional chord (if known)&lt;/label&gt;&lt;input id=&quot;col-standard&quot; maxlength=&quot;80&quot; placeholder=&quot;Fmaj7, Am, G/B…&quot; spellcheck=&quot;false&quot;&gt;&lt;/div&gt;
+   &lt;div class=&quot;group&quot; style=&quot;margin-top:8px&quot;&gt;&lt;label for=&quot;col-code&quot;&gt;Your construction code (kept literally)&lt;/label&gt;&lt;input id=&quot;col-code&quot; maxlength=&quot;100&quot; placeholder=&quot;e.g. y034 or a#/y034&quot; spellcheck=&quot;false&quot;&gt;&lt;/div&gt;
+   &lt;div class=&quot;group&quot; style=&quot;margin-top:8px&quot;&gt;&lt;label for=&quot;col-frame-mode&quot;&gt;Frame scope&lt;/label&gt;&lt;select id=&quot;col-frame-mode&quot;&gt;&lt;option value=&quot;inherit&quot;&gt;Inherit section or global frame&lt;/option&gt;&lt;option value=&quot;explicit&quot;&gt;Override for this column&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+   &lt;div class=&quot;form-two&quot; style=&quot;margin-top:8px&quot;&gt;&lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;col-collection&quot;&gt;Collection&lt;/label&gt;&lt;select id=&quot;col-collection&quot;&gt;&lt;/select&gt;&lt;/div&gt;&lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;col-home&quot;&gt;Modal home&lt;/label&gt;&lt;select id=&quot;col-home&quot;&gt;&lt;/select&gt;&lt;/div&gt;&lt;/div&gt;
+   &lt;button id=&quot;save-column&quot; class=&quot;btn&quot; style=&quot;margin-top:10px&quot;&gt;Save column / chord / frame&lt;/button&gt;
+   &lt;div style=&quot;border-top:1px solid #35536c;margin:13px 0 11px&quot;&gt;&lt;/div&gt;
+   &lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;section-frame-mode&quot;&gt;Shared frame for the section named above&lt;/label&gt;&lt;select id=&quot;section-frame-mode&quot;&gt;&lt;option value=&quot;inherit&quot;&gt;No section frame · inherit global&lt;/option&gt;&lt;option value=&quot;explicit&quot;&gt;Assign frame to entire section&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+   &lt;div class=&quot;form-two&quot; style=&quot;margin-top:7px&quot;&gt;&lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;section-collection&quot;&gt;Section collection&lt;/label&gt;&lt;select id=&quot;section-collection&quot;&gt;&lt;/select&gt;&lt;/div&gt;&lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;section-home&quot;&gt;Section modal home&lt;/label&gt;&lt;select id=&quot;section-home&quot;&gt;&lt;/select&gt;&lt;/div&gt;&lt;/div&gt;
+   &lt;button id=&quot;save-section-frame&quot; class=&quot;btn secondary small&quot; style=&quot;margin-top:9px&quot;&gt;Apply frame to matching section labels&lt;/button&gt;
+   &lt;p class=&quot;tiny&quot; style=&quot;margin-top:6px&quot;&gt;Save the column&#x27;s section name first. The section frame is inherited by every matching section label, unless a column or note overrides it.&lt;/p&gt;
+   &lt;div id=&quot;chord-detail&quot; class=&quot;block-note&quot; style=&quot;margin-top:10px&quot;&gt;&lt;/div&gt;
+  &lt;/section&gt;
+  &lt;section class=&quot;panel&quot; aria-labelledby=&quot;note-inspector-title&quot;&gt;&lt;h3 id=&quot;note-inspector-title&quot;&gt;4 · Selected string and event&lt;/h3&gt;&lt;div class=&quot;selection&quot; id=&quot;note-selection&quot;&gt;Bass 1 · E2&lt;/div&gt;
+   &lt;div class=&quot;form-two&quot;&gt;&lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;note-fret&quot;&gt;Fret (blank = remove)&lt;/label&gt;&lt;input id=&quot;note-fret&quot; type=&quot;number&quot; min=&quot;0&quot; max=&quot;24&quot; step=&quot;1&quot; placeholder=&quot;—&quot;&gt;&lt;/div&gt;&lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;note-duration&quot;&gt;Duration in beats&lt;/label&gt;&lt;input id=&quot;note-duration&quot; type=&quot;number&quot; min=&quot;0.25&quot; max=&quot;128&quot; step=&quot;0.25&quot; value=&quot;1&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+   &lt;div class=&quot;group&quot; style=&quot;margin-top:9px&quot;&gt;&lt;label for=&quot;note-frame-mode&quot;&gt;Point&#x27;s analytical frame&lt;/label&gt;&lt;select id=&quot;note-frame-mode&quot;&gt;&lt;option value=&quot;inherit&quot;&gt;Inherit column / section / global frame&lt;/option&gt;&lt;option value=&quot;explicit&quot;&gt;Override on this note only&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+   &lt;div class=&quot;form-two&quot; style=&quot;margin-top:8px&quot;&gt;&lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;note-collection&quot;&gt;Collection&lt;/label&gt;&lt;select id=&quot;note-collection&quot;&gt;&lt;/select&gt;&lt;/div&gt;&lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;note-home&quot;&gt;Modal home&lt;/label&gt;&lt;select id=&quot;note-home&quot;&gt;&lt;/select&gt;&lt;/div&gt;&lt;/div&gt;
+   &lt;div class=&quot;mini-row&quot;&gt;&lt;button id=&quot;save-note&quot; class=&quot;btn small&quot;&gt;Save fret and note&lt;/button&gt;&lt;button id=&quot;delete-note&quot; class=&quot;btn small danger&quot;&gt;Clear string cell&lt;/button&gt;&lt;/div&gt;
+   &lt;p class=&quot;tiny&quot; style=&quot;margin-top:10px&quot;&gt;Different frames may describe the same sounding MIDI pitch. Every note&#x27;s physical string/fret and optional explicit frame are retained in the JSON document.&lt;/p&gt;
+  &lt;/section&gt;
+ &lt;/aside&gt;
+&lt;/div&gt;
+&lt;section class=&quot;lower&quot;&gt;
+ &lt;div class=&quot;panel&quot;&gt;&lt;h2&gt;5 · Import source material&lt;/h2&gt;&lt;p class=&quot;tiny&quot;&gt;Load a saved editor JSON file for exact restoration, or paste a six-line numeric standard-tuning tab to create editable columns. ASCII tab columns provide symbol order, &lt;strong&gt;not measured durations&lt;/strong&gt;.&lt;/p&gt;
+  &lt;div class=&quot;group&quot;&gt;&lt;label for=&quot;import-json&quot;&gt;Open an editor JSON document&lt;/label&gt;&lt;input id=&quot;import-json&quot; type=&quot;file&quot; accept=&quot;.json,application/json&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;group&quot; style=&quot;margin-top:12px&quot;&gt;&lt;label for=&quot;tab-source&quot;&gt;Six-line conventional tablature (e B G D A E or E A D G B e)&lt;/label&gt;&lt;textarea id=&quot;tab-source&quot; spellcheck=&quot;false&quot; placeholder=&quot;e|----0-----\nB|----1-----\nG|----0-----\nD|----2-----\nA|----3-----\nE|----------&quot;&gt;&lt;/textarea&gt;&lt;/div&gt;
+  &lt;div class=&quot;toolbar&quot;&gt;&lt;button id=&quot;import-tab&quot; class=&quot;btn small&quot;&gt;Import tab as editable notes&lt;/button&gt;&lt;button id=&quot;load-example&quot; class=&quot;btn small secondary&quot;&gt;Restore example&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;group&quot; style=&quot;margin-top:12px&quot;&gt;&lt;label for=&quot;chord-line&quot;&gt;Chord line or lyrics with [C]brackets&lt;/label&gt;&lt;textarea id=&quot;chord-line&quot; spellcheck=&quot;false&quot; placeholder=&quot;[C]Amazing [G]grace [Am]…&quot;&gt;&lt;/textarea&gt;&lt;/div&gt;
+  &lt;button id=&quot;apply-chord-line&quot; class=&quot;btn small&quot;&gt;Apply chords to columns&lt;/button&gt;&lt;p class=&quot;tiny&quot; style=&quot;margin-top:8px&quot;&gt;Chord text is retained in the editor JSON, while the corresponding chord labels can be edited column by column. The lyric text is not re-engraved into the tablature.&lt;/p&gt;
+ &lt;/div&gt;
+ &lt;div class=&quot;panel&quot;&gt;&lt;h2&gt;6 · Save and export&lt;/h2&gt;&lt;p class=&quot;tiny&quot;&gt;JSON is the editable, lossless project format for the modeled fields. CSV is a row-per-note export for Excel. Text is a chosen visual rendering and cannot preserve all registered context or timing.&lt;/p&gt;
+  &lt;div class=&quot;toolbar&quot;&gt;&lt;button id=&quot;save-json&quot; class=&quot;btn&quot;&gt;Download editor JSON&lt;/button&gt;&lt;button id=&quot;save-csv&quot; class=&quot;btn secondary&quot;&gt;Download note-event CSV&lt;/button&gt;&lt;button id=&quot;save-text&quot; class=&quot;btn secondary&quot;&gt;Download current text view&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;group&quot; style=&quot;margin-top:15px&quot;&gt;&lt;label for=&quot;export-preview&quot;&gt;Plain text preview using the current display switches&lt;/label&gt;&lt;pre class=&quot;codeprev&quot; id=&quot;export-preview&quot; tabindex=&quot;0&quot;&gt;&lt;/pre&gt;&lt;/div&gt;
+  &lt;div class=&quot;toolbar&quot;&gt;&lt;button id=&quot;copy-preview&quot; class=&quot;btn small secondary&quot;&gt;Copy text preview&lt;/button&gt;&lt;button id=&quot;download-example&quot; class=&quot;btn small ghost&quot;&gt;Download example conventional tab&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;block-note&quot; style=&quot;margin-top:12px&quot;&gt;&lt;strong&gt;Important:&lt;/strong&gt; User codes such as &lt;code&gt;y034&lt;/code&gt; or &lt;code&gt;a#/y034&lt;/code&gt; remain &lt;em&gt;literal annotations&lt;/em&gt; until the full chord-construction grammar is formally specified. Supported conventional chords can be transposed; unsupported text is preserved and flagged for review. No unknown syntax is silently guessed.&lt;/div&gt;
+  &lt;div class=&quot;block-note&quot; style=&quot;margin-top:9px&quot;&gt;For original written scores, keep using the &lt;a href=&quot;coordinate_bridge.html#phrase-studio&quot;&gt;MusicXML/MIDI Performance Studio&lt;/a&gt;. This new editor currently targets &lt;strong&gt;standard-tuned, six-string, physically playable guitar events&lt;/strong&gt;; it does not claim full MusicXML round-trip or transcription of slides, bends, and articulations.&lt;/div&gt;
+ &lt;/div&gt;
+&lt;/section&gt;
+&lt;footer class=&quot;footer&quot;&gt;Musical Coordinates · Experimental editor. Exact pitch and playable-string constraints are enforced; modal and harmonic interpretations are user-declared. The editor does not claim to infer a unique musical center from notes. GitHub source and Lean proof library: &lt;a href=&quot;https://github.com/Bsteele76/musical-coordinates&quot;&gt;Bsteele76/musical-coordinates&lt;/a&gt;.&lt;/footer&gt;
+&lt;/main&gt;
+&lt;script&gt;
+/* Musical Coordinates: explicitly scoped numeric-tab + common chord translator.
+   Deterministic, browser-local, no network or dependencies.
+   Original input stays available; no silent loss of unsupported notation. */
+(function(root,factory){const api=factory();if(typeof module===&#x27;object&#x27;&amp;&amp;module.exports)module.exports=api;if(root)root.MusicalTranslate=api;})(typeof globalThis!==&#x27;undefined&#x27;?globalThis:this,function(){&#x27;use strict&#x27;;
+ const names=[&#x27;Do&#x27;,&#x27;De&#x27;,&#x27;Re&#x27;,&#x27;Ri&#x27;,&#x27;Mi&#x27;,&#x27;Fa&#x27;,&#x27;Fo&#x27;,&#x27;Sol&#x27;,&#x27;Sa&#x27;,&#x27;La&#x27;,&#x27;Li&#x27;,&#x27;Ti&#x27;];
+ const pointNumbers=[&#x27;1&#x27;,&#x27;1.5&#x27;,&#x27;2&#x27;,&#x27;2.5&#x27;,&#x27;3&#x27;,&#x27;4&#x27;,&#x27;4.5&#x27;,&#x27;5&#x27;,&#x27;5.5&#x27;,&#x27;6&#x27;,&#x27;6.5&#x27;,&#x27;7&#x27;];
+ const homeOffsets=[0,2,4,5,7,9,11];
+ const chromatic=[&#x27;A&#x27;,&#x27;A♯&#x27;,&#x27;B&#x27;,&#x27;C&#x27;,&#x27;C♯&#x27;,&#x27;D&#x27;,&#x27;D♯&#x27;,&#x27;E&#x27;,&#x27;F&#x27;,&#x27;F♯&#x27;,&#x27;G&#x27;,&#x27;G♯&#x27;];
+ const standard=[&#x27;C&#x27;,&#x27;C♯&#x27;,&#x27;D&#x27;,&#x27;D♯&#x27;,&#x27;E&#x27;,&#x27;F&#x27;,&#x27;F♯&#x27;,&#x27;G&#x27;,&#x27;G♯&#x27;,&#x27;A&#x27;,&#x27;A♯&#x27;,&#x27;B&#x27;];
+ const stringNames=[&#x27;Bass 1&#x27;,&#x27;Bass 2&#x27;,&#x27;Bass 3&#x27;,&#x27;Tenor&#x27;,&#x27;Alto&#x27;,&#x27;Soprano&#x27;];
+ const stringPitches=[40,45,50,55,59,64]; // E2,A2,D3,G3,B3,E4
+ const stringTuning=[&#x27;E2&#x27;,&#x27;A2&#x27;,&#x27;D3&#x27;,&#x27;G3&#x27;,&#x27;B3&#x27;,&#x27;E4&#x27;];
+ const mod=(x,n)=&gt;((x%n)+n)%n;
+ function targetCollection(o){return o.follow?1+mod(o.collection-1+o.shift,12):o.collection;}
+ function origin(collection){return mod(9+collection-1,12);}
+ function pitchForSlot(i,collection){return mod(origin(collection)+i,12);}
+ function location(pitch,collection){const i=mod(pitch-origin(collection),12);return {slot:i,sol:names[i],number:pointNumbers[i],isOcean:!homeOffsets.includes(i)};}
+ function toName(pc){return standard[mod(pc,12)];}
+ function midiName(midi){return toName(midi)+&#x27; &#x27;+(Math.floor(midi/12)-1);}
+ function withChecks(o){if(!o||!Number.isInteger(o.collection)||o.collection&lt;1||o.collection&gt;12||!Number.isInteger(o.home)||o.home&lt;1||o.home&gt;7||!Number.isInteger(o.shift)||Math.abs(o.shift)&gt;12)throw Error(&#x27;Choose valid collection, home and transposition settings.&#x27;);return o;}
+ function parseTab(raw){if(typeof raw!==&#x27;string&#x27;||raw.length&gt;12000)throw Error(&#x27;Paste at most 12,000 characters of numeric guitar tab.&#x27;);
+  const lines=raw.split(/\r?\n/).filter(s=&gt;s.trim());if(lines.length!==6)throw Error(&#x27;The pilot accepts exactly six guitar tab lines from one system.&#x27;);
+  const rows=lines.map((line,i)=&gt;{const match=line.match(/^\s*([A-Ga-g])\s*\|([^\r\n]*)$/);if(!match)throw Error(`Line ${i+1} must start with a conventional tuning label and | (e.g. e|--0--).`);
+   const body=match[2];if(/[^0-9\s.\-|]/.test(body))throw Error(`Line ${i+1} has tablature technique or text outside numeric frets. This pilot does not silently drop bends, slides, hammer-ons or lyrics.`);
+   if(/\d{3,}/.test(body))throw Error(`Line ${i+1} has a fret number longer than two digits.`);
+   const frets=[...body.matchAll(/\d{1,2}/g)].map(m=&gt;({column:m.index,fret:Number(m[0])}));
+   for(const f of frets)if(f.fret&gt;24)throw Error(&#x27;Fret numbers above 24 are outside this pilot.&#x27;);
+   return {letter:match[1].toUpperCase(),frets,body};
+  });
+  const letters=rows.map(x=&gt;x.letter).join(&#x27;&#x27;);
+  const high=&#x27;EBGDAE&#x27;,low=&#x27;EADGBE&#x27;;
+  if(letters!==high&amp;&amp;letters!==low)throw Error(&#x27;Expected standard tuning: e B G D A E (traditional) or E A D G B e (low E on top). Alternate tunings are not inferred.&#x27;);
+  const events=[];
+  rows.forEach((row,index)=&gt;{const sourceString=letters===high?5-index:index;
+   for(const f of row.frets){const originalMidi=stringPitches[sourceString]+f.fret;events.push({column:f.column,sourceString,sourceFret:f.fret,originalMidi});}
+  });
+  if(!events.length)throw Error(&#x27;No numeric frets were found.&#x27;);
+  if(events.length&gt;1000)throw Error(&#x27;This tab excerpt has more than 1,000 notes.&#x27;);
+  const columns=[...new Set(events.map(e=&gt;e.column))].sort((a,b)=&gt;a-b);
+  return {events,columns,sourceOrder:letters===high?&#x27;traditional&#x27;:&#x27;bass-first&#x27;,sourceWidth:Math.max(...rows.map(r=&gt;r.body.length))};
+ }
+ function placeChord(notes){
+  if(notes.length&gt;6)throw Error(&#x27;More than six simultaneous notes cannot be placed on six guitar strings.&#x27;);
+  let best=null,bestCost=Infinity;
+  const choices=notes.map(n=&gt;{
+   const arr=[];for(let s=0;s&lt;6;s++){const fret=n.midi-stringPitches[s];if(fret&lt;0||fret&gt;24)continue;
+    const cost=(s===n.sourceString?0:10+6*Math.abs(s-n.sourceString))+0.6*Math.abs(fret-n.sourceFret)+Math.max(0,fret-12)*0.2;
+    arr.push({s,fret,cost});}
+   if(!arr.length)throw Error(`The transposed note ${midiName(n.midi)} cannot be played in standard guitar tuning on frets 0–24. Try a smaller transposition or different register.`);
+   return arr.sort((a,b)=&gt;a.cost-b.cost);
+  });
+  function visit(i,occupied,cost,assigned){if(cost&gt;=bestCost)return;if(i===notes.length){bestCost=cost;best=assigned.slice();return;}
+   for(const c of choices[i]){if(occupied.has(c.s))continue;occupied.add(c.s);assigned.push(c);visit(i+1,occupied,cost+c.cost,assigned);assigned.pop();occupied.delete(c.s);}
+  }
+  visit(0,new Set(),0,[]);
+  if(!best)throw Error(&#x27;This transposition creates a chord that cannot be placed on six distinct strings within frets 0–24. No notes were removed.&#x27;);
+  notes.forEach((e,i)=&gt;{e.targetString=best[i].s;e.targetFret=best[i].fret;});
+ }
+ function translateTab(raw,options){const o=withChecks(options),parsed=parseTab(raw),destination=targetCollection(o),events=parsed.events.map(e=&gt;({...e,midi:e.originalMidi+o.shift}));
+  for(const col of parsed.columns)placeChord(events.filter(e=&gt;e.column===col));
+  return {...parsed,events,targetCollection:destination,sourceCollection:o.collection,shift:o.shift,home:o.home,follow:o.follow};
+ }
+ function formatTab(result,mode=&#x27;frets&#x27;){
+  if(![&#x27;frets&#x27;,&#x27;solfa&#x27;,&#x27;numeric&#x27;].includes(mode))throw Error(&#x27;Unknown tab label display.&#x27;);
+  const {events,columns,targetCollection:collection}=result;
+  const vals=events.map(e=&gt;mode===&#x27;frets&#x27;?String(e.targetFret):mode===&#x27;solfa&#x27;?location(e.midi,collection).sol:location(e.midi,collection).number);
+  const w=Math.max(4,...vals.map(s=&gt;s.length+2));
+  const byCol=new Map();events.forEach((e,i)=&gt;byCol.set(`${e.column}:${e.targetString}`,vals[i]));
+  const rows=[];rows.push(`Frame ${result.sourceCollection}:${result.home} → ${result.targetCollection}:${result.home}  | transposition ${result.shift&gt;=0?&#x27;+&#x27;:&#x27;&#x27;}${result.shift} semitones`);
+  rows.push(`View: ${mode===&#x27;frets&#x27;?&#x27;frets on physical strings&#x27;:mode===&#x27;solfa&#x27;?&#x27;permanent solfa / ocean names&#x27;:&#x27;permanent point and ocean numbers&#x27;}`);
+  rows.push(`Columns are symbol order, NOT measured note durations.`);rows.push(&#x27;&#x27;);
+  for(let s=0;s&lt;6;s++){
+   const cells=columns.map(col=&gt;{const txt=byCol.get(`${col}:${s}`);if(!txt)return &#x27;-&#x27;.repeat(w);
+    const extra=w-txt.length;return &#x27;-&#x27;+txt+&#x27;-&#x27;.repeat(Math.max(0,extra-1));});
+   rows.push(`${stringNames[s].padEnd(9)} ${stringTuning[s].padEnd(2)} |${cells.join(&#x27;|&#x27;)}|`);
+  }
+  return rows.join(&#x27;\n&#x27;);
+ }
+ const qualityMap={
+  &#x27;&#x27;:[0,4,7],&#x27;maj&#x27;:[0,4,7],&#x27;M&#x27;:[0,4,7],
+  &#x27;m&#x27;:[0,3,7],&#x27;min&#x27;:[0,3,7],&#x27;-&#x27;:[0,3,7],
+  &#x27;dim&#x27;:[0,3,6],&#x27;o&#x27;:[0,3,6],&#x27;°&#x27;:[0,3,6],
+  &#x27;aug&#x27;:[0,4,8],&#x27;+&#x27;:[0,4,8],
+  &#x27;sus2&#x27;:[0,2,7],&#x27;sus4&#x27;:[0,5,7],
+  &#x27;5&#x27;:[0,7], &#x27;6&#x27;:[0,4,7,9],&#x27;m6&#x27;:[0,3,7,9],
+  &#x27;7&#x27;:[0,4,7,10], &#x27;maj7&#x27;:[0,4,7,11],&#x27;M7&#x27;:[0,4,7,11],&#x27;m7&#x27;:[0,3,7,10],
+  &#x27;mMaj7&#x27;:[0,3,7,11],&#x27;m7b5&#x27;:[0,3,6,10], &#x27;dim7&#x27;:[0,3,6,9],
+  &#x27;add9&#x27;:[0,4,7,14], &#x27;madd9&#x27;:[0,3,7,14], &#x27;9&#x27;:[0,4,7,10,14],
+  &#x27;maj9&#x27;:[0,4,7,11,14], &#x27;m9&#x27;:[0,3,7,10,14],
+  &#x27;11&#x27;:[0,4,7,10,14,17], &#x27;13&#x27;:[0,4,7,10,14,17,21]
+ };
+ const pitchByLetter={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
+ function chordRootPC(letter,alter){return mod(pitchByLetter[letter.toUpperCase()]+(alter===&#x27;#&#x27;?1:alter===&#x27;b&#x27;?-1:0),12);}
+ function parseChordSymbol(str){const m=str.match(/^([A-Ga-g])([#b]?)([^/]*?)(?:\/([A-Ga-g])([#b]?))?$/);if(!m)throw Error(`Could not recognize the chord symbol “${str}”.`);
+  const suffix=m[3];if(!Object.prototype.hasOwnProperty.call(qualityMap,suffix))throw Error(`The chord quality “${suffix}” in “${str}” is not supported yet. The original chord was not approximated.`);
+  return {original:str,root:chordRootPC(m[1],m[2]),bass:m[4]?chordRootPC(m[4],m[5]):null,quality:suffix,intervals:qualityMap[suffix].slice()};
+ }
+ function regularStack(rootPC,intervals,collection){const r=location(rootPC,collection);if(r.isOcean||intervals.length&lt;3||intervals.length&gt;4)return null;
+  const idx=homeOffsets.indexOf(r.slot),set=intervals.map(n=&gt;mod(rootPC+n,12)).sort((a,b)=&gt;a-b);
+  const expected=Array.from({length:intervals.length},(_,i)=&gt;pitchForSlot(homeOffsets[(idx+2*i)%7],collection)).sort((a,b)=&gt;a-b);
+  return set.every((v,i)=&gt;v===expected[i])?`${idx+1}${intervals.length-1}`:null;
+ }
+ function translateChords(raw,options){const o=withChecks(options);if(typeof raw!==&#x27;string&#x27;||raw.length&gt;5000)throw Error(&#x27;Paste no more than 5,000 characters of chord symbols.&#x27;);
+  // Bracketed chord-over-lyrics input is reversible at the text level: all non-chord text is copied exactly.
+  const bracketed=/\[[^\]\r\n]+\]/.test(raw);
+  const symbols=bracketed?[...raw.matchAll(/\[([^\]\r\n]+)\]/g)].map(m=&gt;m[1]):raw.replace(/\|/g,&#x27; &#x27;).trim().split(/\s+/).filter(Boolean);
+  if(!symbols.length)throw Error(&#x27;Enter chord symbols or bracketed chord-over-lyrics text such as [C]Amazing [G]grace.&#x27;);
+  if(symbols.length&gt;100)throw Error(&#x27;Translate up to 100 chord symbols at a time.&#x27;);
+  const dest=targetCollection(o),chords=symbols.map(parseChordSymbol),lines=[];
+  const explain=chord=&gt;{const root=mod(chord.root+o.shift,12),bass=chord.bass===null?null:mod(chord.bass+o.shift,12);
+    const loc=location(root,dest),bLoc=bass===null?null:location(bass,dest);
+    const symbol=`${toName(root)}${chord.quality}${bass===null?&#x27;&#x27;:&#x27;/&#x27;+toName(bass)}`;
+    const semitones=chord.intervals.map(i=&gt;`${i&gt;=0?&#x27;+&#x27;:&#x27;&#x27;}${i}`).join(&#x27;, &#x27;),stack=regularStack(root,chord.intervals,dest);
+    return {root,bass,loc,bLoc,symbol,semitones,stack};};
+  lines.push(`Source ${o.collection}:${o.home} → Destination ${dest}:${o.home}; transpose ${o.shift&gt;=0?&#x27;+&#x27;:&#x27;&#x27;}${o.shift} semitones`);
+  lines.push(&#x27;Root = permanent point/ocean. Construction = semitones above that root.&#x27;);lines.push(&#x27;&#x27;);
+  if(bracketed){
+    let offset=0;const replaced=raw.replace(/\[([^\]\r\n]+)\]/g,(_,part)=&gt;{const chord=chords[offset++],x=explain(chord);return &#x27;[&#x27;+x.loc.sol+(x.stack?&#x27; &#x27;+x.stack:&#x27;&#x27;)+&#x27;]&#x27;;});
+    lines.push(&#x27;CHORDS OVER LYRICS · unchanged lyric text outside brackets:&#x27;);lines.push(replaced);lines.push(&#x27;&#x27;);lines.push(&#x27;EXACT CONSTRUCTION OF EACH BRACKET:&#x27;);
+  }
+  for(const chord of chords){const x=explain(chord);
+   lines.push(`${chord.original.padEnd(9)} → ${x.symbol.padEnd(9)}  ${x.loc.sol} [${x.loc.number}]${x.bLoc?&#x27; / &#x27;+x.bLoc.sol+&#x27; [&#x27;+x.bLoc.number+&#x27;]&#x27;:&#x27;&#x27;}`);
+   lines.push(`            construction [${x.semitones}]${x.stack?&#x27; · regular diatonic stack &#x27;+x.stack:&#x27;&#x27;}`);
+  }
+  lines.push(&#x27;&#x27;);lines.push(&#x27;Stack shorthand is a defined pilot: root-address + number of +2 point jumps.&#x27;);
+  return {chords,lines,targetCollection:dest,bracketed};
+ }
+ return {names,pointNumbers,homeOffsets,chromatic,stringNames,stringTuning,stringPitches,location,toName,midiName,pitchForSlot,targetCollection,parseTab,translateTab,formatTab,parseChordSymbol,translateChords,regularStack};
+});
+
+&lt;/script&gt;&lt;script&gt;
+/* Musical Coordinates — Coordinate Notation Editor core v1.
+   One registered physical/sounding event store. Views are derived, never stored as pitch.
+   This is a first editor, not an engraver or a formal implementation of user-authored chord grammar. */
+(function(root,factory){const api=factory(typeof require===&#x27;function&#x27;&amp;&amp;typeof module===&#x27;object&#x27;?require(&#x27;./translation_reader.js&#x27;):root.MusicalTranslate);if(typeof module===&#x27;object&#x27;&amp;&amp;module.exports)module.exports=api;if(root)root.CoordinateEditor=api;})(typeof globalThis!==&#x27;undefined&#x27;?globalThis:this,function(T){&#x27;use strict&#x27;;
+ if(!T)throw Error(&#x27;translation_reader.js must load before notation_editor_core.js&#x27;);
+ const SCHEMA=&#x27;musical-coordinates.notation-editor.v1&#x27;,MAX_COLS=128,MAX_FRET=24;
+ const copy=x=&gt;JSON.parse(JSON.stringify(x));
+ const mod=(x,n)=&gt;((x%n)+n)%n;
+ const frame=(collection,home)=&gt;({collection,home});
+ function checkedFrame(f){if(!f||!Number.isInteger(f.collection)||f.collection&lt;1||f.collection&gt;12||!Number.isInteger(f.home)||f.home&lt;1||f.home&gt;7)throw Error(&#x27;A frame needs collection 1–12 and modal home 1–7.&#x27;);return f;}
+ function checkedNote(n){if(!n||!Number.isInteger(n.string)||n.string&lt;0||n.string&gt;5||!Number.isInteger(n.fret)||n.fret&lt;0||n.fret&gt;MAX_FRET||!(typeof n.duration===&#x27;number&#x27;&amp;&amp;Number.isFinite(n.duration)&amp;&amp;n.duration&gt;0&amp;&amp;n.duration&lt;=128))throw Error(&#x27;Each note needs a string (0–5), fret (0–24), and positive duration (≤128 beats).&#x27;);if(n.frame!==null&amp;&amp;n.frame!==undefined)checkedFrame(n.frame);return n;}
+ function validate(doc){if(!doc||doc.schema!==SCHEMA)throw Error(&#x27;Not a Musical Coordinates Notation Editor v1 document.&#x27;);checkedFrame(doc.globalFrame);if(doc.sectionFrames!==undefined){if(!doc.sectionFrames||typeof doc.sectionFrames!==&#x27;object&#x27;||Array.isArray(doc.sectionFrames)||Object.keys(doc.sectionFrames).length&gt;128)throw Error(&#x27;Section frame map is invalid.&#x27;);for(const [k,v] of Object.entries(doc.sectionFrames)){if(!k||k.length&gt;80)throw Error(&#x27;Section frame labels must be 1–80 characters.&#x27;);checkedFrame(v);}}if(!Array.isArray(doc.columns)||!doc.columns.length||doc.columns.length&gt;MAX_COLS)throw Error(&#x27;A score needs 1–128 columns.&#x27;);const ids=new Set();let previous=-Infinity;
+  for(const [i,c] of doc.columns.entries()){
+   if(!c||typeof c.id!==&#x27;string&#x27;||!c.id||ids.has(c.id))throw Error(&#x27;Every column needs a unique ID.&#x27;);ids.add(c.id);
+   if(typeof c.beat!==&#x27;number&#x27;||!Number.isFinite(c.beat)||c.beat&lt;0||c.beat&lt;previous)throw Error(&#x27;Column beats must be finite, nonnegative and nondecreasing.&#x27;);previous=c.beat;
+   if(typeof c.section!==&#x27;string&#x27;||c.section.length&gt;80||typeof c.standardChord!==&#x27;string&#x27;||c.standardChord.length&gt;80||typeof c.constructionCode!==&#x27;string&#x27;||c.constructionCode.length&gt;100)throw Error(`Column ${i+1} has invalid labels.`);
+   if(c.frame!==null&amp;&amp;c.frame!==undefined)checkedFrame(c.frame);
+   if(!Array.isArray(c.notes)||c.notes.length&gt;6)throw Error(&#x27;A column contains at most six physical guitar-string notes.&#x27;);const used=new Set();
+   for(const n of c.notes){checkedNote(n);if(used.has(n.string))throw Error(&#x27;One string cannot sound two distinct fret positions at the same instant.&#x27;);used.add(n.string);}
+  }
+  if(doc.sourceTab!==null&amp;&amp;doc.sourceTab!==undefined&amp;&amp;(typeof doc.sourceTab!==&#x27;string&#x27;||doc.sourceTab.length&gt;12000))throw Error(&#x27;Source tablature is too large.&#x27;);
+  return doc;
+ }
+ const newId=()=&gt;`c${Date.now().toString(36)}_${Math.floor(Math.random()*1e6).toString(36)}`;
+ function makeColumn(beat,id){return {id:id||newId(),section:&#x27;&#x27;,beat,frame:null,standardChord:&#x27;&#x27;,constructionCode:&#x27;&#x27;,notes:[]};}
+ function createExample(){const c=[
+  {...makeColumn(0,&#x27;intro-1&#x27;),section:&#x27;Intro&#x27;,frame:frame(4,4),standardChord:&#x27;F&#x27;,constructionCode:&#x27;y034&#x27;,notes:[{string:1,fret:8,duration:1,frame:null},{string:2,fret:9,duration:1,frame:null},{string:3,fret:5,duration:1,frame:null}]},
+  {...makeColumn(1,&#x27;intro-2&#x27;),frame:frame(9,4),standardChord:&#x27;Bb&#x27;,constructionCode:&#x27;a#/y034&#x27;,notes:[{string:2,fret:8,duration:1,frame:null},{string:3,fret:9,duration:1,frame:null},{string:4,fret:6,duration:1,frame:null}]},
+  {...makeColumn(2,&#x27;intro-3&#x27;),frame:frame(4,4),standardChord:&#x27;C&#x27;,constructionCode:&#x27;y034&#x27;,notes:[{string:2,fret:8,duration:1,frame:null},{string:3,fret:9,duration:1,frame:null},{string:4,fret:6,duration:1,frame:null}]},
+  {...makeColumn(3,&#x27;intro-4&#x27;),section:&#x27;Turn&#x27;,frame:frame(11,4),standardChord:&#x27;G&#x27;,constructionCode:&#x27;i/y034&#x27;,notes:[{string:2,fret:10,duration:1,frame:null},{string:3,fret:11,duration:1,frame:null},{string:4,fret:8,duration:1,frame:null}]},
+  {...makeColumn(4,&#x27;intro-5&#x27;),frame:frame(11,4),standardChord:&#x27;G&#x27;,constructionCode:&#x27;y034&#x27;,notes:[{string:2,fret:10,duration:1,frame:null},{string:3,fret:11,duration:1,frame:null},{string:4,fret:8,duration:1,frame:null}]}
+ ];return validate({schema:SCHEMA,title:&#x27;Five-column guitar example (editable)&#x27;,globalFrame:frame(4,4),sectionFrames:{},columns:c,sourceTab:null,sourceChordText:null,timingBasis:&#x27;symbolic beats (example)&#x27;,history:[]});}
+ function effectiveFrame(doc,col,note){return checkedFrame(note?.frame||col.frame||(col.section&amp;&amp;doc.sectionFrames&amp;&amp;Object.prototype.hasOwnProperty.call(doc.sectionFrames,col.section)?doc.sectionFrames[col.section]:null)||doc.globalFrame);}
+ const midi=n=&gt;T.stringPitches[n.string]+n.fret;
+ function describeNote(doc,col,note){const f=effectiveFrame(doc,col,note),p=midi(note),loc=T.location(p,f.collection);return {frame:f,midi:p,string:T.stringNames[note.string],stringShort:[&#x27;B1&#x27;,&#x27;B2&#x27;,&#x27;B3&#x27;,&#x27;T&#x27;,&#x27;A&#x27;,&#x27;S&#x27;][note.string],fret:note.fret,pitch:T.midiName(p),point:loc.number,solfa:loc.sol,isOcean:loc.isOcean,frameOrigin:note.frame?&#x27;note&#x27;:col.frame?&#x27;column&#x27;:col.section&amp;&amp;doc.sectionFrames?.[col.section]?&#x27;section&#x27;:&#x27;global&#x27;};}
+ function describeChord(doc,col){const f=effectiveFrame(doc,col),pcs=[...new Set(col.notes.map(n=&gt;mod(midi(n),12)))].sort((a,b)=&gt;a-b);const candidate=[];
+  for(let root=0;root&lt;12;root++)for(const [quality,ints] of [[&#x27;major&#x27;,[0,4,7]],[&#x27;minor&#x27;,[0,3,7]],[&#x27;diminished&#x27;,[0,3,6]],[&#x27;augmented&#x27;,[0,4,8]]]){
+   const pattern=ints.map(x=&gt;mod(root+x,12)).sort((a,b)=&gt;a-b);
+   if(pcs.length===3&amp;&amp;pcs.every((x,i)=&gt;x===pattern[i]))candidate.push({symbol:`${T.toName(root)}${quality===&#x27;major&#x27;?&#x27;&#x27;:quality===&#x27;minor&#x27;?&#x27;m&#x27;:quality===&#x27;diminished&#x27;?&#x27;dim&#x27;:&#x27;aug&#x27;}`,root,quality});
+  }
+  let parsed=null,unsupported=false,stack=null,match=null;
+  if(col.standardChord.trim())try{parsed=T.parseChordSymbol(col.standardChord.trim());stack=T.regularStack(parsed.root,parsed.intervals,f.collection);
+   const chordPcs=[...new Set(parsed.intervals.map(n=&gt;mod(parsed.root+n,12)))].sort((a,b)=&gt;a-b);match=pcs.length===chordPcs.length&amp;&amp;pcs.every((x,i)=&gt;x===chordPcs[i]);
+  }catch(e){unsupported=true;}
+  return {frame:f,candidate,parsed,unsupported,stack,match,pcs};
+ }
+ function reframeGlobal(doc,newFrame){const out=copy(validate(doc));out.globalFrame=copy(checkedFrame(newFrame));out.history.push({kind:&#x27;reframe-global&#x27;,frame:out.globalFrame});return validate(out);}
+ function setSectionFrame(doc,sectionLabel,newFrame){const out=copy(validate(doc));if(typeof sectionLabel!==&#x27;string&#x27;||!sectionLabel.trim()||sectionLabel.length&gt;80||[&#x27;__proto__&#x27;,&#x27;constructor&#x27;,&#x27;prototype&#x27;].includes(sectionLabel))throw Error(&#x27;Enter a valid nonempty section label before setting its frame.&#x27;);out.sectionFrames=out.sectionFrames||{};if(newFrame)out.sectionFrames[sectionLabel]=copy(checkedFrame(newFrame));else delete out.sectionFrames[sectionLabel];out.history.push({kind:&#x27;reframe-section&#x27;,section:sectionLabel,frame:newFrame});return validate(out);}
+ function setColumnFrame(doc,columnIndex,newFrame){const out=copy(validate(doc));const col=out.columns[columnIndex];if(!col)throw Error(&#x27;Unknown column.&#x27;);col.frame=newFrame?copy(checkedFrame(newFrame)):null;return validate(out);}
+ function setNoteFrame(doc,columnIndex,stringIndex,newFrame){const out=copy(validate(doc));const n=out.columns[columnIndex]?.notes.find(n=&gt;n.string===stringIndex);if(!n)throw Error(&#x27;Select an existing note to set its frame.&#x27;);n.frame=newFrame?copy(checkedFrame(newFrame)):null;return validate(out);}
+ function setFret(doc,columnIndex,stringIndex,fret,duration=1){const out=copy(validate(doc)),col=out.columns[columnIndex];if(!col||!Number.isInteger(stringIndex)||stringIndex&lt;0||stringIndex&gt;5)throw Error(&#x27;Choose an existing column and guitar string.&#x27;);const existing=col.notes.find(n=&gt;n.string===stringIndex);
+  if(fret===null||fret===&#x27;&#x27;){col.notes=col.notes.filter(n=&gt;n.string!==stringIndex);return validate(out);}
+  if(!Number.isInteger(fret)||fret&lt;0||fret&gt;MAX_FRET)throw Error(&#x27;Fret must be an integer from 0 to 24.&#x27;);if(!(typeof duration===&#x27;number&#x27;&amp;&amp;Number.isFinite(duration)&amp;&amp;duration&gt;0&amp;&amp;duration&lt;=128))throw Error(&#x27;Duration must be greater than zero and no more than 128 beats.&#x27;);
+  if(existing){existing.fret=fret;existing.duration=duration;}else col.notes.push({string:stringIndex,fret,duration,frame:null});col.notes.sort((a,b)=&gt;a.string-b.string);return validate(out);
+ }
+ function addColumn(doc,afterIndex){const out=copy(validate(doc));if(out.columns.length&gt;=MAX_COLS)throw Error(&#x27;The editor is limited to 128 columns.&#x27;);const prev=out.columns[afterIndex];if(!prev)throw Error(&#x27;Select a column first.&#x27;);const next=out.columns[afterIndex+1];let beat=prev.beat+1;if(next&amp;&amp;next.beat&lt;beat)beat=(prev.beat+next.beat)/2;const c=makeColumn(beat);c.section=prev.section;c.frame=copy(prev.frame);out.columns.splice(afterIndex+1,0,c);return validate(out);}
+ function removeColumn(doc,index){const out=copy(validate(doc));if(out.columns.length===1)throw Error(&#x27;At least one column must remain.&#x27;);if(index&lt;0||index&gt;=out.columns.length)throw Error(&#x27;Unknown column.&#x27;);out.columns.splice(index,1);return validate(out);}
+ function cloneColumn(doc,index){const out=copy(validate(doc));if(out.columns.length&gt;=MAX_COLS)throw Error(&#x27;The editor is limited to 128 columns.&#x27;);const original=out.columns[index];if(!original)throw Error(&#x27;Unknown column.&#x27;);const c=copy(original);c.id=newId();const next=out.columns[index+1];c.beat=next?(original.beat+next.beat)/2:original.beat+1;out.columns.splice(index+1,0,c);return validate(out);}
+ function placeVoicing(notes){const choices=notes.map(n=&gt;{const arr=[];for(let s=0;s&lt;6;s++){const fret=n.targetMidi-T.stringPitches[s];if(fret&lt;0||fret&gt;MAX_FRET)continue;const cost=(s===n.string?0:30+8*Math.abs(s-n.string))+Math.abs(fret-n.fret)*0.4+(fret&gt;12?(fret-12)*0.6:0);arr.push({string:s,fret,cost});}if(!arr.length)throw Error(`${T.midiName(n.targetMidi)} is outside the playable standard-tuned guitar range (frets 0–24).`);return arr.sort((a,b)=&gt;a.cost-b.cost);});
+  let best=null,bestCost=Infinity;function search(i,mask,cost,used){if(cost&gt;=bestCost)return;if(i===notes.length){best=used.slice();bestCost=cost;return;}for(const pos of choices[i]){const flag=1&lt;&lt;pos.string;if(mask&amp;flag)continue;used.push(pos);search(i+1,mask|flag,cost+pos.cost,used);used.pop();}}
+  search(0,0,0,[]);if(!best)throw Error(&#x27;The transposed chord cannot fit on six distinct standard-tuning guitar strings within frets 0–24. No notes were altered.&#x27;);return best;
+ }
+ function rotateCollection(f,shift){if(!f)return null;return {...f,collection:1+mod(f.collection-1+shift,12)};}
+ function transpose(doc,shift,rotateFrames){if(!Number.isInteger(shift)||Math.abs(shift)&gt;24)throw Error(&#x27;Transpose by a whole number of semitones between −24 and +24.&#x27;);const out=copy(validate(doc));
+  for(const col of out.columns){const targets=col.notes.map(n=&gt;({...n,targetMidi:midi(n)+shift}));for(const x of targets)if(x.targetMidi&lt;0||x.targetMidi&gt;127)throw Error(&#x27;Transposition exceeds the MIDI note range 0–127.&#x27;);const placed=placeVoicing(targets);
+   col.notes=targets.map((n,i)=&gt;({string:placed[i].string,fret:placed[i].fret,duration:n.duration,frame:rotateFrames?rotateCollection(n.frame,shift):n.frame})).sort((a,b)=&gt;a.string-b.string);
+   if(rotateFrames&amp;&amp;col.frame)col.frame=rotateCollection(col.frame,shift);
+   if(col.standardChord.trim())try{const c=T.parseChordSymbol(col.standardChord.trim());const newRoot=T.toName(c.root+shift);const newBass=c.bass===null?&#x27;&#x27;:&#x27;/&#x27;+T.toName(c.bass+shift);col.standardChord=newRoot+c.quality+newBass;}catch(e){out.history.push({kind:&#x27;unsupported-chord-transposition&#x27;,column:col.id,symbol:col.standardChord});}
+   if(col.constructionCode.trim()&amp;&amp;shift)out.history.push({kind:&#x27;manual-construction-requires-review&#x27;,column:col.id,code:col.constructionCode});
+  }
+  if(rotateFrames){out.globalFrame=rotateCollection(out.globalFrame,shift);if(out.sectionFrames)for(const section of Object.keys(out.sectionFrames))out.sectionFrames[section]=rotateCollection(out.sectionFrames[section],shift);}
+  out.history.push({kind:&#x27;transpose&#x27;,semitones:shift,rotateFrames:!!rotateFrames});return validate(out);
+ }
+ function importTab(raw,f=frame(4,6)){checkedFrame(f);const parsed=T.parseTab(raw);if(parsed.columns.length&gt;MAX_COLS)throw Error(&#x27;This tab has more than 128 symbol columns. Import a shorter excerpt.&#x27;);const columns=parsed.columns.map((column,i)=&gt;{const c=makeColumn(i,`tab-${i+1}`);c.notes=parsed.events.filter(n=&gt;n.column===column).map(n=&gt;({string:n.sourceString,fret:n.sourceFret,duration:1,frame:null})).sort((a,b)=&gt;a.string-b.string);return c;});return validate({schema:SCHEMA,title:&#x27;Imported six-line guitar tab&#x27;,globalFrame:copy(f),sectionFrames:{},columns,sourceTab:raw,sourceChordText:null,timingBasis:&#x27;symbol order only — the original tab does not specify reliable durations&#x27;,history:[{kind:&#x27;import-tab&#x27;,sourceOrder:parsed.sourceOrder}]});}
+ function attachChordLine(doc,raw){if(typeof raw!==&#x27;string&#x27;||raw.length&gt;5000)throw Error(&#x27;Enter at most 5,000 characters of chord text.&#x27;);const bracketed=/\[[^\]\r\n]+\]/.test(raw);const symbols=bracketed?[...raw.matchAll(/\[([^\]\r\n]+)\]/g)].map(x=&gt;x[1]):raw.replace(/\|/g,&#x27; &#x27;).trim().split(/\s+/).filter(Boolean);if(!symbols.length)throw Error(&#x27;Enter a chord line or [C]bracketed chord lyrics.&#x27;);if(symbols.length&gt;MAX_COLS)throw Error(&#x27;At most 128 chord symbols can be placed in a score.&#x27;);const out=copy(validate(doc));while(out.columns.length&lt;symbols.length)out.columns.push(makeColumn(out.columns[out.columns.length-1].beat+1));for(const [i,s] of symbols.entries())out.columns[i].standardChord=s;out.sourceChordText=raw;out.history.push({kind:&#x27;import-chord-text&#x27;,bracketed,chords:symbols.length});return validate(out);}
+ function exportJSON(doc){return JSON.stringify(validate(doc),null,2)+&#x27;\n&#x27;;}
+ function importJSON(str){if(typeof str!==&#x27;string&#x27;||str.length&gt;250000)throw Error(&#x27;The JSON file is too large for this editor (250 KB limit).&#x27;);let p;try{p=JSON.parse(str);}catch(e){throw Error(&#x27;The file is not valid JSON.&#x27;);}if(!p.sectionFrames)p.sectionFrames={};return validate(copy(p));}
+ const csvCell=v=&gt;{let s=String(v??&#x27;&#x27;);if(/^[\s]*[=+@-]/.test(s)&amp;&amp;typeof v===&#x27;string&#x27;)s=&quot;&#x27;&quot;+s;return &#x27;&quot;&#x27;+s.replaceAll(&#x27;&quot;&#x27;,&#x27;&quot;&quot;&#x27;)+&#x27;&quot;&#x27;;};
+ function exportCSV(doc){validate(doc);const headers=[&#x27;column_id&#x27;,&#x27;section&#x27;,&#x27;beat&#x27;,&#x27;duration_beats&#x27;,&#x27;string&#x27;,&#x27;string_name&#x27;,&#x27;open_midi&#x27;,&#x27;fret&#x27;,&#x27;sounding_midi&#x27;,&#x27;sounding_pitch&#x27;,&#x27;frame_collection&#x27;,&#x27;frame_home&#x27;,&#x27;frame_source&#x27;,&#x27;permanent_point&#x27;,&#x27;solfa_or_ocean&#x27;,&#x27;is_ocean&#x27;,&#x27;conventional_chord&#x27;,&#x27;construction_code&#x27;];const rows=[headers];for(const c of doc.columns)for(const n of c.notes){const d=describeNote(doc,c,n);rows.push([c.id,c.section,c.beat,n.duration,d.stringShort,d.string,T.stringPitches[n.string],n.fret,d.midi,d.pitch,d.frame.collection,d.frame.home,d.frameOrigin,d.point,d.solfa,d.isOcean,c.standardChord,c.constructionCode]);}return rows.map(row=&gt;row.map(csvCell).join(&#x27;,&#x27;)).join(&#x27;\r\n&#x27;)+&#x27;\r\n&#x27;;}
+ function exportText(doc,view){validate(doc);const opts={showFrets:!!view.showFrets,showLocations:!!view.showLocations,showAbsolute:!!view.showAbsolute,labels:view.labels||&#x27;number&#x27;,strings:view.strings||&#x27;coordinate&#x27;,showConventional:view.showConventional!==false,showConstruction:view.showConstruction!==false,showFrames:view.showFrames!==false};
+  const modeNames={Do:&#x27;Ionian&#x27;,Re:&#x27;Dorian&#x27;,Mi:&#x27;Phrygian&#x27;,Fa:&#x27;Lydian&#x27;,Sol:&#x27;Mixolydian&#x27;,La:&#x27;Aeolian&#x27;,Ti:&#x27;Locrian&#x27;}, symbols={Do:&#x27;D&#x27;,De:&#x27;cd&#x27;,Re:&#x27;R&#x27;,Ri:&#x27;de&#x27;,Mi:&#x27;M&#x27;,Fa:&#x27;F&#x27;,Fo:&#x27;fg&#x27;,Sol:&#x27;S&#x27;,Sa:&#x27;ga&#x27;,La:&#x27;L&#x27;,Li:&#x27;ab&#x27;,Ti:&#x27;T&#x27;};
+   const nameFor=d=&gt;opts.labels===&#x27;solfa&#x27;?d.solfa:opts.labels===&#x27;mode&#x27;?(modeNames[d.solfa]||d.solfa):opts.labels===&#x27;symbol&#x27;?(symbols[d.solfa]||d.solfa):opts.labels===&#x27;absolute&#x27;?T.toName(d.midi):d.point;
+  const form=d=&gt;{const p=[];if(opts.showFrets)p.push(String(d.fret));if(opts.showLocations)p.push(&#x27;(&#x27;+nameFor(d)+&#x27;)&#x27;);if(opts.showAbsolute&amp;&amp;opts.labels!==&#x27;absolute&#x27;)p.push(&#x27;[&#x27;+d.pitch+&#x27;]&#x27;);return p.join(&#x27;&#x27;)||&#x27;●&#x27;;};
+  const cells=doc.columns.map(c=&gt;Array.from({length:6},(_,s)=&gt;{const n=c.notes.find(n=&gt;n.string===s);return n?form(describeNote(doc,c,n)):&#x27;—&#x27;;}));const w=Math.max(8,...cells.flat().map(x=&gt;x.length+2));const pad=v=&gt;String(v??&#x27;&#x27;).padEnd(w);
+  const lines=[`Musical Coordinates notation: ${doc.title}`,`Physical strings low E → high E. Timing: ${doc.timingBasis}.`,`Global frame ${doc.globalFrame.collection}:${doc.globalFrame.home}`,&#x27;&#x27;];
+  if(opts.showFrames)lines.push(&#x27;Frame      |&#x27;+doc.columns.map(c=&gt;pad(effectiveFrame(doc,c).collection+&#x27;:&#x27;+effectiveFrame(doc,c).home)).join(&#x27;|&#x27;)+&#x27;|&#x27;);
+  if(opts.showConventional)lines.push(&#x27;Chord      |&#x27;+doc.columns.map(c=&gt;pad(c.standardChord)).join(&#x27;|&#x27;)+&#x27;|&#x27;);
+  for(let s=0;s&lt;6;s++){const str=opts.strings===&#x27;coordinate&#x27;?[&#x27;B1&#x27;,&#x27;B2&#x27;,&#x27;B3&#x27;,&#x27;T&#x27;,&#x27;A&#x27;,&#x27;S&#x27;][s]:T.stringTuning[s];lines.push(str.padEnd(11)+&#x27;|&#x27;+doc.columns.map((c,i)=&gt;pad(cells[i][s])).join(&#x27;|&#x27;)+&#x27;|&#x27;);}
+  if(opts.showConstruction)lines.push(&#x27;Construction|&#x27;+doc.columns.map(c=&gt;pad(c.constructionCode)).join(&#x27;|&#x27;)+&#x27;|&#x27;);
+  return lines.join(&#x27;\n&#x27;)+&#x27;\n&#x27;;}
+ return {SCHEMA,MAX_FRET,MAX_COLS,frame,createExample,makeColumn,validate,effectiveFrame,describeNote,describeChord,reframeGlobal,setSectionFrame,setColumnFrame,setNoteFrame,setFret,addColumn,removeColumn,cloneColumn,transpose,importTab,attachChordLine,importJSON,exportJSON,exportCSV,exportText,placeVoicing};
+});
+
+&lt;/script&gt;&lt;script&gt;
+/* Browser controller for Coordinate Notation Editor. Source data stays in memory until explicit file download. */
+(()=&gt;{&#x27;use strict&#x27;;const E=globalThis.CoordinateEditor,T=globalThis.MusicalTranslate;if(!E||!T)throw Error(&#x27;Required coordinate editor modules are missing.&#x27;);
+const $=id=&gt;document.getElementById(id),sName=[&#x27;B1&#x27;,&#x27;B2&#x27;,&#x27;B3&#x27;,&#x27;T&#x27;,&#x27;A&#x27;,&#x27;S&#x27;],active={doc:E.createExample(),col:0,string:1};
+const assert=Boolean;let lastMessage=&#x27;&#x27;;
+const POINT_MODES={Do:&#x27;Ionian&#x27;,Re:&#x27;Dorian&#x27;,Mi:&#x27;Phrygian&#x27;,Fa:&#x27;Lydian&#x27;,Sol:&#x27;Mixolydian&#x27;,La:&#x27;Aeolian&#x27;,Ti:&#x27;Locrian&#x27;};
+const POINT_SYMBOLS={Do:&#x27;D&#x27;,De:&#x27;cd&#x27;,Re:&#x27;R&#x27;,Ri:&#x27;de&#x27;,Mi:&#x27;M&#x27;,Fa:&#x27;F&#x27;,Fo:&#x27;fg&#x27;,Sol:&#x27;S&#x27;,Sa:&#x27;ga&#x27;,La:&#x27;L&#x27;,Li:&#x27;ab&#x27;,Ti:&#x27;T&#x27;};
+function labelFor(d,style){if(style===&#x27;solfa&#x27;)return d.solfa;if(style===&#x27;absolute&#x27;)return T.toName(d.midi);if(style===&#x27;mode&#x27;)return POINT_MODES[d.solfa]||d.solfa;if(style===&#x27;symbol&#x27;)return POINT_SYMBOLS[d.solfa]||d.solfa;return d.point;}
+function updateQuickButtons(){for(const b of document.querySelectorAll(&#x27;[data-point-view]&#x27;))b.setAttribute(&#x27;aria-pressed&#x27;,String(b.dataset.pointView===$(&#x27;point-style&#x27;).value));}
+const node=(tag,text,cls)=&gt;{const v=document.createElement(tag);if(text!==undefined&amp;&amp;text!==null)v.textContent=String(text);if(cls)v.className=cls;return v;};
+function flash(msg,type=&#x27;&#x27;){lastMessage=msg;const el=$(&#x27;status&#x27;);el.className=&#x27;notebox &#x27;+type;el.textContent=msg;}
+function populate(){for(const id of [&#x27;global-collection&#x27;,&#x27;col-collection&#x27;,&#x27;note-collection&#x27;,&#x27;section-collection&#x27;]){const sel=$(id);T.chromatic.forEach((name,i)=&gt;{const o=node(&#x27;option&#x27;,`${i+1} · ${name}`);o.value=String(i+1);sel.append(o);});}
+ const modes=[&#x27;Ionian · Do&#x27;,&#x27;Dorian · Re&#x27;,&#x27;Phrygian · Mi&#x27;,&#x27;Lydian · Fa&#x27;,&#x27;Mixolydian · Sol&#x27;,&#x27;Aeolian · La&#x27;,&#x27;Locrian · Ti&#x27;];
+ for(const id of [&#x27;global-home&#x27;,&#x27;col-home&#x27;,&#x27;note-home&#x27;,&#x27;section-home&#x27;]){const sel=$(id);modes.forEach((name,i)=&gt;{const o=node(&#x27;option&#x27;,`${i+1} · ${name}`);o.value=String(i+1);sel.append(o);});}
+ for(let i=-24;i&lt;=24;i++){const o=node(&#x27;option&#x27;,`${i&gt;0?&#x27;+&#x27;:&#x27;&#x27;}${i} semitones`);o.value=String(i);$(&#x27;transpose-semitones&#x27;).append(o);}
+}
+function view(){return {showFrets:$(&#x27;show-frets&#x27;).checked,showLocations:$(&#x27;show-locations&#x27;).checked,showAbsolute:$(&#x27;show-absolute&#x27;).checked,labels:$(&#x27;point-style&#x27;).value,strings:$(&#x27;string-style&#x27;).value,showConventional:$(&#x27;show-conventional&#x27;).checked,showConstruction:$(&#x27;show-construction&#x27;).checked,showFrames:$(&#x27;show-frames&#x27;).checked};}
+function clearRows(el){el.replaceChildren();}
+function grid(){const doc=active.doc,v=view(),table=$(&#x27;score-grid&#x27;),head=table.tHead,body=table.tBodies[0];clearRows(head);clearRows(body);
+ const hrow=head.insertRow();const corner=node(&#x27;th&#x27;,&#x27;Moment / string&#x27;,&#x27;rowlabel&#x27;);hrow.append(corner);
+ doc.columns.forEach((col,i)=&gt;{const th=node(&#x27;th&#x27;);const button=node(&#x27;button&#x27;,null,&#x27;col-head&#x27;+(i===active.col?&#x27; active&#x27;:&#x27;&#x27;));button.type=&#x27;button&#x27;;button.dataset.col=String(i);button.append(node(&#x27;span&#x27;,col.section||`Moment ${i+1}`));button.append(node(&#x27;small&#x27;,`Beat ${col.beat}`));button.addEventListener(&#x27;click&#x27;,()=&gt;choose(i,active.string));th.append(button);hrow.append(th);});
+ const appendMeta=(label,className,show,formatter)=&gt;{if(!show)return;const tr=body.insertRow();tr.append(node(&#x27;th&#x27;,label,&#x27;rowlabel&#x27;));for(const col of doc.columns){const td=tr.insertCell();const wrapper=node(&#x27;div&#x27;,null,&#x27;meta &#x27;+className);formatter(wrapper,col);td.append(wrapper);}};
+ if(v.showFrames){const tr=body.insertRow();tr.className=&#x27;frame-direct-row&#x27;;tr.append(node(&#x27;th&#x27;,&#x27;Frame&#x27;,&#x27;rowlabel&#x27;));
+  doc.columns.forEach((col,i)=&gt;{const td=tr.insertCell(),f=E.effectiveFrame(doc,col),wrap=node(&#x27;div&#x27;,null,&#x27;frame-editor&#x27;),pair=node(&#x27;div&#x27;,null,&#x27;pair&#x27;);
+    const clock=node(&#x27;strong&#x27;,`${f.collection}:${f.home}`,&#x27;frame-code&#x27;);wrap.append(clock);
+    const collection=node(&#x27;select&#x27;),home=node(&#x27;select&#x27;);collection.setAttribute(&#x27;aria-label&#x27;,`Moment ${i+1} collection`);home.setAttribute(&#x27;aria-label&#x27;,`Moment ${i+1} modal home`);
+    T.chromatic.forEach((name,j)=&gt;{const o=node(&#x27;option&#x27;,`${j+1} · ${name}`);o.value=String(j+1);collection.append(o);});
+    [&#x27;Ionian&#x27;,&#x27;Dorian&#x27;,&#x27;Phrygian&#x27;,&#x27;Lydian&#x27;,&#x27;Mixolydian&#x27;,&#x27;Aeolian&#x27;,&#x27;Locrian&#x27;].forEach((name,j)=&gt;{const o=node(&#x27;option&#x27;,`${j+1} · ${name}`);o.value=String(j+1);home.append(o);});
+    collection.value=String(f.collection);home.value=String(f.home);pair.append(collection,home);wrap.append(pair);
+    const source=node(&#x27;span&#x27;,col.frame?&#x27;Local override&#x27;:&#x27;Inherited&#x27;,&#x27;source&#x27;);wrap.append(source);
+    const inherit=node(&#x27;button&#x27;,&#x27;↶ Inherit&#x27;,&#x27;inherit-btn&#x27;);inherit.type=&#x27;button&#x27;;inherit.disabled=!col.frame;
+    inherit.title=`Remove the explicit frame on moment ${i+1}`;
+    inherit.addEventListener(&#x27;click&#x27;,()=&gt;{active.col=i;transaction(()=&gt;E.setColumnFrame(active.doc,i,null),`Moment ${i+1} inherits its section/global frame. Pitches and frets did not change.`);});
+    const change=()=&gt;{active.col=i;transaction(()=&gt;E.setColumnFrame(active.doc,i,E.frame(Number(collection.value),Number(home.value))),`Moment ${i+1} reframed to ${collection.value}:${home.value}. All fret positions and pitches remain unchanged.`);};
+    collection.addEventListener(&#x27;change&#x27;,change);home.addEventListener(&#x27;change&#x27;,change);wrap.append(inherit);td.append(wrap);
+  });
+ }
+ appendMeta(&#x27;Chord&#x27;,&#x27;chord&#x27;,v.showConventional,(e,col)=&gt;{e.textContent=col.standardChord||&#x27;—&#x27;;e.title=&#x27;An explicit chord label, not an automatically established harmonic interpretation.&#x27;;});
+ const labels=v.strings===&#x27;coordinate&#x27;?sName:T.stringTuning;
+ for(let str=0;str&lt;6;str++){
+  const tr=body.insertRow(),rlabel=node(&#x27;th&#x27;,`${labels[str]} · ${T.stringTuning[str]}`,&#x27;rowlabel&#x27;+(str&lt;3?&#x27; bass&#x27;:&#x27;&#x27;));rlabel.title=`${T.stringNames[str]} in standard tuning`;tr.append(rlabel);
+  doc.columns.forEach((col,i)=&gt;{const td=tr.insertCell(),note=col.notes.find(n=&gt;n.string===str),btn=node(&#x27;button&#x27;,null,&#x27;tabcell&#x27;+(note?&#x27;&#x27;:&#x27; empty&#x27;)+(active.col===i&amp;&amp;active.string===str?&#x27; active&#x27;:&#x27;&#x27;));btn.type=&#x27;button&#x27;;btn.dataset.col=String(i);btn.dataset.string=String(str);
+   if(note){const d=E.describeNote(doc,col,note);btn.className+=&#x27; &#x27;+(d.isOcean?&#x27;ocean&#x27;:&#x27;continent&#x27;);const val=labelFor(d,v.labels);const parts=[];if(v.showFrets)parts.push(String(d.fret));if(v.showLocations)parts.push(&#x27;(&#x27;+val+&#x27;)&#x27;);btn.append(node(&#x27;span&#x27;,parts.join(&#x27;&#x27;)||&#x27;●&#x27;,&#x27;main&#x27;));if(v.showAbsolute)btn.append(node(&#x27;span&#x27;,d.pitch,&#x27;midi&#x27;));if(note.frame)btn.append(node(&#x27;span&#x27;,`note frame ${d.frame.collection}:${d.frame.home}`,&#x27;smallframe&#x27;));btn.title=`${d.pitch}; string ${str+1}, fret ${d.fret}; ${d.solfa} [${d.point}] in ${d.frame.collection}:${d.frame.home} (${d.frameOrigin})`;
+   }else {btn.append(node(&#x27;span&#x27;,&#x27;·&#x27;,&#x27;main&#x27;));btn.title=`Add note on ${T.stringNames[str]} in moment ${i+1}`;}
+   btn.addEventListener(&#x27;click&#x27;,()=&gt;choose(i,str));td.append(btn);});
+ }
+ appendMeta(&#x27;Construct.&#x27;,&#x27;code&#x27;,v.showConstruction,(e,col)=&gt;{e.textContent=col.constructionCode||&#x27;—&#x27;;e.title=&#x27;User-authored construction code retained literally.&#x27;;});
+ const stats=$(&#x27;score-stats&#x27;);stats.replaceChildren();const noteCount=doc.columns.reduce((a,c)=&gt;a+c.notes.length,0);for(const stat of [`${doc.columns.length} moments`,`${noteCount} registered notes`,`Global ${doc.globalFrame.collection}:${doc.globalFrame.home}`,`${doc.timingBasis}`])stats.append(node(&#x27;span&#x27;,stat));
+ $(&#x27;export-preview&#x27;).textContent=E.exportText(doc,v);updateQuickButtons();
+}
+function explain(){const doc=active.doc,col=doc.columns[active.col],note=col.notes.find(n=&gt;n.string===active.string);if(!note){$(&#x27;selected-description&#x27;).textContent=`Moment ${active.col+1}: ${T.stringNames[active.string]} (${T.stringTuning[active.string]}) is empty. Enter a fret to add a sounding note.`;return;}
+ const d=E.describeNote(doc,col,note);$(&#x27;selected-description&#x27;).textContent=`Physical ${d.string}, fret ${d.fret} = sounding ${d.pitch} (MIDI ${d.midi}). Frame ${d.frame.collection}:${d.frame.home} (${d.frameOrigin}) names that pitch ${d.solfa}, address ${d.point}${d.isOcean?&#x27;, an ocean location&#x27;:&#x27;, a continent location&#x27;}. Duration ${note.duration} beat(s).`;
+}
+function inspectors(){const d=active.doc,c=d.columns[active.col],n=c.notes.find(n=&gt;n.string===active.string),sf=c.section&amp;&amp;d.sectionFrames&amp;&amp;Object.prototype.hasOwnProperty.call(d.sectionFrames,c.section)?d.sectionFrames[c.section]:null,cf=c.frame||sf||d.globalFrame;
+ $(&#x27;column-selection&#x27;).textContent=`Moment ${active.col+1} · ${c.section||&#x27;unlabeled&#x27;} · beat ${c.beat}`;
+ $(&#x27;col-beat&#x27;).value=String(c.beat);$(&#x27;col-section&#x27;).value=c.section;$(&#x27;col-standard&#x27;).value=c.standardChord;$(&#x27;col-code&#x27;).value=c.constructionCode;$(&#x27;col-frame-mode&#x27;).value=c.frame?&#x27;explicit&#x27;:&#x27;inherit&#x27;;$(&#x27;col-collection&#x27;).value=String(cf.collection);$(&#x27;col-home&#x27;).value=String(cf.home);$(&#x27;section-frame-mode&#x27;).value=sf?&#x27;explicit&#x27;:&#x27;inherit&#x27;;$(&#x27;section-collection&#x27;).value=String((sf||d.globalFrame).collection);$(&#x27;section-home&#x27;).value=String((sf||d.globalFrame).home);
+ $(&#x27;note-selection&#x27;).textContent=`${T.stringNames[active.string]} · ${T.stringTuning[active.string]}${n?&#x27; · fret &#x27;+n.fret:&#x27; · empty&#x27;}`;
+ $(&#x27;note-fret&#x27;).value=n?String(n.fret):&#x27;&#x27;;$(&#x27;note-duration&#x27;).value=n?String(n.duration):&#x27;1&#x27;;$(&#x27;note-frame-mode&#x27;).value=n&amp;&amp;n.frame?&#x27;explicit&#x27;:&#x27;inherit&#x27;;const nf=n?.frame||cf;$(&#x27;note-collection&#x27;).value=String(nf.collection);$(&#x27;note-home&#x27;).value=String(nf.home);
+ $(&#x27;delete-note&#x27;).disabled=!n;
+ const ch=E.describeChord(d,c),el=$(&#x27;chord-detail&#x27;);el.replaceChildren();if(c.standardChord){const line=node(&#x27;div&#x27;,ch.unsupported?`Conventional text “${c.standardChord}” is kept but outside the supported chord parser.`:`Chord “${c.standardChord}”: intervals ${ch.parsed.intervals.map(x=&gt;&#x27;+&#x27;+x).join(&#x27;, &#x27;)} semitones.`);el.append(line);
+  if(ch.parsed){el.append(node(&#x27;div&#x27;,`Root: ${T.location(ch.parsed.root,ch.frame.collection).sol} · ${T.location(ch.parsed.root,ch.frame.collection).number}; regular-stack candidate: ${ch.stack||&#x27;not applicable&#x27;}.`));if(c.notes.length)el.append(node(&#x27;div&#x27;,ch.match?&#x27;Pitch-class set matches the labeled chord.&#x27;:&#x27;Played notes do not equal the full chord pitch-class set; possible omission, extension, or mismatch.&#x27;));}
+ }else el.append(node(&#x27;div&#x27;,&#x27;No conventional chord declared.&#x27;));
+ if(!c.standardChord&amp;&amp;ch.candidate.length)el.append(node(&#x27;div&#x27;,`Pitch-class candidate only: ${ch.candidate.map(x=&gt;x.symbol).join(&#x27;, &#x27;)}. Not asserted as musical intent.`));
+ if(c.constructionCode)el.append(node(&#x27;div&#x27;,`Your construction text: ${c.constructionCode} (literal; not automatically decoded).`));
+ if(c.frame)el.append(node(&#x27;div&#x27;,`Column frame overrides inherited context to ${c.frame.collection}:${c.frame.home}.`));else if(sf)el.append(node(&#x27;div&#x27;,`Section “${c.section}” provides inherited frame ${sf.collection}:${sf.home}.`));
+ explain();
+}
+function render(){const doc=active.doc;$(&#x27;score-title&#x27;).value=doc.title;$(&#x27;global-collection&#x27;).value=String(doc.globalFrame.collection);$(&#x27;global-home&#x27;).value=String(doc.globalFrame.home);grid();inspectors();}
+function choose(i,str){active.col=i;active.string=str;grid();inspectors();}
+function transaction(fn,success){try{const result=fn();if(result)active.doc=result;active.col=Math.min(active.col,active.doc.columns.length-1);render();flash(success||&#x27;Changes saved.&#x27;,&#x27;success&#x27;);}catch(e){flash(e.message,&#x27;error&#x27;);}}
+function saveColumn(){transaction(()=&gt;{const d=E.importJSON(E.exportJSON(active.doc)),c=d.columns[active.col];const beat=Number($(&#x27;col-beat&#x27;).value);if($(&#x27;col-beat&#x27;).value.trim()===&#x27;&#x27;||!Number.isFinite(beat))throw Error(&#x27;Enter a valid beat onset.&#x27;);c.beat=beat;c.section=$(&#x27;col-section&#x27;).value;c.standardChord=$(&#x27;col-standard&#x27;).value;c.constructionCode=$(&#x27;col-code&#x27;).value;c.frame=$(&#x27;col-frame-mode&#x27;).value===&#x27;explicit&#x27;?E.frame(Number($(&#x27;col-collection&#x27;).value),Number($(&#x27;col-home&#x27;).value)):null;return E.validate(d);},&#x27;Column, chord labels, and local frame saved. Sounding notes unchanged.&#x27;);}
+function saveSection(){transaction(()=&gt;{const section=active.doc.columns[active.col].section;if(!section)throw Error(&#x27;Save a nonempty section label in the selected column first.&#x27;);const f=$(&#x27;section-frame-mode&#x27;).value===&#x27;explicit&#x27;?E.frame(Number($(&#x27;section-collection&#x27;).value),Number($(&#x27;section-home&#x27;).value)):null;return E.setSectionFrame(active.doc,section,f);},&#x27;Shared section frame updated. All matching moments without local overrides inherit it; sounding pitches remain unchanged.&#x27;);}
+function saveNote(){transaction(()=&gt;{const raw=$(&#x27;note-fret&#x27;).value.trim();const fret=raw===&#x27;&#x27;?null:Number(raw);const duration=Number($(&#x27;note-duration&#x27;).value);let d=E.setFret(active.doc,active.col,active.string,fret,duration);if(fret!==null&amp;&amp;$(&#x27;note-frame-mode&#x27;).value===&#x27;explicit&#x27;)d=E.setNoteFrame(d,active.col,active.string,E.frame(Number($(&#x27;note-collection&#x27;).value),Number($(&#x27;note-home&#x27;).value)));else if(fret!==null)d=E.setNoteFrame(d,active.col,active.string,null);return d;},&#x27;Note edited. Derived fret, pitch, point, and solfa displays recomputed.&#x27;);}
+function download(name,blobtype,text){const b=new Blob([text],{type:blobtype}),url=URL.createObjectURL(b),a=document.createElement(&#x27;a&#x27;);a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=&gt;URL.revokeObjectURL(url),30000);}
+function safeTitle(){return (active.doc.title||&#x27;musical-coordinates&#x27;).replace(/[^a-z0-9_-]+/gi,&#x27;_&#x27;).slice(0,60)||&#x27;musical-coordinates&#x27;;}
+function install(){populate();$(&#x27;global-home&#x27;).value=&#x27;4&#x27;;$(&#x27;transpose-semitones&#x27;).value=&#x27;0&#x27;;
+ $(&#x27;apply-frame&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;transaction(()=&gt;E.reframeGlobal(active.doc,E.frame(Number($(&#x27;global-collection&#x27;).value),Number($(&#x27;global-home&#x27;).value))),&#x27;Global frame changed; note pitches and string/fret locations did not change. Local overrides are preserved.&#x27;));
+ $(&#x27;apply-transpose&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;transaction(()=&gt;{const shift=Number($(&#x27;transpose-semitones&#x27;).value);if(shift===0)throw Error(&#x27;Select a nonzero transposition.&#x27;);const d=E.transpose(active.doc,shift,$(&#x27;rotate-frames&#x27;).checked);$(&#x27;transpose-semitones&#x27;).value=&#x27;0&#x27;;return d;},&#x27;All playable pitches transposed; string/fret assignments recomputed. Manual construction codes remain literal and may need review.&#x27;));
+ for(const id of [&#x27;show-frets&#x27;,&#x27;show-locations&#x27;,&#x27;show-absolute&#x27;,&#x27;show-frames&#x27;,&#x27;show-conventional&#x27;,&#x27;show-construction&#x27;,&#x27;point-style&#x27;,&#x27;string-style&#x27;])$(id).addEventListener(&#x27;change&#x27;,()=&gt;{grid();explain();});
+ for(const b of document.querySelectorAll(&#x27;[data-point-view]&#x27;))b.addEventListener(&#x27;click&#x27;,()=&gt;{$(&#x27;point-style&#x27;).value=b.dataset.pointView;grid();explain();flash(`Point labels now display ${b.textContent.trim()}. Frets and sounding notes are unchanged.`,&#x27;success&#x27;);});
+ $(&#x27;score-title&#x27;).addEventListener(&#x27;change&#x27;,()=&gt;{active.doc.title=$(&#x27;score-title&#x27;).value;flash(&#x27;Score title updated.&#x27;,&#x27;success&#x27;);grid();});
+ $(&#x27;save-column&#x27;).addEventListener(&#x27;click&#x27;,saveColumn);$(&#x27;save-section-frame&#x27;).addEventListener(&#x27;click&#x27;,saveSection);$(&#x27;save-note&#x27;).addEventListener(&#x27;click&#x27;,saveNote);
+ $(&#x27;delete-note&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;transaction(()=&gt;E.setFret(active.doc,active.col,active.string,null),&#x27;String cell cleared.&#x27;));
+ $(&#x27;add-column&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;transaction(()=&gt;{const d=E.addColumn(active.doc,active.col);active.col++;return d;},&#x27;Inserted a new moment.&#x27;));
+ $(&#x27;duplicate-column&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;transaction(()=&gt;{const d=E.cloneColumn(active.doc,active.col);active.col++;return d;},&#x27;Duplicated the selected moment.&#x27;));
+ $(&#x27;remove-column&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;transaction(()=&gt;E.removeColumn(active.doc,active.col),&#x27;Removed the selected moment.&#x27;));
+ $(&#x27;load-example&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;transaction(()=&gt;{active.col=0;active.string=1;return E.createExample();},&#x27;Loaded the editable five-column example.&#x27;));
+ $(&#x27;import-tab&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;transaction(()=&gt;{active.col=0;active.string=0;return E.importTab($(&#x27;tab-source&#x27;).value,active.doc.globalFrame);},&#x27;Tab imported into editable, bass-first note columns. Durations are symbolic, not inferred from spacing.&#x27;));
+ $(&#x27;apply-chord-line&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;transaction(()=&gt;E.attachChordLine(active.doc,$(&#x27;chord-line&#x27;).value),&#x27;Chord labels assigned by order; the source chord text is preserved in JSON.&#x27;));
+ $(&#x27;import-json&#x27;).addEventListener(&#x27;change&#x27;,async()=&gt;{const file=$(&#x27;import-json&#x27;).files?.[0];if(!file)return;try{if(file.size&gt;250000)throw Error(&#x27;Editor JSON exceeds 250 KB.&#x27;);const text=await file.text();active.doc=E.importJSON(text);active.col=0;active.string=0;render();flash(`Opened ${file.name}; registered notes and declared frames restored.`,&#x27;success&#x27;);}catch(e){flash(e.message,&#x27;error&#x27;);}finally{$(&#x27;import-json&#x27;).value=&#x27;&#x27;;}});
+ $(&#x27;save-json&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;{download(safeTitle()+&#x27;.coordinates.json&#x27;,&#x27;application/json&#x27;,E.exportJSON(active.doc));flash(&#x27;Downloaded editable JSON.&#x27;,&#x27;success&#x27;);});
+ $(&#x27;save-csv&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;{download(safeTitle()+&#x27;.coordinates.csv&#x27;,&#x27;text/csv;charset=utf-8&#x27;,&#x27;\ufeff&#x27;+E.exportCSV(active.doc));flash(&#x27;Downloaded event-level CSV for Excel.&#x27;,&#x27;success&#x27;);});
+ $(&#x27;save-text&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;{download(safeTitle()+&#x27;.coordinate-tab.txt&#x27;,&#x27;text/plain;charset=utf-8&#x27;,E.exportText(active.doc,view()));flash(&#x27;Downloaded the selected notation view. This rendering is not a complete editable project format.&#x27;,&#x27;success&#x27;);});
+ $(&#x27;copy-preview&#x27;).addEventListener(&#x27;click&#x27;,async()=&gt;{const value=$(&#x27;export-preview&#x27;).textContent;try{await navigator.clipboard.writeText(value);flash(&#x27;Copied the current text view.&#x27;,&#x27;success&#x27;);}catch(e){flash(&#x27;Clipboard not available here. Select the text preview to copy manually.&#x27;,&#x27;error&#x27;);}});
+ $(&#x27;download-example&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;{const example=&#x27;e|--0-----1--\nB|--1-----1--\nG|--0-----2--\nD|--2-----3--\nA|--3--------\nE|-----------\n&#x27;;download(&#x27;standard_guitar_tab_example.txt&#x27;,&#x27;text/plain;charset=utf-8&#x27;,example);});
+ $(&#x27;tab-source&#x27;).value=&#x27;e|--0-----1--\nB|--1-----1--\nG|--0-----2--\nD|--2-----3--\nA|--3--------\nE|-----------&#x27;;$(&#x27;chord-line&#x27;).value=&#x27;[C]Amazing [G]grace [Am]how sweet [F]the sound&#x27;;
+ render();flash(&#x27;Editable example loaded. Choose a column or note, switch labels, reframe, or transpose.&#x27;,&#x27;success&#x27;);
+}
+if(document.readyState===&#x27;loading&#x27;)document.addEventListener(&#x27;DOMContentLoaded&#x27;,install);else install();
+})();
+
+&lt;/script&gt;
+&lt;/body&gt;&lt;/html&gt;
+" loading="lazy" allow="autoplay" scrolling="yes"></iframe>
+  <a class="standalone-link" href="notation_editor.html" target="_blank" rel="noopener noreferrer">Open the standalone editor in a new tab</a>
+  <a class="close-inline" href="#translation">Return to the translation overview ↑</a>
+</section>
+<section class="feature-section inline-notation-tool" id="translator-inline" aria-labelledby="translator-inline-title">
+  <div class="section-kicker">Works directly inside this homepage · no second file needed</div>
+  <h2 id="translator-inline-title">Original Tablature and Chord Translator</h2>
+  <p class="embedded-tool-note">Paste standard guitar tab or chord symbols, translate them into permanent coordinates, and compare reframe/transpose operations. This self-contained copy requires no separate translator page.</p>
+  <iframe class="embedded-lab-frame" title="Original Tablature and Chord Translator" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;title&gt;Translation Lab · Musical Coordinates&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Turn numeric guitar tablature right-side-up, label strings and permanent musical locations, transpose pitch, and translate basic chord symbols into explicit coordinate constructions.&quot;&gt;
+&lt;style&gt;
+:root{color-scheme:dark;--bg:#071323;--panel:#112640;--line:#355772;--text:#eff7ff;--sub:#afc4d7;--sea:#72dce7;--gold:#ffd37d;--mint:#87e1be}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 70% -30%,#1b4163,transparent 60%),var(--bg);font:15px/1.55 system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--text)}button,input,select,textarea{font:inherit}
+a{color:#96e8f0}.shell{max-width:1280px;margin:auto;padding:22px 20px 50px}header{display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:17px}
+.brand{font-size:14px;letter-spacing:.09em;font-weight:850;color:#acebf4}nav{display:flex;gap:16px;flex-wrap:wrap;font-size:13px}h1{font-size:clamp(28px,4.1vw,52px);letter-spacing:-.045em;line-height:1.1;margin:29px 0 12px}h2{font-size:20px;margin:0 0 8px}h3{font-size:15px;margin:0 0 8px}.lead{color:var(--sub);max-width:900px;margin-bottom:22px}.panel{background:linear-gradient(135deg,#142c49,#0e223a);border:1px solid var(--line);border-radius:17px;padding:19px;min-width:0}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:16px;margin-top:17px}.controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.control{display:flex;flex-direction:column;gap:5px}.control label{font-size:12px;color:var(--sub);font-weight:700}.control select,.control input,textarea{background:#091b30;border:1px solid #49718a;color:#f0f7ff;padding:10px;border-radius:9px;min-width:0;width:100%}.control select{cursor:pointer}textarea{font:13px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;resize:vertical;min-height:154px;white-space:pre;tab-size:4}
+.check{display:flex;align-items:center;gap:8px;color:#d6edfc;font-size:12px}.check input{width:auto}.info{font-size:12px;color:var(--sub)}.actions{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}.btn{border:1px solid #5588aa;border-radius:9px;background:#205877;color:#f4ffff;padding:10px 14px;font-weight:800;cursor:pointer}.btn:hover{background:#28779a}.btn.gold{background:#915f20;border-color:#ddb678}.btn.small{font-size:12px;padding:8px 12px}.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #e8d080;outline-offset:2px}
+pre.output{padding:16px;background:#071a2a;border:1px solid #3b607b;border-radius:11px;overflow-x:auto;min-height:195px;color:#eaffff;font:13px/1.65 ui-monospace,Consolas,monospace;white-space:pre;margin:7px 0 10px}.readout{background:#081b2d;border:1px solid #38596f;border-radius:10px;padding:10px 12px;font-size:12px;color:#b7d8df;margin:10px 0;line-height:1.55}.readout strong{color:var(--gold)}.readout.error{color:#ffafa6;border-color:#954e4a}.readout.good{color:#aaf2ce;border-color:#2e847c}.note-key{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;margin:10px 0}.note-key span{background:#0b2036;border:1px solid #35536b;border-radius:6px;text-align:center;padding:7px 2px;font-size:12px;font-weight:850}.note-key small{display:block;color:#aabdcf;font-size:10px}.note-key span.ocean{color:#a1d3eb;border-style:dashed}
+.table-scroll{max-height:230px;overflow:auto;border:1px solid #355773;border-radius:9px}.table-scroll table{border-collapse:collapse;width:100%;font-size:12px}th,td{text-align:left;border-bottom:1px solid #243e56;padding:7px 9px;white-space:nowrap}th{background:#14344c;position:sticky;top:0}td{color:#d0e4f2}.wide{grid-column:1/-1}.pill{font-size:11px;border:1px solid #4d7a81;border-radius:99px;padding:3px 10px;color:#bdf4ec}.footer{font-size:12px;color:var(--sub);padding-top:23px;line-height:1.6}.steps{margin:4px 0 0;padding-left:19px;font-size:13px;color:var(--sub)}.caption{font-size:11px;color:#aac8d9}
+@media(max-width:960px){.controls{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}.note-key{grid-template-columns:repeat(6,1fr)}}@media(max-width:580px){.shell{padding:13px 10px 35px}.controls{grid-template-columns:1fr}.note-key{grid-template-columns:repeat(4,1fr)}.panel{padding:13px}}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;main class=&quot;shell&quot;&gt;
+&lt;header&gt;&lt;div class=&quot;brand&quot;&gt;◎ MUSICAL COORDINATES &lt;span class=&quot;pill&quot;&gt;TRANSLATION LAB · PILOT&lt;/span&gt;&lt;/div&gt;&lt;nav&gt;&lt;a href=&quot;index.html&quot;&gt;Website home&lt;/a&gt;&lt;a href=&quot;notation_editor.html&quot;&gt;Coordinate Notation Editor&lt;/a&gt;&lt;a href=&quot;coordinate_bridge.html#phrase-studio&quot;&gt;MIDI / MusicXML player&lt;/a&gt;&lt;a href=&quot;planet.html&quot;&gt;Musical Planet&lt;/a&gt;&lt;a href=&quot;https://github.com/Bsteele76/musical-coordinates&quot;&gt;Research code&lt;/a&gt;&lt;/nav&gt;&lt;/header&gt;
+&lt;h1&gt;One musical idea.&lt;br&gt;Several readable languages.&lt;/h1&gt;&lt;p class=&quot;lead&quot;&gt;Paste a simple six-line guitar tab, turn it &lt;strong&gt;right side up&lt;/strong&gt; with the heavy E string on top, rename strings Bass 1 to Soprano, and view the same notes as frets, permanent-point numbers, or Do–De–Re ocean/continent names. Transpose the pitches without confusing that operation with changing the analytical collection frame.&lt;/p&gt;
+&lt;div class=&quot;readout good&quot;&gt;Want to edit individual frets, add construction codes, change the frame for each chord or note, and save your work? &lt;a href=&quot;notation_editor.html&quot;&gt;&lt;strong&gt;Open the new Coordinate Notation Editor ↗&lt;/strong&gt;&lt;/a&gt;. This page remains the simple paste-and-translate pilot.&lt;/div&gt;
+&lt;section class=&quot;panel&quot; aria-labelledby=&quot;frame-title&quot;&gt;&lt;h2 id=&quot;frame-title&quot;&gt;Choose the frame and the transformation&lt;/h2&gt;&lt;div class=&quot;controls&quot;&gt;
+&lt;div class=&quot;control&quot;&gt;&lt;label for=&quot;collection&quot;&gt;Source parent collection · 1–12&lt;/label&gt;&lt;select id=&quot;collection&quot;&gt;&lt;/select&gt;&lt;/div&gt;
+&lt;div class=&quot;control&quot;&gt;&lt;label for=&quot;home&quot;&gt;Independent modal home · 1–7&lt;/label&gt;&lt;select id=&quot;home&quot;&gt;&lt;/select&gt;&lt;/div&gt;
+&lt;div class=&quot;control&quot;&gt;&lt;label for=&quot;transpose&quot;&gt;Transpose sounding pitches&lt;/label&gt;&lt;select id=&quot;transpose&quot;&gt;&lt;/select&gt;&lt;/div&gt;
+&lt;div class=&quot;control&quot;&gt;&lt;label for=&quot;tab-view&quot;&gt;Translated tab notation&lt;/label&gt;&lt;select id=&quot;tab-view&quot;&gt;&lt;option value=&quot;frets&quot;&gt;String + fret&lt;/option&gt;&lt;option value=&quot;solfa&quot;&gt;Do / De / Re / Ri…&lt;/option&gt;&lt;option value=&quot;numeric&quot;&gt;Stable point and ocean numbers&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;div class=&quot;actions&quot;&gt;&lt;label class=&quot;check&quot;&gt;&lt;input type=&quot;checkbox&quot; id=&quot;follow&quot; checked&gt; Rotate the collection along with the transposition (preserve coordinate names)&lt;/label&gt;&lt;/div&gt;
+&lt;div id=&quot;frame-description&quot; class=&quot;readout&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;&lt;div class=&quot;note-key&quot; id=&quot;note-key&quot; aria-label=&quot;Twelve chromatic locations for the destination collection&quot;&gt;&lt;/div&gt;
+&lt;p class=&quot;info&quot;&gt;Twelve-location nomenclature from your chart: &lt;strong&gt;Do, De, Re, Ri, Mi, Fa, Fo, Sol, Sa, La, Li, Ti&lt;/strong&gt;. Ocean positions are De, Ri, Fo, Sa, Li. Numerical ocean addresses are labeled 1.5, 2.5, 4.5, 5.5, 6.5 as an explicit pilot convention.&lt;/p&gt;&lt;/section&gt;
+&lt;div class=&quot;layout&quot;&gt;&lt;section class=&quot;panel&quot;&gt;&lt;h2&gt;1. Convert guitar tablature&lt;/h2&gt;&lt;p class=&quot;info&quot;&gt;&lt;a href=&quot;examples/sample_six_string_tab.txt&quot; download&gt;Download the sample guitar tab&lt;/a&gt; · Paste a six-line numeric standard-tuning tab. The input may have the traditional high E on top; the output always puts Bass 1 (low E) on top. Six lines from one system are handled at a time.&lt;/p&gt;
+&lt;label for=&quot;tab-input&quot; class=&quot;caption&quot;&gt;Original tablature (can use conventional e–B–G–D–A–E order)&lt;/label&gt;&lt;textarea id=&quot;tab-input&quot; spellcheck=&quot;false&quot; aria-label=&quot;Paste six-line ASCII guitar tablature&quot;&gt;&lt;/textarea&gt;
+&lt;div class=&quot;actions&quot;&gt;&lt;button class=&quot;btn&quot; id=&quot;translate-tab&quot;&gt;Translate tablature&lt;/button&gt;&lt;button class=&quot;btn small gold&quot; id=&quot;example-tab&quot;&gt;Load example&lt;/button&gt;&lt;button class=&quot;btn small&quot; id=&quot;copy-tab&quot;&gt;Copy result&lt;/button&gt;&lt;/div&gt;&lt;div id=&quot;tab-status&quot; class=&quot;readout&quot; role=&quot;status&quot;&gt;Ready for six numeric tab lines.&lt;/div&gt;&lt;pre class=&quot;output&quot; id=&quot;tab-output&quot; aria-label=&quot;Translated tablature&quot;&gt;Translated notes appear here.&lt;/pre&gt;&lt;div class=&quot;table-scroll&quot;&gt;&lt;table aria-label=&quot;Exact transposed note events&quot;&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Original&lt;/th&gt;&lt;th&gt;Sounding&lt;/th&gt;&lt;th&gt;Coordinates&lt;/th&gt;&lt;th&gt;New fret&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody id=&quot;tab-events&quot;&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p class=&quot;caption&quot;&gt;Only numeric frets are translated in this pilot. Hammer-ons, bends, slides, rhythm, alternate tunings and technique markings require a richer parser. Ambiguous or unsupported input is rejected rather than silently discarded. Repositioning may move a note to a different string to keep its exact transposed pitch playable.&lt;/p&gt;&lt;/section&gt;
+&lt;section class=&quot;panel&quot;&gt;&lt;h2&gt;2. Translate chord symbols&lt;/h2&gt;&lt;p class=&quot;info&quot;&gt;Type a chord progression such as &lt;code&gt;Am Dm E7 Am&lt;/code&gt;, or keep lyrics intact by marking inline chords as &lt;code&gt;[C]Amazing [G]grace&lt;/code&gt;. The result separates the permanent root address from its exact semitone construction, rather than guessing a traditional quality from the spelling alone.&lt;/p&gt;
+&lt;label class=&quot;caption&quot; for=&quot;chord-input&quot;&gt;Chord symbols (space- or bar-separated)&lt;/label&gt;&lt;textarea id=&quot;chord-input&quot; spellcheck=&quot;false&quot; aria-label=&quot;Chord symbol input&quot;&gt;&lt;/textarea&gt;
+&lt;div class=&quot;actions&quot;&gt;&lt;button class=&quot;btn&quot; id=&quot;translate-chords&quot;&gt;Translate chords&lt;/button&gt;&lt;button class=&quot;btn small gold&quot; id=&quot;example-chords&quot;&gt;Load example&lt;/button&gt;&lt;button class=&quot;btn small&quot; id=&quot;copy-chords&quot;&gt;Copy result&lt;/button&gt;&lt;/div&gt;&lt;div id=&quot;chord-status&quot; class=&quot;readout&quot; role=&quot;status&quot;&gt;Choose a collection, then translate chord symbols.&lt;/div&gt;&lt;pre class=&quot;output&quot; id=&quot;chord-output&quot; aria-label=&quot;Chord coordinate descriptions&quot;&gt;Chord descriptions appear here.&lt;/pre&gt;
+&lt;p class=&quot;caption&quot;&gt;Supported basic triads and common extensions are converted to explicit pitch-class constructions. Bracketed chord-over-lyrics input preserves all text outside the chord brackets. Where a chord is a regular diatonic stack, the proposed root-plus-jumps shorthand is shown. Unsupported chord qualities are identified, not invented. This is an experimental translation grammar—not a replacement for all conventional harmonic notation.&lt;/p&gt;&lt;/section&gt;
+&lt;/div&gt;&lt;section class=&quot;panel&quot; style=&quot;margin-top:17px&quot;&gt;&lt;h2&gt;3. The translation rules&lt;/h2&gt;&lt;ol class=&quot;steps&quot;&gt;&lt;li&gt;&lt;strong&gt;Permanent position:&lt;/strong&gt; identify a note&#x27;s location within the selected parent collection, including named ocean positions.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Modal home:&lt;/strong&gt; independently select which permanent location is home. Changing home alone does not move pitches or rename points.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Transpose:&lt;/strong&gt; add the chosen semitone difference to every sounding note and chord root/bass. If “rotate collection too” is selected, the same relative solfa addresses remain valid.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fretboard:&lt;/strong&gt; keep exact pitch and octave, find playable string/fret placements, and display Bass 1 → Bass 2 → Bass 3 → Tenor → Alto → Soprano from top to bottom.&lt;/li&gt;&lt;/ol&gt;&lt;p class=&quot;info&quot;&gt;For fully notated scores, the &lt;a href=&quot;coordinate_bridge.html#phrase-studio&quot;&gt;Performance Studio&lt;/a&gt; now accepts uncompressed MusicXML alongside MIDI. This text translator works locally; your pasted text is not uploaded anywhere.&lt;/p&gt;&lt;/section&gt;
+&lt;div class=&quot;footer&quot;&gt;This laboratory demonstrates reversible pitch/coordinate calculations for the explicitly supported syntax. ASCII tablature by itself does not encode exact note durations; it cannot reconstruct a complete performance. No claims about superior human learning speed are made.&lt;/div&gt;&lt;/main&gt;&lt;script&gt;
+/* Musical Coordinates: explicitly scoped numeric-tab + common chord translator.
+   Deterministic, browser-local, no network or dependencies.
+   Original input stays available; no silent loss of unsupported notation. */
+(function(root,factory){const api=factory();if(typeof module===&#x27;object&#x27;&amp;&amp;module.exports)module.exports=api;if(root)root.MusicalTranslate=api;})(typeof globalThis!==&#x27;undefined&#x27;?globalThis:this,function(){&#x27;use strict&#x27;;
+ const names=[&#x27;Do&#x27;,&#x27;De&#x27;,&#x27;Re&#x27;,&#x27;Ri&#x27;,&#x27;Mi&#x27;,&#x27;Fa&#x27;,&#x27;Fo&#x27;,&#x27;Sol&#x27;,&#x27;Sa&#x27;,&#x27;La&#x27;,&#x27;Li&#x27;,&#x27;Ti&#x27;];
+ const pointNumbers=[&#x27;1&#x27;,&#x27;1.5&#x27;,&#x27;2&#x27;,&#x27;2.5&#x27;,&#x27;3&#x27;,&#x27;4&#x27;,&#x27;4.5&#x27;,&#x27;5&#x27;,&#x27;5.5&#x27;,&#x27;6&#x27;,&#x27;6.5&#x27;,&#x27;7&#x27;];
+ const homeOffsets=[0,2,4,5,7,9,11];
+ const chromatic=[&#x27;A&#x27;,&#x27;A♯&#x27;,&#x27;B&#x27;,&#x27;C&#x27;,&#x27;C♯&#x27;,&#x27;D&#x27;,&#x27;D♯&#x27;,&#x27;E&#x27;,&#x27;F&#x27;,&#x27;F♯&#x27;,&#x27;G&#x27;,&#x27;G♯&#x27;];
+ const standard=[&#x27;C&#x27;,&#x27;C♯&#x27;,&#x27;D&#x27;,&#x27;D♯&#x27;,&#x27;E&#x27;,&#x27;F&#x27;,&#x27;F♯&#x27;,&#x27;G&#x27;,&#x27;G♯&#x27;,&#x27;A&#x27;,&#x27;A♯&#x27;,&#x27;B&#x27;];
+ const stringNames=[&#x27;Bass 1&#x27;,&#x27;Bass 2&#x27;,&#x27;Bass 3&#x27;,&#x27;Tenor&#x27;,&#x27;Alto&#x27;,&#x27;Soprano&#x27;];
+ const stringPitches=[40,45,50,55,59,64]; // E2,A2,D3,G3,B3,E4
+ const stringTuning=[&#x27;E2&#x27;,&#x27;A2&#x27;,&#x27;D3&#x27;,&#x27;G3&#x27;,&#x27;B3&#x27;,&#x27;E4&#x27;];
+ const mod=(x,n)=&gt;((x%n)+n)%n;
+ function targetCollection(o){return o.follow?1+mod(o.collection-1+o.shift,12):o.collection;}
+ function origin(collection){return mod(9+collection-1,12);}
+ function pitchForSlot(i,collection){return mod(origin(collection)+i,12);}
+ function location(pitch,collection){const i=mod(pitch-origin(collection),12);return {slot:i,sol:names[i],number:pointNumbers[i],isOcean:!homeOffsets.includes(i)};}
+ function toName(pc){return standard[mod(pc,12)];}
+ function midiName(midi){return toName(midi)+&#x27; &#x27;+(Math.floor(midi/12)-1);}
+ function withChecks(o){if(!o||!Number.isInteger(o.collection)||o.collection&lt;1||o.collection&gt;12||!Number.isInteger(o.home)||o.home&lt;1||o.home&gt;7||!Number.isInteger(o.shift)||Math.abs(o.shift)&gt;12)throw Error(&#x27;Choose valid collection, home and transposition settings.&#x27;);return o;}
+ function parseTab(raw){if(typeof raw!==&#x27;string&#x27;||raw.length&gt;12000)throw Error(&#x27;Paste at most 12,000 characters of numeric guitar tab.&#x27;);
+  const lines=raw.split(/\r?\n/).filter(s=&gt;s.trim());if(lines.length!==6)throw Error(&#x27;The pilot accepts exactly six guitar tab lines from one system.&#x27;);
+  const rows=lines.map((line,i)=&gt;{const match=line.match(/^\s*([A-Ga-g])\s*\|([^\r\n]*)$/);if(!match)throw Error(`Line ${i+1} must start with a conventional tuning label and | (e.g. e|--0--).`);
+   const body=match[2];if(/[^0-9\s.\-|]/.test(body))throw Error(`Line ${i+1} has tablature technique or text outside numeric frets. This pilot does not silently drop bends, slides, hammer-ons or lyrics.`);
+   if(/\d{3,}/.test(body))throw Error(`Line ${i+1} has a fret number longer than two digits.`);
+   const frets=[...body.matchAll(/\d{1,2}/g)].map(m=&gt;({column:m.index,fret:Number(m[0])}));
+   for(const f of frets)if(f.fret&gt;24)throw Error(&#x27;Fret numbers above 24 are outside this pilot.&#x27;);
+   return {letter:match[1].toUpperCase(),frets,body};
+  });
+  const letters=rows.map(x=&gt;x.letter).join(&#x27;&#x27;);
+  const high=&#x27;EBGDAE&#x27;,low=&#x27;EADGBE&#x27;;
+  if(letters!==high&amp;&amp;letters!==low)throw Error(&#x27;Expected standard tuning: e B G D A E (traditional) or E A D G B e (low E on top). Alternate tunings are not inferred.&#x27;);
+  const events=[];
+  rows.forEach((row,index)=&gt;{const sourceString=letters===high?5-index:index;
+   for(const f of row.frets){const originalMidi=stringPitches[sourceString]+f.fret;events.push({column:f.column,sourceString,sourceFret:f.fret,originalMidi});}
+  });
+  if(!events.length)throw Error(&#x27;No numeric frets were found.&#x27;);
+  if(events.length&gt;1000)throw Error(&#x27;This tab excerpt has more than 1,000 notes.&#x27;);
+  const columns=[...new Set(events.map(e=&gt;e.column))].sort((a,b)=&gt;a-b);
+  return {events,columns,sourceOrder:letters===high?&#x27;traditional&#x27;:&#x27;bass-first&#x27;,sourceWidth:Math.max(...rows.map(r=&gt;r.body.length))};
+ }
+ function placeChord(notes){
+  if(notes.length&gt;6)throw Error(&#x27;More than six simultaneous notes cannot be placed on six guitar strings.&#x27;);
+  let best=null,bestCost=Infinity;
+  const choices=notes.map(n=&gt;{
+   const arr=[];for(let s=0;s&lt;6;s++){const fret=n.midi-stringPitches[s];if(fret&lt;0||fret&gt;24)continue;
+    const cost=(s===n.sourceString?0:10+6*Math.abs(s-n.sourceString))+0.6*Math.abs(fret-n.sourceFret)+Math.max(0,fret-12)*0.2;
+    arr.push({s,fret,cost});}
+   if(!arr.length)throw Error(`The transposed note ${midiName(n.midi)} cannot be played in standard guitar tuning on frets 0–24. Try a smaller transposition or different register.`);
+   return arr.sort((a,b)=&gt;a.cost-b.cost);
+  });
+  function visit(i,occupied,cost,assigned){if(cost&gt;=bestCost)return;if(i===notes.length){bestCost=cost;best=assigned.slice();return;}
+   for(const c of choices[i]){if(occupied.has(c.s))continue;occupied.add(c.s);assigned.push(c);visit(i+1,occupied,cost+c.cost,assigned);assigned.pop();occupied.delete(c.s);}
+  }
+  visit(0,new Set(),0,[]);
+  if(!best)throw Error(&#x27;This transposition creates a chord that cannot be placed on six distinct strings within frets 0–24. No notes were removed.&#x27;);
+  notes.forEach((e,i)=&gt;{e.targetString=best[i].s;e.targetFret=best[i].fret;});
+ }
+ function translateTab(raw,options){const o=withChecks(options),parsed=parseTab(raw),destination=targetCollection(o),events=parsed.events.map(e=&gt;({...e,midi:e.originalMidi+o.shift}));
+  for(const col of parsed.columns)placeChord(events.filter(e=&gt;e.column===col));
+  return {...parsed,events,targetCollection:destination,sourceCollection:o.collection,shift:o.shift,home:o.home,follow:o.follow};
+ }
+ function formatTab(result,mode=&#x27;frets&#x27;){
+  if(![&#x27;frets&#x27;,&#x27;solfa&#x27;,&#x27;numeric&#x27;].includes(mode))throw Error(&#x27;Unknown tab label display.&#x27;);
+  const {events,columns,targetCollection:collection}=result;
+  const vals=events.map(e=&gt;mode===&#x27;frets&#x27;?String(e.targetFret):mode===&#x27;solfa&#x27;?location(e.midi,collection).sol:location(e.midi,collection).number);
+  const w=Math.max(4,...vals.map(s=&gt;s.length+2));
+  const byCol=new Map();events.forEach((e,i)=&gt;byCol.set(`${e.column}:${e.targetString}`,vals[i]));
+  const rows=[];rows.push(`Frame ${result.sourceCollection}:${result.home} → ${result.targetCollection}:${result.home}  | transposition ${result.shift&gt;=0?&#x27;+&#x27;:&#x27;&#x27;}${result.shift} semitones`);
+  rows.push(`View: ${mode===&#x27;frets&#x27;?&#x27;frets on physical strings&#x27;:mode===&#x27;solfa&#x27;?&#x27;permanent solfa / ocean names&#x27;:&#x27;permanent point and ocean numbers&#x27;}`);
+  rows.push(`Columns are symbol order, NOT measured note durations.`);rows.push(&#x27;&#x27;);
+  for(let s=0;s&lt;6;s++){
+   const cells=columns.map(col=&gt;{const txt=byCol.get(`${col}:${s}`);if(!txt)return &#x27;-&#x27;.repeat(w);
+    const extra=w-txt.length;return &#x27;-&#x27;+txt+&#x27;-&#x27;.repeat(Math.max(0,extra-1));});
+   rows.push(`${stringNames[s].padEnd(9)} ${stringTuning[s].padEnd(2)} |${cells.join(&#x27;|&#x27;)}|`);
+  }
+  return rows.join(&#x27;\n&#x27;);
+ }
+ const qualityMap={
+  &#x27;&#x27;:[0,4,7],&#x27;maj&#x27;:[0,4,7],&#x27;M&#x27;:[0,4,7],
+  &#x27;m&#x27;:[0,3,7],&#x27;min&#x27;:[0,3,7],&#x27;-&#x27;:[0,3,7],
+  &#x27;dim&#x27;:[0,3,6],&#x27;o&#x27;:[0,3,6],&#x27;°&#x27;:[0,3,6],
+  &#x27;aug&#x27;:[0,4,8],&#x27;+&#x27;:[0,4,8],
+  &#x27;sus2&#x27;:[0,2,7],&#x27;sus4&#x27;:[0,5,7],
+  &#x27;5&#x27;:[0,7], &#x27;6&#x27;:[0,4,7,9],&#x27;m6&#x27;:[0,3,7,9],
+  &#x27;7&#x27;:[0,4,7,10], &#x27;maj7&#x27;:[0,4,7,11],&#x27;M7&#x27;:[0,4,7,11],&#x27;m7&#x27;:[0,3,7,10],
+  &#x27;mMaj7&#x27;:[0,3,7,11],&#x27;m7b5&#x27;:[0,3,6,10], &#x27;dim7&#x27;:[0,3,6,9],
+  &#x27;add9&#x27;:[0,4,7,14], &#x27;madd9&#x27;:[0,3,7,14], &#x27;9&#x27;:[0,4,7,10,14],
+  &#x27;maj9&#x27;:[0,4,7,11,14], &#x27;m9&#x27;:[0,3,7,10,14],
+  &#x27;11&#x27;:[0,4,7,10,14,17], &#x27;13&#x27;:[0,4,7,10,14,17,21]
+ };
+ const pitchByLetter={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
+ function chordRootPC(letter,alter){return mod(pitchByLetter[letter.toUpperCase()]+(alter===&#x27;#&#x27;?1:alter===&#x27;b&#x27;?-1:0),12);}
+ function parseChordSymbol(str){const m=str.match(/^([A-Ga-g])([#b]?)([^/]*?)(?:\/([A-Ga-g])([#b]?))?$/);if(!m)throw Error(`Could not recognize the chord symbol “${str}”.`);
+  const suffix=m[3];if(!Object.prototype.hasOwnProperty.call(qualityMap,suffix))throw Error(`The chord quality “${suffix}” in “${str}” is not supported yet. The original chord was not approximated.`);
+  return {original:str,root:chordRootPC(m[1],m[2]),bass:m[4]?chordRootPC(m[4],m[5]):null,quality:suffix,intervals:qualityMap[suffix].slice()};
+ }
+ function regularStack(rootPC,intervals,collection){const r=location(rootPC,collection);if(r.isOcean||intervals.length&lt;3||intervals.length&gt;4)return null;
+  const idx=homeOffsets.indexOf(r.slot),set=intervals.map(n=&gt;mod(rootPC+n,12)).sort((a,b)=&gt;a-b);
+  const expected=Array.from({length:intervals.length},(_,i)=&gt;pitchForSlot(homeOffsets[(idx+2*i)%7],collection)).sort((a,b)=&gt;a-b);
+  return set.every((v,i)=&gt;v===expected[i])?`${idx+1}${intervals.length-1}`:null;
+ }
+ function translateChords(raw,options){const o=withChecks(options);if(typeof raw!==&#x27;string&#x27;||raw.length&gt;5000)throw Error(&#x27;Paste no more than 5,000 characters of chord symbols.&#x27;);
+  // Bracketed chord-over-lyrics input is reversible at the text level: all non-chord text is copied exactly.
+  const bracketed=/\[[^\]\r\n]+\]/.test(raw);
+  const symbols=bracketed?[...raw.matchAll(/\[([^\]\r\n]+)\]/g)].map(m=&gt;m[1]):raw.replace(/\|/g,&#x27; &#x27;).trim().split(/\s+/).filter(Boolean);
+  if(!symbols.length)throw Error(&#x27;Enter chord symbols or bracketed chord-over-lyrics text such as [C]Amazing [G]grace.&#x27;);
+  if(symbols.length&gt;100)throw Error(&#x27;Translate up to 100 chord symbols at a time.&#x27;);
+  const dest=targetCollection(o),chords=symbols.map(parseChordSymbol),lines=[];
+  const explain=chord=&gt;{const root=mod(chord.root+o.shift,12),bass=chord.bass===null?null:mod(chord.bass+o.shift,12);
+    const loc=location(root,dest),bLoc=bass===null?null:location(bass,dest);
+    const symbol=`${toName(root)}${chord.quality}${bass===null?&#x27;&#x27;:&#x27;/&#x27;+toName(bass)}`;
+    const semitones=chord.intervals.map(i=&gt;`${i&gt;=0?&#x27;+&#x27;:&#x27;&#x27;}${i}`).join(&#x27;, &#x27;),stack=regularStack(root,chord.intervals,dest);
+    return {root,bass,loc,bLoc,symbol,semitones,stack};};
+  lines.push(`Source ${o.collection}:${o.home} → Destination ${dest}:${o.home}; transpose ${o.shift&gt;=0?&#x27;+&#x27;:&#x27;&#x27;}${o.shift} semitones`);
+  lines.push(&#x27;Root = permanent point/ocean. Construction = semitones above that root.&#x27;);lines.push(&#x27;&#x27;);
+  if(bracketed){
+    let offset=0;const replaced=raw.replace(/\[([^\]\r\n]+)\]/g,(_,part)=&gt;{const chord=chords[offset++],x=explain(chord);return &#x27;[&#x27;+x.loc.sol+(x.stack?&#x27; &#x27;+x.stack:&#x27;&#x27;)+&#x27;]&#x27;;});
+    lines.push(&#x27;CHORDS OVER LYRICS · unchanged lyric text outside brackets:&#x27;);lines.push(replaced);lines.push(&#x27;&#x27;);lines.push(&#x27;EXACT CONSTRUCTION OF EACH BRACKET:&#x27;);
+  }
+  for(const chord of chords){const x=explain(chord);
+   lines.push(`${chord.original.padEnd(9)} → ${x.symbol.padEnd(9)}  ${x.loc.sol} [${x.loc.number}]${x.bLoc?&#x27; / &#x27;+x.bLoc.sol+&#x27; [&#x27;+x.bLoc.number+&#x27;]&#x27;:&#x27;&#x27;}`);
+   lines.push(`            construction [${x.semitones}]${x.stack?&#x27; · regular diatonic stack &#x27;+x.stack:&#x27;&#x27;}`);
+  }
+  lines.push(&#x27;&#x27;);lines.push(&#x27;Stack shorthand is a defined pilot: root-address + number of +2 point jumps.&#x27;);
+  return {chords,lines,targetCollection:dest,bracketed};
+ }
+ return {names,pointNumbers,homeOffsets,chromatic,stringNames,stringTuning,stringPitches,location,toName,midiName,pitchForSlot,targetCollection,parseTab,translateTab,formatTab,parseChordSymbol,translateChords,regularStack};
+});
+
+&lt;/script&gt;&lt;script&gt;
+(()=&gt;{&#x27;use strict&#x27;;const $=id=&gt;document.getElementById(id), api=window.MusicalTranslate;
+const homeNames=[&#x27;Ionian&#x27;,&#x27;Dorian&#x27;,&#x27;Phrygian&#x27;,&#x27;Lydian&#x27;,&#x27;Mixolydian&#x27;,&#x27;Aeolian&#x27;,&#x27;Locrian&#x27;];
+for(let i=1;i&lt;=12;i++){const opt=new Option(`${i} · ${api.chromatic[(i-1)%12]}`,String(i));$(&#x27;collection&#x27;).append(opt)}
+for(let i=1;i&lt;=7;i++)$(&#x27;home&#x27;).append(new Option(`${i} · ${api.names[api.homeOffsets[i-1]]} / ${homeNames[i-1]}`,String(i)));
+for(let s=-12;s&lt;=12;s++)$(&#x27;transpose&#x27;).append(new Option(`${s&gt;0?&#x27;+&#x27;:&#x27;&#x27;}${s} semitones`,String(s)));
+$(&#x27;collection&#x27;).value=&#x27;4&#x27;;$(&#x27;home&#x27;).value=&#x27;6&#x27;;$(&#x27;transpose&#x27;).value=&#x27;0&#x27;;
+const tabExample=&#x27;e|--------0--------3-----|\nB|------1--------0-------|\nG|----0--------0---------|\nD|--2--------0-----------|\nA|3--------2-------------|\nE|-----------------------|&#x27;;
+const chordExample=&#x27;C | G/B | Am | Fmaj7 | Dm7 | G7 | C&#x27;;
+function options(){return {collection:Number($(&#x27;collection&#x27;).value),home:Number($(&#x27;home&#x27;).value),shift:Number($(&#x27;transpose&#x27;).value),follow:$(&#x27;follow&#x27;).checked};}
+function frame(){const o=options(),target=api.targetCollection(o);const from=api.chromatic[o.collection-1],to=api.chromatic[target-1];
+ $(&#x27;frame-description&#x27;).innerHTML=`Source &lt;strong&gt;${o.collection}:${o.home}&lt;/strong&gt; (${from} collection) → Destination &lt;strong&gt;${target}:${o.home}&lt;/strong&gt; (${to} collection). Sounding pitches ${o.shift===0?&#x27;stay fixed&#x27;:`move ${o.shift&gt;0?&#x27;+&#x27;:&#x27;&#x27;}${o.shift} semitone(s)`}. ${o.follow?&#x27;Collection follows the transposition: relative coordinate labels stay stable.&#x27;:&#x27;Collection is held fixed: transformed notes may occupy different permanent positions.&#x27;}`;
+ const key=$(&#x27;note-key&#x27;);key.replaceChildren();for(let i=0;i&lt;12;i++){const slot=document.createElement(&#x27;span&#x27;);const pitch=api.pitchForSlot(i,target);slot.className=api.pointNumbers[i].includes(&#x27;.&#x27;)?&#x27;ocean&#x27;:&#x27;&#x27;;slot.textContent=api.names[i];const sm=document.createElement(&#x27;small&#x27;);sm.textContent=`${api.pointNumbers[i]} · ${api.toName(pitch)}`;slot.append(sm);key.append(slot);}
+ }
+function displayTab(){try{const obj=api.translateTab($(&#x27;tab-input&#x27;).value,options()), mode=$(&#x27;tab-view&#x27;).value;const out=api.formatTab(obj,mode);$(&#x27;tab-output&#x27;).textContent=out;
+ const rows=$(&#x27;tab-events&#x27;);rows.replaceChildren();for(const event of obj.events.slice(0,180)){const tr=document.createElement(&#x27;tr&#x27;);const cells=[`${api.stringNames[event.sourceString]} ${event.sourceFret} · ${api.midiName(event.originalMidi)}`,api.midiName(event.midi),`${api.location(event.midi,obj.targetCollection).sol} (${api.location(event.midi,obj.targetCollection).number})`,`${api.stringNames[event.targetString]} · ${event.targetFret}`];for(const c of cells){const td=document.createElement(&#x27;td&#x27;);td.textContent=c;tr.append(td);}rows.append(tr);}
+ $(&#x27;tab-status&#x27;).className=&#x27;readout good&#x27;;$(&#x27;tab-status&#x27;).textContent=`${obj.events.length} notes translated into ${obj.columns.length} symbol columns. Exact MIDI pitches were preserved after transposition. Output is ordered Bass 1 → Soprano.`;
+ }catch(e){$(&#x27;tab-status&#x27;).className=&#x27;readout error&#x27;;$(&#x27;tab-status&#x27;).textContent=e.message;$(&#x27;tab-output&#x27;).textContent=&#x27;No partial translation was produced.&#x27;;$(&#x27;tab-events&#x27;).replaceChildren();}}
+function displayChords(){try{const result=api.translateChords($(&#x27;chord-input&#x27;).value,options());$(&#x27;chord-output&#x27;).textContent=result.lines.join(&#x27;\n&#x27;);$(&#x27;chord-status&#x27;).className=&#x27;readout good&#x27;;$(&#x27;chord-status&#x27;).textContent=`${result.chords.length} chord symbol(s) recognized. Exact construction intervals and coordinate roots displayed.`;
+ }catch(e){$(&#x27;chord-status&#x27;).className=&#x27;readout error&#x27;;$(&#x27;chord-status&#x27;).textContent=e.message;$(&#x27;chord-output&#x27;).textContent=&#x27;No partial translation was produced.&#x27;;}}
+for(const id of [&#x27;collection&#x27;,&#x27;home&#x27;,&#x27;transpose&#x27;,&#x27;follow&#x27;,&#x27;tab-view&#x27;])$(id).addEventListener(&#x27;change&#x27;,()=&gt;{frame();if($(&#x27;tab-input&#x27;).value.trim())displayTab();if($(&#x27;chord-input&#x27;).value.trim())displayChords();});
+$(&#x27;translate-tab&#x27;).addEventListener(&#x27;click&#x27;,displayTab);$(&#x27;translate-chords&#x27;).addEventListener(&#x27;click&#x27;,displayChords);
+$(&#x27;example-tab&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;{$(&#x27;tab-input&#x27;).value=tabExample;displayTab();});$(&#x27;example-chords&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;{$(&#x27;chord-input&#x27;).value=chordExample;displayChords();});
+async function copy(text){if(navigator.clipboard?.writeText){try{await navigator.clipboard.writeText(text);return;}catch(_){}}const ta=document.createElement(&#x27;textarea&#x27;);ta.value=text;document.body.append(ta);ta.select();document.execCommand(&#x27;copy&#x27;);ta.remove();}
+$(&#x27;copy-tab&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;copy($(&#x27;tab-output&#x27;).textContent));$(&#x27;copy-chords&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;copy($(&#x27;chord-output&#x27;).textContent));
+$(&#x27;tab-input&#x27;).value=tabExample;$(&#x27;chord-input&#x27;).value=chordExample;frame();displayTab();displayChords();
+})();
+&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+" loading="lazy" allow="autoplay" scrolling="yes"></iframe>
+  <a class="standalone-link" href="translation_lab.html" target="_blank" rel="noopener noreferrer">Open the standalone translator in a new tab</a>
+  <a class="close-inline" href="#translation">Return to the translation overview ↑</a>
 </section>
 
 <section id="coordinate-bridge" class="feature-section" aria-labelledby="bridge-main-title">
@@ -211,16 +868,16 @@ const W=1000,H=640,CX=500,CY=323,R=149,TAU=2*Math.PI;
 const chroma=[&#x27;A&#x27;,&#x27;A♯&#x27;,&#x27;B&#x27;,&#x27;C&#x27;,&#x27;C♯&#x27;,&#x27;D&#x27;,&#x27;D♯&#x27;,&#x27;E&#x27;,&#x27;F&#x27;,&#x27;F♯&#x27;,&#x27;G&#x27;,&#x27;G♯&#x27;];
 const regions=[
  {sol:&#x27;Do&#x27;,code:&#x27;1D&#x27;,mode:&#x27;Ionian&#x27;,color:&#x27;#91ef14&#x27;},
- {sol:&#x27;1.5&#x27;,code:&#x27;1.5&#x27;,mode:&#x27;Ocean · Do–Re&#x27;,color:&#x27;#566274&#x27;},
+ {sol:&#x27;De&#x27;,code:&#x27;1.5&#x27;,mode:&#x27;Ocean · Do–Re&#x27;,color:&#x27;#566274&#x27;},
  {sol:&#x27;Re&#x27;,code:&#x27;2R&#x27;,mode:&#x27;Dorian&#x27;,color:&#x27;#0de09b&#x27;},
- {sol:&#x27;2.5&#x27;,code:&#x27;2.5&#x27;,mode:&#x27;Ocean · Re–Mi&#x27;,color:&#x27;#566274&#x27;},
+ {sol:&#x27;Ri&#x27;,code:&#x27;2.5&#x27;,mode:&#x27;Ocean · Re–Mi&#x27;,color:&#x27;#566274&#x27;},
  {sol:&#x27;Mi&#x27;,code:&#x27;3M&#x27;,mode:&#x27;Phrygian&#x27;,color:&#x27;#138ef7&#x27;},
  {sol:&#x27;Fa&#x27;,code:&#x27;4F&#x27;,mode:&#x27;Lydian&#x27;,color:&#x27;#2635ef&#x27;},
- {sol:&#x27;4.5&#x27;,code:&#x27;4.5&#x27;,mode:&#x27;Ocean · Fa–Sol&#x27;,color:&#x27;#566274&#x27;},
+ {sol:&#x27;Fo&#x27;,code:&#x27;4.5&#x27;,mode:&#x27;Ocean · Fa–Sol&#x27;,color:&#x27;#566274&#x27;},
  {sol:&#x27;Sol&#x27;,code:&#x27;5S&#x27;,mode:&#x27;Mixolydian&#x27;,color:&#x27;#ec28d1&#x27;},
- {sol:&#x27;5.5&#x27;,code:&#x27;5.5&#x27;,mode:&#x27;Ocean · Sol–La&#x27;,color:&#x27;#566274&#x27;},
+ {sol:&#x27;Sa&#x27;,code:&#x27;5.5&#x27;,mode:&#x27;Ocean · Sol–La&#x27;,color:&#x27;#566274&#x27;},
  {sol:&#x27;La&#x27;,code:&#x27;6L&#x27;,mode:&#x27;Aeolian&#x27;,color:&#x27;#f1362e&#x27;},
- {sol:&#x27;6.5&#x27;,code:&#x27;6.5&#x27;,mode:&#x27;Ocean · La–Ti&#x27;,color:&#x27;#566274&#x27;},
+ {sol:&#x27;Li&#x27;,code:&#x27;6.5&#x27;,mode:&#x27;Ocean · La–Ti&#x27;,color:&#x27;#566274&#x27;},
  {sol:&#x27;Ti&#x27;,code:&#x27;7T&#x27;,mode:&#x27;Locrian&#x27;,color:&#x27;#f3df1a&#x27;}
 ];
 const shellCols={2:&#x27;#6884b1&#x27;,3:&#x27;#54b7cf&#x27;,4:&#x27;#a1e5ee&#x27;,5:&#x27;#e0b5fa&#x27;,6:&#x27;#ffc47b&#x27;};

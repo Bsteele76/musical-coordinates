@@ -1,0 +1,173 @@
+{
+  "schema": "musical-coordinates.notation-editor.v1",
+  "title": "Five-column guitar example (editable)",
+  "globalFrame": {
+    "collection": 4,
+    "home": 4
+  },
+  "sectionFrames": {},
+  "columns": [
+    {
+      "id": "intro-1",
+      "section": "Intro",
+      "beat": 0,
+      "frame": {
+        "collection": 9,
+        "home": 4
+      },
+      "standardChord": "F",
+      "constructionCode": "y034",
+      "notes": [
+        {
+          "string": 1,
+          "fret": 1,
+          "duration": 1,
+          "frame": {
+            "collection": 4,
+            "home": 2
+          }
+        },
+        {
+          "string": 2,
+          "fret": 9,
+          "duration": 1,
+          "frame": null
+        },
+        {
+          "string": 3,
+          "fret": 5,
+          "duration": 1,
+          "frame": null
+        }
+      ]
+    },
+    {
+      "id": "intro-2",
+      "section": "",
+      "beat": 1,
+      "frame": {
+        "collection": 9,
+        "home": 4
+      },
+      "standardChord": "Bb",
+      "constructionCode": "a#/y034",
+      "notes": [
+        {
+          "string": 2,
+          "fret": 8,
+          "duration": 1,
+          "frame": null
+        },
+        {
+          "string": 3,
+          "fret": 9,
+          "duration": 1,
+          "frame": null
+        },
+        {
+          "string": 4,
+          "fret": 6,
+          "duration": 1,
+          "frame": null
+        }
+      ]
+    },
+    {
+      "id": "intro-3",
+      "section": "",
+      "beat": 2,
+      "frame": {
+        "collection": 4,
+        "home": 4
+      },
+      "standardChord": "C",
+      "constructionCode": "y034",
+      "notes": [
+        {
+          "string": 2,
+          "fret": 8,
+          "duration": 1,
+          "frame": null
+        },
+        {
+          "string": 3,
+          "fret": 9,
+          "duration": 1,
+          "frame": null
+        },
+        {
+          "string": 4,
+          "fret": 6,
+          "duration": 1,
+          "frame": null
+        }
+      ]
+    },
+    {
+      "id": "intro-4",
+      "section": "Turn",
+      "beat": 3,
+      "frame": {
+        "collection": 11,
+        "home": 4
+      },
+      "standardChord": "G",
+      "constructionCode": "i/y034",
+      "notes": [
+        {
+          "string": 2,
+          "fret": 10,
+          "duration": 1,
+          "frame": null
+        },
+        {
+          "string": 3,
+          "fret": 11,
+          "duration": 1,
+          "frame": null
+        },
+        {
+          "string": 4,
+          "fret": 8,
+          "duration": 1,
+          "frame": null
+        }
+      ]
+    },
+    {
+      "id": "intro-5",
+      "section": "",
+      "beat": 4,
+      "frame": {
+        "collection": 11,
+        "home": 4
+      },
+      "standardChord": "G",
+      "constructionCode": "y034",
+      "notes": [
+        {
+          "string": 2,
+          "fret": 10,
+          "duration": 1,
+          "frame": null
+        },
+        {
+          "string": 3,
+          "fret": 11,
+          "duration": 1,
+          "frame": null
+        },
+        {
+          "string": 4,
+          "fret": 8,
+          "duration": 1,
+          "frame": null
+        }
+      ]
+    }
+  ],
+  "sourceTab": null,
+  "sourceChordText": null,
+  "timingBasis": "symbolic beats (example)",
+  "history": []
+}
