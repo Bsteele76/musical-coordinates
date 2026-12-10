@@ -1,0 +1,9 @@
+{
+  "application": "Musical Coordinates",
+  "version": "1.0.0",
+  "schema": "musical-coordinates.notation-editor.v1",
+  "research_checkpoint": "v0.21",
+  "distribution": "static-browser-application",
+  "release_url": "https://github.com/Bsteele76/musical-coordinates/releases",
+  "note": "GitHub release availability is determined by repository tags and release assets; website publication alone does not create a release."
+}
