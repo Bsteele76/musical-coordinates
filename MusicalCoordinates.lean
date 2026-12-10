@@ -15,3 +15,5 @@ import MusicalCoordinates.CompactConstruction
 import MusicalCoordinates.PassageFrames
 import MusicalCoordinates.IndependentFrames
 import MusicalCoordinates.RealPassageReductions
+
+import MusicalCoordinates.RegisteredEvents

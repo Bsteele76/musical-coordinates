@@ -1,0 +1,135 @@
+{
+  "version": "v0.16 research candidate",
+  "scope": "lossless for the defined registered-note fields, not complete score or MIDI semantic preservation",
+  "corpus": "one 4-bar v0.15 ABC melody excerpt plus four authored illustrative event passages",
+  "total_note_events": 78,
+  "cases": {
+    "ode_to_joy_4_bars": {
+      "notes": 15,
+      "simultaneous_repeated_pitch_pairs": 0,
+      "schemes": {
+        "coordinate": {
+          "characters": 346,
+          "roundtrip": true
+        },
+        "modal_relative": {
+          "characters": 346,
+          "roundtrip": true
+        },
+        "absolute_midi": {
+          "characters": 331,
+          "roundtrip": true
+        }
+      },
+      "coordinate_minus_absolute_chars": 15,
+      "coordinate_percent_more_than_absolute": 4.532,
+      "midi_projection_bytes": 153
+    },
+    "authored_three_voice_polyphony": {
+      "notes": 24,
+      "simultaneous_repeated_pitch_pairs": 0,
+      "schemes": {
+        "coordinate": {
+          "characters": 573,
+          "roundtrip": true
+        },
+        "modal_relative": {
+          "characters": 573,
+          "roundtrip": true
+        },
+        "absolute_midi": {
+          "characters": 546,
+          "roundtrip": true
+        }
+      },
+      "coordinate_minus_absolute_chars": 27,
+      "coordinate_percent_more_than_absolute": 4.945,
+      "midi_projection_bytes": 225
+    },
+    "repeated_identical_pitch": {
+      "notes": 4,
+      "simultaneous_repeated_pitch_pairs": 1,
+      "schemes": {
+        "coordinate": {
+          "characters": 89,
+          "roundtrip": true
+        },
+        "modal_relative": {
+          "characters": 89,
+          "roundtrip": true
+        },
+        "absolute_midi": {
+          "characters": 85,
+          "roundtrip": true
+        }
+      },
+      "coordinate_minus_absolute_chars": 4,
+      "coordinate_percent_more_than_absolute": 4.706,
+      "midi_projection_bytes": 65
+    },
+    "registered_boundaries": {
+      "notes": 11,
+      "simultaneous_repeated_pitch_pairs": 0,
+      "schemes": {
+        "coordinate": {
+          "characters": 284,
+          "roundtrip": true
+        },
+        "modal_relative": {
+          "characters": 284,
+          "roundtrip": true
+        },
+        "absolute_midi": {
+          "characters": 270,
+          "roundtrip": true
+        }
+      },
+      "coordinate_minus_absolute_chars": 14,
+      "coordinate_percent_more_than_absolute": 5.185,
+      "midi_projection_bytes": 121
+    },
+    "stable_frame_24": {
+      "notes": 24,
+      "simultaneous_repeated_pitch_pairs": 0,
+      "schemes": {
+        "coordinate": {
+          "characters": 562,
+          "roundtrip": true
+        },
+        "modal_relative": {
+          "characters": 562,
+          "roundtrip": true
+        },
+        "absolute_midi": {
+          "characters": 538,
+          "roundtrip": true
+        }
+      },
+      "coordinate_minus_absolute_chars": 24,
+      "coordinate_percent_more_than_absolute": 4.461,
+      "midi_projection_bytes": 225
+    }
+  },
+  "scheme_fields": [
+    "note_id",
+    "onset_tick",
+    "duration_ticks",
+    "voice",
+    "channel",
+    "velocity",
+    "midi_pitch",
+    "collection",
+    "modal_center",
+    "source_point"
+  ],
+  "comparison": "three canonical text encodings retain identical fields; MIDI bytes are a lossy projection, not an equal-information competitor",
+  "limitations": [
+    "The MIDI file exporter is valid SMF format 0 but omits context, source point, ID, and voice; it is not equal-information.",
+    "MIDI velocity does not encode articulation, tempo changes, expression, pitch bend or sound synthesis.",
+    "The v0.15 melody source is converted to fixed registered notes only for the four-bar score excerpt; the complete printed score is not reconstructed.",
+    "Four multi-voice or boundary passages were authored for testing and are not real-song transcriptions.",
+    "Lean proves typed packet transport for this richer payload, not the Python text codec, MIDI exporter, or numeric character comparisons.",
+    "No claim of universal compression advantage, human learning improvement, or musical superiority is established."
+  ],
+  "lean": "candidate until GitHub verification"
+}
