@@ -1,0 +1,131 @@
+{
+  "version": "0.20",
+  "source_work_count": 1,
+  "source_type": "independently published four-part chorale; published LilyPond source manually normalized",
+  "score_context_metadata": "key in source score; mode and construction source chosen for model; pivot case is artificial",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach_-_BWV_269_-_Aus_meines_Herzens_Grunde.pdf",
+  "limits": [
+    "not original MusicXML",
+    "not lossless for engraving, repeats, fermatas, or articulation",
+    "only one independently published work in this pilot",
+    "manual source transcription needs independent note-by-note audit"
+  ],
+  "cases": {
+    "A": {
+      "events": 77,
+      "voices": 4,
+      "events_per_voice": {
+        "Soprano": 16,
+        "Alto": 19,
+        "Tenor": 22,
+        "Bass": 20
+      },
+      "simultaneous_cross_voice_overlap_events": 57,
+      "different_voice_same_pitch_onset_pairs": 1,
+      "chars": {
+        "absolute_midi": 1749,
+        "coordinate": 1833,
+        "modal_relative": 1833,
+        "voice_delta_absolute": 1742,
+        "voice_delta_coordinate": 1747,
+        "voice_delta_modal_relative": 1747,
+        "compact_json_absolute": 2132
+      },
+      "coordinates_voice_delta_savings_percent": 4.692,
+      "delta_absolute_vs_delta_coordinate_chars": -5,
+      "point_lookups": {
+        "diatonic_point_lookups": 77,
+        "permanent_point_to_degree_conversions_if_ordinal_table": 77,
+        "optimized_conventional_shared_map_ties": 77
+      }
+    },
+    "B": {
+      "events": 146,
+      "voices": 4,
+      "events_per_voice": {
+        "Soprano": 30,
+        "Alto": 39,
+        "Tenor": 37,
+        "Bass": 40
+      },
+      "simultaneous_cross_voice_overlap_events": 108,
+      "different_voice_same_pitch_onset_pairs": 0,
+      "chars": {
+        "absolute_midi": 3456,
+        "coordinate": 3617,
+        "modal_relative": 3617,
+        "voice_delta_absolute": 3438,
+        "voice_delta_coordinate": 3442,
+        "voice_delta_modal_relative": 3442,
+        "compact_json_absolute": 4184
+      },
+      "coordinates_voice_delta_savings_percent": 4.838,
+      "delta_absolute_vs_delta_coordinate_chars": -4,
+      "point_lookups": {
+        "diatonic_point_lookups": 145,
+        "permanent_point_to_degree_conversions_if_ordinal_table": 145,
+        "chromatic_outsiders": 1,
+        "optimized_conventional_shared_map_ties": 145
+      }
+    },
+    "full": {
+      "events": 223,
+      "voices": 4,
+      "events_per_voice": {
+        "Soprano": 46,
+        "Alto": 58,
+        "Tenor": 59,
+        "Bass": 60
+      },
+      "simultaneous_cross_voice_overlap_events": 165,
+      "different_voice_same_pitch_onset_pairs": 1,
+      "chars": {
+        "absolute_midi": 5378,
+        "coordinate": 5623,
+        "modal_relative": 5623,
+        "voice_delta_absolute": 5352,
+        "voice_delta_coordinate": 5357,
+        "voice_delta_modal_relative": 5357,
+        "compact_json_absolute": 6491
+      },
+      "coordinates_voice_delta_savings_percent": 4.731,
+      "delta_absolute_vs_delta_coordinate_chars": -5,
+      "point_lookups": {
+        "diatonic_point_lookups": 222,
+        "permanent_point_to_degree_conversions_if_ordinal_table": 222,
+        "chromatic_outsiders": 1,
+        "optimized_conventional_shared_map_ties": 222
+      }
+    },
+    "full_with_analyst_modal_pivots": {
+      "events": 223,
+      "voices": 4,
+      "events_per_voice": {
+        "Soprano": 46,
+        "Alto": 58,
+        "Tenor": 59,
+        "Bass": 60
+      },
+      "simultaneous_cross_voice_overlap_events": 165,
+      "different_voice_same_pitch_onset_pairs": 1,
+      "chars": {
+        "absolute_midi": 5418,
+        "coordinate": 5663,
+        "modal_relative": 5673,
+        "voice_delta_absolute": 5392,
+        "voice_delta_coordinate": 5397,
+        "voice_delta_modal_relative": 5397,
+        "compact_json_absolute": 6491
+      },
+      "coordinates_voice_delta_savings_percent": 4.697,
+      "delta_absolute_vs_delta_coordinate_chars": -5,
+      "point_lookups": {
+        "diatonic_point_lookups": 222,
+        "permanent_point_to_degree_conversions_if_ordinal_table": 222,
+        "same_note_collection_different_center_reuses": 148,
+        "chromatic_outsiders": 1,
+        "optimized_conventional_shared_map_ties": 222
+      }
+    }
+  }
+}

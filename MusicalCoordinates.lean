@@ -23,3 +23,5 @@ import MusicalCoordinates.PermanentAddressReuse
 import MusicalCoordinates.VoiceRelativeReuse
 
 import MusicalCoordinates.LongFormBenchmarks
+
+import MusicalCoordinates.PublishedPolyphony
