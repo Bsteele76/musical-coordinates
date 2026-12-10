@@ -17,3 +17,5 @@ import MusicalCoordinates.IndependentFrames
 import MusicalCoordinates.RealPassageReductions
 
 import MusicalCoordinates.RegisteredEvents
+
+import MusicalCoordinates.PermanentAddressReuse

@@ -1,0 +1,218 @@
+{
+  "version": "v0.17 knowledge reuse and modal identification candidate",
+  "status": "Python-verified finite experiment; Lean candidate pending GitHub verification",
+  "point_convention": "0..6 internal maps user permanent points 1..7; center is separately selected",
+  "modality": "tonic assumed for discovery probes; no absolute collection orientation is inferred",
+  "candidate_evidence": {
+    "major_third_degree": [
+      "Ionian",
+      "Lydian",
+      "Mixolydian"
+    ],
+    "minor_third_degree": [
+      "Dorian",
+      "Phrygian",
+      "Aeolian",
+      "Locrian"
+    ],
+    "minor_third_plus_perfect_fifth": [
+      "Dorian",
+      "Phrygian",
+      "Aeolian"
+    ],
+    "minor_third_plus_diminished_fifth": [
+      "Locrian"
+    ]
+  },
+  "semantic_checks": {
+    "modal_signatures": [
+      [
+        0,
+        2,
+        4,
+        5,
+        7,
+        9,
+        11
+      ],
+      [
+        0,
+        2,
+        3,
+        5,
+        7,
+        9,
+        10
+      ],
+      [
+        0,
+        1,
+        3,
+        5,
+        7,
+        8,
+        10
+      ],
+      [
+        0,
+        2,
+        4,
+        6,
+        7,
+        9,
+        11
+      ],
+      [
+        0,
+        2,
+        4,
+        5,
+        7,
+        9,
+        10
+      ],
+      [
+        0,
+        2,
+        3,
+        5,
+        7,
+        8,
+        10
+      ],
+      [
+        0,
+        1,
+        3,
+        5,
+        6,
+        8,
+        10
+      ]
+    ],
+    "all_mode_degree_lookup_agreement": 49,
+    "two_template_patch_replacements": [
+      {},
+      {
+        "5": 1
+      },
+      {
+        "1": -1
+      },
+      {
+        "3": 1
+      },
+      {
+        "6": -1
+      },
+      {},
+      {
+        "1": -1,
+        "4": -1
+      }
+    ],
+    "patch_alteration_count": 6
+  },
+  "storage_model": {
+    "seven_materialized_maps_records": 49,
+    "permanent_quality_map_records": 7,
+    "major_minor_template_offset_entries": 14,
+    "major_minor_patch_entries": 6,
+    "major_minor_template_selector_entries": 7,
+    "note": "49 vs 7 concerns this model of direct lookup records; two-template counts are not byte-equivalent. All optimized schemes may reuse a shared map."
+  },
+  "workloads": {
+    "directed_center_changes": 42,
+    "roots_examined_per_change": 7,
+    "query_count_per_input_kind": 294,
+    "materialized_relabel_events": 294,
+    "stable_point_relabel_events": 0,
+    "seven_map_pointer_switches_possible": 42,
+    "point_input": {
+      "permanent": {
+        "reads": 294,
+        "conversions": 0,
+        "template_reads": 0,
+        "patch_checks": 0,
+        "interval_calculations": 0,
+        "quality_classifications": 0,
+        "lookups": 294
+      },
+      "seven_maps": {
+        "reads": 294,
+        "conversions": 294,
+        "template_reads": 0,
+        "patch_checks": 0,
+        "interval_calculations": 0,
+        "quality_classifications": 0,
+        "lookups": 294
+      },
+      "major_minor_patch": {
+        "reads": 0,
+        "conversions": 294,
+        "template_reads": 882,
+        "patch_checks": 882,
+        "interval_calculations": 588,
+        "quality_classifications": 294,
+        "lookups": 294
+      },
+      "optimized_shared": {
+        "reads": 294,
+        "conversions": 0,
+        "template_reads": 0,
+        "patch_checks": 0,
+        "interval_calculations": 0,
+        "quality_classifications": 0,
+        "lookups": 294
+      }
+    },
+    "degree_input": {
+      "permanent": {
+        "reads": 294,
+        "conversions": 294,
+        "template_reads": 0,
+        "patch_checks": 0,
+        "interval_calculations": 0,
+        "quality_classifications": 0,
+        "lookups": 294
+      },
+      "seven_maps": {
+        "reads": 294,
+        "conversions": 0,
+        "template_reads": 0,
+        "patch_checks": 0,
+        "interval_calculations": 0,
+        "quality_classifications": 0,
+        "lookups": 294
+      },
+      "major_minor_patch": {
+        "reads": 0,
+        "conversions": 294,
+        "template_reads": 882,
+        "patch_checks": 882,
+        "interval_calculations": 588,
+        "quality_classifications": 294,
+        "lookups": 294
+      },
+      "optimized_shared": {
+        "reads": 294,
+        "conversions": 294,
+        "template_reads": 0,
+        "patch_checks": 0,
+        "interval_calculations": 0,
+        "quality_classifications": 0,
+        "lookups": 294
+      }
+    }
+  },
+  "limits": [
+    "All 294 lookups in the controlled workload are synthetic, not real performance observations.",
+    "An optimized tonic-relative system can hold a permanent map internally and tie direct point access.",
+    "We do not claim traditional musicians store 49 separate maps or perform 294 physical rewrites.",
+    "Primitive counts follow a declared algorithm; alternative caching/vectorized lookup can change them.",
+    "Candidate elimination assumes tonic is selected and diatonic degree of evidence is known; raw audio may be ambiguous.",
+    "A collection transposition is not identifiable from relative intervals alone.",
+    "Seven-mode scale rotation and chord-quality proofs concern 12-TET diatonic parent collections.",
+    "Lean proves only explicitly coded finite and algebraic properties, not the Python benchmark or human cognitive cost."
+  ]
+}
