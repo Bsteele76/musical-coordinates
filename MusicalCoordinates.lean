@@ -21,3 +21,5 @@ import MusicalCoordinates.RegisteredEvents
 import MusicalCoordinates.PermanentAddressReuse
 
 import MusicalCoordinates.VoiceRelativeReuse
+
+import MusicalCoordinates.LongFormBenchmarks

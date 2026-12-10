@@ -1,0 +1,273 @@
+{
+  "version": "0.19 research candidate",
+  "semantics": "ten exact v0.16 registered note fields; analytical frames and source tags explicitly supplied",
+  "source_examples": [
+    "ode_to_joy_16_bars",
+    "amazing_grace_16_bars",
+    "greensleeves_8_bars"
+  ],
+  "source_notes": "Score-derived single melodies plus authored multi-voice realizations; NONE is a verified original polyphonic score.",
+  "events_in_three_score_informed_arrangements": 256,
+  "events_in_controlled_stress_cases": 3968,
+  "total_event_instances": 4224,
+  "score_informed_totals": {
+    "absolute_midi": 6006,
+    "coordinate": 6298,
+    "modal_relative": 6294,
+    "voice_delta_absolute": 5967,
+    "voice_delta_coordinate": 5988,
+    "voice_delta_modal_relative": 5988,
+    "compact_json_absolute": 7283
+  },
+  "all_case_totals": {
+    "absolute_midi": 109267,
+    "coordinate": 114447,
+    "modal_relative": 114155,
+    "voice_delta_absolute": 108647,
+    "voice_delta_coordinate": 109029,
+    "voice_delta_modal_relative": 109029,
+    "compact_json_absolute": 130801
+  },
+  "score_informed_coordinate_savings_percent": 4.922,
+  "score_informed_absolute_savings_percent": 0.649,
+  "cases": {
+    "ode_to_joy_16_bars": {
+      "events": 110,
+      "duration_ticks": 1536,
+      "voices": 4,
+      "frame_changes": {
+        "first": 1,
+        "unchanged": 109
+      },
+      "char_counts": {
+        "absolute_midi": 2614,
+        "coordinate": 2728,
+        "modal_relative": 2728,
+        "voice_delta_absolute": 2594,
+        "voice_delta_coordinate": 2598,
+        "voice_delta_modal_relative": 2598,
+        "compact_json_absolute": 3163
+      },
+      "coord_voice_delta_savings_vs_own_base_percent": 4.765,
+      "abs_voice_delta_savings_vs_own_base_percent": 0.765,
+      "coordinate_delta_minus_optimized_absolute_delta": 4,
+      "point_knowledge_counts": {
+        "diatonic_point_lookups": 110,
+        "permanent_point_to_degree_conversions_if_ordinal_table": 110,
+        "optimized_conventional_shared_map_ties": 110
+      }
+    },
+    "amazing_grace_16_bars": {
+      "events": 78,
+      "duration_ticks": 1152,
+      "voices": 5,
+      "frame_changes": {
+        "first": 1,
+        "unchanged": 77
+      },
+      "char_counts": {
+        "absolute_midi": 1822,
+        "coordinate": 1918,
+        "modal_relative": 1918,
+        "voice_delta_absolute": 1811,
+        "voice_delta_coordinate": 1823,
+        "voice_delta_modal_relative": 1823,
+        "compact_json_absolute": 2211
+      },
+      "coord_voice_delta_savings_vs_own_base_percent": 4.953,
+      "abs_voice_delta_savings_vs_own_base_percent": 0.604,
+      "coordinate_delta_minus_optimized_absolute_delta": 12,
+      "point_knowledge_counts": {
+        "diatonic_point_lookups": 76,
+        "permanent_point_to_degree_conversions_if_ordinal_table": 76,
+        "chromatic_outsiders": 2,
+        "optimized_conventional_shared_map_ties": 76
+      }
+    },
+    "greensleeves_8_bars": {
+      "events": 68,
+      "duration_ticks": 564,
+      "voices": 5,
+      "frame_changes": {
+        "first": 1,
+        "unchanged": 67
+      },
+      "char_counts": {
+        "absolute_midi": 1570,
+        "coordinate": 1652,
+        "modal_relative": 1648,
+        "voice_delta_absolute": 1562,
+        "voice_delta_coordinate": 1567,
+        "voice_delta_modal_relative": 1567,
+        "compact_json_absolute": 1909
+      },
+      "coord_voice_delta_savings_vs_own_base_percent": 5.145,
+      "abs_voice_delta_savings_vs_own_base_percent": 0.51,
+      "coordinate_delta_minus_optimized_absolute_delta": 5,
+      "point_knowledge_counts": {
+        "diatonic_point_lookups": 64,
+        "permanent_point_to_degree_conversions_if_ordinal_table": 64,
+        "chromatic_outsiders": 4,
+        "optimized_conventional_shared_map_ties": 64
+      }
+    },
+    "controlled_repeated_arrangement_0128": {
+      "events": 128,
+      "duration_ticks": 1968,
+      "voices": 5,
+      "frame_changes": {
+        "first": 1,
+        "unchanged": 126,
+        "both": 1
+      },
+      "char_counts": {
+        "absolute_midi": 3083,
+        "coordinate": 3242,
+        "modal_relative": 3232,
+        "voice_delta_absolute": 3063,
+        "voice_delta_coordinate": 3078,
+        "voice_delta_modal_relative": 3078,
+        "compact_json_absolute": 3719
+      },
+      "coord_voice_delta_savings_vs_own_base_percent": 5.059,
+      "abs_voice_delta_savings_vs_own_base_percent": 0.649,
+      "coordinate_delta_minus_optimized_absolute_delta": 15,
+      "point_knowledge_counts": {
+        "diatonic_point_lookups": 125,
+        "permanent_point_to_degree_conversions_if_ordinal_table": 125,
+        "chromatic_outsiders": 3,
+        "optimized_conventional_shared_map_ties": 125
+      }
+    },
+    "controlled_repeated_arrangement_0256": {
+      "events": 256,
+      "duration_ticks": 3912,
+      "voices": 5,
+      "frame_changes": {
+        "first": 1,
+        "unchanged": 252,
+        "both": 3
+      },
+      "char_counts": {
+        "absolute_midi": 6351,
+        "coordinate": 6666,
+        "modal_relative": 6653,
+        "voice_delta_absolute": 6315,
+        "voice_delta_coordinate": 6339,
+        "voice_delta_modal_relative": 6339,
+        "compact_json_absolute": 7699
+      },
+      "coord_voice_delta_savings_vs_own_base_percent": 4.905,
+      "abs_voice_delta_savings_vs_own_base_percent": 0.567,
+      "coordinate_delta_minus_optimized_absolute_delta": 24,
+      "point_knowledge_counts": {
+        "diatonic_point_lookups": 250,
+        "permanent_point_to_degree_conversions_if_ordinal_table": 250,
+        "chromatic_outsiders": 6,
+        "optimized_conventional_shared_map_ties": 250
+      }
+    },
+    "controlled_repeated_arrangement_0512": {
+      "events": 512,
+      "duration_ticks": 7776,
+      "voices": 5,
+      "frame_changes": {
+        "first": 1,
+        "unchanged": 505,
+        "both": 5,
+        "modal_only": 1
+      },
+      "char_counts": {
+        "absolute_midi": 12896,
+        "coordinate": 13528,
+        "modal_relative": 13483,
+        "voice_delta_absolute": 12825,
+        "voice_delta_coordinate": 12876,
+        "voice_delta_modal_relative": 12876,
+        "compact_json_absolute": 15515
+      },
+      "coord_voice_delta_savings_vs_own_base_percent": 4.82,
+      "abs_voice_delta_savings_vs_own_base_percent": 0.551,
+      "coordinate_delta_minus_optimized_absolute_delta": 51,
+      "point_knowledge_counts": {
+        "diatonic_point_lookups": 499,
+        "permanent_point_to_degree_conversions_if_ordinal_table": 499,
+        "chromatic_outsiders": 13,
+        "same_note_collection_different_center_reuses": 18,
+        "optimized_conventional_shared_map_ties": 499
+      }
+    },
+    "controlled_repeated_arrangement_1024": {
+      "events": 1024,
+      "duration_ticks": 15456,
+      "voices": 5,
+      "frame_changes": {
+        "first": 1,
+        "unchanged": 1010,
+        "both": 11,
+        "modal_only": 2
+      },
+      "char_counts": {
+        "absolute_midi": 26361,
+        "coordinate": 27623,
+        "modal_relative": 27543,
+        "voice_delta_absolute": 26211,
+        "voice_delta_coordinate": 26302,
+        "voice_delta_modal_relative": 26302,
+        "compact_json_absolute": 31597
+      },
+      "coord_voice_delta_savings_vs_own_base_percent": 4.782,
+      "abs_voice_delta_savings_vs_own_base_percent": 0.569,
+      "coordinate_delta_minus_optimized_absolute_delta": 91,
+      "point_knowledge_counts": {
+        "diatonic_point_lookups": 998,
+        "permanent_point_to_degree_conversions_if_ordinal_table": 998,
+        "chromatic_outsiders": 26,
+        "same_note_collection_different_center_reuses": 60,
+        "optimized_conventional_shared_map_ties": 998
+      }
+    },
+    "controlled_repeated_arrangement_2048": {
+      "events": 2048,
+      "duration_ticks": 30960,
+      "voices": 5,
+      "frame_changes": {
+        "first": 1,
+        "unchanged": 2021,
+        "both": 20,
+        "modal_only": 6
+      },
+      "char_counts": {
+        "absolute_midi": 54570,
+        "coordinate": 57090,
+        "modal_relative": 56950,
+        "voice_delta_absolute": 54266,
+        "voice_delta_coordinate": 54446,
+        "voice_delta_modal_relative": 54446,
+        "compact_json_absolute": 64988
+      },
+      "coord_voice_delta_savings_vs_own_base_percent": 4.631,
+      "abs_voice_delta_savings_vs_own_base_percent": 0.557,
+      "coordinate_delta_minus_optimized_absolute_delta": 180,
+      "point_knowledge_counts": {
+        "diatonic_point_lookups": 1996,
+        "permanent_point_to_degree_conversions_if_ordinal_table": 1996,
+        "chromatic_outsiders": 52,
+        "same_note_collection_different_center_reuses": 142,
+        "optimized_conventional_shared_map_ties": 1996
+      }
+    }
+  },
+  "limitations": [
+    "The source melodies were already transcribed and excerpted in v0.15; pitch-class/tick snapshots are copied from its parser. Exact original octave, articulation and dynamics are NOT reconstructed.",
+    "Every accompaniment voice/voicing and all modal source tags are authored analytical choices, not score evidence of performance or composer intention.",
+    "Scaling cases are constructed repetitions and transpositions of the Amazing Grace arrangement, not independent real compositions or samples.",
+    "Character counts concern reversible ASCII text encodings of the same ten modeled note fields. This is not a benchmark against semantically equivalent Standard MIDI Files or MusicXML.",
+    "The compact JSON baseline uses a documented ordered ten-field numeric tuple; it is not presumed to be an optimized production interchange format.",
+    "A note belongs to its previously ONSET-ordered event in the same voice for pitch deltas, including notes that overlap.",
+    "An optimized conventional relative system may reuse the same stable underlying map; modal home relabeling is not unavoidable.",
+    "No conclusions about human learning efficiency, real-audio mode detection, or general notation superiority follow from these results.",
+    "Lean proves mathematical properties of typed voice streams and stable locations, not that scores were entered correctly or Python codec byte counts."
+  ],
+  "lean_status": "new proof candidates; GitHub Actions required for compilation"
+}
