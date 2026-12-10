@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Musical Planet — 3D Orbit & Octave Observatory</title>
+<style>
+:root{color-scheme:dark;--bg:#07111e;--panel:#0d1929;--panel2:#101f32;--line:#2b3c52;--muted:#9eafc5;--text:#eff6ff;--accent:#60ddfa;--gold:#ffd57a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 45% -35%,#203855 0,#0a1626 48%,#06101d 95%);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;min-height:100vh}
+.shell{max-width:1310px;margin:0 auto;padding:22px 21px 34px}
+header{display:flex;justify-content:space-between;align-items:start;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.eyebrow{color:#75d7eb;letter-spacing:.16em;font-size:11px;font-weight:800;text-transform:uppercase}.logo{font-size:clamp(25px,3vw,38px);font-weight:850;letter-spacing:-.055em;line-height:1.13;margin:4px 0 7px}.subtitle{color:#afc2d6;margin:0;max-width:780px;font-size:14px}
+.pill{border:1px solid #37516a;background:#10253a;color:#b7ecf1;border-radius:30px;padding:9px 14px;font-size:12px;white-space:nowrap}
+.layout{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(290px,.9fr);gap:16px}
+.panel{border:1px solid #283c51;border-radius:17px;background:linear-gradient(150deg,#111f32 0%,#081525 95%);box-shadow:0 12px 35px #02080e44;min-width:0;overflow:hidden}
+.viewpanel{position:relative;padding:10px 15px 16px}.plot-head{display:flex;gap:10px;justify-content:space-between;align-items:center;padding:7px 6px 0}.plot-head h2{margin:0;font-size:16px;letter-spacing:-.02em}.hint{font-size:12px;color:#8da5bd}.plot{position:relative;max-width:1000px;margin:auto;aspect-ratio:1000/640;overflow:hidden;user-select:none}canvas{width:100%;height:100%;display:block;cursor:grab;outline:none;touch-action:none}canvas.dragging{cursor:grabbing}
+.tooltip{position:absolute;z-index:5;pointer-events:none;background:#07111cf2;color:#fff;border:1px solid #647d93;border-radius:8px;padding:6px 10px;font-size:12px;white-space:nowrap;transform:translate(12px,-32px);display:none;box-shadow:0 8px 22px #0009}
+.note-bubble{position:absolute;top:35px;right:14px;padding:10px 12px;border-radius:10px;background:#071522cf;border:1px solid #36516b;backdrop-filter:blur(8px);pointer-events:none;min-width:116px;text-align:right}.note-bubble .main{font-size:24px;font-weight:800;letter-spacing:-.04em}.note-bubble .sub{font-size:11px;color:#b2c9dc}
+.legend{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:9px;padding:0 3px 5px}.legend .item{font-size:11px;color:#adbed1;display:flex;align-items:center;gap:5px}.dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+.smallprint{color:#93a9c0;font-size:12px;text-align:center;margin:7px 0 0}
+.side{display:flex;flex-direction:column;gap:15px}.controls{padding:16px}.section-title{display:flex;align-items:center;justify-content:space-between;margin:0 0 10px;font-size:14px;font-weight:780}.section-title small{font-size:11px;color:#7d99b6;font-weight:500}
+.keydisplay{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}.metric{background:#091827;border:1px solid #2a4057;padding:12px;border-radius:11px}.metric small{display:block;font-size:11px;color:#9cb0c6}.metric strong{display:block;font-size:27px;letter-spacing:-.04em;line-height:1.3}.metric .muted-value{font-size:14px;letter-spacing:0;font-weight:700}
+.btnrow{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}.btn{appearance:none;border:1px solid #35506a;background:#182d44;color:#eef6fd;border-radius:9px;padding:10px 7px;font-weight:750;cursor:pointer;font-family:inherit;transition:background .15s,transform .1s;white-space:nowrap}.btn:hover{background:#26435f}.btn:active{transform:translateY(1px)}.btn.primary{background:#00a7b6;color:#06151f;border-color:#25d6db}.btn.primary:hover{background:#58dce5}.btn.gold{background:#e7b85e;color:#132033;border-color:#f5c97c}.btn.gold:hover{background:#ffe09f}.btn.ghost{background:#0e1c2e}
+.control-note{font-size:12px;color:#94abc2;margin:10px 0 0}.line{height:1px;background:#263a50;margin:15px 0}.s-label{font-size:12px;color:#a8bed2;display:block;margin-bottom:6px}.check{display:flex;gap:8px;align-items:center;color:#b4c7da;font-size:12px;cursor:pointer}.check input{accent-color:#40d5dc}select{background:#15283d;border:1px solid #36506b;color:#edf6ff;border-radius:8px;padding:7px;font:inherit;font-size:12px;max-width:100%}input[type=range]{width:100%;accent-color:#4bd8e8;cursor:pointer}
+.range-row{display:flex;gap:12px;align-items:center}.range-row>span{font-size:12px;color:#b5c8da;white-space:nowrap}
+.audio{padding:16px}.soundmain{display:flex;align-items:center;gap:13px}.playbig{width:57px;height:57px;border-radius:13px;background:#14c3c8;border:0;cursor:pointer;font-size:21px;color:#04202b;font-weight:800;flex-shrink:0}.playbig:hover{background:#67eff0}.current-note{font-size:27px;font-weight:800;line-height:1.1}.freq{font-size:12px;color:#acc4d9}.compare{padding:13px;background:#0a1829;border-radius:12px;border:1px solid #27415a;margin-top:13px}.comparetext{font-size:12px;color:#b2c7d8;min-height:35px}.comparegrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.comparegrid .btn{font-size:12px}
+.strip{padding:15px 16px 17px;grid-column:1/-1}.strip-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:11px;flex-wrap:wrap}.strip-head h2{font-size:15px;margin:0}.strip-head span{font-size:12px;color:#98adc4}.locations{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px}.location{border:1px solid #32465a;background:#121d2c;border-radius:10px;padding:9px 1px 8px;text-align:center;cursor:pointer;min-height:79px;color:#e9f5ff;position:relative;font-family:inherit}.location:hover{border-color:#9fd7e5;background:#20354a}.location.active{outline:2px solid #f8d277;outline-offset:1px;background:#263342}.location .swatch{display:block;width:24px;height:5px;margin:0 auto 6px;border-radius:4px}.location .name{font-size:12px;font-weight:850;white-space:nowrap}.location .pitch{font-size:12px;color:#bed0df}.location .interval{font-size:10px;color:#758da5}.location .current{position:absolute;top:-4px;right:-3px;width:8px;height:8px;background:#ffd36f;border-radius:50%}
+.footer{color:#839aaf;font-size:12px;text-align:center;padding:16px 7px 4px}
+@media(max-width:1000px){.layout{grid-template-columns:1fr}.side{display:grid;grid-template-columns:1fr 1fr}.audio{min-width:0}.viewpanel{padding:10px}.note-bubble{top:18px}.locations{grid-template-columns:repeat(6,1fr)}}
+@media(max-width:640px){.shell{padding:13px 10px 20px}.side{grid-template-columns:1fr}.plot-head{flex-wrap:wrap}.hint{font-size:11px}.locations{grid-template-columns:repeat(4,1fr)}.location{min-height:69px}.pill{display:none}.note-bubble{top:5px;right:2px;padding:5px 8px}.note-bubble .main{font-size:17px}.note-bubble .sub{font-size:10px}.btnrow{gap:4px}.btn{font-size:12px;padding:9px 3px}.legend{gap:5px}.legend .item{font-size:10px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header>
+ <div><div class="eyebrow">Interactive musical geography lab</div><div class="logo">The Musical Planet <span style="font-weight:400;color:#7ce2e6">✦</span> Octave Observatory</div><p class="subtitle">Fixed solfa continents, a twelve-star chromatic sky, and an audible octave conveyor. Drag to orbit the 3D globe, look down from the North Pole to see all octave rings, and rotate the colored solfa planet beneath fixed chromatic stars. Click a note to hear its pitch.</p></div>
+ <div class="pill">12 stars · 7 continents · 5 oceans · octave altitude</div>
+</header>
+<div class="layout">
+ <section class="panel viewpanel">
+  <div class="plot-head"><h2>Orbitable planet + chromatic star rings</h2><span class="hint">Drag globe to orbit · click a location or star to hear</span></div>
+  <div class="plot"><canvas id="sky" width="1000" height="640" tabindex="0" aria-label="Interactive musical planet with clickable solfa regions and chromatic octave stars"></canvas><div id="tooltip" class="tooltip"></div><div class="note-bubble"><div class="sub">Active pitch</div><div class="main" id="bubbleNote">A3</div><div class="sub" id="bubbleRegion">1D · Ionian</div></div></div>
+  <div class="legend" id="shellLegend"></div>
+  <p class="smallprint">Drag to rotate your <b>view</b> without changing the musical alignment. Use ±1 to rotate the <b>collection</b> beneath fixed pitch stars; use ±12 to change register. Star rings are actual flat 3D circles, seen face-on from the North Pole.</p>
+ </section>
+ <aside class="side">
+  <section class="panel controls">
+   <div class="section-title">Rotate the planet <small>1 tick = 1 semitone</small></div>
+   <div class="keydisplay">
+    <div class="metric"><small>Ionian aligns with</small><strong id="keyName">A3</strong></div>
+    <div class="metric"><small>Unwrapped travel</small><strong id="lapName">0 ticks</strong><span class="muted-value" id="lapSmall">Start: A3</span></div>
+   </div>
+   <div class="btnrow"><button class="btn" id="down12" title="Move down an octave">−12</button><button class="btn" id="down1" title="Move one semitone lower">−1</button><button class="btn primary" id="up1" title="Move one semitone higher">+1</button><button class="btn" id="up12" title="Move up an octave">+12</button></div>
+   <p class="control-note">After +12 ticks, the planet has made one full revolution, but the Do star moves from <b>A3</b> to <b>A4</b>; after +24 it reaches <b>A5</b>. The solfa names never change.</p>
+   <div class="line"></div>
+   <div class="section-title">Move your viewpoint <small>3D camera orbit</small></div>
+   <div class="btnrow" style="grid-template-columns:repeat(3,1fr)"><button class="btn" id="viewEquator">Equator</button><button class="btn primary" id="viewThreeQuarter">3/4 view</button><button class="btn" id="viewPole">North Pole</button></div>
+   <p class="control-note">Drag left/right to orbit around the planet. Drag upward to look toward the North Pole. These controls do <b>not</b> change the collection.</p>
+   <label class="s-label" for="cameraTilt" style="margin-top:10px">Viewing angle · <span id="cameraTiltText">52°</span> above equator</label>
+   <input id="cameraTilt" type="range" min="0" max="90" value="52" step="1"/>
+   <div class="line"></div>
+   <div class="section-title">Display options</div>
+   <label class="s-label" for="displayMode">Octave representation</label>
+   <select id="displayMode"><option value="shells">Concentric star shells</option><option value="spiral">Rising star spiral / conveyor</option></select>
+   <div style="height:11px"></div><label class="s-label" for="shellGap">Physical expansion between octaves</label>
+   <div class="range-row"><input id="shellGap" type="range" min="16" max="30" step="1" value="25"/><span id="shellGapText">25 px</span></div>
+   <div style="height:8px"></div>
+   <label class="check"><input type="checkbox" id="showLabels" checked> Show continent names on the globe</label>
+   <label class="check" style="margin-top:8px"><input type="checkbox" id="showStarNames" checked> Show pitch letters on the active star ring</label>
+   <label class="check" style="margin-top:8px"><input type="checkbox" id="autoSound" checked> Play selected location after a rotation</label>
+   <div style="height:14px"></div><button class="btn ghost" id="reset" style="width:100%">↺ Reset to A3, Do</button>
+  </section>
+  <section class="panel audio">
+   <div class="section-title">Click → hear the actual tone <small>Web Audio</small></div>
+   <div class="soundmain"><button class="playbig" id="play" title="Play selected pitch">▶</button><div><div class="current-note" id="currentNote">A3</div><div class="freq" id="frequency">220.00 Hz · equal temperament (A4 = 440)</div><div class="freq" id="regionName">Do · Ionian location</div></div></div>
+   <div style="display:flex;gap:10px;align-items:center;margin:12px 0 0;flex-wrap:wrap"><label for="voice" class="s-label" style="margin:0">Tone:</label><select id="voice"><option value="sine">Pure sine</option><option value="warm">Warm harmonics</option><option value="triangle">Triangle</option></select><label for="duration" class="s-label" style="margin:0">Length:</label><select id="duration"><option value="0.65">0.65 s</option><option value="1.4" selected>1.4 s</option><option value="3">3 s</option></select></div>
+   <div class="compare"><div class="section-title" style="margin-bottom:6px">Compare two sounds</div><div class="comparetext" id="comparison">Click two different locations or rotate to hear and compare their pitches. You can replay the last two.</div><div class="comparegrid"><button class="btn gold" id="compareBtn">♪ Play last two</button><button class="btn" id="droneBtn" title="Toggle a sustained selected tone">◉ Sustain: off</button></div></div>
+   <p class="control-note">Audio starts only after a click. Clicking an outer star plays that exact named pitch (for example, C4); clicking a continent plays its pitch in the currently selected collection and register.</p>
+  </section>
+ </aside>
+ <section class="panel strip">
+  <div class="strip-head"><h2>Permanent musical landscape · the same twelve locations at every rotation</h2><span>Click any continent or ocean to play it</span></div>
+  <div class="locations" id="locations"></div>
+ </section>
+</div>
+<div class="footer">One rotation changes the octave only in the unwrapped pitch-travel coordinate; the planet itself repeats modulo 12. The visible globe is a genuine orbitable 3D sphere projection; the five star rings share its equatorial plane. This globe display is not a distortion-free toroidal grid. Keyboard: ← / → for semitone ticks, ↑ / ↓ for octaves, space to play. Drag canvas to orbit camera; look from the pole to view the rings face-on.</div>
+</div>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id), canvas=$('sky'),ctx=canvas.getContext('2d');
+const W=1000,H=640,CX=500,CY=323,R=149,TAU=2*Math.PI;
+const chroma=['A','A♯','B','C','C♯','D','D♯','E','F','F♯','G','G♯'];
+const regions=[
+ {sol:'Do',code:'1D',mode:'Ionian',color:'#91ef14'},
+ {sol:'1.5',code:'1.5',mode:'Ocean · Do–Re',color:'#566274'},
+ {sol:'Re',code:'2R',mode:'Dorian',color:'#0de09b'},
+ {sol:'2.5',code:'2.5',mode:'Ocean · Re–Mi',color:'#566274'},
+ {sol:'Mi',code:'3M',mode:'Phrygian',color:'#138ef7'},
+ {sol:'Fa',code:'4F',mode:'Lydian',color:'#2635ef'},
+ {sol:'4.5',code:'4.5',mode:'Ocean · Fa–Sol',color:'#566274'},
+ {sol:'Sol',code:'5S',mode:'Mixolydian',color:'#ec28d1'},
+ {sol:'5.5',code:'5.5',mode:'Ocean · Sol–La',color:'#566274'},
+ {sol:'La',code:'6L',mode:'Aeolian',color:'#f1362e'},
+ {sol:'6.5',code:'6.5',mode:'Ocean · La–Ti',color:'#566274'},
+ {sol:'Ti',code:'7T',mode:'Locrian',color:'#f3df1a'}
+];
+const shellCols={2:'#6884b1',3:'#54b7cf',4:'#a1e5ee',5:'#e0b5fa',6:'#ffc47b'};
+let travel=0,focus=0,rotation=0,expansion=25,mode='shells',showLabels=true,showStarNames=true,autoSound=true;
+let viewAz=0.24,viewElev=52*Math.PI/180,viewZoom=1;
+let hovering=null,targets=[],lastNotes=[],activeMidi=57,hoverPoint=null;
+let audio=null,drone=null,droneMidi=null,elapsed=0,last=performance.now();
+const clamp=(v,lo,hi)=>Math.max(lo,Math.min(hi,v));
+const mod=(n,m)=>((n%m)+m)%m;
+function pitchInfo(midi){const pc=mod(midi-57,12),oct=Math.floor(midi/12)-1;return {pc,oct,name:`${chroma[pc]}${oct}`,frequency:440*Math.pow(2,(midi-69)/12)}}
+function rootMidi(){return 57+travel}
+function currentMidi(){return rootMidi()+focus}
+function thetaForChroma(i){return i*TAU/12}
+function relativeAngle(t){return ((t+Math.PI)%TAU+TAU)%TAU-Math.PI}
+function starLocation(midi){const p=pitchInfo(midi);const r=186+(mode==='spiral'?(midi-45)/12:p.oct-2)*expansion;const a=thetaForChroma(p.pc);const spot=project(ringWorld(a,r));return {...spot,a,r,front:viewElev>Math.PI/2-.06||spot.depth>=-0.0001};}
+function globeSpot(offset){const a=thetaForChroma(rotation+offset);const spot=project(sphereWorld(a,0));return {...spot,angle:a,front:viewElev>Math.PI/2-.07||spot.depth>1};}
+function changeTravel(delta){let n=clamp(travel+delta,-12,24);if(n===travel)return;travel=n;updateUI();if(autoSound)playMidi(currentMidi());}
+function setFocus(d,play=true){focus=d;updateUI();if(play)playMidi(currentMidi());}
+function recordTone(midi){if(lastNotes[lastNotes.length-1]!==midi){lastNotes.push(midi);if(lastNotes.length>2)lastNotes.shift();}updateComparison();}
+function initAudio(){try{if(!audio){audio=new(window.AudioContext||window.webkitAudioContext)();}if(audio.state==='suspended')audio.resume();return audio;}catch(e){$('comparison').textContent='This browser does not provide Web Audio. Try Chrome, Edge or Firefox.';return null;}}
+function voiceData(type){if(type==='warm')return [0.8,0.22,0.11];return [0.7];}
+function singleTone(midi,dur,at){const ac=initAudio();if(!ac)return;const f=pitchInfo(midi).frequency;const start=at||ac.currentTime+.008;const t=Math.max(.12,dur||1.4);const v=$('voice').value;
+ const gains=voiceData(v);gains.forEach((amp,i)=>{let osc=ac.createOscillator(),g=ac.createGain();osc.type=v==='triangle'?'triangle':'sine';osc.frequency.value=f*(i+1);g.gain.setValueAtTime(.0001,start);g.gain.exponentialRampToValueAtTime((amp/(i+1))*0.21,start+.025);g.gain.setValueAtTime((amp/(i+1))*0.21,start+Math.max(.05,t-.21));g.gain.exponentialRampToValueAtTime(.0001,start+t);osc.connect(g).connect(ac.destination);osc.start(start);osc.stop(start+t+.02);});}
+function playMidi(midi,remember=true){const a=initAudio();if(!a)return;singleTone(midi,Number($('duration').value));if(remember)recordTone(midi);$('play').style.transform='scale(.95)';setTimeout(()=>$('play').style.transform='',140);}
+function stopDrone(){if(drone){for(const o of drone.oscs){try{o.stop();}catch(e){}}drone.gain.gain.setTargetAtTime(.00001,audio.currentTime,.06);drone=null;}$('droneBtn').textContent='◉ Sustain: off';}
+function toggleDrone(){if(drone){stopDrone();return;}const ac=initAudio();if(!ac)return;const g=ac.createGain();g.gain.value=.0001;g.connect(ac.destination);g.gain.setTargetAtTime(.12,ac.currentTime,.15);const f=pitchInfo(currentMidi()).frequency;const oscs=[];[1,2].forEach((n,i)=>{let osc=ac.createOscillator();osc.type='sine';osc.frequency.value=f*n;let gg=ac.createGain();gg.gain.value=i?0.18:.85;osc.connect(gg).connect(g);osc.start();oscs.push(osc)});drone={oscs,gain:g};droneMidi=currentMidi();$('droneBtn').textContent='■ Sustain: on';}
+function updateComparison(){if(lastNotes.length<2){$('comparison').textContent=lastNotes.length===1?`Last: ${pitchInfo(lastNotes[0]).name}. Choose another tone to compare.`:'Click two different locations or rotate to hear and compare their pitches. You can replay the last two.';return;}const [a,b]=lastNotes;const distance=b-a;const magnitude=Math.abs(distance);$('comparison').textContent=`${pitchInfo(a).name} → ${pitchInfo(b).name}   |   ${distance>0?'+':''}${distance} semitones (${magnitude===0?'unison':magnitude===12?'octave':magnitude+' semitones'}).`;}
+function updateUI(){const current=pitchInfo(currentMidi()),root=pitchInfo(rootMidi());activeMidi=currentMidi();$('keyName').textContent=root.name;$('lapName').textContent=(travel>=0?'+':'')+travel+' ticks';$('lapSmall').textContent=`${travel>=0?'+':''}${(travel/12).toFixed(2)} revolutions`;
+ $('currentNote').textContent=current.name;$('bubbleNote').textContent=current.name;$('frequency').textContent=current.frequency.toFixed(2)+' Hz · equal temperament (A4 = 440)';$('regionName').textContent=regions[focus].sol+' · '+regions[focus].mode;$('bubbleRegion').textContent=regions[focus].code+' · '+regions[focus].mode;
+ $('down1').disabled=travel<=-12;$('down12').disabled=travel<=-12;$('up1').disabled=travel>=24;$('up12').disabled=travel>=24;
+ for(const el of $('locations').children){const idx=Number(el.dataset.slot),p=pitchInfo(rootMidi()+idx);el.classList.toggle('active',idx===focus);el.querySelector('.pitch').textContent=p.name;el.title=`${regions[idx].sol}: ${p.name} (${p.frequency.toFixed(2)} Hz)`.replace(/\s+/g,' ');}
+ if(drone && droneMidi!==currentMidi())stopDrone();}
+function createLocations(){const parent=$('locations');regions.forEach((r,i)=>{let b=document.createElement('button');b.className='location';b.dataset.slot=i;b.innerHTML=`<i class="swatch" style="background:${r.color}"></i><div class="name">${r.sol}</div><div class="pitch"></div><div class="interval">+${i} semitones</div>`;b.addEventListener('click',()=>setFocus(i));parent.append(b)});}
+function createLegend(){let h='';for(const o of [2,3,4,5,6])h+=`<div class="item"><span class="dot" style="background:${shellCols[o]}"></span>Oct ${o}</div>`;$('shellLegend').innerHTML=h;}
+function polyline(points,color,width=1,opacity=1,dashed=false){if(points.length<2)return;ctx.save();ctx.strokeStyle=color;ctx.lineWidth=width;ctx.globalAlpha=opacity;if(dashed)ctx.setLineDash([5,7]);ctx.beginPath();points.forEach((p,i)=>i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y));ctx.stroke();ctx.restore();}
+function ringWorld(a,r){return {x:Math.sin(a)*r,y:Math.cos(a)*r,z:0}}
+function sphereWorld(a,lat){return {x:R*Math.cos(lat)*Math.sin(a),y:R*Math.cos(lat)*Math.cos(a),z:R*Math.sin(lat)}}
+function project(w){const ca=Math.cos(viewAz),sa=Math.sin(viewAz),ce=Math.cos(viewElev),se=Math.sin(viewElev);
+ const right=w.x*ca-w.y*sa;
+ const up=-se*(w.x*sa+w.y*ca)+ce*w.z;
+ const depth=ce*(w.x*sa+w.y*ca)+se*w.z;
+ return {x:CX+right*viewZoom,y:CY-up*viewZoom,depth};}
+function drawSpace(){ctx.clearRect(0,0,W,H);const bg=ctx.createRadialGradient(CX,CY,15,CX,CY,515);bg.addColorStop(0,'#1b334d');bg.addColorStop(.5,'#0e1e32');bg.addColorStop(1,'#071222');ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+ let seed=11;function rand(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296}
+ for(let i=0;i<145;i++){const x=rand()*W,y=rand()*H,r=.3+rand()*1.1;ctx.fillStyle=`rgba(191,226,246,${.08+rand()*.29})`;ctx.beginPath();ctx.arc(x,y,r,0,TAU);ctx.fill();}}
+function drawRing(r,col,front){let segment=[];const count=360;for(let i=0;i<=count;i++){const p=project(ringWorld(i*TAU/count,r));const isFront=viewElev>Math.PI/2-.06||p.depth>=-0.0001;if(isFront!==front){polyline(segment,col,front?1.6:1.15,front?.63:.20);segment=[];continue;}segment.push(p)}polyline(segment,col,front?1.6:1.15,front?.63:.20)}
+function drawStar(x,y,r,col,alpha){ctx.save();ctx.globalAlpha=alpha;ctx.translate(x,y);ctx.beginPath();for(let j=0;j<10;j++){const a=j*Math.PI/5-Math.PI/2,d=j%2?r*.47:r,jx=Math.cos(a)*d,jy=Math.sin(a)*d;if(j===0)ctx.moveTo(jx,jy);else ctx.lineTo(jx,jy)}ctx.closePath();ctx.fillStyle=col;ctx.fill();ctx.restore()}
+function label(x,y,s,opts={}){ctx.save();ctx.font=`${opts.weight||750} ${opts.size||12}px system-ui`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineWidth=opts.outline||3;ctx.strokeStyle=opts.stroke||'#081625';if(opts.outline!==0)ctx.strokeText(s,x,y);ctx.fillStyle=opts.color||'#f6fbff';ctx.fillText(s,x,y);ctx.restore()}
+function drawStarNodes(front){for(let oct=2;oct<=6;oct++)for(let pc=0;pc<12;pc++){
+ const midi=(oct+1)*12+mod(pc+9,12),pos=starLocation(midi);if(pos.front!==front)continue;
+ const chosen=midi===currentMidi(),prior=lastNotes[lastNotes.length-1]===midi,activeRing=oct===pitchInfo(currentMidi()).oct;
+ const alpha=chosen?1:(front?.83:.29),r=chosen?9:(activeRing?5.4:3.6),color=chosen?'#ffe59c':prior?'#f6c6fc':shellCols[oct];
+ if(chosen){const grd=ctx.createRadialGradient(pos.x,pos.y,1,pos.x,pos.y,24);grd.addColorStop(0,'#fff3b5bf');grd.addColorStop(1,'#ffd16600');ctx.fillStyle=grd;ctx.beginPath();ctx.arc(pos.x,pos.y,24,0,TAU);ctx.fill();}
+ drawStar(pos.x,pos.y,r,color,alpha);
+ const shouldLabel=showStarNames&&activeRing&&front&&(viewElev>.32||pc%2===0);
+ if(shouldLabel&&!chosen){const info=pitchInfo(midi);let dx=0,dy=-15;if(viewElev<.34){dy=(pc%2===0?-17:18)}label(pos.x+dx,pos.y+dy,info.name,{size:viewElev>.78?11:10,color:'#dceefb',outline:3});}
+ if(chosen){const side=Math.cos(viewAz+thetaForChroma(pitchInfo(midi).pc))>=0?1:-1;label(pos.x+side*23,pos.y-4,pitchInfo(midi).name,{size:14,color:'#ffe3a1',outline:4});}
+ // Render octave reference A2, A3, ... in each ring even when the ring is inactive.
+ if(pc===0&&front&&!activeRing)label(pos.x+18,pos.y-6,'A'+oct,{size:10,color:shellCols[oct],outline:3});
+ targets.push({x:pos.x,y:pos.y,r:chosen?17:12,type:'star',midi,front});
+ }}
+function drawSpiral(front){let pts=[];for(let m=45;m<=95;m+=.08){const a=thetaForChroma(m-57),r=186+(m-45)/12*expansion,p=project(ringWorld(a,r));const f=viewElev>Math.PI/2-.06||p.depth>=-0.0001;if(f!==front){polyline(pts,'#a2d0f2',front?2:1,front?.54:.15);pts=[];continue;}pts.push(p)}polyline(pts,'#a2d0f2',front?2:1,front?.54:.15)}
+function drawOrbits(front){if(mode==='shells')for(let o=2;o<=6;o++)drawRing(186+(o-2)*expansion,shellCols[o],front);else drawSpiral(front)}
+function segmented3dPath(factory,min,max,n,col,width,alpha){let segment=[];for(let i=0;i<=n;i++){const p=project(factory(min+(max-min)*i/n));if(p.depth<-.25){polyline(segment,col,width,alpha);segment=[];continue;}segment.push(p)}polyline(segment,col,width,alpha)}
+function globe(){const rad=R*viewZoom;ctx.save();ctx.beginPath();ctx.arc(CX,CY,rad,0,TAU);ctx.clip();
+ const base=ctx.createRadialGradient(CX-rad*.42,CY-rad*.48,rad*.02,CX+rad*.20,CY+rad*.20,rad*1.23);base.addColorStop(0,'#557e99');base.addColorStop(.4,'#2e536e');base.addColorStop(.76,'#153049');base.addColorStop(1,'#08182b');ctx.fillStyle=base;ctx.fillRect(CX-rad,CY-rad,2*rad,2*rad);
+ // Project the globe's colored 7 continents + 5 oceans as an actual equatorial surface belt.
+ for(let slot=0;slot<12;slot++){for(let j=0;j<20;j++)for(let k=0;k<8;k++){
+ const a1=thetaForChroma(rotation+slot-.5+j/20),a2=thetaForChroma(rotation+slot-.5+(j+1)/20),
+       l1=-.34+k*.68/8,l2=-.34+(k+1)*.68/8, mid=sphereWorld((a1+a2)/2,(l1+l2)/2);
+ if(project(mid).depth<0)continue;
+ const q=[project(sphereWorld(a1,l1)),project(sphereWorld(a2,l1)),project(sphereWorld(a2,l2)),project(sphereWorld(a1,l2))];
+ ctx.beginPath();q.forEach((p,i)=>i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y));ctx.closePath();ctx.fillStyle=regions[slot].color;ctx.globalAlpha=[1,3,6,8,10].includes(slot)?.38:.91;ctx.fill();ctx.globalAlpha=1;
+ }}
+ for(let lat of [-1.15,-.75,-.34,0,.34,.75,1.15])segmented3dPath(a=>sphereWorld(a,lat),-Math.PI+viewAz,Math.PI+viewAz,220,'#b8e2ee',lat===0?1.4:.75,lat===0?.36:.17);
+ for(let a=0;a<TAU;a+=TAU/12)segmented3dPath(lat=>sphereWorld(a+rotation*TAU/12,lat),-Math.PI/2,Math.PI/2,140,'#b7deed',.67,.19);
+ ctx.restore();ctx.beginPath();ctx.arc(CX,CY,rad,0,TAU);ctx.strokeStyle='#70cadb';ctx.lineWidth=1.6;ctx.globalAlpha=.7;ctx.stroke();ctx.globalAlpha=1;
+ // From directly above the North Pole the equator is the globe's circumference.
+ // Draw its colored sectors clearly so no continent labels disappear at the pole.
+ const polarAlpha=Math.max(0,Math.min(1,(viewElev*180/Math.PI-65)/22));
+ if(polarAlpha>0){ctx.save();ctx.globalAlpha=polarAlpha;for(let i=0;i<12;i++){
+ const a1=thetaForChroma(rotation+i-.5),a2=thetaForChroma(rotation+i+.5);ctx.beginPath();for(let j=0;j<=24;j++){const a=a1+(a2-a1)*j/24,p=project(ringWorld(a,R));j?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y)}ctx.strokeStyle=regions[i].color;ctx.lineWidth=10;ctx.stroke();}ctx.restore();}
+ if(showLabels){for(let i=0;i<12;i++){
+ const a=thetaForChroma(rotation+i),s=project(sphereWorld(a,0)),isPolar=viewElev>1.14;
+ if(s.depth<8&&!isPolar)continue;
+ const point=isPolar?project(ringWorld(a,R-17)):s;
+ const sz=isPolar?11:Math.max(10,Math.min(16,11+4*s.depth/R));
+ label(point.x,point.y,regions[i].code,{size:sz,color:[1,3,6,8,10].includes(i)?'#f8faff':'#081320',outline:isPolar?3:1.1,stroke:isPolar?'#092338':'#b3e2ff'});
+ }}
+ for(let i=0;i<12;i++){const a=thetaForChroma(rotation+i),p=project(sphereWorld(a,0)),polar=viewElev>1.14;if(p.depth<8&&!polar)continue;
+ const spot=polar?project(ringWorld(a,R-17)):p;targets.push({x:spot.x,y:spot.y,r:polar?15:20,type:'planet',slot:i,front:true});}
+ const selected=globeSpot(focus);if(selected.front){const pt=viewElev>1.14?project(ringWorld(thetaForChroma(rotation+focus),R-17)):selected;ctx.beginPath();ctx.arc(pt.x,pt.y,18,0,TAU);ctx.strokeStyle='#ffe5a6';ctx.lineWidth=2.1;ctx.stroke();}
+ // Make North Pole explicit in the overhead view.
+ if(viewElev>.9){const n=project({x:0,y:0,z:R});ctx.beginPath();ctx.arc(n.x,n.y,3.5,0,TAU);ctx.fillStyle='#d3f7ff';ctx.fill();if(viewElev>1.35)label(n.x,n.y-15,'NORTH POLE',{size:11,color:'#bde8f5',outline:3});}
+}
+function drawLift(){const star=starLocation(currentMidi()),selected=globeSpot(focus);if(!selected.front)return;
+ const a=thetaForChroma(rotation+focus),start=viewElev>1.14?project(ringWorld(a,R-17)):selected;
+ polyline([start,star],'#ffe7a6',1.5,.75,true);}
+function drawLabels(){ctx.save();ctx.textAlign='left';ctx.fillStyle='#a4c0d9';ctx.font='700 13px system-ui';ctx.fillText('STAR RINGS  ·  fixed absolute pitches',25,34);ctx.font='12px system-ui';ctx.fillStyle='#8facbf';ctx.fillText('Drag sideways to orbit · drag up to view from the pole',25,52);
+ ctx.textAlign='right';ctx.font='700 12px system-ui';ctx.fillStyle='#95d7e8';ctx.fillText('SOLFA PLANET  ·  7 continents + 5 oceans',973,573);ctx.font='12px system-ui';ctx.fillStyle='#8eafc3';ctx.fillText('Rotate collection with ±1 · preserve coordinate identities',973,591);ctx.restore()}
+function draw(){targets=[];drawSpace();drawOrbits(false);drawStarNodes(false);globe();drawOrbits(true);drawStarNodes(true);drawLift();drawLabels();}
+function animate(time){let dt=Math.min(80,time-last);last=time;let delta=travel-rotation;rotation+=delta*(1-Math.pow(.00013,dt/1000));if(Math.abs(delta)<.00005)rotation=travel;elapsed+=dt;draw();requestAnimationFrame(animate)}
+function mouseXY(evt){const rect=canvas.getBoundingClientRect();return {x:(evt.clientX-rect.left)*W/rect.width,y:(evt.clientY-rect.top)*H/rect.height};}
+function hitAt(x,y){let hits=targets.map(t=>({t,d:Math.hypot(t.x-x,t.y-y)})).filter(v=>v.d<v.t.r);hits.sort((a,b)=>{if(a.t.type!==b.t.type)return a.t.type==='planet'?-1:1;return a.d-b.d});return hits.length?hits[0].t:null;}
+let pointer=null,dragged=false;
+function tipFor(hit){if(!hit)return '';return hit.type==='planet'?`${regions[hit.slot].sol} · ${pitchInfo(rootMidi()+hit.slot).name} · click to hear`:`${pitchInfo(hit.midi).name} · ${pitchInfo(hit.midi).frequency.toFixed(2)} Hz · click to hear`}
+canvas.addEventListener('pointerdown',ev=>{if(ev.button!==0)return;canvas.setPointerCapture(ev.pointerId);pointer={id:ev.pointerId,x:ev.clientX,y:ev.clientY,startX:ev.clientX,startY:ev.clientY};dragged=false;canvas.classList.add('dragging');$('tooltip').style.display='none';});
+canvas.addEventListener('pointermove',ev=>{
+ if(pointer&&pointer.id===ev.pointerId){const dx=ev.clientX-pointer.x,dy=ev.clientY-pointer.y;pointer.x=ev.clientX;pointer.y=ev.clientY;
+  if(Math.hypot(ev.clientX-pointer.startX,ev.clientY-pointer.startY)>5)dragged=true;
+  if(dragged){viewAz-=dx*.009;viewElev=clamp(viewElev-dy*.007,0,Math.PI/2);syncCamera();}return;}
+ const p=mouseXY(ev),hit=hitAt(p.x,p.y),tip=$('tooltip');if(!hit){tip.style.display='none';return;}
+ tip.textContent=tipFor(hit);tip.style.display='block';const rect=canvas.getBoundingClientRect();tip.style.left=clamp(ev.clientX-rect.left,0,rect.width-205)+'px';tip.style.top=(ev.clientY-rect.top)+'px';});
+canvas.addEventListener('pointerup',ev=>{if(!pointer||pointer.id!==ev.pointerId)return;const click=!dragged;pointer=null;canvas.classList.remove('dragging');if(!click)return;const p=mouseXY(ev),hit=hitAt(p.x,p.y);if(!hit)return;if(hit.type==='planet')setFocus(hit.slot);else{playMidi(hit.midi);$('tooltip').textContent=`Playing ${pitchInfo(hit.midi).name}`;}});
+canvas.addEventListener('pointercancel',()=>{pointer=null;dragged=false;canvas.classList.remove('dragging')});
+canvas.addEventListener('pointerleave',()=>{$('tooltip').style.display='none'});
+function syncCamera(){
+  const degrees=Math.round(viewElev*180/Math.PI);
+  $('cameraTilt').value=degrees;
+  $('cameraTiltText').textContent=degrees+'°';
+  const choices=[['viewEquator',5],['viewThreeQuarter',52],['viewPole',90]];
+  for(const [id,degree] of choices){
+    const button=$(id),selected=Math.abs(degrees-degree)<=1;
+    button.classList.toggle('primary',selected);
+    button.setAttribute('aria-pressed',String(selected));
+  }
+}
+$('viewEquator').onclick=()=>{viewElev=5*Math.PI/180;syncCamera()};
+$('viewThreeQuarter').onclick=()=>{viewElev=52*Math.PI/180;syncCamera()};
+$('viewPole').onclick=()=>{viewElev=Math.PI/2;syncCamera()};
+$('cameraTilt').oninput=e=>{viewElev=Number(e.target.value)*Math.PI/180;syncCamera()};
+$('down12').onclick=()=>changeTravel(-12);$('down1').onclick=()=>changeTravel(-1);$('up1').onclick=()=>changeTravel(1);$('up12').onclick=()=>changeTravel(12);
+$('play').onclick=()=>playMidi(currentMidi());$('reset').onclick=()=>{travel=0;focus=0;stopDrone();updateUI();if(autoSound)playMidi(currentMidi())};
+$('displayMode').onchange=e=>{mode=e.target.value};$('shellGap').oninput=e=>{expansion=+e.target.value;$('shellGapText').textContent=expansion+' px'};
+$('showLabels').onchange=e=>{showLabels=e.target.checked};$('showStarNames').onchange=e=>{showStarNames=e.target.checked};$('autoSound').onchange=e=>autoSound=e.target.checked;
+$('compareBtn').onclick=()=>{if(lastNotes.length<2)return;const ac=initAudio();if(!ac)return;const t=Number($('duration').value);singleTone(lastNotes[0],Math.min(t,1.4),ac.currentTime+.01);singleTone(lastNotes[1],Math.min(t,1.4),ac.currentTime+Math.min(t,1.4)+.17)};
+$('droneBtn').onclick=toggleDrone;
+document.addEventListener('keydown',e=>{if(e.target.matches('input,select,button,textarea'))return;if(e.key==='ArrowLeft'){e.preventDefault();changeTravel(-1)}else if(e.key==='ArrowRight'){e.preventDefault();changeTravel(1)}else if(e.key==='ArrowUp'){e.preventDefault();changeTravel(12)}else if(e.key==='ArrowDown'){e.preventDefault();changeTravel(-12)}else if(e.key===' '){e.preventDefault();playMidi(currentMidi())}});
+createLocations();createLegend();syncCamera();updateUI();requestAnimationFrame(animate);
+})();
+</script>
+</body>
+</html>
