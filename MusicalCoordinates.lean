@@ -19,3 +19,5 @@ import MusicalCoordinates.RealPassageReductions
 import MusicalCoordinates.RegisteredEvents
 
 import MusicalCoordinates.PermanentAddressReuse
+
+import MusicalCoordinates.VoiceRelativeReuse

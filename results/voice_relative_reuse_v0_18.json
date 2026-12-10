@@ -1,0 +1,382 @@
+{
+  "version": "v0.18 research candidate",
+  "event_model": "all ten v0.16 note fields preserved exactly",
+  "corpus": "five v0.16 cases (one score-derived melody plus four authored), two newly authored polyphonic cases",
+  "total_events": 166,
+  "totals": {
+    "absolute_midi_chars": 3939,
+    "voice_delta_absolute_chars": 3892,
+    "coordinate_chars": 4122,
+    "voice_delta_coordinate_chars": 3908,
+    "absolute_delta_savings_percent": 1.193,
+    "coordinate_delta_savings_percent": 5.192,
+    "voice_coordinate_minus_equally_optimized_absolute_chars": 16
+  },
+  "cases": {
+    "ode_to_joy_4_bars": {
+      "events": 15,
+      "chars": {
+        "absolute_midi": 331,
+        "coordinate": 346,
+        "modal_relative": 346,
+        "voice_delta_absolute": 326,
+        "voice_delta_coordinate": 327,
+        "voice_delta_modal_relative": 327
+      },
+      "delta_tokens": {
+        "voice_delta_absolute": {
+          "seed_or_direct": 1,
+          "repeat": 5,
+          "signed_step": 9
+        },
+        "voice_delta_coordinate": {
+          "seed_or_direct": 1,
+          "repeat": 5,
+          "signed_step": 9
+        },
+        "voice_delta_modal_relative": {
+          "seed_or_direct": 1,
+          "repeat": 5,
+          "signed_step": 9
+        }
+      },
+      "point_reuse": {
+        "counts": {
+          "diatonic_point_lookups": 15,
+          "permanent_point_to_degree_conversions_if_ordinal_table": 15,
+          "optimized_conventional_shared_map_ties": 15
+        },
+        "examples": []
+      }
+    },
+    "authored_three_voice_polyphony": {
+      "events": 24,
+      "chars": {
+        "absolute_midi": 546,
+        "coordinate": 573,
+        "modal_relative": 573,
+        "voice_delta_absolute": 544,
+        "voice_delta_coordinate": 547,
+        "voice_delta_modal_relative": 547
+      },
+      "delta_tokens": {
+        "voice_delta_absolute": {
+          "seed_or_direct": 3,
+          "repeat": 2,
+          "signed_step": 19
+        },
+        "voice_delta_coordinate": {
+          "seed_or_direct": 3,
+          "repeat": 2,
+          "signed_step": 19
+        },
+        "voice_delta_modal_relative": {
+          "seed_or_direct": 3,
+          "repeat": 2,
+          "signed_step": 19
+        }
+      },
+      "point_reuse": {
+        "counts": {
+          "diatonic_point_lookups": 20,
+          "permanent_point_to_degree_conversions_if_ordinal_table": 20,
+          "same_note_collection_different_center_reuses": 3,
+          "chromatic_outsiders": 4,
+          "optimized_conventional_shared_map_ties": 20
+        },
+        "examples": [
+          {
+            "note_id": 19,
+            "midi_pitch": 60,
+            "previous_center": 1,
+            "new_center": 6,
+            "stable_point": 1
+          },
+          {
+            "note_id": 14,
+            "midi_pitch": 55,
+            "previous_center": 6,
+            "new_center": 1,
+            "stable_point": 4
+          },
+          {
+            "note_id": 23,
+            "midi_pitch": 67,
+            "previous_center": 6,
+            "new_center": 1,
+            "stable_point": 4
+          }
+        ]
+      }
+    },
+    "repeated_identical_pitch": {
+      "events": 4,
+      "chars": {
+        "absolute_midi": 85,
+        "coordinate": 89,
+        "modal_relative": 89,
+        "voice_delta_absolute": 83,
+        "voice_delta_coordinate": 85,
+        "voice_delta_modal_relative": 85
+      },
+      "delta_tokens": {
+        "voice_delta_absolute": {
+          "seed_or_direct": 2,
+          "repeat": 2,
+          "signed_step": 0
+        },
+        "voice_delta_coordinate": {
+          "seed_or_direct": 2,
+          "repeat": 2,
+          "signed_step": 0
+        },
+        "voice_delta_modal_relative": {
+          "seed_or_direct": 2,
+          "repeat": 2,
+          "signed_step": 0
+        }
+      },
+      "point_reuse": {
+        "counts": {
+          "diatonic_point_lookups": 4,
+          "permanent_point_to_degree_conversions_if_ordinal_table": 4,
+          "optimized_conventional_shared_map_ties": 4
+        },
+        "examples": []
+      }
+    },
+    "registered_boundaries": {
+      "events": 11,
+      "chars": {
+        "absolute_midi": 270,
+        "coordinate": 284,
+        "modal_relative": 284,
+        "voice_delta_absolute": 269,
+        "voice_delta_coordinate": 274,
+        "voice_delta_modal_relative": 274
+      },
+      "delta_tokens": {
+        "voice_delta_absolute": {
+          "seed_or_direct": 4,
+          "repeat": 0,
+          "signed_step": 7
+        },
+        "voice_delta_coordinate": {
+          "seed_or_direct": 1,
+          "repeat": 0,
+          "signed_step": 10
+        },
+        "voice_delta_modal_relative": {
+          "seed_or_direct": 1,
+          "repeat": 0,
+          "signed_step": 10
+        }
+      },
+      "point_reuse": {
+        "counts": {
+          "diatonic_point_lookups": 7,
+          "permanent_point_to_degree_conversions_if_ordinal_table": 7,
+          "chromatic_outsiders": 4,
+          "optimized_conventional_shared_map_ties": 7
+        },
+        "examples": []
+      }
+    },
+    "stable_frame_24": {
+      "events": 24,
+      "chars": {
+        "absolute_midi": 538,
+        "coordinate": 562,
+        "modal_relative": 562,
+        "voice_delta_absolute": 538,
+        "voice_delta_coordinate": 539,
+        "voice_delta_modal_relative": 539
+      },
+      "delta_tokens": {
+        "voice_delta_absolute": {
+          "seed_or_direct": 1,
+          "repeat": 0,
+          "signed_step": 23
+        },
+        "voice_delta_coordinate": {
+          "seed_or_direct": 1,
+          "repeat": 0,
+          "signed_step": 23
+        },
+        "voice_delta_modal_relative": {
+          "seed_or_direct": 1,
+          "repeat": 0,
+          "signed_step": 23
+        }
+      },
+      "point_reuse": {
+        "counts": {
+          "diatonic_point_lookups": 15,
+          "permanent_point_to_degree_conversions_if_ordinal_table": 15,
+          "chromatic_outsiders": 9,
+          "optimized_conventional_shared_map_ties": 15
+        },
+        "examples": []
+      }
+    },
+    "authored_modal_pivots_two_voices": {
+      "events": 24,
+      "chars": {
+        "absolute_midi": 589,
+        "coordinate": 613,
+        "modal_relative": 613,
+        "voice_delta_absolute": 579,
+        "voice_delta_coordinate": 581,
+        "voice_delta_modal_relative": 581
+      },
+      "delta_tokens": {
+        "voice_delta_absolute": {
+          "seed_or_direct": 2,
+          "repeat": 10,
+          "signed_step": 12
+        },
+        "voice_delta_coordinate": {
+          "seed_or_direct": 2,
+          "repeat": 10,
+          "signed_step": 12
+        },
+        "voice_delta_modal_relative": {
+          "seed_or_direct": 2,
+          "repeat": 10,
+          "signed_step": 12
+        }
+      },
+      "point_reuse": {
+        "counts": {
+          "diatonic_point_lookups": 24,
+          "permanent_point_to_degree_conversions_if_ordinal_table": 24,
+          "same_note_collection_different_center_reuses": 10,
+          "optimized_conventional_shared_map_ties": 24
+        },
+        "examples": [
+          {
+            "note_id": 202,
+            "midi_pitch": 60,
+            "previous_center": 1,
+            "new_center": 5,
+            "stable_point": 1
+          },
+          {
+            "note_id": 203,
+            "midi_pitch": 48,
+            "previous_center": 1,
+            "new_center": 5,
+            "stable_point": 1
+          },
+          {
+            "note_id": 204,
+            "midi_pitch": 60,
+            "previous_center": 5,
+            "new_center": 6,
+            "stable_point": 1
+          },
+          {
+            "note_id": 205,
+            "midi_pitch": 48,
+            "previous_center": 5,
+            "new_center": 6,
+            "stable_point": 1
+          },
+          {
+            "note_id": 208,
+            "midi_pitch": 62,
+            "previous_center": 2,
+            "new_center": 5,
+            "stable_point": 2
+          }
+        ]
+      }
+    },
+    "authored_stepwise_two_voices": {
+      "events": 64,
+      "chars": {
+        "absolute_midi": 1580,
+        "coordinate": 1655,
+        "modal_relative": 1661,
+        "voice_delta_absolute": 1553,
+        "voice_delta_coordinate": 1555,
+        "voice_delta_modal_relative": 1555
+      },
+      "delta_tokens": {
+        "voice_delta_absolute": {
+          "seed_or_direct": 2,
+          "repeat": 27,
+          "signed_step": 35
+        },
+        "voice_delta_coordinate": {
+          "seed_or_direct": 2,
+          "repeat": 27,
+          "signed_step": 35
+        },
+        "voice_delta_modal_relative": {
+          "seed_or_direct": 2,
+          "repeat": 27,
+          "signed_step": 35
+        }
+      },
+      "point_reuse": {
+        "counts": {
+          "diatonic_point_lookups": 40,
+          "permanent_point_to_degree_conversions_if_ordinal_table": 40,
+          "chromatic_outsiders": 24,
+          "same_note_collection_different_center_reuses": 30,
+          "optimized_conventional_shared_map_ties": 40
+        },
+        "examples": [
+          {
+            "note_id": 503,
+            "midi_pitch": 50,
+            "previous_center": 1,
+            "new_center": 6,
+            "stable_point": 2
+          },
+          {
+            "note_id": 504,
+            "midi_pitch": 60,
+            "previous_center": 1,
+            "new_center": 5,
+            "stable_point": 1
+          },
+          {
+            "note_id": 505,
+            "midi_pitch": 50,
+            "previous_center": 6,
+            "new_center": 5,
+            "stable_point": 2
+          },
+          {
+            "note_id": 508,
+            "midi_pitch": 60,
+            "previous_center": 5,
+            "new_center": 1,
+            "stable_point": 1
+          },
+          {
+            "note_id": 509,
+            "midi_pitch": 52,
+            "previous_center": 2,
+            "new_center": 1,
+            "stable_point": 3
+          }
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Text character counts are not MIDI or MusicXML binary sizes; UTF-8 here is ASCII.",
+    "The two delta codecs use the same signed distance/repeat selection rule and the same frame prefixes.",
+    "The first note of EACH voice must specify an absolute MIDI pitch or full registered coordinate.",
+    "A delta means distance from the previous ONSET-ordered event in the same voice, not from a concurrent sounding note.",
+    "Source point is an authored construction tag, not the sounding permanent point. Parent point is inferred only for diatonic notes.",
+    "Chromatic outsiders have no unambiguous 7-point address in this restricted test and are reported, not silently assigned.",
+    "Optimized conventional representations are allowed exactly the same shared-map and voice-delta design; no universal superiority follows.",
+    "No psychoacoustic/recognition claims, learning gains or author-intent inference are established.",
+    "Lean proofs cover typed pitch deltas and point/degree relationships, not the Python text parser or these totals."
+  ],
+  "lean_status": "candidate awaiting GitHub Actions verification"
+}
