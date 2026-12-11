@@ -59,3 +59,9 @@ import MusicalCoordinates.ExtendedChordConstruction
 
 -- v0.33: authored omissions/doublings, exact MIDI voices and source preservation
 import MusicalCoordinates.FullInformationEquivalence
+
+-- v0.34: directed chord modifications, addition/removal, octave replacement, provenance
+import MusicalCoordinates.CanonicalChordModifications
+
+-- v0.36: exact finite point-set edit costs and minimum-prefix certificates
+import MusicalCoordinates.MinimumChordEncoding

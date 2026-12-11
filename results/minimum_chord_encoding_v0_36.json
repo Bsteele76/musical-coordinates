@@ -1,0 +1,32 @@
+{
+  "nonempty_sets": 127,
+  "fixed_root_direction_cases": 1778,
+  "root_retained_cases": 896,
+  "root_omitted_cases": 882,
+  "profiles": 2,
+  "dijkstra_comparisons": 3556,
+  "fixed_total_chars": 9401,
+  "strict_fixed_total_chars": 9499,
+  "root_retained_total_chars": 3878,
+  "strict_root_retained_total_chars": 3878,
+  "root_retained_zero_stack_baseline_chars": 4928,
+  "free_root_total_chars": 359,
+  "free_root_histogram": {
+    "2": 36,
+    "3": 56,
+    "4": 28,
+    "1": 7
+  },
+  "free_root_max_chars": 4,
+  "strict_free_root_total_chars": 359,
+  "direct_point_list_total_chars": 448,
+  "free_root_vs_point_list": {
+    "shorter": 57,
+    "equal": 42,
+    "longer": 28
+  },
+  "absent_root_allowed_total_chars": 359,
+  "implicit_omission_improvements": 98,
+  "example_x3_minus_4": "x16",
+  "scope": "unordered distinct continental pitch classes; not voicing, provenance or unrestricted grammar"
+}
