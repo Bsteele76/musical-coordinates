@@ -1,41 +1,26 @@
-# v0.31 Lean repair: PassagePerspective list-map proofs
+# v0.31 — Passage congruence proof repair (revision 3)
 
-## Diagnosed failure
+The GitHub screenshot for the preceding repair reported two unfinished proof goals
+in `MusicalCoordinates/PassagePerspective.lean` around lines 80–87 and later
+`Invalid name after end` messages.
 
-GitHub Actions reported syntax errors in `MusicalCoordinates/PassagePerspective.lean`
-near lines 83--102 (`unexpected token`, `expected command`) and a residual
-induction goal. The prior repair used multiline `change` tactics to expand
-list equalities, and the Lean parser did not accept them as written.
-`ModalRangeAndDefaults.lean` is not independently listed as failing in the
-latest screenshot.
+This update replaces ONLY the two passage-level theorems
+`reframe_passage_preserves_pitches` and `transpose_passage_moves_pitches`
+with explicit pointwise function equality (`funext`) lifted to a passage
+using `congrArg` on `List.map`. It does not alter either theorem statement,
+other definitions, musical rules, or benchmark data.
 
-## Change
-
-Only `MusicalCoordinates/PassagePerspective.lean` is replaced.
-Two whole-passage proofs now use `simp` over `List.map_map` with the already
-proved section theorems:
-- `reframe_section_preserves_pitches`
-- `transpose_section_moves_pitches`
-
-The theorem statements, musical definitions, section data structures,
-Python code, benchmarks, and app pages are unchanged. This repairs the
-proof script, not the mathematical claim.
-
-## GitHub Desktop installation
-
-1. Extract this ZIP to a separate folder.
-2. In GitHub Desktop select Repository > Show in Explorer.
-3. Copy extracted `MusicalCoordinates/PassagePerspective.lean` into the
-   matching `MusicalCoordinates` folder of your repository, overwrite it.
-4. Do not copy the instructions into the repo unless you want to.
-   Do not modify `.git`.
-5. Commit summary: `Fix v0.31 Lean passage list-map proof syntax`
-6. Commit to main, Push origin, inspect the new Lean/Python Actions run.
+## Install
+1. Extract this ZIP.
+2. In GitHub Desktop choose Repository > Show in Explorer.
+3. Copy `MusicalCoordinates/PassagePerspective.lean` to your repository's
+   `MusicalCoordinates` folder. Replace that one file; do not touch `.git`.
+4. Commit as `Repair v0.31 passage proofs using function congruence`,
+   then Push origin.
+5. Open the newest Lean 4 proofs and Python cross-checks run in GitHub Actions.
 
 ## Verification
-
-The Python regression suite was rerun locally: 538 tests run,
-537 passed, 1 skipped, zero failures. ZIP integrity checked.
-There is no local Lean compiler, so Lean compilation is **not** verified.
-If the workflow still fails, capture the first `error:` diagnostic (rather
-than the summary at the end) and the module/line number.
+- The package is a one-Lean-file repair.
+- No local Lean executable or mathlib installation is available in the build
+  environment, so Lean has NOT been compiled. The GitHub run is decisive.
+- If the workflow fails, use the first error with its exact file and line.

@@ -77,14 +77,37 @@ theorem reframe_passage_preserves_pitches (passage : Passage)
     (newCollection : PitchClass) :
     soundPassage (reframePassage passage newCollection) =
       soundPassage passage := by
-  simp [soundPassage, reframePassage, List.map_map, reframe_section_preserves_pitches]
+  have pointwise :
+      (fun s : PassageSection => soundSection (reframeSection s newCollection)) =
+      (fun s : PassageSection => soundSection s) := by
+    funext s
+    exact reframe_section_preserves_pitches s newCollection
+  calc
+    soundPassage (reframePassage passage newCollection)
+        = passage.map (fun s => soundSection (reframeSection s newCollection)) := by
+            simp only [soundPassage, reframePassage, List.map_map, Function.comp_def]
+    _ = passage.map soundSection :=
+          congrArg (fun f : PassageSection → List PitchClass => passage.map f) pointwise
+    _ = soundPassage passage := rfl
 
 /-- Transpose each section without rewriting the stored local addresses. -/
 theorem transpose_passage_moves_pitches (passage : Passage)
     (t : PitchClass) :
     soundPassage (transposePassage passage t) =
       (soundPassage passage).map (fun notes => notes.map (fun p => p + t)) := by
-  simp [soundPassage, transposePassage, List.map_map, transpose_section_moves_pitches]
+  have pointwise :
+      (fun s : PassageSection => soundSection (transposeSection s t)) =
+      (fun s : PassageSection => (soundSection s).map (fun p => p + t)) := by
+    funext s
+    exact transpose_section_moves_pitches s t
+  calc
+    soundPassage (transposePassage passage t)
+        = passage.map (fun s => soundSection (transposeSection s t)) := by
+            simp only [soundPassage, transposePassage, List.map_map, Function.comp_def]
+    _ = passage.map (fun s => (soundSection s).map (fun p => p + t)) :=
+          congrArg (fun f : PassageSection → List PitchClass => passage.map f) pointwise
+    _ = (soundPassage passage).map (fun notes => notes.map (fun p => p + t)) := by
+          simp only [soundPassage, List.map_map, Function.comp_def]
 
 /-- Applying active motion after a passive reframe preserves the source
 music up to the chosen transposition. -/
