@@ -1,0 +1,11 @@
+{
+  "cases": 7294,
+  "equal": 4928,
+  "shorter": 2366,
+  "baseline": 123529,
+  "optimized": 116837,
+  "profiles": 4,
+  "target_profiles": 521,
+  "reduction_percent": 5.417351391171299,
+  "scope": "unique-address typed voice sets; fixed root/direction; order and provenance not required; exhaustive separable normal form; same grammar on both sides"
+}

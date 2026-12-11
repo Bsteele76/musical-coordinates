@@ -65,3 +65,6 @@ import MusicalCoordinates.CanonicalChordModifications
 
 -- v0.36: exact finite point-set edit costs and minimum-prefix certificates
 import MusicalCoordinates.MinimumChordEncoding
+
+-- v0.37: compound continental distances, chromatic and registered voices
+import MusicalCoordinates.ChromaticRegisteredConstruction
