@@ -1,0 +1,57 @@
+{
+  "version": "0.31",
+  "status": "Python-validated / Lean pending",
+  "method": "same shared collection and home once; all five grammars receive the same regular-triad default",
+  "scenarios": [
+    "progression",
+    "all_seven",
+    "repeat_mi"
+  ],
+  "systems": [
+    "absolute",
+    "home_roman",
+    "fixed_roman",
+    "point",
+    "numeric"
+  ],
+  "passage_encodings_checked": 1260,
+  "totals_all_12_clocks_7_homes": {
+    "progression": {
+      "absolute": 2065,
+      "home_roman": 2289,
+      "fixed_roman": 2037,
+      "point": 1617,
+      "numeric": 1617
+    },
+    "all_seven": {
+      "absolute": 2198,
+      "home_roman": 2121,
+      "fixed_roman": 2037,
+      "point": 1449,
+      "numeric": 1449
+    },
+    "repeat_mi": {
+      "absolute": 4865,
+      "home_roman": 4305,
+      "fixed_roman": 5649,
+      "point": 2961,
+      "numeric": 2961
+    }
+  },
+  "home_rotation_changed_chord_labels_6_homes_8_events": {
+    "absolute": 0,
+    "home_roman": 48,
+    "fixed_roman": 0,
+    "point": 0,
+    "numeric": 0
+  },
+  "collection_transposition_changed_chord_labels_11_clocks_8_events": {
+    "absolute": 88,
+    "home_roman": 0,
+    "fixed_roman": 0,
+    "point": 0,
+    "numeric": 0
+  },
+  "modal_ranges_checked": 49,
+  "known_limitation": "Implicit triad is same required information for all; other origins, non-triad constructions, performance/register, and historic 034 are not in the compact benchmark."
+}

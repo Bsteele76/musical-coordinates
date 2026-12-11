@@ -1,0 +1,1261 @@
+scenario,clock,home,system,events,characters,encoding,verified
+progression,1,1,absolute,8,23,1:1;A F#m D E A C#m D E,true
+progression,1,1,home_roman,8,24,1:1;I vi IV V I iii IV V,true
+progression,1,1,fixed_roman,8,24,1:1;I VI IV V I III IV V,true
+progression,1,1,point,8,19,1:1;i a y x i p y x,true
+progression,1,1,numeric,8,19,1:1;1 6 4 5 1 3 4 5,true
+progression,1,2,absolute,8,23,1:2;A F#m D E A C#m D E,true
+progression,1,2,home_roman,8,30,1:2;VII v III IV VII ii III IV,true
+progression,1,2,fixed_roman,8,24,1:2;I VI IV V I III IV V,true
+progression,1,2,point,8,19,1:2;i a y x i p y x,true
+progression,1,2,numeric,8,19,1:2;1 6 4 5 1 3 4 5,true
+progression,1,3,absolute,8,23,1:3;A F#m D E A C#m D E,true
+progression,1,3,home_roman,8,28,1:3;VI iv II III VI i II III,true
+progression,1,3,fixed_roman,8,24,1:3;I VI IV V I III IV V,true
+progression,1,3,point,8,19,1:3;i a y x i p y x,true
+progression,1,3,numeric,8,19,1:3;1 6 4 5 1 3 4 5,true
+progression,1,4,absolute,8,23,1:4;A F#m D E A C#m D E,true
+progression,1,4,home_roman,8,25,1:4;V iii I II V vii I II,true
+progression,1,4,fixed_roman,8,24,1:4;I VI IV V I III IV V,true
+progression,1,4,point,8,19,1:4;i a y x i p y x,true
+progression,1,4,numeric,8,19,1:4;1 6 4 5 1 3 4 5,true
+progression,1,5,absolute,8,23,1:5;A F#m D E A C#m D E,true
+progression,1,5,home_roman,8,27,1:5;IV ii VII I IV vi VII I,true
+progression,1,5,fixed_roman,8,24,1:5;I VI IV V I III IV V,true
+progression,1,5,point,8,19,1:5;i a y x i p y x,true
+progression,1,5,numeric,8,19,1:5;1 6 4 5 1 3 4 5,true
+progression,1,6,absolute,8,23,1:6;A F#m D E A C#m D E,true
+progression,1,6,home_roman,8,29,1:6;III i VI VII III v VI VII,true
+progression,1,6,fixed_roman,8,24,1:6;I VI IV V I III IV V,true
+progression,1,6,point,8,19,1:6;i a y x i p y x,true
+progression,1,6,numeric,8,19,1:6;1 6 4 5 1 3 4 5,true
+progression,1,7,absolute,8,23,1:7;A F#m D E A C#m D E,true
+progression,1,7,home_roman,8,26,1:7;II vii V VI II iv V VI,true
+progression,1,7,fixed_roman,8,24,1:7;I VI IV V I III IV V,true
+progression,1,7,point,8,19,1:7;i a y x i p y x,true
+progression,1,7,numeric,8,19,1:7;1 6 4 5 1 3 4 5,true
+progression,2,1,absolute,8,25,2:1;A# Gm D# F A# Dm D# F,true
+progression,2,1,home_roman,8,24,2:1;I vi IV V I iii IV V,true
+progression,2,1,fixed_roman,8,24,2:1;I VI IV V I III IV V,true
+progression,2,1,point,8,19,2:1;i a y x i p y x,true
+progression,2,1,numeric,8,19,2:1;1 6 4 5 1 3 4 5,true
+progression,2,2,absolute,8,25,2:2;A# Gm D# F A# Dm D# F,true
+progression,2,2,home_roman,8,30,2:2;VII v III IV VII ii III IV,true
+progression,2,2,fixed_roman,8,24,2:2;I VI IV V I III IV V,true
+progression,2,2,point,8,19,2:2;i a y x i p y x,true
+progression,2,2,numeric,8,19,2:2;1 6 4 5 1 3 4 5,true
+progression,2,3,absolute,8,25,2:3;A# Gm D# F A# Dm D# F,true
+progression,2,3,home_roman,8,28,2:3;VI iv II III VI i II III,true
+progression,2,3,fixed_roman,8,24,2:3;I VI IV V I III IV V,true
+progression,2,3,point,8,19,2:3;i a y x i p y x,true
+progression,2,3,numeric,8,19,2:3;1 6 4 5 1 3 4 5,true
+progression,2,4,absolute,8,25,2:4;A# Gm D# F A# Dm D# F,true
+progression,2,4,home_roman,8,25,2:4;V iii I II V vii I II,true
+progression,2,4,fixed_roman,8,24,2:4;I VI IV V I III IV V,true
+progression,2,4,point,8,19,2:4;i a y x i p y x,true
+progression,2,4,numeric,8,19,2:4;1 6 4 5 1 3 4 5,true
+progression,2,5,absolute,8,25,2:5;A# Gm D# F A# Dm D# F,true
+progression,2,5,home_roman,8,27,2:5;IV ii VII I IV vi VII I,true
+progression,2,5,fixed_roman,8,24,2:5;I VI IV V I III IV V,true
+progression,2,5,point,8,19,2:5;i a y x i p y x,true
+progression,2,5,numeric,8,19,2:5;1 6 4 5 1 3 4 5,true
+progression,2,6,absolute,8,25,2:6;A# Gm D# F A# Dm D# F,true
+progression,2,6,home_roman,8,29,2:6;III i VI VII III v VI VII,true
+progression,2,6,fixed_roman,8,24,2:6;I VI IV V I III IV V,true
+progression,2,6,point,8,19,2:6;i a y x i p y x,true
+progression,2,6,numeric,8,19,2:6;1 6 4 5 1 3 4 5,true
+progression,2,7,absolute,8,25,2:7;A# Gm D# F A# Dm D# F,true
+progression,2,7,home_roman,8,26,2:7;II vii V VI II iv V VI,true
+progression,2,7,fixed_roman,8,24,2:7;I VI IV V I III IV V,true
+progression,2,7,point,8,19,2:7;i a y x i p y x,true
+progression,2,7,numeric,8,19,2:7;1 6 4 5 1 3 4 5,true
+progression,3,1,absolute,8,25,3:1;B G#m E F# B D#m E F#,true
+progression,3,1,home_roman,8,24,3:1;I vi IV V I iii IV V,true
+progression,3,1,fixed_roman,8,24,3:1;I VI IV V I III IV V,true
+progression,3,1,point,8,19,3:1;i a y x i p y x,true
+progression,3,1,numeric,8,19,3:1;1 6 4 5 1 3 4 5,true
+progression,3,2,absolute,8,25,3:2;B G#m E F# B D#m E F#,true
+progression,3,2,home_roman,8,30,3:2;VII v III IV VII ii III IV,true
+progression,3,2,fixed_roman,8,24,3:2;I VI IV V I III IV V,true
+progression,3,2,point,8,19,3:2;i a y x i p y x,true
+progression,3,2,numeric,8,19,3:2;1 6 4 5 1 3 4 5,true
+progression,3,3,absolute,8,25,3:3;B G#m E F# B D#m E F#,true
+progression,3,3,home_roman,8,28,3:3;VI iv II III VI i II III,true
+progression,3,3,fixed_roman,8,24,3:3;I VI IV V I III IV V,true
+progression,3,3,point,8,19,3:3;i a y x i p y x,true
+progression,3,3,numeric,8,19,3:3;1 6 4 5 1 3 4 5,true
+progression,3,4,absolute,8,25,3:4;B G#m E F# B D#m E F#,true
+progression,3,4,home_roman,8,25,3:4;V iii I II V vii I II,true
+progression,3,4,fixed_roman,8,24,3:4;I VI IV V I III IV V,true
+progression,3,4,point,8,19,3:4;i a y x i p y x,true
+progression,3,4,numeric,8,19,3:4;1 6 4 5 1 3 4 5,true
+progression,3,5,absolute,8,25,3:5;B G#m E F# B D#m E F#,true
+progression,3,5,home_roman,8,27,3:5;IV ii VII I IV vi VII I,true
+progression,3,5,fixed_roman,8,24,3:5;I VI IV V I III IV V,true
+progression,3,5,point,8,19,3:5;i a y x i p y x,true
+progression,3,5,numeric,8,19,3:5;1 6 4 5 1 3 4 5,true
+progression,3,6,absolute,8,25,3:6;B G#m E F# B D#m E F#,true
+progression,3,6,home_roman,8,29,3:6;III i VI VII III v VI VII,true
+progression,3,6,fixed_roman,8,24,3:6;I VI IV V I III IV V,true
+progression,3,6,point,8,19,3:6;i a y x i p y x,true
+progression,3,6,numeric,8,19,3:6;1 6 4 5 1 3 4 5,true
+progression,3,7,absolute,8,25,3:7;B G#m E F# B D#m E F#,true
+progression,3,7,home_roman,8,26,3:7;II vii V VI II iv V VI,true
+progression,3,7,fixed_roman,8,24,3:7;I VI IV V I III IV V,true
+progression,3,7,point,8,19,3:7;i a y x i p y x,true
+progression,3,7,numeric,8,19,3:7;1 6 4 5 1 3 4 5,true
+progression,4,1,absolute,8,21,4:1;C Am F G C Em F G,true
+progression,4,1,home_roman,8,24,4:1;I vi IV V I iii IV V,true
+progression,4,1,fixed_roman,8,24,4:1;I VI IV V I III IV V,true
+progression,4,1,point,8,19,4:1;i a y x i p y x,true
+progression,4,1,numeric,8,19,4:1;1 6 4 5 1 3 4 5,true
+progression,4,2,absolute,8,21,4:2;C Am F G C Em F G,true
+progression,4,2,home_roman,8,30,4:2;VII v III IV VII ii III IV,true
+progression,4,2,fixed_roman,8,24,4:2;I VI IV V I III IV V,true
+progression,4,2,point,8,19,4:2;i a y x i p y x,true
+progression,4,2,numeric,8,19,4:2;1 6 4 5 1 3 4 5,true
+progression,4,3,absolute,8,21,4:3;C Am F G C Em F G,true
+progression,4,3,home_roman,8,28,4:3;VI iv II III VI i II III,true
+progression,4,3,fixed_roman,8,24,4:3;I VI IV V I III IV V,true
+progression,4,3,point,8,19,4:3;i a y x i p y x,true
+progression,4,3,numeric,8,19,4:3;1 6 4 5 1 3 4 5,true
+progression,4,4,absolute,8,21,4:4;C Am F G C Em F G,true
+progression,4,4,home_roman,8,25,4:4;V iii I II V vii I II,true
+progression,4,4,fixed_roman,8,24,4:4;I VI IV V I III IV V,true
+progression,4,4,point,8,19,4:4;i a y x i p y x,true
+progression,4,4,numeric,8,19,4:4;1 6 4 5 1 3 4 5,true
+progression,4,5,absolute,8,21,4:5;C Am F G C Em F G,true
+progression,4,5,home_roman,8,27,4:5;IV ii VII I IV vi VII I,true
+progression,4,5,fixed_roman,8,24,4:5;I VI IV V I III IV V,true
+progression,4,5,point,8,19,4:5;i a y x i p y x,true
+progression,4,5,numeric,8,19,4:5;1 6 4 5 1 3 4 5,true
+progression,4,6,absolute,8,21,4:6;C Am F G C Em F G,true
+progression,4,6,home_roman,8,29,4:6;III i VI VII III v VI VII,true
+progression,4,6,fixed_roman,8,24,4:6;I VI IV V I III IV V,true
+progression,4,6,point,8,19,4:6;i a y x i p y x,true
+progression,4,6,numeric,8,19,4:6;1 6 4 5 1 3 4 5,true
+progression,4,7,absolute,8,21,4:7;C Am F G C Em F G,true
+progression,4,7,home_roman,8,26,4:7;II vii V VI II iv V VI,true
+progression,4,7,fixed_roman,8,24,4:7;I VI IV V I III IV V,true
+progression,4,7,point,8,19,4:7;i a y x i p y x,true
+progression,4,7,numeric,8,19,4:7;1 6 4 5 1 3 4 5,true
+progression,5,1,absolute,8,28,5:1;C# A#m F# G# C# Fm F# G#,true
+progression,5,1,home_roman,8,24,5:1;I vi IV V I iii IV V,true
+progression,5,1,fixed_roman,8,24,5:1;I VI IV V I III IV V,true
+progression,5,1,point,8,19,5:1;i a y x i p y x,true
+progression,5,1,numeric,8,19,5:1;1 6 4 5 1 3 4 5,true
+progression,5,2,absolute,8,28,5:2;C# A#m F# G# C# Fm F# G#,true
+progression,5,2,home_roman,8,30,5:2;VII v III IV VII ii III IV,true
+progression,5,2,fixed_roman,8,24,5:2;I VI IV V I III IV V,true
+progression,5,2,point,8,19,5:2;i a y x i p y x,true
+progression,5,2,numeric,8,19,5:2;1 6 4 5 1 3 4 5,true
+progression,5,3,absolute,8,28,5:3;C# A#m F# G# C# Fm F# G#,true
+progression,5,3,home_roman,8,28,5:3;VI iv II III VI i II III,true
+progression,5,3,fixed_roman,8,24,5:3;I VI IV V I III IV V,true
+progression,5,3,point,8,19,5:3;i a y x i p y x,true
+progression,5,3,numeric,8,19,5:3;1 6 4 5 1 3 4 5,true
+progression,5,4,absolute,8,28,5:4;C# A#m F# G# C# Fm F# G#,true
+progression,5,4,home_roman,8,25,5:4;V iii I II V vii I II,true
+progression,5,4,fixed_roman,8,24,5:4;I VI IV V I III IV V,true
+progression,5,4,point,8,19,5:4;i a y x i p y x,true
+progression,5,4,numeric,8,19,5:4;1 6 4 5 1 3 4 5,true
+progression,5,5,absolute,8,28,5:5;C# A#m F# G# C# Fm F# G#,true
+progression,5,5,home_roman,8,27,5:5;IV ii VII I IV vi VII I,true
+progression,5,5,fixed_roman,8,24,5:5;I VI IV V I III IV V,true
+progression,5,5,point,8,19,5:5;i a y x i p y x,true
+progression,5,5,numeric,8,19,5:5;1 6 4 5 1 3 4 5,true
+progression,5,6,absolute,8,28,5:6;C# A#m F# G# C# Fm F# G#,true
+progression,5,6,home_roman,8,29,5:6;III i VI VII III v VI VII,true
+progression,5,6,fixed_roman,8,24,5:6;I VI IV V I III IV V,true
+progression,5,6,point,8,19,5:6;i a y x i p y x,true
+progression,5,6,numeric,8,19,5:6;1 6 4 5 1 3 4 5,true
+progression,5,7,absolute,8,28,5:7;C# A#m F# G# C# Fm F# G#,true
+progression,5,7,home_roman,8,26,5:7;II vii V VI II iv V VI,true
+progression,5,7,fixed_roman,8,24,5:7;I VI IV V I III IV V,true
+progression,5,7,point,8,19,5:7;i a y x i p y x,true
+progression,5,7,numeric,8,19,5:7;1 6 4 5 1 3 4 5,true
+progression,6,1,absolute,8,22,6:1;D Bm G A D F#m G A,true
+progression,6,1,home_roman,8,24,6:1;I vi IV V I iii IV V,true
+progression,6,1,fixed_roman,8,24,6:1;I VI IV V I III IV V,true
+progression,6,1,point,8,19,6:1;i a y x i p y x,true
+progression,6,1,numeric,8,19,6:1;1 6 4 5 1 3 4 5,true
+progression,6,2,absolute,8,22,6:2;D Bm G A D F#m G A,true
+progression,6,2,home_roman,8,30,6:2;VII v III IV VII ii III IV,true
+progression,6,2,fixed_roman,8,24,6:2;I VI IV V I III IV V,true
+progression,6,2,point,8,19,6:2;i a y x i p y x,true
+progression,6,2,numeric,8,19,6:2;1 6 4 5 1 3 4 5,true
+progression,6,3,absolute,8,22,6:3;D Bm G A D F#m G A,true
+progression,6,3,home_roman,8,28,6:3;VI iv II III VI i II III,true
+progression,6,3,fixed_roman,8,24,6:3;I VI IV V I III IV V,true
+progression,6,3,point,8,19,6:3;i a y x i p y x,true
+progression,6,3,numeric,8,19,6:3;1 6 4 5 1 3 4 5,true
+progression,6,4,absolute,8,22,6:4;D Bm G A D F#m G A,true
+progression,6,4,home_roman,8,25,6:4;V iii I II V vii I II,true
+progression,6,4,fixed_roman,8,24,6:4;I VI IV V I III IV V,true
+progression,6,4,point,8,19,6:4;i a y x i p y x,true
+progression,6,4,numeric,8,19,6:4;1 6 4 5 1 3 4 5,true
+progression,6,5,absolute,8,22,6:5;D Bm G A D F#m G A,true
+progression,6,5,home_roman,8,27,6:5;IV ii VII I IV vi VII I,true
+progression,6,5,fixed_roman,8,24,6:5;I VI IV V I III IV V,true
+progression,6,5,point,8,19,6:5;i a y x i p y x,true
+progression,6,5,numeric,8,19,6:5;1 6 4 5 1 3 4 5,true
+progression,6,6,absolute,8,22,6:6;D Bm G A D F#m G A,true
+progression,6,6,home_roman,8,29,6:6;III i VI VII III v VI VII,true
+progression,6,6,fixed_roman,8,24,6:6;I VI IV V I III IV V,true
+progression,6,6,point,8,19,6:6;i a y x i p y x,true
+progression,6,6,numeric,8,19,6:6;1 6 4 5 1 3 4 5,true
+progression,6,7,absolute,8,22,6:7;D Bm G A D F#m G A,true
+progression,6,7,home_roman,8,26,6:7;II vii V VI II iv V VI,true
+progression,6,7,fixed_roman,8,24,6:7;I VI IV V I III IV V,true
+progression,6,7,point,8,19,6:7;i a y x i p y x,true
+progression,6,7,numeric,8,19,6:7;1 6 4 5 1 3 4 5,true
+progression,7,1,absolute,8,27,7:1;D# Cm G# A# D# Gm G# A#,true
+progression,7,1,home_roman,8,24,7:1;I vi IV V I iii IV V,true
+progression,7,1,fixed_roman,8,24,7:1;I VI IV V I III IV V,true
+progression,7,1,point,8,19,7:1;i a y x i p y x,true
+progression,7,1,numeric,8,19,7:1;1 6 4 5 1 3 4 5,true
+progression,7,2,absolute,8,27,7:2;D# Cm G# A# D# Gm G# A#,true
+progression,7,2,home_roman,8,30,7:2;VII v III IV VII ii III IV,true
+progression,7,2,fixed_roman,8,24,7:2;I VI IV V I III IV V,true
+progression,7,2,point,8,19,7:2;i a y x i p y x,true
+progression,7,2,numeric,8,19,7:2;1 6 4 5 1 3 4 5,true
+progression,7,3,absolute,8,27,7:3;D# Cm G# A# D# Gm G# A#,true
+progression,7,3,home_roman,8,28,7:3;VI iv II III VI i II III,true
+progression,7,3,fixed_roman,8,24,7:3;I VI IV V I III IV V,true
+progression,7,3,point,8,19,7:3;i a y x i p y x,true
+progression,7,3,numeric,8,19,7:3;1 6 4 5 1 3 4 5,true
+progression,7,4,absolute,8,27,7:4;D# Cm G# A# D# Gm G# A#,true
+progression,7,4,home_roman,8,25,7:4;V iii I II V vii I II,true
+progression,7,4,fixed_roman,8,24,7:4;I VI IV V I III IV V,true
+progression,7,4,point,8,19,7:4;i a y x i p y x,true
+progression,7,4,numeric,8,19,7:4;1 6 4 5 1 3 4 5,true
+progression,7,5,absolute,8,27,7:5;D# Cm G# A# D# Gm G# A#,true
+progression,7,5,home_roman,8,27,7:5;IV ii VII I IV vi VII I,true
+progression,7,5,fixed_roman,8,24,7:5;I VI IV V I III IV V,true
+progression,7,5,point,8,19,7:5;i a y x i p y x,true
+progression,7,5,numeric,8,19,7:5;1 6 4 5 1 3 4 5,true
+progression,7,6,absolute,8,27,7:6;D# Cm G# A# D# Gm G# A#,true
+progression,7,6,home_roman,8,29,7:6;III i VI VII III v VI VII,true
+progression,7,6,fixed_roman,8,24,7:6;I VI IV V I III IV V,true
+progression,7,6,point,8,19,7:6;i a y x i p y x,true
+progression,7,6,numeric,8,19,7:6;1 6 4 5 1 3 4 5,true
+progression,7,7,absolute,8,27,7:7;D# Cm G# A# D# Gm G# A#,true
+progression,7,7,home_roman,8,26,7:7;II vii V VI II iv V VI,true
+progression,7,7,fixed_roman,8,24,7:7;I VI IV V I III IV V,true
+progression,7,7,point,8,19,7:7;i a y x i p y x,true
+progression,7,7,numeric,8,19,7:7;1 6 4 5 1 3 4 5,true
+progression,8,1,absolute,8,23,8:1;E C#m A B E G#m A B,true
+progression,8,1,home_roman,8,24,8:1;I vi IV V I iii IV V,true
+progression,8,1,fixed_roman,8,24,8:1;I VI IV V I III IV V,true
+progression,8,1,point,8,19,8:1;i a y x i p y x,true
+progression,8,1,numeric,8,19,8:1;1 6 4 5 1 3 4 5,true
+progression,8,2,absolute,8,23,8:2;E C#m A B E G#m A B,true
+progression,8,2,home_roman,8,30,8:2;VII v III IV VII ii III IV,true
+progression,8,2,fixed_roman,8,24,8:2;I VI IV V I III IV V,true
+progression,8,2,point,8,19,8:2;i a y x i p y x,true
+progression,8,2,numeric,8,19,8:2;1 6 4 5 1 3 4 5,true
+progression,8,3,absolute,8,23,8:3;E C#m A B E G#m A B,true
+progression,8,3,home_roman,8,28,8:3;VI iv II III VI i II III,true
+progression,8,3,fixed_roman,8,24,8:3;I VI IV V I III IV V,true
+progression,8,3,point,8,19,8:3;i a y x i p y x,true
+progression,8,3,numeric,8,19,8:3;1 6 4 5 1 3 4 5,true
+progression,8,4,absolute,8,23,8:4;E C#m A B E G#m A B,true
+progression,8,4,home_roman,8,25,8:4;V iii I II V vii I II,true
+progression,8,4,fixed_roman,8,24,8:4;I VI IV V I III IV V,true
+progression,8,4,point,8,19,8:4;i a y x i p y x,true
+progression,8,4,numeric,8,19,8:4;1 6 4 5 1 3 4 5,true
+progression,8,5,absolute,8,23,8:5;E C#m A B E G#m A B,true
+progression,8,5,home_roman,8,27,8:5;IV ii VII I IV vi VII I,true
+progression,8,5,fixed_roman,8,24,8:5;I VI IV V I III IV V,true
+progression,8,5,point,8,19,8:5;i a y x i p y x,true
+progression,8,5,numeric,8,19,8:5;1 6 4 5 1 3 4 5,true
+progression,8,6,absolute,8,23,8:6;E C#m A B E G#m A B,true
+progression,8,6,home_roman,8,29,8:6;III i VI VII III v VI VII,true
+progression,8,6,fixed_roman,8,24,8:6;I VI IV V I III IV V,true
+progression,8,6,point,8,19,8:6;i a y x i p y x,true
+progression,8,6,numeric,8,19,8:6;1 6 4 5 1 3 4 5,true
+progression,8,7,absolute,8,23,8:7;E C#m A B E G#m A B,true
+progression,8,7,home_roman,8,26,8:7;II vii V VI II iv V VI,true
+progression,8,7,fixed_roman,8,24,8:7;I VI IV V I III IV V,true
+progression,8,7,point,8,19,8:7;i a y x i p y x,true
+progression,8,7,numeric,8,19,8:7;1 6 4 5 1 3 4 5,true
+progression,9,1,absolute,8,23,9:1;F Dm A# C F Am A# C,true
+progression,9,1,home_roman,8,24,9:1;I vi IV V I iii IV V,true
+progression,9,1,fixed_roman,8,24,9:1;I VI IV V I III IV V,true
+progression,9,1,point,8,19,9:1;i a y x i p y x,true
+progression,9,1,numeric,8,19,9:1;1 6 4 5 1 3 4 5,true
+progression,9,2,absolute,8,23,9:2;F Dm A# C F Am A# C,true
+progression,9,2,home_roman,8,30,9:2;VII v III IV VII ii III IV,true
+progression,9,2,fixed_roman,8,24,9:2;I VI IV V I III IV V,true
+progression,9,2,point,8,19,9:2;i a y x i p y x,true
+progression,9,2,numeric,8,19,9:2;1 6 4 5 1 3 4 5,true
+progression,9,3,absolute,8,23,9:3;F Dm A# C F Am A# C,true
+progression,9,3,home_roman,8,28,9:3;VI iv II III VI i II III,true
+progression,9,3,fixed_roman,8,24,9:3;I VI IV V I III IV V,true
+progression,9,3,point,8,19,9:3;i a y x i p y x,true
+progression,9,3,numeric,8,19,9:3;1 6 4 5 1 3 4 5,true
+progression,9,4,absolute,8,23,9:4;F Dm A# C F Am A# C,true
+progression,9,4,home_roman,8,25,9:4;V iii I II V vii I II,true
+progression,9,4,fixed_roman,8,24,9:4;I VI IV V I III IV V,true
+progression,9,4,point,8,19,9:4;i a y x i p y x,true
+progression,9,4,numeric,8,19,9:4;1 6 4 5 1 3 4 5,true
+progression,9,5,absolute,8,23,9:5;F Dm A# C F Am A# C,true
+progression,9,5,home_roman,8,27,9:5;IV ii VII I IV vi VII I,true
+progression,9,5,fixed_roman,8,24,9:5;I VI IV V I III IV V,true
+progression,9,5,point,8,19,9:5;i a y x i p y x,true
+progression,9,5,numeric,8,19,9:5;1 6 4 5 1 3 4 5,true
+progression,9,6,absolute,8,23,9:6;F Dm A# C F Am A# C,true
+progression,9,6,home_roman,8,29,9:6;III i VI VII III v VI VII,true
+progression,9,6,fixed_roman,8,24,9:6;I VI IV V I III IV V,true
+progression,9,6,point,8,19,9:6;i a y x i p y x,true
+progression,9,6,numeric,8,19,9:6;1 6 4 5 1 3 4 5,true
+progression,9,7,absolute,8,23,9:7;F Dm A# C F Am A# C,true
+progression,9,7,home_roman,8,26,9:7;II vii V VI II iv V VI,true
+progression,9,7,fixed_roman,8,24,9:7;I VI IV V I III IV V,true
+progression,9,7,point,8,19,9:7;i a y x i p y x,true
+progression,9,7,numeric,8,19,9:7;1 6 4 5 1 3 4 5,true
+progression,10,1,absolute,8,28,10:1;F# D#m B C# F# A#m B C#,true
+progression,10,1,home_roman,8,25,10:1;I vi IV V I iii IV V,true
+progression,10,1,fixed_roman,8,25,10:1;I VI IV V I III IV V,true
+progression,10,1,point,8,20,10:1;i a y x i p y x,true
+progression,10,1,numeric,8,20,10:1;1 6 4 5 1 3 4 5,true
+progression,10,2,absolute,8,28,10:2;F# D#m B C# F# A#m B C#,true
+progression,10,2,home_roman,8,31,10:2;VII v III IV VII ii III IV,true
+progression,10,2,fixed_roman,8,25,10:2;I VI IV V I III IV V,true
+progression,10,2,point,8,20,10:2;i a y x i p y x,true
+progression,10,2,numeric,8,20,10:2;1 6 4 5 1 3 4 5,true
+progression,10,3,absolute,8,28,10:3;F# D#m B C# F# A#m B C#,true
+progression,10,3,home_roman,8,29,10:3;VI iv II III VI i II III,true
+progression,10,3,fixed_roman,8,25,10:3;I VI IV V I III IV V,true
+progression,10,3,point,8,20,10:3;i a y x i p y x,true
+progression,10,3,numeric,8,20,10:3;1 6 4 5 1 3 4 5,true
+progression,10,4,absolute,8,28,10:4;F# D#m B C# F# A#m B C#,true
+progression,10,4,home_roman,8,26,10:4;V iii I II V vii I II,true
+progression,10,4,fixed_roman,8,25,10:4;I VI IV V I III IV V,true
+progression,10,4,point,8,20,10:4;i a y x i p y x,true
+progression,10,4,numeric,8,20,10:4;1 6 4 5 1 3 4 5,true
+progression,10,5,absolute,8,28,10:5;F# D#m B C# F# A#m B C#,true
+progression,10,5,home_roman,8,28,10:5;IV ii VII I IV vi VII I,true
+progression,10,5,fixed_roman,8,25,10:5;I VI IV V I III IV V,true
+progression,10,5,point,8,20,10:5;i a y x i p y x,true
+progression,10,5,numeric,8,20,10:5;1 6 4 5 1 3 4 5,true
+progression,10,6,absolute,8,28,10:6;F# D#m B C# F# A#m B C#,true
+progression,10,6,home_roman,8,30,10:6;III i VI VII III v VI VII,true
+progression,10,6,fixed_roman,8,25,10:6;I VI IV V I III IV V,true
+progression,10,6,point,8,20,10:6;i a y x i p y x,true
+progression,10,6,numeric,8,20,10:6;1 6 4 5 1 3 4 5,true
+progression,10,7,absolute,8,28,10:7;F# D#m B C# F# A#m B C#,true
+progression,10,7,home_roman,8,27,10:7;II vii V VI II iv V VI,true
+progression,10,7,fixed_roman,8,25,10:7;I VI IV V I III IV V,true
+progression,10,7,point,8,20,10:7;i a y x i p y x,true
+progression,10,7,numeric,8,20,10:7;1 6 4 5 1 3 4 5,true
+progression,11,1,absolute,8,22,11:1;G Em C D G Bm C D,true
+progression,11,1,home_roman,8,25,11:1;I vi IV V I iii IV V,true
+progression,11,1,fixed_roman,8,25,11:1;I VI IV V I III IV V,true
+progression,11,1,point,8,20,11:1;i a y x i p y x,true
+progression,11,1,numeric,8,20,11:1;1 6 4 5 1 3 4 5,true
+progression,11,2,absolute,8,22,11:2;G Em C D G Bm C D,true
+progression,11,2,home_roman,8,31,11:2;VII v III IV VII ii III IV,true
+progression,11,2,fixed_roman,8,25,11:2;I VI IV V I III IV V,true
+progression,11,2,point,8,20,11:2;i a y x i p y x,true
+progression,11,2,numeric,8,20,11:2;1 6 4 5 1 3 4 5,true
+progression,11,3,absolute,8,22,11:3;G Em C D G Bm C D,true
+progression,11,3,home_roman,8,29,11:3;VI iv II III VI i II III,true
+progression,11,3,fixed_roman,8,25,11:3;I VI IV V I III IV V,true
+progression,11,3,point,8,20,11:3;i a y x i p y x,true
+progression,11,3,numeric,8,20,11:3;1 6 4 5 1 3 4 5,true
+progression,11,4,absolute,8,22,11:4;G Em C D G Bm C D,true
+progression,11,4,home_roman,8,26,11:4;V iii I II V vii I II,true
+progression,11,4,fixed_roman,8,25,11:4;I VI IV V I III IV V,true
+progression,11,4,point,8,20,11:4;i a y x i p y x,true
+progression,11,4,numeric,8,20,11:4;1 6 4 5 1 3 4 5,true
+progression,11,5,absolute,8,22,11:5;G Em C D G Bm C D,true
+progression,11,5,home_roman,8,28,11:5;IV ii VII I IV vi VII I,true
+progression,11,5,fixed_roman,8,25,11:5;I VI IV V I III IV V,true
+progression,11,5,point,8,20,11:5;i a y x i p y x,true
+progression,11,5,numeric,8,20,11:5;1 6 4 5 1 3 4 5,true
+progression,11,6,absolute,8,22,11:6;G Em C D G Bm C D,true
+progression,11,6,home_roman,8,30,11:6;III i VI VII III v VI VII,true
+progression,11,6,fixed_roman,8,25,11:6;I VI IV V I III IV V,true
+progression,11,6,point,8,20,11:6;i a y x i p y x,true
+progression,11,6,numeric,8,20,11:6;1 6 4 5 1 3 4 5,true
+progression,11,7,absolute,8,22,11:7;G Em C D G Bm C D,true
+progression,11,7,home_roman,8,27,11:7;II vii V VI II iv V VI,true
+progression,11,7,fixed_roman,8,25,11:7;I VI IV V I III IV V,true
+progression,11,7,point,8,20,11:7;i a y x i p y x,true
+progression,11,7,numeric,8,20,11:7;1 6 4 5 1 3 4 5,true
+progression,12,1,absolute,8,28,12:1;G# Fm C# D# G# Cm C# D#,true
+progression,12,1,home_roman,8,25,12:1;I vi IV V I iii IV V,true
+progression,12,1,fixed_roman,8,25,12:1;I VI IV V I III IV V,true
+progression,12,1,point,8,20,12:1;i a y x i p y x,true
+progression,12,1,numeric,8,20,12:1;1 6 4 5 1 3 4 5,true
+progression,12,2,absolute,8,28,12:2;G# Fm C# D# G# Cm C# D#,true
+progression,12,2,home_roman,8,31,12:2;VII v III IV VII ii III IV,true
+progression,12,2,fixed_roman,8,25,12:2;I VI IV V I III IV V,true
+progression,12,2,point,8,20,12:2;i a y x i p y x,true
+progression,12,2,numeric,8,20,12:2;1 6 4 5 1 3 4 5,true
+progression,12,3,absolute,8,28,12:3;G# Fm C# D# G# Cm C# D#,true
+progression,12,3,home_roman,8,29,12:3;VI iv II III VI i II III,true
+progression,12,3,fixed_roman,8,25,12:3;I VI IV V I III IV V,true
+progression,12,3,point,8,20,12:3;i a y x i p y x,true
+progression,12,3,numeric,8,20,12:3;1 6 4 5 1 3 4 5,true
+progression,12,4,absolute,8,28,12:4;G# Fm C# D# G# Cm C# D#,true
+progression,12,4,home_roman,8,26,12:4;V iii I II V vii I II,true
+progression,12,4,fixed_roman,8,25,12:4;I VI IV V I III IV V,true
+progression,12,4,point,8,20,12:4;i a y x i p y x,true
+progression,12,4,numeric,8,20,12:4;1 6 4 5 1 3 4 5,true
+progression,12,5,absolute,8,28,12:5;G# Fm C# D# G# Cm C# D#,true
+progression,12,5,home_roman,8,28,12:5;IV ii VII I IV vi VII I,true
+progression,12,5,fixed_roman,8,25,12:5;I VI IV V I III IV V,true
+progression,12,5,point,8,20,12:5;i a y x i p y x,true
+progression,12,5,numeric,8,20,12:5;1 6 4 5 1 3 4 5,true
+progression,12,6,absolute,8,28,12:6;G# Fm C# D# G# Cm C# D#,true
+progression,12,6,home_roman,8,30,12:6;III i VI VII III v VI VII,true
+progression,12,6,fixed_roman,8,25,12:6;I VI IV V I III IV V,true
+progression,12,6,point,8,20,12:6;i a y x i p y x,true
+progression,12,6,numeric,8,20,12:6;1 6 4 5 1 3 4 5,true
+progression,12,7,absolute,8,28,12:7;G# Fm C# D# G# Cm C# D#,true
+progression,12,7,home_roman,8,27,12:7;II vii V VI II iv V VI,true
+progression,12,7,fixed_roman,8,25,12:7;I VI IV V I III IV V,true
+progression,12,7,point,8,20,12:7;i a y x i p y x,true
+progression,12,7,numeric,8,20,12:7;1 6 4 5 1 3 4 5,true
+all_seven,1,1,absolute,7,26,1:1;A Bm C#m D E F#m G#dim,true
+all_seven,1,1,home_roman,7,25,1:1;I ii iii IV V vi vii°,true
+all_seven,1,1,fixed_roman,7,24,1:1;I II III IV V VI VII,true
+all_seven,1,1,point,7,17,1:1;i d p y x a n,true
+all_seven,1,1,numeric,7,17,1:1;1 2 3 4 5 6 7,true
+all_seven,1,2,absolute,7,26,1:2;A Bm C#m D E F#m G#dim,true
+all_seven,1,2,home_roman,7,25,1:2;VII i ii III IV v vi°,true
+all_seven,1,2,fixed_roman,7,24,1:2;I II III IV V VI VII,true
+all_seven,1,2,point,7,17,1:2;i d p y x a n,true
+all_seven,1,2,numeric,7,17,1:2;1 2 3 4 5 6 7,true
+all_seven,1,3,absolute,7,26,1:3;A Bm C#m D E F#m G#dim,true
+all_seven,1,3,home_roman,7,25,1:3;VI vii i II III iv v°,true
+all_seven,1,3,fixed_roman,7,24,1:3;I II III IV V VI VII,true
+all_seven,1,3,point,7,17,1:3;i d p y x a n,true
+all_seven,1,3,numeric,7,17,1:3;1 2 3 4 5 6 7,true
+all_seven,1,4,absolute,7,26,1:4;A Bm C#m D E F#m G#dim,true
+all_seven,1,4,home_roman,7,25,1:4;V vi vii I II iii iv°,true
+all_seven,1,4,fixed_roman,7,24,1:4;I II III IV V VI VII,true
+all_seven,1,4,point,7,17,1:4;i d p y x a n,true
+all_seven,1,4,numeric,7,17,1:4;1 2 3 4 5 6 7,true
+all_seven,1,5,absolute,7,26,1:5;A Bm C#m D E F#m G#dim,true
+all_seven,1,5,home_roman,7,25,1:5;IV v vi VII I ii iii°,true
+all_seven,1,5,fixed_roman,7,24,1:5;I II III IV V VI VII,true
+all_seven,1,5,point,7,17,1:5;i d p y x a n,true
+all_seven,1,5,numeric,7,17,1:5;1 2 3 4 5 6 7,true
+all_seven,1,6,absolute,7,26,1:6;A Bm C#m D E F#m G#dim,true
+all_seven,1,6,home_roman,7,25,1:6;III iv v VI VII i ii°,true
+all_seven,1,6,fixed_roman,7,24,1:6;I II III IV V VI VII,true
+all_seven,1,6,point,7,17,1:6;i d p y x a n,true
+all_seven,1,6,numeric,7,17,1:6;1 2 3 4 5 6 7,true
+all_seven,1,7,absolute,7,26,1:7;A Bm C#m D E F#m G#dim,true
+all_seven,1,7,home_roman,7,25,1:7;II iii iv V VI vii i°,true
+all_seven,1,7,fixed_roman,7,24,1:7;I II III IV V VI VII,true
+all_seven,1,7,point,7,17,1:7;i d p y x a n,true
+all_seven,1,7,numeric,7,17,1:7;1 2 3 4 5 6 7,true
+all_seven,2,1,absolute,7,25,2:1;A# Cm Dm D# F Gm Adim,true
+all_seven,2,1,home_roman,7,25,2:1;I ii iii IV V vi vii°,true
+all_seven,2,1,fixed_roman,7,24,2:1;I II III IV V VI VII,true
+all_seven,2,1,point,7,17,2:1;i d p y x a n,true
+all_seven,2,1,numeric,7,17,2:1;1 2 3 4 5 6 7,true
+all_seven,2,2,absolute,7,25,2:2;A# Cm Dm D# F Gm Adim,true
+all_seven,2,2,home_roman,7,25,2:2;VII i ii III IV v vi°,true
+all_seven,2,2,fixed_roman,7,24,2:2;I II III IV V VI VII,true
+all_seven,2,2,point,7,17,2:2;i d p y x a n,true
+all_seven,2,2,numeric,7,17,2:2;1 2 3 4 5 6 7,true
+all_seven,2,3,absolute,7,25,2:3;A# Cm Dm D# F Gm Adim,true
+all_seven,2,3,home_roman,7,25,2:3;VI vii i II III iv v°,true
+all_seven,2,3,fixed_roman,7,24,2:3;I II III IV V VI VII,true
+all_seven,2,3,point,7,17,2:3;i d p y x a n,true
+all_seven,2,3,numeric,7,17,2:3;1 2 3 4 5 6 7,true
+all_seven,2,4,absolute,7,25,2:4;A# Cm Dm D# F Gm Adim,true
+all_seven,2,4,home_roman,7,25,2:4;V vi vii I II iii iv°,true
+all_seven,2,4,fixed_roman,7,24,2:4;I II III IV V VI VII,true
+all_seven,2,4,point,7,17,2:4;i d p y x a n,true
+all_seven,2,4,numeric,7,17,2:4;1 2 3 4 5 6 7,true
+all_seven,2,5,absolute,7,25,2:5;A# Cm Dm D# F Gm Adim,true
+all_seven,2,5,home_roman,7,25,2:5;IV v vi VII I ii iii°,true
+all_seven,2,5,fixed_roman,7,24,2:5;I II III IV V VI VII,true
+all_seven,2,5,point,7,17,2:5;i d p y x a n,true
+all_seven,2,5,numeric,7,17,2:5;1 2 3 4 5 6 7,true
+all_seven,2,6,absolute,7,25,2:6;A# Cm Dm D# F Gm Adim,true
+all_seven,2,6,home_roman,7,25,2:6;III iv v VI VII i ii°,true
+all_seven,2,6,fixed_roman,7,24,2:6;I II III IV V VI VII,true
+all_seven,2,6,point,7,17,2:6;i d p y x a n,true
+all_seven,2,6,numeric,7,17,2:6;1 2 3 4 5 6 7,true
+all_seven,2,7,absolute,7,25,2:7;A# Cm Dm D# F Gm Adim,true
+all_seven,2,7,home_roman,7,25,2:7;II iii iv V VI vii i°,true
+all_seven,2,7,fixed_roman,7,24,2:7;I II III IV V VI VII,true
+all_seven,2,7,point,7,17,2:7;i d p y x a n,true
+all_seven,2,7,numeric,7,17,2:7;1 2 3 4 5 6 7,true
+all_seven,3,1,absolute,7,28,3:1;B C#m D#m E F# G#m A#dim,true
+all_seven,3,1,home_roman,7,25,3:1;I ii iii IV V vi vii°,true
+all_seven,3,1,fixed_roman,7,24,3:1;I II III IV V VI VII,true
+all_seven,3,1,point,7,17,3:1;i d p y x a n,true
+all_seven,3,1,numeric,7,17,3:1;1 2 3 4 5 6 7,true
+all_seven,3,2,absolute,7,28,3:2;B C#m D#m E F# G#m A#dim,true
+all_seven,3,2,home_roman,7,25,3:2;VII i ii III IV v vi°,true
+all_seven,3,2,fixed_roman,7,24,3:2;I II III IV V VI VII,true
+all_seven,3,2,point,7,17,3:2;i d p y x a n,true
+all_seven,3,2,numeric,7,17,3:2;1 2 3 4 5 6 7,true
+all_seven,3,3,absolute,7,28,3:3;B C#m D#m E F# G#m A#dim,true
+all_seven,3,3,home_roman,7,25,3:3;VI vii i II III iv v°,true
+all_seven,3,3,fixed_roman,7,24,3:3;I II III IV V VI VII,true
+all_seven,3,3,point,7,17,3:3;i d p y x a n,true
+all_seven,3,3,numeric,7,17,3:3;1 2 3 4 5 6 7,true
+all_seven,3,4,absolute,7,28,3:4;B C#m D#m E F# G#m A#dim,true
+all_seven,3,4,home_roman,7,25,3:4;V vi vii I II iii iv°,true
+all_seven,3,4,fixed_roman,7,24,3:4;I II III IV V VI VII,true
+all_seven,3,4,point,7,17,3:4;i d p y x a n,true
+all_seven,3,4,numeric,7,17,3:4;1 2 3 4 5 6 7,true
+all_seven,3,5,absolute,7,28,3:5;B C#m D#m E F# G#m A#dim,true
+all_seven,3,5,home_roman,7,25,3:5;IV v vi VII I ii iii°,true
+all_seven,3,5,fixed_roman,7,24,3:5;I II III IV V VI VII,true
+all_seven,3,5,point,7,17,3:5;i d p y x a n,true
+all_seven,3,5,numeric,7,17,3:5;1 2 3 4 5 6 7,true
+all_seven,3,6,absolute,7,28,3:6;B C#m D#m E F# G#m A#dim,true
+all_seven,3,6,home_roman,7,25,3:6;III iv v VI VII i ii°,true
+all_seven,3,6,fixed_roman,7,24,3:6;I II III IV V VI VII,true
+all_seven,3,6,point,7,17,3:6;i d p y x a n,true
+all_seven,3,6,numeric,7,17,3:6;1 2 3 4 5 6 7,true
+all_seven,3,7,absolute,7,28,3:7;B C#m D#m E F# G#m A#dim,true
+all_seven,3,7,home_roman,7,25,3:7;II iii iv V VI vii i°,true
+all_seven,3,7,fixed_roman,7,24,3:7;I II III IV V VI VII,true
+all_seven,3,7,point,7,17,3:7;i d p y x a n,true
+all_seven,3,7,numeric,7,17,3:7;1 2 3 4 5 6 7,true
+all_seven,4,1,absolute,7,23,4:1;C Dm Em F G Am Bdim,true
+all_seven,4,1,home_roman,7,25,4:1;I ii iii IV V vi vii°,true
+all_seven,4,1,fixed_roman,7,24,4:1;I II III IV V VI VII,true
+all_seven,4,1,point,7,17,4:1;i d p y x a n,true
+all_seven,4,1,numeric,7,17,4:1;1 2 3 4 5 6 7,true
+all_seven,4,2,absolute,7,23,4:2;C Dm Em F G Am Bdim,true
+all_seven,4,2,home_roman,7,25,4:2;VII i ii III IV v vi°,true
+all_seven,4,2,fixed_roman,7,24,4:2;I II III IV V VI VII,true
+all_seven,4,2,point,7,17,4:2;i d p y x a n,true
+all_seven,4,2,numeric,7,17,4:2;1 2 3 4 5 6 7,true
+all_seven,4,3,absolute,7,23,4:3;C Dm Em F G Am Bdim,true
+all_seven,4,3,home_roman,7,25,4:3;VI vii i II III iv v°,true
+all_seven,4,3,fixed_roman,7,24,4:3;I II III IV V VI VII,true
+all_seven,4,3,point,7,17,4:3;i d p y x a n,true
+all_seven,4,3,numeric,7,17,4:3;1 2 3 4 5 6 7,true
+all_seven,4,4,absolute,7,23,4:4;C Dm Em F G Am Bdim,true
+all_seven,4,4,home_roman,7,25,4:4;V vi vii I II iii iv°,true
+all_seven,4,4,fixed_roman,7,24,4:4;I II III IV V VI VII,true
+all_seven,4,4,point,7,17,4:4;i d p y x a n,true
+all_seven,4,4,numeric,7,17,4:4;1 2 3 4 5 6 7,true
+all_seven,4,5,absolute,7,23,4:5;C Dm Em F G Am Bdim,true
+all_seven,4,5,home_roman,7,25,4:5;IV v vi VII I ii iii°,true
+all_seven,4,5,fixed_roman,7,24,4:5;I II III IV V VI VII,true
+all_seven,4,5,point,7,17,4:5;i d p y x a n,true
+all_seven,4,5,numeric,7,17,4:5;1 2 3 4 5 6 7,true
+all_seven,4,6,absolute,7,23,4:6;C Dm Em F G Am Bdim,true
+all_seven,4,6,home_roman,7,25,4:6;III iv v VI VII i ii°,true
+all_seven,4,6,fixed_roman,7,24,4:6;I II III IV V VI VII,true
+all_seven,4,6,point,7,17,4:6;i d p y x a n,true
+all_seven,4,6,numeric,7,17,4:6;1 2 3 4 5 6 7,true
+all_seven,4,7,absolute,7,23,4:7;C Dm Em F G Am Bdim,true
+all_seven,4,7,home_roman,7,25,4:7;II iii iv V VI vii i°,true
+all_seven,4,7,fixed_roman,7,24,4:7;I II III IV V VI VII,true
+all_seven,4,7,point,7,17,4:7;i d p y x a n,true
+all_seven,4,7,numeric,7,17,4:7;1 2 3 4 5 6 7,true
+all_seven,5,1,absolute,7,28,5:1;C# D#m Fm F# G# A#m Cdim,true
+all_seven,5,1,home_roman,7,25,5:1;I ii iii IV V vi vii°,true
+all_seven,5,1,fixed_roman,7,24,5:1;I II III IV V VI VII,true
+all_seven,5,1,point,7,17,5:1;i d p y x a n,true
+all_seven,5,1,numeric,7,17,5:1;1 2 3 4 5 6 7,true
+all_seven,5,2,absolute,7,28,5:2;C# D#m Fm F# G# A#m Cdim,true
+all_seven,5,2,home_roman,7,25,5:2;VII i ii III IV v vi°,true
+all_seven,5,2,fixed_roman,7,24,5:2;I II III IV V VI VII,true
+all_seven,5,2,point,7,17,5:2;i d p y x a n,true
+all_seven,5,2,numeric,7,17,5:2;1 2 3 4 5 6 7,true
+all_seven,5,3,absolute,7,28,5:3;C# D#m Fm F# G# A#m Cdim,true
+all_seven,5,3,home_roman,7,25,5:3;VI vii i II III iv v°,true
+all_seven,5,3,fixed_roman,7,24,5:3;I II III IV V VI VII,true
+all_seven,5,3,point,7,17,5:3;i d p y x a n,true
+all_seven,5,3,numeric,7,17,5:3;1 2 3 4 5 6 7,true
+all_seven,5,4,absolute,7,28,5:4;C# D#m Fm F# G# A#m Cdim,true
+all_seven,5,4,home_roman,7,25,5:4;V vi vii I II iii iv°,true
+all_seven,5,4,fixed_roman,7,24,5:4;I II III IV V VI VII,true
+all_seven,5,4,point,7,17,5:4;i d p y x a n,true
+all_seven,5,4,numeric,7,17,5:4;1 2 3 4 5 6 7,true
+all_seven,5,5,absolute,7,28,5:5;C# D#m Fm F# G# A#m Cdim,true
+all_seven,5,5,home_roman,7,25,5:5;IV v vi VII I ii iii°,true
+all_seven,5,5,fixed_roman,7,24,5:5;I II III IV V VI VII,true
+all_seven,5,5,point,7,17,5:5;i d p y x a n,true
+all_seven,5,5,numeric,7,17,5:5;1 2 3 4 5 6 7,true
+all_seven,5,6,absolute,7,28,5:6;C# D#m Fm F# G# A#m Cdim,true
+all_seven,5,6,home_roman,7,25,5:6;III iv v VI VII i ii°,true
+all_seven,5,6,fixed_roman,7,24,5:6;I II III IV V VI VII,true
+all_seven,5,6,point,7,17,5:6;i d p y x a n,true
+all_seven,5,6,numeric,7,17,5:6;1 2 3 4 5 6 7,true
+all_seven,5,7,absolute,7,28,5:7;C# D#m Fm F# G# A#m Cdim,true
+all_seven,5,7,home_roman,7,25,5:7;II iii iv V VI vii i°,true
+all_seven,5,7,fixed_roman,7,24,5:7;I II III IV V VI VII,true
+all_seven,5,7,point,7,17,5:7;i d p y x a n,true
+all_seven,5,7,numeric,7,17,5:7;1 2 3 4 5 6 7,true
+all_seven,6,1,absolute,7,25,6:1;D Em F#m G A Bm C#dim,true
+all_seven,6,1,home_roman,7,25,6:1;I ii iii IV V vi vii°,true
+all_seven,6,1,fixed_roman,7,24,6:1;I II III IV V VI VII,true
+all_seven,6,1,point,7,17,6:1;i d p y x a n,true
+all_seven,6,1,numeric,7,17,6:1;1 2 3 4 5 6 7,true
+all_seven,6,2,absolute,7,25,6:2;D Em F#m G A Bm C#dim,true
+all_seven,6,2,home_roman,7,25,6:2;VII i ii III IV v vi°,true
+all_seven,6,2,fixed_roman,7,24,6:2;I II III IV V VI VII,true
+all_seven,6,2,point,7,17,6:2;i d p y x a n,true
+all_seven,6,2,numeric,7,17,6:2;1 2 3 4 5 6 7,true
+all_seven,6,3,absolute,7,25,6:3;D Em F#m G A Bm C#dim,true
+all_seven,6,3,home_roman,7,25,6:3;VI vii i II III iv v°,true
+all_seven,6,3,fixed_roman,7,24,6:3;I II III IV V VI VII,true
+all_seven,6,3,point,7,17,6:3;i d p y x a n,true
+all_seven,6,3,numeric,7,17,6:3;1 2 3 4 5 6 7,true
+all_seven,6,4,absolute,7,25,6:4;D Em F#m G A Bm C#dim,true
+all_seven,6,4,home_roman,7,25,6:4;V vi vii I II iii iv°,true
+all_seven,6,4,fixed_roman,7,24,6:4;I II III IV V VI VII,true
+all_seven,6,4,point,7,17,6:4;i d p y x a n,true
+all_seven,6,4,numeric,7,17,6:4;1 2 3 4 5 6 7,true
+all_seven,6,5,absolute,7,25,6:5;D Em F#m G A Bm C#dim,true
+all_seven,6,5,home_roman,7,25,6:5;IV v vi VII I ii iii°,true
+all_seven,6,5,fixed_roman,7,24,6:5;I II III IV V VI VII,true
+all_seven,6,5,point,7,17,6:5;i d p y x a n,true
+all_seven,6,5,numeric,7,17,6:5;1 2 3 4 5 6 7,true
+all_seven,6,6,absolute,7,25,6:6;D Em F#m G A Bm C#dim,true
+all_seven,6,6,home_roman,7,25,6:6;III iv v VI VII i ii°,true
+all_seven,6,6,fixed_roman,7,24,6:6;I II III IV V VI VII,true
+all_seven,6,6,point,7,17,6:6;i d p y x a n,true
+all_seven,6,6,numeric,7,17,6:6;1 2 3 4 5 6 7,true
+all_seven,6,7,absolute,7,25,6:7;D Em F#m G A Bm C#dim,true
+all_seven,6,7,home_roman,7,25,6:7;II iii iv V VI vii i°,true
+all_seven,6,7,fixed_roman,7,24,6:7;I II III IV V VI VII,true
+all_seven,6,7,point,7,17,6:7;i d p y x a n,true
+all_seven,6,7,numeric,7,17,6:7;1 2 3 4 5 6 7,true
+all_seven,7,1,absolute,7,26,7:1;D# Fm Gm G# A# Cm Ddim,true
+all_seven,7,1,home_roman,7,25,7:1;I ii iii IV V vi vii°,true
+all_seven,7,1,fixed_roman,7,24,7:1;I II III IV V VI VII,true
+all_seven,7,1,point,7,17,7:1;i d p y x a n,true
+all_seven,7,1,numeric,7,17,7:1;1 2 3 4 5 6 7,true
+all_seven,7,2,absolute,7,26,7:2;D# Fm Gm G# A# Cm Ddim,true
+all_seven,7,2,home_roman,7,25,7:2;VII i ii III IV v vi°,true
+all_seven,7,2,fixed_roman,7,24,7:2;I II III IV V VI VII,true
+all_seven,7,2,point,7,17,7:2;i d p y x a n,true
+all_seven,7,2,numeric,7,17,7:2;1 2 3 4 5 6 7,true
+all_seven,7,3,absolute,7,26,7:3;D# Fm Gm G# A# Cm Ddim,true
+all_seven,7,3,home_roman,7,25,7:3;VI vii i II III iv v°,true
+all_seven,7,3,fixed_roman,7,24,7:3;I II III IV V VI VII,true
+all_seven,7,3,point,7,17,7:3;i d p y x a n,true
+all_seven,7,3,numeric,7,17,7:3;1 2 3 4 5 6 7,true
+all_seven,7,4,absolute,7,26,7:4;D# Fm Gm G# A# Cm Ddim,true
+all_seven,7,4,home_roman,7,25,7:4;V vi vii I II iii iv°,true
+all_seven,7,4,fixed_roman,7,24,7:4;I II III IV V VI VII,true
+all_seven,7,4,point,7,17,7:4;i d p y x a n,true
+all_seven,7,4,numeric,7,17,7:4;1 2 3 4 5 6 7,true
+all_seven,7,5,absolute,7,26,7:5;D# Fm Gm G# A# Cm Ddim,true
+all_seven,7,5,home_roman,7,25,7:5;IV v vi VII I ii iii°,true
+all_seven,7,5,fixed_roman,7,24,7:5;I II III IV V VI VII,true
+all_seven,7,5,point,7,17,7:5;i d p y x a n,true
+all_seven,7,5,numeric,7,17,7:5;1 2 3 4 5 6 7,true
+all_seven,7,6,absolute,7,26,7:6;D# Fm Gm G# A# Cm Ddim,true
+all_seven,7,6,home_roman,7,25,7:6;III iv v VI VII i ii°,true
+all_seven,7,6,fixed_roman,7,24,7:6;I II III IV V VI VII,true
+all_seven,7,6,point,7,17,7:6;i d p y x a n,true
+all_seven,7,6,numeric,7,17,7:6;1 2 3 4 5 6 7,true
+all_seven,7,7,absolute,7,26,7:7;D# Fm Gm G# A# Cm Ddim,true
+all_seven,7,7,home_roman,7,25,7:7;II iii iv V VI vii i°,true
+all_seven,7,7,fixed_roman,7,24,7:7;I II III IV V VI VII,true
+all_seven,7,7,point,7,17,7:7;i d p y x a n,true
+all_seven,7,7,numeric,7,17,7:7;1 2 3 4 5 6 7,true
+all_seven,8,1,absolute,7,27,8:1;E F#m G#m A B C#m D#dim,true
+all_seven,8,1,home_roman,7,25,8:1;I ii iii IV V vi vii°,true
+all_seven,8,1,fixed_roman,7,24,8:1;I II III IV V VI VII,true
+all_seven,8,1,point,7,17,8:1;i d p y x a n,true
+all_seven,8,1,numeric,7,17,8:1;1 2 3 4 5 6 7,true
+all_seven,8,2,absolute,7,27,8:2;E F#m G#m A B C#m D#dim,true
+all_seven,8,2,home_roman,7,25,8:2;VII i ii III IV v vi°,true
+all_seven,8,2,fixed_roman,7,24,8:2;I II III IV V VI VII,true
+all_seven,8,2,point,7,17,8:2;i d p y x a n,true
+all_seven,8,2,numeric,7,17,8:2;1 2 3 4 5 6 7,true
+all_seven,8,3,absolute,7,27,8:3;E F#m G#m A B C#m D#dim,true
+all_seven,8,3,home_roman,7,25,8:3;VI vii i II III iv v°,true
+all_seven,8,3,fixed_roman,7,24,8:3;I II III IV V VI VII,true
+all_seven,8,3,point,7,17,8:3;i d p y x a n,true
+all_seven,8,3,numeric,7,17,8:3;1 2 3 4 5 6 7,true
+all_seven,8,4,absolute,7,27,8:4;E F#m G#m A B C#m D#dim,true
+all_seven,8,4,home_roman,7,25,8:4;V vi vii I II iii iv°,true
+all_seven,8,4,fixed_roman,7,24,8:4;I II III IV V VI VII,true
+all_seven,8,4,point,7,17,8:4;i d p y x a n,true
+all_seven,8,4,numeric,7,17,8:4;1 2 3 4 5 6 7,true
+all_seven,8,5,absolute,7,27,8:5;E F#m G#m A B C#m D#dim,true
+all_seven,8,5,home_roman,7,25,8:5;IV v vi VII I ii iii°,true
+all_seven,8,5,fixed_roman,7,24,8:5;I II III IV V VI VII,true
+all_seven,8,5,point,7,17,8:5;i d p y x a n,true
+all_seven,8,5,numeric,7,17,8:5;1 2 3 4 5 6 7,true
+all_seven,8,6,absolute,7,27,8:6;E F#m G#m A B C#m D#dim,true
+all_seven,8,6,home_roman,7,25,8:6;III iv v VI VII i ii°,true
+all_seven,8,6,fixed_roman,7,24,8:6;I II III IV V VI VII,true
+all_seven,8,6,point,7,17,8:6;i d p y x a n,true
+all_seven,8,6,numeric,7,17,8:6;1 2 3 4 5 6 7,true
+all_seven,8,7,absolute,7,27,8:7;E F#m G#m A B C#m D#dim,true
+all_seven,8,7,home_roman,7,25,8:7;II iii iv V VI vii i°,true
+all_seven,8,7,fixed_roman,7,24,8:7;I II III IV V VI VII,true
+all_seven,8,7,point,7,17,8:7;i d p y x a n,true
+all_seven,8,7,numeric,7,17,8:7;1 2 3 4 5 6 7,true
+all_seven,9,1,absolute,7,24,9:1;F Gm Am A# C Dm Edim,true
+all_seven,9,1,home_roman,7,25,9:1;I ii iii IV V vi vii°,true
+all_seven,9,1,fixed_roman,7,24,9:1;I II III IV V VI VII,true
+all_seven,9,1,point,7,17,9:1;i d p y x a n,true
+all_seven,9,1,numeric,7,17,9:1;1 2 3 4 5 6 7,true
+all_seven,9,2,absolute,7,24,9:2;F Gm Am A# C Dm Edim,true
+all_seven,9,2,home_roman,7,25,9:2;VII i ii III IV v vi°,true
+all_seven,9,2,fixed_roman,7,24,9:2;I II III IV V VI VII,true
+all_seven,9,2,point,7,17,9:2;i d p y x a n,true
+all_seven,9,2,numeric,7,17,9:2;1 2 3 4 5 6 7,true
+all_seven,9,3,absolute,7,24,9:3;F Gm Am A# C Dm Edim,true
+all_seven,9,3,home_roman,7,25,9:3;VI vii i II III iv v°,true
+all_seven,9,3,fixed_roman,7,24,9:3;I II III IV V VI VII,true
+all_seven,9,3,point,7,17,9:3;i d p y x a n,true
+all_seven,9,3,numeric,7,17,9:3;1 2 3 4 5 6 7,true
+all_seven,9,4,absolute,7,24,9:4;F Gm Am A# C Dm Edim,true
+all_seven,9,4,home_roman,7,25,9:4;V vi vii I II iii iv°,true
+all_seven,9,4,fixed_roman,7,24,9:4;I II III IV V VI VII,true
+all_seven,9,4,point,7,17,9:4;i d p y x a n,true
+all_seven,9,4,numeric,7,17,9:4;1 2 3 4 5 6 7,true
+all_seven,9,5,absolute,7,24,9:5;F Gm Am A# C Dm Edim,true
+all_seven,9,5,home_roman,7,25,9:5;IV v vi VII I ii iii°,true
+all_seven,9,5,fixed_roman,7,24,9:5;I II III IV V VI VII,true
+all_seven,9,5,point,7,17,9:5;i d p y x a n,true
+all_seven,9,5,numeric,7,17,9:5;1 2 3 4 5 6 7,true
+all_seven,9,6,absolute,7,24,9:6;F Gm Am A# C Dm Edim,true
+all_seven,9,6,home_roman,7,25,9:6;III iv v VI VII i ii°,true
+all_seven,9,6,fixed_roman,7,24,9:6;I II III IV V VI VII,true
+all_seven,9,6,point,7,17,9:6;i d p y x a n,true
+all_seven,9,6,numeric,7,17,9:6;1 2 3 4 5 6 7,true
+all_seven,9,7,absolute,7,24,9:7;F Gm Am A# C Dm Edim,true
+all_seven,9,7,home_roman,7,25,9:7;II iii iv V VI vii i°,true
+all_seven,9,7,fixed_roman,7,24,9:7;I II III IV V VI VII,true
+all_seven,9,7,point,7,17,9:7;i d p y x a n,true
+all_seven,9,7,numeric,7,17,9:7;1 2 3 4 5 6 7,true
+all_seven,10,1,absolute,7,29,10:1;F# G#m A#m B C# D#m Fdim,true
+all_seven,10,1,home_roman,7,26,10:1;I ii iii IV V vi vii°,true
+all_seven,10,1,fixed_roman,7,25,10:1;I II III IV V VI VII,true
+all_seven,10,1,point,7,18,10:1;i d p y x a n,true
+all_seven,10,1,numeric,7,18,10:1;1 2 3 4 5 6 7,true
+all_seven,10,2,absolute,7,29,10:2;F# G#m A#m B C# D#m Fdim,true
+all_seven,10,2,home_roman,7,26,10:2;VII i ii III IV v vi°,true
+all_seven,10,2,fixed_roman,7,25,10:2;I II III IV V VI VII,true
+all_seven,10,2,point,7,18,10:2;i d p y x a n,true
+all_seven,10,2,numeric,7,18,10:2;1 2 3 4 5 6 7,true
+all_seven,10,3,absolute,7,29,10:3;F# G#m A#m B C# D#m Fdim,true
+all_seven,10,3,home_roman,7,26,10:3;VI vii i II III iv v°,true
+all_seven,10,3,fixed_roman,7,25,10:3;I II III IV V VI VII,true
+all_seven,10,3,point,7,18,10:3;i d p y x a n,true
+all_seven,10,3,numeric,7,18,10:3;1 2 3 4 5 6 7,true
+all_seven,10,4,absolute,7,29,10:4;F# G#m A#m B C# D#m Fdim,true
+all_seven,10,4,home_roman,7,26,10:4;V vi vii I II iii iv°,true
+all_seven,10,4,fixed_roman,7,25,10:4;I II III IV V VI VII,true
+all_seven,10,4,point,7,18,10:4;i d p y x a n,true
+all_seven,10,4,numeric,7,18,10:4;1 2 3 4 5 6 7,true
+all_seven,10,5,absolute,7,29,10:5;F# G#m A#m B C# D#m Fdim,true
+all_seven,10,5,home_roman,7,26,10:5;IV v vi VII I ii iii°,true
+all_seven,10,5,fixed_roman,7,25,10:5;I II III IV V VI VII,true
+all_seven,10,5,point,7,18,10:5;i d p y x a n,true
+all_seven,10,5,numeric,7,18,10:5;1 2 3 4 5 6 7,true
+all_seven,10,6,absolute,7,29,10:6;F# G#m A#m B C# D#m Fdim,true
+all_seven,10,6,home_roman,7,26,10:6;III iv v VI VII i ii°,true
+all_seven,10,6,fixed_roman,7,25,10:6;I II III IV V VI VII,true
+all_seven,10,6,point,7,18,10:6;i d p y x a n,true
+all_seven,10,6,numeric,7,18,10:6;1 2 3 4 5 6 7,true
+all_seven,10,7,absolute,7,29,10:7;F# G#m A#m B C# D#m Fdim,true
+all_seven,10,7,home_roman,7,26,10:7;II iii iv V VI vii i°,true
+all_seven,10,7,fixed_roman,7,25,10:7;I II III IV V VI VII,true
+all_seven,10,7,point,7,18,10:7;i d p y x a n,true
+all_seven,10,7,numeric,7,18,10:7;1 2 3 4 5 6 7,true
+all_seven,11,1,absolute,7,25,11:1;G Am Bm C D Em F#dim,true
+all_seven,11,1,home_roman,7,26,11:1;I ii iii IV V vi vii°,true
+all_seven,11,1,fixed_roman,7,25,11:1;I II III IV V VI VII,true
+all_seven,11,1,point,7,18,11:1;i d p y x a n,true
+all_seven,11,1,numeric,7,18,11:1;1 2 3 4 5 6 7,true
+all_seven,11,2,absolute,7,25,11:2;G Am Bm C D Em F#dim,true
+all_seven,11,2,home_roman,7,26,11:2;VII i ii III IV v vi°,true
+all_seven,11,2,fixed_roman,7,25,11:2;I II III IV V VI VII,true
+all_seven,11,2,point,7,18,11:2;i d p y x a n,true
+all_seven,11,2,numeric,7,18,11:2;1 2 3 4 5 6 7,true
+all_seven,11,3,absolute,7,25,11:3;G Am Bm C D Em F#dim,true
+all_seven,11,3,home_roman,7,26,11:3;VI vii i II III iv v°,true
+all_seven,11,3,fixed_roman,7,25,11:3;I II III IV V VI VII,true
+all_seven,11,3,point,7,18,11:3;i d p y x a n,true
+all_seven,11,3,numeric,7,18,11:3;1 2 3 4 5 6 7,true
+all_seven,11,4,absolute,7,25,11:4;G Am Bm C D Em F#dim,true
+all_seven,11,4,home_roman,7,26,11:4;V vi vii I II iii iv°,true
+all_seven,11,4,fixed_roman,7,25,11:4;I II III IV V VI VII,true
+all_seven,11,4,point,7,18,11:4;i d p y x a n,true
+all_seven,11,4,numeric,7,18,11:4;1 2 3 4 5 6 7,true
+all_seven,11,5,absolute,7,25,11:5;G Am Bm C D Em F#dim,true
+all_seven,11,5,home_roman,7,26,11:5;IV v vi VII I ii iii°,true
+all_seven,11,5,fixed_roman,7,25,11:5;I II III IV V VI VII,true
+all_seven,11,5,point,7,18,11:5;i d p y x a n,true
+all_seven,11,5,numeric,7,18,11:5;1 2 3 4 5 6 7,true
+all_seven,11,6,absolute,7,25,11:6;G Am Bm C D Em F#dim,true
+all_seven,11,6,home_roman,7,26,11:6;III iv v VI VII i ii°,true
+all_seven,11,6,fixed_roman,7,25,11:6;I II III IV V VI VII,true
+all_seven,11,6,point,7,18,11:6;i d p y x a n,true
+all_seven,11,6,numeric,7,18,11:6;1 2 3 4 5 6 7,true
+all_seven,11,7,absolute,7,25,11:7;G Am Bm C D Em F#dim,true
+all_seven,11,7,home_roman,7,26,11:7;II iii iv V VI vii i°,true
+all_seven,11,7,fixed_roman,7,25,11:7;I II III IV V VI VII,true
+all_seven,11,7,point,7,18,11:7;i d p y x a n,true
+all_seven,11,7,numeric,7,18,11:7;1 2 3 4 5 6 7,true
+all_seven,12,1,absolute,7,28,12:1;G# A#m Cm C# D# Fm Gdim,true
+all_seven,12,1,home_roman,7,26,12:1;I ii iii IV V vi vii°,true
+all_seven,12,1,fixed_roman,7,25,12:1;I II III IV V VI VII,true
+all_seven,12,1,point,7,18,12:1;i d p y x a n,true
+all_seven,12,1,numeric,7,18,12:1;1 2 3 4 5 6 7,true
+all_seven,12,2,absolute,7,28,12:2;G# A#m Cm C# D# Fm Gdim,true
+all_seven,12,2,home_roman,7,26,12:2;VII i ii III IV v vi°,true
+all_seven,12,2,fixed_roman,7,25,12:2;I II III IV V VI VII,true
+all_seven,12,2,point,7,18,12:2;i d p y x a n,true
+all_seven,12,2,numeric,7,18,12:2;1 2 3 4 5 6 7,true
+all_seven,12,3,absolute,7,28,12:3;G# A#m Cm C# D# Fm Gdim,true
+all_seven,12,3,home_roman,7,26,12:3;VI vii i II III iv v°,true
+all_seven,12,3,fixed_roman,7,25,12:3;I II III IV V VI VII,true
+all_seven,12,3,point,7,18,12:3;i d p y x a n,true
+all_seven,12,3,numeric,7,18,12:3;1 2 3 4 5 6 7,true
+all_seven,12,4,absolute,7,28,12:4;G# A#m Cm C# D# Fm Gdim,true
+all_seven,12,4,home_roman,7,26,12:4;V vi vii I II iii iv°,true
+all_seven,12,4,fixed_roman,7,25,12:4;I II III IV V VI VII,true
+all_seven,12,4,point,7,18,12:4;i d p y x a n,true
+all_seven,12,4,numeric,7,18,12:4;1 2 3 4 5 6 7,true
+all_seven,12,5,absolute,7,28,12:5;G# A#m Cm C# D# Fm Gdim,true
+all_seven,12,5,home_roman,7,26,12:5;IV v vi VII I ii iii°,true
+all_seven,12,5,fixed_roman,7,25,12:5;I II III IV V VI VII,true
+all_seven,12,5,point,7,18,12:5;i d p y x a n,true
+all_seven,12,5,numeric,7,18,12:5;1 2 3 4 5 6 7,true
+all_seven,12,6,absolute,7,28,12:6;G# A#m Cm C# D# Fm Gdim,true
+all_seven,12,6,home_roman,7,26,12:6;III iv v VI VII i ii°,true
+all_seven,12,6,fixed_roman,7,25,12:6;I II III IV V VI VII,true
+all_seven,12,6,point,7,18,12:6;i d p y x a n,true
+all_seven,12,6,numeric,7,18,12:6;1 2 3 4 5 6 7,true
+all_seven,12,7,absolute,7,28,12:7;G# A#m Cm C# D# Fm Gdim,true
+all_seven,12,7,home_roman,7,26,12:7;II iii iv V VI vii i°,true
+all_seven,12,7,fixed_roman,7,25,12:7;I II III IV V VI VII,true
+all_seven,12,7,point,7,18,12:7;i d p y x a n,true
+all_seven,12,7,numeric,7,18,12:7;1 2 3 4 5 6 7,true
+repeat_mi,1,1,absolute,16,67,1:1;C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m,true
+repeat_mi,1,1,home_roman,16,67,1:1;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,true
+repeat_mi,1,1,fixed_roman,16,67,1:1;III III III III III III III III III III III III III III III III,true
+repeat_mi,1,1,point,16,35,1:1;p p p p p p p p p p p p p p p p,true
+repeat_mi,1,1,numeric,16,35,1:1;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,1,2,absolute,16,67,1:2;C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m,true
+repeat_mi,1,2,home_roman,16,51,1:2;ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii,true
+repeat_mi,1,2,fixed_roman,16,67,1:2;III III III III III III III III III III III III III III III III,true
+repeat_mi,1,2,point,16,35,1:2;p p p p p p p p p p p p p p p p,true
+repeat_mi,1,2,numeric,16,35,1:2;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,1,3,absolute,16,67,1:3;C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m,true
+repeat_mi,1,3,home_roman,16,35,1:3;i i i i i i i i i i i i i i i i,true
+repeat_mi,1,3,fixed_roman,16,67,1:3;III III III III III III III III III III III III III III III III,true
+repeat_mi,1,3,point,16,35,1:3;p p p p p p p p p p p p p p p p,true
+repeat_mi,1,3,numeric,16,35,1:3;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,1,4,absolute,16,67,1:4;C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m,true
+repeat_mi,1,4,home_roman,16,67,1:4;vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii,true
+repeat_mi,1,4,fixed_roman,16,67,1:4;III III III III III III III III III III III III III III III III,true
+repeat_mi,1,4,point,16,35,1:4;p p p p p p p p p p p p p p p p,true
+repeat_mi,1,4,numeric,16,35,1:4;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,1,5,absolute,16,67,1:5;C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m,true
+repeat_mi,1,5,home_roman,16,51,1:5;vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi,true
+repeat_mi,1,5,fixed_roman,16,67,1:5;III III III III III III III III III III III III III III III III,true
+repeat_mi,1,5,point,16,35,1:5;p p p p p p p p p p p p p p p p,true
+repeat_mi,1,5,numeric,16,35,1:5;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,1,6,absolute,16,67,1:6;C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m,true
+repeat_mi,1,6,home_roman,16,35,1:6;v v v v v v v v v v v v v v v v,true
+repeat_mi,1,6,fixed_roman,16,67,1:6;III III III III III III III III III III III III III III III III,true
+repeat_mi,1,6,point,16,35,1:6;p p p p p p p p p p p p p p p p,true
+repeat_mi,1,6,numeric,16,35,1:6;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,1,7,absolute,16,67,1:7;C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m,true
+repeat_mi,1,7,home_roman,16,51,1:7;iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv,true
+repeat_mi,1,7,fixed_roman,16,67,1:7;III III III III III III III III III III III III III III III III,true
+repeat_mi,1,7,point,16,35,1:7;p p p p p p p p p p p p p p p p,true
+repeat_mi,1,7,numeric,16,35,1:7;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,2,1,absolute,16,51,2:1;Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm,true
+repeat_mi,2,1,home_roman,16,67,2:1;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,true
+repeat_mi,2,1,fixed_roman,16,67,2:1;III III III III III III III III III III III III III III III III,true
+repeat_mi,2,1,point,16,35,2:1;p p p p p p p p p p p p p p p p,true
+repeat_mi,2,1,numeric,16,35,2:1;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,2,2,absolute,16,51,2:2;Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm,true
+repeat_mi,2,2,home_roman,16,51,2:2;ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii,true
+repeat_mi,2,2,fixed_roman,16,67,2:2;III III III III III III III III III III III III III III III III,true
+repeat_mi,2,2,point,16,35,2:2;p p p p p p p p p p p p p p p p,true
+repeat_mi,2,2,numeric,16,35,2:2;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,2,3,absolute,16,51,2:3;Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm,true
+repeat_mi,2,3,home_roman,16,35,2:3;i i i i i i i i i i i i i i i i,true
+repeat_mi,2,3,fixed_roman,16,67,2:3;III III III III III III III III III III III III III III III III,true
+repeat_mi,2,3,point,16,35,2:3;p p p p p p p p p p p p p p p p,true
+repeat_mi,2,3,numeric,16,35,2:3;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,2,4,absolute,16,51,2:4;Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm,true
+repeat_mi,2,4,home_roman,16,67,2:4;vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii,true
+repeat_mi,2,4,fixed_roman,16,67,2:4;III III III III III III III III III III III III III III III III,true
+repeat_mi,2,4,point,16,35,2:4;p p p p p p p p p p p p p p p p,true
+repeat_mi,2,4,numeric,16,35,2:4;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,2,5,absolute,16,51,2:5;Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm,true
+repeat_mi,2,5,home_roman,16,51,2:5;vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi,true
+repeat_mi,2,5,fixed_roman,16,67,2:5;III III III III III III III III III III III III III III III III,true
+repeat_mi,2,5,point,16,35,2:5;p p p p p p p p p p p p p p p p,true
+repeat_mi,2,5,numeric,16,35,2:5;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,2,6,absolute,16,51,2:6;Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm,true
+repeat_mi,2,6,home_roman,16,35,2:6;v v v v v v v v v v v v v v v v,true
+repeat_mi,2,6,fixed_roman,16,67,2:6;III III III III III III III III III III III III III III III III,true
+repeat_mi,2,6,point,16,35,2:6;p p p p p p p p p p p p p p p p,true
+repeat_mi,2,6,numeric,16,35,2:6;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,2,7,absolute,16,51,2:7;Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm,true
+repeat_mi,2,7,home_roman,16,51,2:7;iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv,true
+repeat_mi,2,7,fixed_roman,16,67,2:7;III III III III III III III III III III III III III III III III,true
+repeat_mi,2,7,point,16,35,2:7;p p p p p p p p p p p p p p p p,true
+repeat_mi,2,7,numeric,16,35,2:7;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,3,1,absolute,16,67,3:1;D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m,true
+repeat_mi,3,1,home_roman,16,67,3:1;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,true
+repeat_mi,3,1,fixed_roman,16,67,3:1;III III III III III III III III III III III III III III III III,true
+repeat_mi,3,1,point,16,35,3:1;p p p p p p p p p p p p p p p p,true
+repeat_mi,3,1,numeric,16,35,3:1;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,3,2,absolute,16,67,3:2;D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m,true
+repeat_mi,3,2,home_roman,16,51,3:2;ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii,true
+repeat_mi,3,2,fixed_roman,16,67,3:2;III III III III III III III III III III III III III III III III,true
+repeat_mi,3,2,point,16,35,3:2;p p p p p p p p p p p p p p p p,true
+repeat_mi,3,2,numeric,16,35,3:2;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,3,3,absolute,16,67,3:3;D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m,true
+repeat_mi,3,3,home_roman,16,35,3:3;i i i i i i i i i i i i i i i i,true
+repeat_mi,3,3,fixed_roman,16,67,3:3;III III III III III III III III III III III III III III III III,true
+repeat_mi,3,3,point,16,35,3:3;p p p p p p p p p p p p p p p p,true
+repeat_mi,3,3,numeric,16,35,3:3;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,3,4,absolute,16,67,3:4;D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m,true
+repeat_mi,3,4,home_roman,16,67,3:4;vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii,true
+repeat_mi,3,4,fixed_roman,16,67,3:4;III III III III III III III III III III III III III III III III,true
+repeat_mi,3,4,point,16,35,3:4;p p p p p p p p p p p p p p p p,true
+repeat_mi,3,4,numeric,16,35,3:4;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,3,5,absolute,16,67,3:5;D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m,true
+repeat_mi,3,5,home_roman,16,51,3:5;vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi,true
+repeat_mi,3,5,fixed_roman,16,67,3:5;III III III III III III III III III III III III III III III III,true
+repeat_mi,3,5,point,16,35,3:5;p p p p p p p p p p p p p p p p,true
+repeat_mi,3,5,numeric,16,35,3:5;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,3,6,absolute,16,67,3:6;D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m,true
+repeat_mi,3,6,home_roman,16,35,3:6;v v v v v v v v v v v v v v v v,true
+repeat_mi,3,6,fixed_roman,16,67,3:6;III III III III III III III III III III III III III III III III,true
+repeat_mi,3,6,point,16,35,3:6;p p p p p p p p p p p p p p p p,true
+repeat_mi,3,6,numeric,16,35,3:6;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,3,7,absolute,16,67,3:7;D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m,true
+repeat_mi,3,7,home_roman,16,51,3:7;iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv,true
+repeat_mi,3,7,fixed_roman,16,67,3:7;III III III III III III III III III III III III III III III III,true
+repeat_mi,3,7,point,16,35,3:7;p p p p p p p p p p p p p p p p,true
+repeat_mi,3,7,numeric,16,35,3:7;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,4,1,absolute,16,51,4:1;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,true
+repeat_mi,4,1,home_roman,16,67,4:1;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,true
+repeat_mi,4,1,fixed_roman,16,67,4:1;III III III III III III III III III III III III III III III III,true
+repeat_mi,4,1,point,16,35,4:1;p p p p p p p p p p p p p p p p,true
+repeat_mi,4,1,numeric,16,35,4:1;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,4,2,absolute,16,51,4:2;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,true
+repeat_mi,4,2,home_roman,16,51,4:2;ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii,true
+repeat_mi,4,2,fixed_roman,16,67,4:2;III III III III III III III III III III III III III III III III,true
+repeat_mi,4,2,point,16,35,4:2;p p p p p p p p p p p p p p p p,true
+repeat_mi,4,2,numeric,16,35,4:2;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,4,3,absolute,16,51,4:3;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,true
+repeat_mi,4,3,home_roman,16,35,4:3;i i i i i i i i i i i i i i i i,true
+repeat_mi,4,3,fixed_roman,16,67,4:3;III III III III III III III III III III III III III III III III,true
+repeat_mi,4,3,point,16,35,4:3;p p p p p p p p p p p p p p p p,true
+repeat_mi,4,3,numeric,16,35,4:3;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,4,4,absolute,16,51,4:4;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,true
+repeat_mi,4,4,home_roman,16,67,4:4;vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii,true
+repeat_mi,4,4,fixed_roman,16,67,4:4;III III III III III III III III III III III III III III III III,true
+repeat_mi,4,4,point,16,35,4:4;p p p p p p p p p p p p p p p p,true
+repeat_mi,4,4,numeric,16,35,4:4;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,4,5,absolute,16,51,4:5;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,true
+repeat_mi,4,5,home_roman,16,51,4:5;vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi,true
+repeat_mi,4,5,fixed_roman,16,67,4:5;III III III III III III III III III III III III III III III III,true
+repeat_mi,4,5,point,16,35,4:5;p p p p p p p p p p p p p p p p,true
+repeat_mi,4,5,numeric,16,35,4:5;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,4,6,absolute,16,51,4:6;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,true
+repeat_mi,4,6,home_roman,16,35,4:6;v v v v v v v v v v v v v v v v,true
+repeat_mi,4,6,fixed_roman,16,67,4:6;III III III III III III III III III III III III III III III III,true
+repeat_mi,4,6,point,16,35,4:6;p p p p p p p p p p p p p p p p,true
+repeat_mi,4,6,numeric,16,35,4:6;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,4,7,absolute,16,51,4:7;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,true
+repeat_mi,4,7,home_roman,16,51,4:7;iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv,true
+repeat_mi,4,7,fixed_roman,16,67,4:7;III III III III III III III III III III III III III III III III,true
+repeat_mi,4,7,point,16,35,4:7;p p p p p p p p p p p p p p p p,true
+repeat_mi,4,7,numeric,16,35,4:7;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,5,1,absolute,16,51,5:1;Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm,true
+repeat_mi,5,1,home_roman,16,67,5:1;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,true
+repeat_mi,5,1,fixed_roman,16,67,5:1;III III III III III III III III III III III III III III III III,true
+repeat_mi,5,1,point,16,35,5:1;p p p p p p p p p p p p p p p p,true
+repeat_mi,5,1,numeric,16,35,5:1;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,5,2,absolute,16,51,5:2;Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm,true
+repeat_mi,5,2,home_roman,16,51,5:2;ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii,true
+repeat_mi,5,2,fixed_roman,16,67,5:2;III III III III III III III III III III III III III III III III,true
+repeat_mi,5,2,point,16,35,5:2;p p p p p p p p p p p p p p p p,true
+repeat_mi,5,2,numeric,16,35,5:2;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,5,3,absolute,16,51,5:3;Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm,true
+repeat_mi,5,3,home_roman,16,35,5:3;i i i i i i i i i i i i i i i i,true
+repeat_mi,5,3,fixed_roman,16,67,5:3;III III III III III III III III III III III III III III III III,true
+repeat_mi,5,3,point,16,35,5:3;p p p p p p p p p p p p p p p p,true
+repeat_mi,5,3,numeric,16,35,5:3;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,5,4,absolute,16,51,5:4;Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm,true
+repeat_mi,5,4,home_roman,16,67,5:4;vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii,true
+repeat_mi,5,4,fixed_roman,16,67,5:4;III III III III III III III III III III III III III III III III,true
+repeat_mi,5,4,point,16,35,5:4;p p p p p p p p p p p p p p p p,true
+repeat_mi,5,4,numeric,16,35,5:4;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,5,5,absolute,16,51,5:5;Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm,true
+repeat_mi,5,5,home_roman,16,51,5:5;vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi,true
+repeat_mi,5,5,fixed_roman,16,67,5:5;III III III III III III III III III III III III III III III III,true
+repeat_mi,5,5,point,16,35,5:5;p p p p p p p p p p p p p p p p,true
+repeat_mi,5,5,numeric,16,35,5:5;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,5,6,absolute,16,51,5:6;Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm,true
+repeat_mi,5,6,home_roman,16,35,5:6;v v v v v v v v v v v v v v v v,true
+repeat_mi,5,6,fixed_roman,16,67,5:6;III III III III III III III III III III III III III III III III,true
+repeat_mi,5,6,point,16,35,5:6;p p p p p p p p p p p p p p p p,true
+repeat_mi,5,6,numeric,16,35,5:6;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,5,7,absolute,16,51,5:7;Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm,true
+repeat_mi,5,7,home_roman,16,51,5:7;iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv,true
+repeat_mi,5,7,fixed_roman,16,67,5:7;III III III III III III III III III III III III III III III III,true
+repeat_mi,5,7,point,16,35,5:7;p p p p p p p p p p p p p p p p,true
+repeat_mi,5,7,numeric,16,35,5:7;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,6,1,absolute,16,67,6:1;F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m,true
+repeat_mi,6,1,home_roman,16,67,6:1;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,true
+repeat_mi,6,1,fixed_roman,16,67,6:1;III III III III III III III III III III III III III III III III,true
+repeat_mi,6,1,point,16,35,6:1;p p p p p p p p p p p p p p p p,true
+repeat_mi,6,1,numeric,16,35,6:1;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,6,2,absolute,16,67,6:2;F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m,true
+repeat_mi,6,2,home_roman,16,51,6:2;ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii,true
+repeat_mi,6,2,fixed_roman,16,67,6:2;III III III III III III III III III III III III III III III III,true
+repeat_mi,6,2,point,16,35,6:2;p p p p p p p p p p p p p p p p,true
+repeat_mi,6,2,numeric,16,35,6:2;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,6,3,absolute,16,67,6:3;F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m,true
+repeat_mi,6,3,home_roman,16,35,6:3;i i i i i i i i i i i i i i i i,true
+repeat_mi,6,3,fixed_roman,16,67,6:3;III III III III III III III III III III III III III III III III,true
+repeat_mi,6,3,point,16,35,6:3;p p p p p p p p p p p p p p p p,true
+repeat_mi,6,3,numeric,16,35,6:3;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,6,4,absolute,16,67,6:4;F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m,true
+repeat_mi,6,4,home_roman,16,67,6:4;vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii,true
+repeat_mi,6,4,fixed_roman,16,67,6:4;III III III III III III III III III III III III III III III III,true
+repeat_mi,6,4,point,16,35,6:4;p p p p p p p p p p p p p p p p,true
+repeat_mi,6,4,numeric,16,35,6:4;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,6,5,absolute,16,67,6:5;F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m,true
+repeat_mi,6,5,home_roman,16,51,6:5;vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi,true
+repeat_mi,6,5,fixed_roman,16,67,6:5;III III III III III III III III III III III III III III III III,true
+repeat_mi,6,5,point,16,35,6:5;p p p p p p p p p p p p p p p p,true
+repeat_mi,6,5,numeric,16,35,6:5;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,6,6,absolute,16,67,6:6;F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m,true
+repeat_mi,6,6,home_roman,16,35,6:6;v v v v v v v v v v v v v v v v,true
+repeat_mi,6,6,fixed_roman,16,67,6:6;III III III III III III III III III III III III III III III III,true
+repeat_mi,6,6,point,16,35,6:6;p p p p p p p p p p p p p p p p,true
+repeat_mi,6,6,numeric,16,35,6:6;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,6,7,absolute,16,67,6:7;F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m,true
+repeat_mi,6,7,home_roman,16,51,6:7;iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv,true
+repeat_mi,6,7,fixed_roman,16,67,6:7;III III III III III III III III III III III III III III III III,true
+repeat_mi,6,7,point,16,35,6:7;p p p p p p p p p p p p p p p p,true
+repeat_mi,6,7,numeric,16,35,6:7;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,7,1,absolute,16,51,7:1;Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm,true
+repeat_mi,7,1,home_roman,16,67,7:1;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,true
+repeat_mi,7,1,fixed_roman,16,67,7:1;III III III III III III III III III III III III III III III III,true
+repeat_mi,7,1,point,16,35,7:1;p p p p p p p p p p p p p p p p,true
+repeat_mi,7,1,numeric,16,35,7:1;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,7,2,absolute,16,51,7:2;Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm,true
+repeat_mi,7,2,home_roman,16,51,7:2;ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii,true
+repeat_mi,7,2,fixed_roman,16,67,7:2;III III III III III III III III III III III III III III III III,true
+repeat_mi,7,2,point,16,35,7:2;p p p p p p p p p p p p p p p p,true
+repeat_mi,7,2,numeric,16,35,7:2;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,7,3,absolute,16,51,7:3;Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm,true
+repeat_mi,7,3,home_roman,16,35,7:3;i i i i i i i i i i i i i i i i,true
+repeat_mi,7,3,fixed_roman,16,67,7:3;III III III III III III III III III III III III III III III III,true
+repeat_mi,7,3,point,16,35,7:3;p p p p p p p p p p p p p p p p,true
+repeat_mi,7,3,numeric,16,35,7:3;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,7,4,absolute,16,51,7:4;Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm,true
+repeat_mi,7,4,home_roman,16,67,7:4;vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii,true
+repeat_mi,7,4,fixed_roman,16,67,7:4;III III III III III III III III III III III III III III III III,true
+repeat_mi,7,4,point,16,35,7:4;p p p p p p p p p p p p p p p p,true
+repeat_mi,7,4,numeric,16,35,7:4;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,7,5,absolute,16,51,7:5;Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm,true
+repeat_mi,7,5,home_roman,16,51,7:5;vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi,true
+repeat_mi,7,5,fixed_roman,16,67,7:5;III III III III III III III III III III III III III III III III,true
+repeat_mi,7,5,point,16,35,7:5;p p p p p p p p p p p p p p p p,true
+repeat_mi,7,5,numeric,16,35,7:5;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,7,6,absolute,16,51,7:6;Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm,true
+repeat_mi,7,6,home_roman,16,35,7:6;v v v v v v v v v v v v v v v v,true
+repeat_mi,7,6,fixed_roman,16,67,7:6;III III III III III III III III III III III III III III III III,true
+repeat_mi,7,6,point,16,35,7:6;p p p p p p p p p p p p p p p p,true
+repeat_mi,7,6,numeric,16,35,7:6;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,7,7,absolute,16,51,7:7;Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm,true
+repeat_mi,7,7,home_roman,16,51,7:7;iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv,true
+repeat_mi,7,7,fixed_roman,16,67,7:7;III III III III III III III III III III III III III III III III,true
+repeat_mi,7,7,point,16,35,7:7;p p p p p p p p p p p p p p p p,true
+repeat_mi,7,7,numeric,16,35,7:7;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,8,1,absolute,16,67,8:1;G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m,true
+repeat_mi,8,1,home_roman,16,67,8:1;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,true
+repeat_mi,8,1,fixed_roman,16,67,8:1;III III III III III III III III III III III III III III III III,true
+repeat_mi,8,1,point,16,35,8:1;p p p p p p p p p p p p p p p p,true
+repeat_mi,8,1,numeric,16,35,8:1;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,8,2,absolute,16,67,8:2;G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m,true
+repeat_mi,8,2,home_roman,16,51,8:2;ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii,true
+repeat_mi,8,2,fixed_roman,16,67,8:2;III III III III III III III III III III III III III III III III,true
+repeat_mi,8,2,point,16,35,8:2;p p p p p p p p p p p p p p p p,true
+repeat_mi,8,2,numeric,16,35,8:2;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,8,3,absolute,16,67,8:3;G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m,true
+repeat_mi,8,3,home_roman,16,35,8:3;i i i i i i i i i i i i i i i i,true
+repeat_mi,8,3,fixed_roman,16,67,8:3;III III III III III III III III III III III III III III III III,true
+repeat_mi,8,3,point,16,35,8:3;p p p p p p p p p p p p p p p p,true
+repeat_mi,8,3,numeric,16,35,8:3;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,8,4,absolute,16,67,8:4;G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m,true
+repeat_mi,8,4,home_roman,16,67,8:4;vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii,true
+repeat_mi,8,4,fixed_roman,16,67,8:4;III III III III III III III III III III III III III III III III,true
+repeat_mi,8,4,point,16,35,8:4;p p p p p p p p p p p p p p p p,true
+repeat_mi,8,4,numeric,16,35,8:4;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,8,5,absolute,16,67,8:5;G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m,true
+repeat_mi,8,5,home_roman,16,51,8:5;vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi,true
+repeat_mi,8,5,fixed_roman,16,67,8:5;III III III III III III III III III III III III III III III III,true
+repeat_mi,8,5,point,16,35,8:5;p p p p p p p p p p p p p p p p,true
+repeat_mi,8,5,numeric,16,35,8:5;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,8,6,absolute,16,67,8:6;G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m,true
+repeat_mi,8,6,home_roman,16,35,8:6;v v v v v v v v v v v v v v v v,true
+repeat_mi,8,6,fixed_roman,16,67,8:6;III III III III III III III III III III III III III III III III,true
+repeat_mi,8,6,point,16,35,8:6;p p p p p p p p p p p p p p p p,true
+repeat_mi,8,6,numeric,16,35,8:6;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,8,7,absolute,16,67,8:7;G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m,true
+repeat_mi,8,7,home_roman,16,51,8:7;iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv,true
+repeat_mi,8,7,fixed_roman,16,67,8:7;III III III III III III III III III III III III III III III III,true
+repeat_mi,8,7,point,16,35,8:7;p p p p p p p p p p p p p p p p,true
+repeat_mi,8,7,numeric,16,35,8:7;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,9,1,absolute,16,51,9:1;Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am,true
+repeat_mi,9,1,home_roman,16,67,9:1;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,true
+repeat_mi,9,1,fixed_roman,16,67,9:1;III III III III III III III III III III III III III III III III,true
+repeat_mi,9,1,point,16,35,9:1;p p p p p p p p p p p p p p p p,true
+repeat_mi,9,1,numeric,16,35,9:1;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,9,2,absolute,16,51,9:2;Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am,true
+repeat_mi,9,2,home_roman,16,51,9:2;ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii,true
+repeat_mi,9,2,fixed_roman,16,67,9:2;III III III III III III III III III III III III III III III III,true
+repeat_mi,9,2,point,16,35,9:2;p p p p p p p p p p p p p p p p,true
+repeat_mi,9,2,numeric,16,35,9:2;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,9,3,absolute,16,51,9:3;Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am,true
+repeat_mi,9,3,home_roman,16,35,9:3;i i i i i i i i i i i i i i i i,true
+repeat_mi,9,3,fixed_roman,16,67,9:3;III III III III III III III III III III III III III III III III,true
+repeat_mi,9,3,point,16,35,9:3;p p p p p p p p p p p p p p p p,true
+repeat_mi,9,3,numeric,16,35,9:3;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,9,4,absolute,16,51,9:4;Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am,true
+repeat_mi,9,4,home_roman,16,67,9:4;vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii,true
+repeat_mi,9,4,fixed_roman,16,67,9:4;III III III III III III III III III III III III III III III III,true
+repeat_mi,9,4,point,16,35,9:4;p p p p p p p p p p p p p p p p,true
+repeat_mi,9,4,numeric,16,35,9:4;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,9,5,absolute,16,51,9:5;Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am,true
+repeat_mi,9,5,home_roman,16,51,9:5;vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi,true
+repeat_mi,9,5,fixed_roman,16,67,9:5;III III III III III III III III III III III III III III III III,true
+repeat_mi,9,5,point,16,35,9:5;p p p p p p p p p p p p p p p p,true
+repeat_mi,9,5,numeric,16,35,9:5;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,9,6,absolute,16,51,9:6;Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am,true
+repeat_mi,9,6,home_roman,16,35,9:6;v v v v v v v v v v v v v v v v,true
+repeat_mi,9,6,fixed_roman,16,67,9:6;III III III III III III III III III III III III III III III III,true
+repeat_mi,9,6,point,16,35,9:6;p p p p p p p p p p p p p p p p,true
+repeat_mi,9,6,numeric,16,35,9:6;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,9,7,absolute,16,51,9:7;Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am,true
+repeat_mi,9,7,home_roman,16,51,9:7;iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv,true
+repeat_mi,9,7,fixed_roman,16,67,9:7;III III III III III III III III III III III III III III III III,true
+repeat_mi,9,7,point,16,35,9:7;p p p p p p p p p p p p p p p p,true
+repeat_mi,9,7,numeric,16,35,9:7;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,10,1,absolute,16,68,10:1;A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m,true
+repeat_mi,10,1,home_roman,16,68,10:1;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,true
+repeat_mi,10,1,fixed_roman,16,68,10:1;III III III III III III III III III III III III III III III III,true
+repeat_mi,10,1,point,16,36,10:1;p p p p p p p p p p p p p p p p,true
+repeat_mi,10,1,numeric,16,36,10:1;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,10,2,absolute,16,68,10:2;A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m,true
+repeat_mi,10,2,home_roman,16,52,10:2;ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii,true
+repeat_mi,10,2,fixed_roman,16,68,10:2;III III III III III III III III III III III III III III III III,true
+repeat_mi,10,2,point,16,36,10:2;p p p p p p p p p p p p p p p p,true
+repeat_mi,10,2,numeric,16,36,10:2;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,10,3,absolute,16,68,10:3;A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m,true
+repeat_mi,10,3,home_roman,16,36,10:3;i i i i i i i i i i i i i i i i,true
+repeat_mi,10,3,fixed_roman,16,68,10:3;III III III III III III III III III III III III III III III III,true
+repeat_mi,10,3,point,16,36,10:3;p p p p p p p p p p p p p p p p,true
+repeat_mi,10,3,numeric,16,36,10:3;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,10,4,absolute,16,68,10:4;A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m,true
+repeat_mi,10,4,home_roman,16,68,10:4;vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii,true
+repeat_mi,10,4,fixed_roman,16,68,10:4;III III III III III III III III III III III III III III III III,true
+repeat_mi,10,4,point,16,36,10:4;p p p p p p p p p p p p p p p p,true
+repeat_mi,10,4,numeric,16,36,10:4;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,10,5,absolute,16,68,10:5;A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m,true
+repeat_mi,10,5,home_roman,16,52,10:5;vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi,true
+repeat_mi,10,5,fixed_roman,16,68,10:5;III III III III III III III III III III III III III III III III,true
+repeat_mi,10,5,point,16,36,10:5;p p p p p p p p p p p p p p p p,true
+repeat_mi,10,5,numeric,16,36,10:5;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,10,6,absolute,16,68,10:6;A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m,true
+repeat_mi,10,6,home_roman,16,36,10:6;v v v v v v v v v v v v v v v v,true
+repeat_mi,10,6,fixed_roman,16,68,10:6;III III III III III III III III III III III III III III III III,true
+repeat_mi,10,6,point,16,36,10:6;p p p p p p p p p p p p p p p p,true
+repeat_mi,10,6,numeric,16,36,10:6;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,10,7,absolute,16,68,10:7;A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m,true
+repeat_mi,10,7,home_roman,16,52,10:7;iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv,true
+repeat_mi,10,7,fixed_roman,16,68,10:7;III III III III III III III III III III III III III III III III,true
+repeat_mi,10,7,point,16,36,10:7;p p p p p p p p p p p p p p p p,true
+repeat_mi,10,7,numeric,16,36,10:7;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,11,1,absolute,16,52,11:1;Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm,true
+repeat_mi,11,1,home_roman,16,68,11:1;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,true
+repeat_mi,11,1,fixed_roman,16,68,11:1;III III III III III III III III III III III III III III III III,true
+repeat_mi,11,1,point,16,36,11:1;p p p p p p p p p p p p p p p p,true
+repeat_mi,11,1,numeric,16,36,11:1;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,11,2,absolute,16,52,11:2;Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm,true
+repeat_mi,11,2,home_roman,16,52,11:2;ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii,true
+repeat_mi,11,2,fixed_roman,16,68,11:2;III III III III III III III III III III III III III III III III,true
+repeat_mi,11,2,point,16,36,11:2;p p p p p p p p p p p p p p p p,true
+repeat_mi,11,2,numeric,16,36,11:2;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,11,3,absolute,16,52,11:3;Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm,true
+repeat_mi,11,3,home_roman,16,36,11:3;i i i i i i i i i i i i i i i i,true
+repeat_mi,11,3,fixed_roman,16,68,11:3;III III III III III III III III III III III III III III III III,true
+repeat_mi,11,3,point,16,36,11:3;p p p p p p p p p p p p p p p p,true
+repeat_mi,11,3,numeric,16,36,11:3;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,11,4,absolute,16,52,11:4;Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm,true
+repeat_mi,11,4,home_roman,16,68,11:4;vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii,true
+repeat_mi,11,4,fixed_roman,16,68,11:4;III III III III III III III III III III III III III III III III,true
+repeat_mi,11,4,point,16,36,11:4;p p p p p p p p p p p p p p p p,true
+repeat_mi,11,4,numeric,16,36,11:4;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,11,5,absolute,16,52,11:5;Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm,true
+repeat_mi,11,5,home_roman,16,52,11:5;vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi,true
+repeat_mi,11,5,fixed_roman,16,68,11:5;III III III III III III III III III III III III III III III III,true
+repeat_mi,11,5,point,16,36,11:5;p p p p p p p p p p p p p p p p,true
+repeat_mi,11,5,numeric,16,36,11:5;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,11,6,absolute,16,52,11:6;Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm,true
+repeat_mi,11,6,home_roman,16,36,11:6;v v v v v v v v v v v v v v v v,true
+repeat_mi,11,6,fixed_roman,16,68,11:6;III III III III III III III III III III III III III III III III,true
+repeat_mi,11,6,point,16,36,11:6;p p p p p p p p p p p p p p p p,true
+repeat_mi,11,6,numeric,16,36,11:6;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,11,7,absolute,16,52,11:7;Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm,true
+repeat_mi,11,7,home_roman,16,52,11:7;iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv,true
+repeat_mi,11,7,fixed_roman,16,68,11:7;III III III III III III III III III III III III III III III III,true
+repeat_mi,11,7,point,16,36,11:7;p p p p p p p p p p p p p p p p,true
+repeat_mi,11,7,numeric,16,36,11:7;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,12,1,absolute,16,52,12:1;Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm,true
+repeat_mi,12,1,home_roman,16,68,12:1;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,true
+repeat_mi,12,1,fixed_roman,16,68,12:1;III III III III III III III III III III III III III III III III,true
+repeat_mi,12,1,point,16,36,12:1;p p p p p p p p p p p p p p p p,true
+repeat_mi,12,1,numeric,16,36,12:1;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,12,2,absolute,16,52,12:2;Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm,true
+repeat_mi,12,2,home_roman,16,52,12:2;ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii,true
+repeat_mi,12,2,fixed_roman,16,68,12:2;III III III III III III III III III III III III III III III III,true
+repeat_mi,12,2,point,16,36,12:2;p p p p p p p p p p p p p p p p,true
+repeat_mi,12,2,numeric,16,36,12:2;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,12,3,absolute,16,52,12:3;Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm,true
+repeat_mi,12,3,home_roman,16,36,12:3;i i i i i i i i i i i i i i i i,true
+repeat_mi,12,3,fixed_roman,16,68,12:3;III III III III III III III III III III III III III III III III,true
+repeat_mi,12,3,point,16,36,12:3;p p p p p p p p p p p p p p p p,true
+repeat_mi,12,3,numeric,16,36,12:3;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,12,4,absolute,16,52,12:4;Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm,true
+repeat_mi,12,4,home_roman,16,68,12:4;vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii,true
+repeat_mi,12,4,fixed_roman,16,68,12:4;III III III III III III III III III III III III III III III III,true
+repeat_mi,12,4,point,16,36,12:4;p p p p p p p p p p p p p p p p,true
+repeat_mi,12,4,numeric,16,36,12:4;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,12,5,absolute,16,52,12:5;Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm,true
+repeat_mi,12,5,home_roman,16,52,12:5;vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi,true
+repeat_mi,12,5,fixed_roman,16,68,12:5;III III III III III III III III III III III III III III III III,true
+repeat_mi,12,5,point,16,36,12:5;p p p p p p p p p p p p p p p p,true
+repeat_mi,12,5,numeric,16,36,12:5;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,12,6,absolute,16,52,12:6;Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm,true
+repeat_mi,12,6,home_roman,16,36,12:6;v v v v v v v v v v v v v v v v,true
+repeat_mi,12,6,fixed_roman,16,68,12:6;III III III III III III III III III III III III III III III III,true
+repeat_mi,12,6,point,16,36,12:6;p p p p p p p p p p p p p p p p,true
+repeat_mi,12,6,numeric,16,36,12:6;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true
+repeat_mi,12,7,absolute,16,52,12:7;Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm,true
+repeat_mi,12,7,home_roman,16,52,12:7;iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv,true
+repeat_mi,12,7,fixed_roman,16,68,12:7;III III III III III III III III III III III III III III III III,true
+repeat_mi,12,7,point,16,36,12:7;p p p p p p p p p p p p p p p p,true
+repeat_mi,12,7,numeric,16,36,12:7;3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3,true

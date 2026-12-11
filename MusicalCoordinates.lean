@@ -47,3 +47,9 @@ import MusicalCoordinates.PerspectiveParity
 
 -- v0.29: passive reframing, active transposition, source provenance
 import MusicalCoordinates.DualTransformations
+
+-- v0.30: passage sections, independently retained home, and dual transforms
+import MusicalCoordinates.PassagePerspective
+
+-- v0.31: fair implicit triads and bounded seven-point modal ranges
+import MusicalCoordinates.ModalRangeAndDefaults
