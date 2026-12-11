@@ -1,36 +1,25 @@
-# v0.27 — Lean sequence round-trip proof repair
+# v0.29 Lean dependency repair — PerspectiveParity
 
-GitHub failure: `MusicalCoordinates/PerspectiveCompleteness.lean:96:69: unsolved goals`.
+The failed job lists `MusicalCoordinates.PerspectiveParity` and the dependent
+`MusicalCoordinates.DualTransformations`. This patch changes only the
+`PerspectiveParity.lean` proof scripts. Its theorem statements, named records,
+construction definitions, sound projection, and Python benchmark are unchanged.
 
-## Diagnosis
-The prior theorem `all_sequences_recover` used a `simp` script that left a
-`List.map` equality unsolved. The underlying per-pitch round-trip theorem
-`decode_encode_any_pitch` was already stated and proven earlier in the file.
+## Install
 
-## Repair
-Replace only the proof of `all_sequences_recover` with structural induction
-on the input list.
+1. Download and extract the ZIP.
+2. Open GitHub Desktop -> Repository -> Show in Explorer.
+3. Copy `MusicalCoordinates/PerspectiveParity.lean` into the repository's
+   `MusicalCoordinates` folder, replacing that one file.
+4. Commit: `Harden v0.28 parity proofs for v0.29 Lean dependency build`.
+5. Push and check the Lean/Python workflow.
 
-- Empty list: both sides are definitionally equal (`rfl`).
-- Cons list: expand both sequence functions at the head; apply the existing
-  single-pitch round-trip theorem; lift the induction hypothesis through
-  `List.cons`.
+## Limits
 
-The mathematical theorem statement, definitions, and all other content are
-unchanged. This ZIP carries the **entire corrected Lean source file** at its
-existing repo path; there is no need to copy any v0.27 files again.
-
-## Install in GitHub Desktop
-1. Download and extract this repair ZIP.
-2. GitHub Desktop -> Repository -> Show in Explorer.
-3. Copy `MusicalCoordinates/PerspectiveCompleteness.lean` into the matching
-   repository folder, replacing the existing file.
-4. Check that exactly one tracked Lean file is modified.
-5. Commit: `Fix v0.27 Lean sequence roundtrip proof by induction`.
-6. Push origin, then inspect the new Lean/Python GitHub Actions workflow.
-
-## Verification boundaries
-Source diff and ZIP consistency were checked locally. There is **no local
-Lean compiler**, so the corrected theorem must still be verified by GitHub
-Actions. This repair does not alter the data model, tests, benchmark, webpage,
-or the v1.0.0 application.
+The provided screenshot shows downstream failed targets but does not show
+an actual `error: file:line:column` diagnostic. This is a conservative
+proof-script repair, NOT a confirmed diagnosis. No Lean binary is available
+in this environment, so GitHub Actions must validate the patch. If the run
+still fails, capture the *first* `error:` line near the top of the job log,
+not just the final list of failed targets, and provide that line and its
+surrounding context. The root cause may be a different issue.
