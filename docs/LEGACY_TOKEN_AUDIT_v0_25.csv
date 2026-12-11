@@ -1,0 +1,22 @@
+original_code,token_index,token_kind,literal_token,codepoint_start,codepoint_end,musical_semantics,source_status
+62,0,digits,62,0,2,not inferred from typography,confirmed whole-code 62
+y034,0,letters,y,0,1,not inferred from typography,undecoded
+y034,1,digits,034,1,4,not inferred from typography,undecoded
+a#/y034,0,letters,a,0,1,not inferred from typography,undecoded
+a#/y034,1,sharp,#,1,2,not inferred from typography,undecoded
+a#/y034,2,slash,/,2,3,not inferred from typography,undecoded
+a#/y034,3,letters,y,3,4,not inferred from typography,undecoded
+a#/y034,4,digits,034,4,7,not inferred from typography,undecoded
+v034,0,letters,v,0,1,not inferred from typography,undecoded
+v034,1,digits,034,1,4,not inferred from typography,undecoded
+i/v034,0,letters,i,0,1,not inferred from typography,undecoded
+i/v034,1,slash,/,1,2,not inferred from typography,undecoded
+i/v034,2,letters,v,2,3,not inferred from typography,undecoded
+i/v034,3,digits,034,3,6,not inferred from typography,undecoded
+i/y034,0,letters,i,0,1,not inferred from typography,undecoded
+i/y034,1,slash,/,1,2,not inferred from typography,undecoded
+i/y034,2,letters,y,2,3,not inferred from typography,undecoded
+i/y034,3,digits,034,3,6,not inferred from typography,undecoded
+4:4034,0,digits,4,0,1,not inferred from typography,undecoded
+4:4034,1,colon,:,1,2,not inferred from typography,undecoded
+4:4034,2,digits,4034,2,6,not inferred from typography,undecoded

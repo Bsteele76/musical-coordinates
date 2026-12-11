@@ -1,0 +1,215 @@
+{
+  "research_version": "0.25",
+  "scope": "Reversible lexical grammar and evidence gate; not full historical semantic decoder",
+  "sourced_example_spellings": 7,
+  "confirmed_chord_code_spellings": 1,
+  "undecoded_chord_code_spellings": 6,
+  "frame_contexts_checked": 84,
+  "historic_code_frame_checks": 588,
+  "lexeme_inventory": [
+    {
+      "original_text": "62",
+      "lexical_tokens": [
+        {
+          "kind": "digits",
+          "raw": "62",
+          "codepoint_start": 0,
+          "codepoint_end": 2
+        }
+      ],
+      "semantic_status": "confirmed_62",
+      "typed_chord_available": true,
+      "valid_as_separate_frame_field": false,
+      "meaning_not_inferred_from_slash_or_digits": true
+    },
+    {
+      "original_text": "y034",
+      "lexical_tokens": [
+        {
+          "kind": "letters",
+          "raw": "y",
+          "codepoint_start": 0,
+          "codepoint_end": 1
+        },
+        {
+          "kind": "digits",
+          "raw": "034",
+          "codepoint_start": 1,
+          "codepoint_end": 4
+        }
+      ],
+      "semantic_status": "undecoded",
+      "typed_chord_available": false,
+      "valid_as_separate_frame_field": false,
+      "meaning_not_inferred_from_slash_or_digits": true
+    },
+    {
+      "original_text": "a#/y034",
+      "lexical_tokens": [
+        {
+          "kind": "letters",
+          "raw": "a",
+          "codepoint_start": 0,
+          "codepoint_end": 1
+        },
+        {
+          "kind": "sharp",
+          "raw": "#",
+          "codepoint_start": 1,
+          "codepoint_end": 2
+        },
+        {
+          "kind": "slash",
+          "raw": "/",
+          "codepoint_start": 2,
+          "codepoint_end": 3
+        },
+        {
+          "kind": "letters",
+          "raw": "y",
+          "codepoint_start": 3,
+          "codepoint_end": 4
+        },
+        {
+          "kind": "digits",
+          "raw": "034",
+          "codepoint_start": 4,
+          "codepoint_end": 7
+        }
+      ],
+      "semantic_status": "undecoded",
+      "typed_chord_available": false,
+      "valid_as_separate_frame_field": false,
+      "meaning_not_inferred_from_slash_or_digits": true
+    },
+    {
+      "original_text": "v034",
+      "lexical_tokens": [
+        {
+          "kind": "letters",
+          "raw": "v",
+          "codepoint_start": 0,
+          "codepoint_end": 1
+        },
+        {
+          "kind": "digits",
+          "raw": "034",
+          "codepoint_start": 1,
+          "codepoint_end": 4
+        }
+      ],
+      "semantic_status": "undecoded",
+      "typed_chord_available": false,
+      "valid_as_separate_frame_field": false,
+      "meaning_not_inferred_from_slash_or_digits": true
+    },
+    {
+      "original_text": "i/v034",
+      "lexical_tokens": [
+        {
+          "kind": "letters",
+          "raw": "i",
+          "codepoint_start": 0,
+          "codepoint_end": 1
+        },
+        {
+          "kind": "slash",
+          "raw": "/",
+          "codepoint_start": 1,
+          "codepoint_end": 2
+        },
+        {
+          "kind": "letters",
+          "raw": "v",
+          "codepoint_start": 2,
+          "codepoint_end": 3
+        },
+        {
+          "kind": "digits",
+          "raw": "034",
+          "codepoint_start": 3,
+          "codepoint_end": 6
+        }
+      ],
+      "semantic_status": "undecoded",
+      "typed_chord_available": false,
+      "valid_as_separate_frame_field": false,
+      "meaning_not_inferred_from_slash_or_digits": true
+    },
+    {
+      "original_text": "i/y034",
+      "lexical_tokens": [
+        {
+          "kind": "letters",
+          "raw": "i",
+          "codepoint_start": 0,
+          "codepoint_end": 1
+        },
+        {
+          "kind": "slash",
+          "raw": "/",
+          "codepoint_start": 1,
+          "codepoint_end": 2
+        },
+        {
+          "kind": "letters",
+          "raw": "y",
+          "codepoint_start": 2,
+          "codepoint_end": 3
+        },
+        {
+          "kind": "digits",
+          "raw": "034",
+          "codepoint_start": 3,
+          "codepoint_end": 6
+        }
+      ],
+      "semantic_status": "undecoded",
+      "typed_chord_available": false,
+      "valid_as_separate_frame_field": false,
+      "meaning_not_inferred_from_slash_or_digits": true
+    },
+    {
+      "original_text": "4:4034",
+      "lexical_tokens": [
+        {
+          "kind": "digits",
+          "raw": "4",
+          "codepoint_start": 0,
+          "codepoint_end": 1
+        },
+        {
+          "kind": "colon",
+          "raw": ":",
+          "codepoint_start": 1,
+          "codepoint_end": 2
+        },
+        {
+          "kind": "digits",
+          "raw": "4034",
+          "codepoint_start": 2,
+          "codepoint_end": 6
+        }
+      ],
+      "semantic_status": "undecoded",
+      "typed_chord_available": false,
+      "valid_as_separate_frame_field": false,
+      "meaning_not_inferred_from_slash_or_digits": true
+    }
+  ],
+  "boundary_examples": {
+    "4:6": "valid frame only when explicitly entered in a frame field",
+    "4:4034": "not a valid collection:home frame",
+    "62": "documented chord code only in a chord field",
+    "6:2": "valid frame in frame field, not the confirmed chord 62",
+    "a#/y034": "a, #, /, y, 034 are visible lexical spans; musical meaning unknown"
+  },
+  "warnings": [
+    "Lexical token classes and offsets are NOT author-confirmed musical meanings.",
+    "Digits 034 are one run of ASCII digits; they are not assumed to mean degrees 0,3,4.",
+    "Slash is punctuation here; no bass, division, composition, or precedence is inferred.",
+    "A frame field is not interchangeable with a chord-code field.",
+    "Lean proves a corresponding typed character-label preservation model, not the Python parser or MusicXML.",
+    "No compression, cognitive-learning, or runtime advantage is inferred from the lexical representation."
+  ]
+}
