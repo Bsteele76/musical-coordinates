@@ -56,3 +56,9 @@ import MusicalCoordinates.ModalRangeAndDefaults
 
 -- v0.32: extended stacks, exact chromatic alterations, octave/register independence
 import MusicalCoordinates.ExtendedChordConstruction
+
+-- v0.33: authored omissions/doublings, exact MIDI voices and source preservation
+import MusicalCoordinates.FullInformationEquivalence
+
+-- v0.34: directed chord modifications, addition/removal, octave replacement, provenance
+import MusicalCoordinates.CanonicalChordModifications

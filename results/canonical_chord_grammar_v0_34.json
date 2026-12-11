@@ -1,0 +1,561 @@
+{
+  "version": "0.34",
+  "scope": "bounded new proposed grammar; same root and direction",
+  "shared_context_passages": 84,
+  "shared_passage_authored_characters": 2205,
+  "shared_passage_compact_characters": 1869,
+  "cases": 16800,
+  "authored_characters": 79296,
+  "compact_characters": 76272,
+  "characters_saved": 3024,
+  "strict_improvements": 2184,
+  "ties": 14616,
+  "examples": {
+    "regular triad": {
+      "authored": "x",
+      "compact": "x",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        71,
+        74
+      ]
+    },
+    "explicit triad": {
+      "authored": "x2",
+      "compact": "x",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        71,
+        74
+      ]
+    },
+    "regular seventh": {
+      "authored": "x3",
+      "compact": "x3",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        71,
+        74,
+        77
+      ]
+    },
+    "regular ninth": {
+      "authored": "a4",
+      "compact": "a4",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        69,
+        72,
+        76,
+        79,
+        83
+      ]
+    },
+    "upward omitted fifth": {
+      "authored": "x3-4",
+      "compact": "x16",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        71,
+        77
+      ]
+    },
+    "short stack add upper": {
+      "authored": "x16",
+      "compact": "x16",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        71,
+        77
+      ]
+    },
+    "add off-stack note": {
+      "authored": "x25",
+      "compact": "x25",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        71,
+        74,
+        76
+      ]
+    },
+    "redundant long construction": {
+      "authored": "x26",
+      "compact": "x3",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        71,
+        74,
+        77
+      ]
+    },
+    "reverse seventh": {
+      "authored": "-x3",
+      "compact": "-x3",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        64,
+        60,
+        57
+      ]
+    },
+    "reverse omit offset four": {
+      "authored": "-x3-4",
+      "compact": "-x16",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        64,
+        57
+      ]
+    },
+    "reverse short construction": {
+      "authored": "-x16",
+      "compact": "-x16",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        64,
+        57
+      ]
+    },
+    "reverse add": {
+      "authored": "-x25",
+      "compact": "-x25",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        64,
+        60,
+        59
+      ]
+    },
+    "octave replacement": {
+      "authored": "x32^1",
+      "compact": "x32^1",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        83,
+        74,
+        77
+      ]
+    },
+    "downward octave replacement": {
+      "authored": "x32^-1",
+      "compact": "x32^-1",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        59,
+        74,
+        77
+      ]
+    },
+    "explicit octave doubling": {
+      "authored": "x3+2^1",
+      "compact": "x3+2^1",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        71,
+        74,
+        77,
+        83
+      ]
+    },
+    "same-register doubling": {
+      "authored": "x3+2",
+      "compact": "x3+2",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        71,
+        74,
+        77,
+        71
+      ]
+    },
+    "add non-stack shifted octave": {
+      "authored": "x25^1",
+      "compact": "x25^1",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        71,
+        74,
+        88
+      ]
+    },
+    "modal range": {
+      "authored": "a>p",
+      "compact": "a",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        69,
+        72,
+        76
+      ]
+    },
+    "reverse modal range": {
+      "authored": "-x>a",
+      "compact": "-x3",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        67,
+        64,
+        60,
+        57
+      ]
+    },
+    "point plus distances": {
+      "authored": "p21",
+      "compact": "p21",
+      "relative_voices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "midi_in_c_at_root_octave_4": [
+        64,
+        67,
+        71,
+        65
+      ]
+    }
+  },
+  "limitations": [
+    "no original Excel 034 interpretations",
+    "no timing or instrumentation",
+    "not a comparison to all conventional notation",
+    "not complete source-preserving compression when compact mode is chosen"
+  ]
+}
