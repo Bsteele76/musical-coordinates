@@ -77,29 +77,14 @@ theorem reframe_passage_preserves_pitches (passage : Passage)
     (newCollection : PitchClass) :
     soundPassage (reframePassage passage newCollection) =
       soundPassage passage := by
-  induction passage with
-  | nil => rfl
-  | cons section rest ih =>
-      change soundSection (reframeSection section newCollection) ::
-          soundPassage (reframePassage rest newCollection) =
-        soundSection section :: soundPassage rest
-      exact congrArg₂ List.cons
-        (reframe_section_preserves_pitches section newCollection) ih
+  simp [soundPassage, reframePassage, List.map_map, reframe_section_preserves_pitches]
 
 /-- Transpose each section without rewriting the stored local addresses. -/
 theorem transpose_passage_moves_pitches (passage : Passage)
     (t : PitchClass) :
     soundPassage (transposePassage passage t) =
       (soundPassage passage).map (fun notes => notes.map (fun p => p + t)) := by
-  induction passage with
-  | nil => rfl
-  | cons section rest ih =>
-      change soundSection (transposeSection section t) ::
-          soundPassage (transposePassage rest t) =
-        (soundSection section).map (fun p => p + t) ::
-          (soundPassage rest).map (fun notes => notes.map (fun p => p + t))
-      exact congrArg₂ List.cons
-        (transpose_section_moves_pitches section t) ih
+  simp [soundPassage, transposePassage, List.map_map, transpose_section_moves_pitches]
 
 /-- Applying active motion after a passive reframe preserves the source
 music up to the chosen transposition. -/

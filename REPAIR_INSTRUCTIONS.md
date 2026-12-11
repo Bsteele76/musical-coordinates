@@ -1,12 +1,41 @@
-# v0.31 — Lean proof elaboration repair (best-effort; CI not yet verified)
+# v0.31 Lean repair: PassagePerspective list-map proofs
 
-The user screenshot shows build failures for `PassagePerspective` and `ModalRangeAndDefaults`, but cuts off the actual first Lean error message. This patch changes *only proof scripts* in those two modules, making existing statement rewrites more explicit. No theorem propositions, definitions, musical mapping, benchmark logic, Python tests, or GitHub Pages files change.
+## Diagnosed failure
 
-1. Download and extract this ZIP.
-2. Open GitHub Desktop, choose Repository > Show in Explorer.
-3. Copy the extracted `MusicalCoordinates/` folder into the repo root, **replacing only the two identically named `.lean` files**.
-4. Commit as `Make v0.30-v0.31 Lean proof steps explicit` and Push origin.
-5. Watch the Lean/Python GitHub Actions workflow.
-6. If it fails again, click `Verify every formal module` and scroll to the *first* red `error:` line **above** `Some required targets logged failures`. Send that line and the next several log lines; the visible summary cannot pinpoint the actual theorem.
+GitHub Actions reported syntax errors in `MusicalCoordinates/PassagePerspective.lean`
+near lines 83--102 (`unexpected token`, `expected command`) and a residual
+induction goal. The prior repair used multiline `change` tactics to expand
+list equalities, and the Lean parser did not accept them as written.
+`ModalRangeAndDefaults.lean` is not independently listed as failing in the
+latest screenshot.
 
-IMPORTANT: This repair was constructed by source review, not compiler-validated. No Lean executable is installed in this runtime. Do not interpret this ZIP or the previously passing Python tests as Lean verification.
+## Change
+
+Only `MusicalCoordinates/PassagePerspective.lean` is replaced.
+Two whole-passage proofs now use `simp` over `List.map_map` with the already
+proved section theorems:
+- `reframe_section_preserves_pitches`
+- `transpose_section_moves_pitches`
+
+The theorem statements, musical definitions, section data structures,
+Python code, benchmarks, and app pages are unchanged. This repairs the
+proof script, not the mathematical claim.
+
+## GitHub Desktop installation
+
+1. Extract this ZIP to a separate folder.
+2. In GitHub Desktop select Repository > Show in Explorer.
+3. Copy extracted `MusicalCoordinates/PassagePerspective.lean` into the
+   matching `MusicalCoordinates` folder of your repository, overwrite it.
+4. Do not copy the instructions into the repo unless you want to.
+   Do not modify `.git`.
+5. Commit summary: `Fix v0.31 Lean passage list-map proof syntax`
+6. Commit to main, Push origin, inspect the new Lean/Python Actions run.
+
+## Verification
+
+The Python regression suite was rerun locally: 538 tests run,
+537 passed, 1 skipped, zero failures. ZIP integrity checked.
+There is no local Lean compiler, so Lean compilation is **not** verified.
+If the workflow still fails, capture the first `error:` diagnostic (rather
+than the summary at the end) and the module/line number.
