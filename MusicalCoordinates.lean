@@ -53,3 +53,6 @@ import MusicalCoordinates.PassagePerspective
 
 -- v0.31: fair implicit triads and bounded seven-point modal ranges
 import MusicalCoordinates.ModalRangeAndDefaults
+
+-- v0.32: extended stacks, exact chromatic alterations, octave/register independence
+import MusicalCoordinates.ExtendedChordConstruction

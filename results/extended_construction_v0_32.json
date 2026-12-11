@@ -1,0 +1,62 @@
+{
+  "version": "0.32",
+  "status": "Python validated; new Lean proof module awaits GitHub compilation",
+  "case_count": 4284,
+  "encoding_checks": 38556,
+  "shape_cases": {
+    "triad": 756,
+    "seventh": 756,
+    "ninth": 840,
+    "eleventh": 924,
+    "thirteenth": 1008
+  },
+  "cases_with_ocean_sounding_tone": 600,
+  "character_totals": {
+    "sound": {
+      "point": 32151,
+      "numeric": 32151,
+      "abs_note_list": 67312
+    },
+    "source": {
+      "point": 32151,
+      "numeric": 32151,
+      "abs_note_list": 85540
+    },
+    "registered": {
+      "point": 98175,
+      "numeric": 98175,
+      "abs_note_list": 164469
+    }
+  },
+  "equal_information_note": "The three columns in each tier preserve different *declared* fields: sound tier compares observed pitches; source tier adds authored point/jump/range and alteration; registered tier adds exact ordered MIDI voices. The point/numeric symbols encode construction even in sound tier and thus carry more than required.",
+  "comparison_limit": "Absolute-note-list control is NOT an optimized conventional chord symbol; no universal cost superiority inferred. The single-chord cohort charges a header per isolated chord; the separate eight-chord passage cohort charges the collection/home header once per passage.",
+  "known_limits": [
+    "No conventional chord-quality grammar for all altered 9th/11th/13th forms",
+    "Close voicings may not retain the compound register of the original stack",
+    "Unresolved historic 034, v, and slash semantics remain opaque",
+    "No note onset, duration, velocity, instrument or enharmonic spelling modeled"
+  ],
+  "shared_context_passages": {
+    "passages": 84,
+    "events_per_passage": 8,
+    "verified_passage_encodings": 756,
+    "headers_per_encoding": 1,
+    "character_totals": {
+      "sound": {
+        "point": 2877,
+        "numeric": 2877,
+        "abs_note_list": 7784
+      },
+      "source": {
+        "point": 2877,
+        "numeric": 2877,
+        "abs_note_list": 10388
+      },
+      "registered": {
+        "point": 12453,
+        "numeric": 12453,
+        "abs_note_list": 21819
+      }
+    }
+  }
+}
