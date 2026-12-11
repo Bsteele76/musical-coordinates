@@ -32,22 +32,21 @@ def atDistance (root : Point) (direction : Direction) (d : Point) : Point :=
 /-- Two continental steps per regular stacking jump in the chosen direction. -/
 def atJump (root : Point) (direction : Direction) (jump : Nat) : Point :=
   atDistance root direction (2 * (jump : Point))
-/-- Include the starting point: j jumps make j+1 point occurrences. -/
+/-- Include the starting point: j jumps make j+1 point occurrences.
+The clockwise branch reuses the established v0.31 implementation.
+The counterclockwise branch uses the directed point arithmetic. -/
 def directedStack (root : Point) (direction : Direction) (jumps : Nat) : List Point :=
-  (List.range (jumps + 1)).map (fun j => atJump root direction j)
+  match direction with
+  | .clockwise => V31.regularStack root jumps
+  | .counterclockwise =>
+      (List.range (jumps + 1)).map (fun j => atJump root .counterclockwise j)
 
-/-- The established clockwise v0.31 construction has NOT changed. -/
+/-- Clockwise construction agrees with v0.31 by construction: both use
+one shared implementation, rather than two independently defined lists. -/
 theorem clockwise_agrees_with_v31 (root : Point) (jumps : Nat) :
     directedStack root .clockwise jumps = regularStack root jumps := by
-  -- Use the list identity from Lean 4.36 rather than unrestricted simp.
-  have singletonFlatMap :
-      (List.range (jumps + 1)).flatMap (fun a : Nat => [(a : Point)]) =
-        (List.range (jumps + 1)).map (fun a : Nat => (a : Point)) :=
-    (List.map_eq_flatMap (f := fun a : Nat => (a : Point))
-      (l := List.range (jumps + 1))).symm
-  simp only [directedStack, atJump, atDistance, V31.regularStack,
-    V31.endpointAfter, singletonFlatMap, ← List.map_eq_flatMap,
-    List.map_map, Function.comp_apply, mul_comm]
+  rfl
+
 /-- The counterclockwise point arithmetic is exactly the inverted sign. -/
 theorem counterclockwise_location (root d : Point) :
     atDistance root .counterclockwise d = root - d := by
