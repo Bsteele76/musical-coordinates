@@ -41,3 +41,9 @@ import MusicalCoordinates.SemanticRuleBridge
 
 -- v0.27: perspective completeness, continental/ocean steps, and provenance
 import MusicalCoordinates.PerspectiveCompleteness
+
+-- v0.28: matched required-information perspective preservation and costs
+import MusicalCoordinates.PerspectiveParity
+
+-- v0.29: passive reframing, active transposition, source provenance
+import MusicalCoordinates.DualTransformations

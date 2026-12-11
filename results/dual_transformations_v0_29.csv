@@ -1,0 +1,865 @@
+operation,events_per_frame,clock,frame,notes,view,tier,system,characters,encoding,admissible
+fixed_stars,1,1,A,E-G-B,x~37,C,absolute,4,1;Em,True
+fixed_stars,1,1,A,E-G-B,x~37,C,roman,3,1;v,True
+fixed_stars,1,1,A,E-G-B,x~37,C,coordinates,6,1;x~37,True
+fixed_stars,1,1,A,E-G-B,x~37,C,numeric,7,1;@7~37,True
+fixed_stars,1,1,A,E-G-B,x~37,V,absolute,10,1;Em{x~37},True
+fixed_stars,1,1,A,E-G-B,x~37,V,roman,9,1;v{x~37},True
+fixed_stars,1,1,A,E-G-B,x~37,V,coordinates,6,1;x~37,True
+fixed_stars,1,1,A,E-G-B,x~37,V,numeric,7,1;@7~37,True
+fixed_stars,1,1,A,E-G-B,x~37,S,absolute,10,1[x~37];Em,True
+fixed_stars,1,1,A,E-G-B,x~37,S,roman,9,1[x~37];v,True
+fixed_stars,1,1,A,E-G-B,x~37,S,coordinates,6,1;x~37,True
+fixed_stars,1,1,A,E-G-B,x~37,S,numeric,7,1;@7~37,True
+fixed_stars,1,2,A#,E-G-B,y.~37,C,absolute,4,2;Em,True
+fixed_stars,1,2,A#,E-G-B,y.~37,C,roman,5,2;#iv,True
+fixed_stars,1,2,A#,E-G-B,y.~37,C,coordinates,7,2;y.~37,True
+fixed_stars,1,2,A#,E-G-B,y.~37,C,numeric,7,2;@6~37,True
+fixed_stars,1,2,A#,E-G-B,y.~37,V,absolute,11,2;Em{y.~37},True
+fixed_stars,1,2,A#,E-G-B,y.~37,V,roman,12,2;#iv{y.~37},True
+fixed_stars,1,2,A#,E-G-B,y.~37,V,coordinates,7,2;y.~37,True
+fixed_stars,1,2,A#,E-G-B,y.~37,V,numeric,7,2;@6~37,True
+fixed_stars,1,2,A#,E-G-B,y.~37,S,absolute,11,2[y.~37];Em,True
+fixed_stars,1,2,A#,E-G-B,y.~37,S,roman,12,2[y.~37];#iv,True
+fixed_stars,1,2,A#,E-G-B,y.~37,S,coordinates,7,2;y.~37,True
+fixed_stars,1,2,A#,E-G-B,y.~37,S,numeric,7,2;@6~37,True
+fixed_stars,1,3,B,E-G-B,y~37,C,absolute,4,3;Em,True
+fixed_stars,1,3,B,E-G-B,y~37,C,roman,4,3;iv,True
+fixed_stars,1,3,B,E-G-B,y~37,C,coordinates,6,3;y~37,True
+fixed_stars,1,3,B,E-G-B,y~37,C,numeric,7,3;@5~37,True
+fixed_stars,1,3,B,E-G-B,y~37,V,absolute,10,3;Em{y~37},True
+fixed_stars,1,3,B,E-G-B,y~37,V,roman,10,3;iv{y~37},True
+fixed_stars,1,3,B,E-G-B,y~37,V,coordinates,6,3;y~37,True
+fixed_stars,1,3,B,E-G-B,y~37,V,numeric,7,3;@5~37,True
+fixed_stars,1,3,B,E-G-B,y~37,S,absolute,10,3[y~37];Em,True
+fixed_stars,1,3,B,E-G-B,y~37,S,roman,10,3[y~37];iv,True
+fixed_stars,1,3,B,E-G-B,y~37,S,coordinates,6,3;y~37,True
+fixed_stars,1,3,B,E-G-B,y~37,S,numeric,7,3;@5~37,True
+fixed_stars,1,4,C,E-G-B,p2,C,absolute,4,4;Em,True
+fixed_stars,1,4,C,E-G-B,p2,C,roman,5,4;iii,True
+fixed_stars,1,4,C,E-G-B,p2,C,coordinates,4,4;p2,True
+fixed_stars,1,4,C,E-G-B,p2,C,numeric,4,4;32,True
+fixed_stars,1,4,C,E-G-B,p2,V,absolute,8,4;Em{p2},True
+fixed_stars,1,4,C,E-G-B,p2,V,roman,9,4;iii{p2},True
+fixed_stars,1,4,C,E-G-B,p2,V,coordinates,4,4;p2,True
+fixed_stars,1,4,C,E-G-B,p2,V,numeric,4,4;32,True
+fixed_stars,1,4,C,E-G-B,p2,S,absolute,8,4[p2];Em,True
+fixed_stars,1,4,C,E-G-B,p2,S,roman,9,4[p2];iii,True
+fixed_stars,1,4,C,E-G-B,p2,S,coordinates,4,4;p2,True
+fixed_stars,1,4,C,E-G-B,p2,S,numeric,4,4;32,True
+fixed_stars,1,5,C#,E-G-B,d.~37,C,absolute,4,5;Em,True
+fixed_stars,1,5,C#,E-G-B,d.~37,C,roman,5,5;#ii,True
+fixed_stars,1,5,C#,E-G-B,d.~37,C,coordinates,7,5;d.~37,True
+fixed_stars,1,5,C#,E-G-B,d.~37,C,numeric,7,5;@3~37,True
+fixed_stars,1,5,C#,E-G-B,d.~37,V,absolute,11,5;Em{d.~37},True
+fixed_stars,1,5,C#,E-G-B,d.~37,V,roman,12,5;#ii{d.~37},True
+fixed_stars,1,5,C#,E-G-B,d.~37,V,coordinates,7,5;d.~37,True
+fixed_stars,1,5,C#,E-G-B,d.~37,V,numeric,7,5;@3~37,True
+fixed_stars,1,5,C#,E-G-B,d.~37,S,absolute,11,5[d.~37];Em,True
+fixed_stars,1,5,C#,E-G-B,d.~37,S,roman,12,5[d.~37];#ii,True
+fixed_stars,1,5,C#,E-G-B,d.~37,S,coordinates,7,5;d.~37,True
+fixed_stars,1,5,C#,E-G-B,d.~37,S,numeric,7,5;@3~37,True
+fixed_stars,1,6,D,E-G-B,d2,C,absolute,4,6;Em,True
+fixed_stars,1,6,D,E-G-B,d2,C,roman,4,6;ii,True
+fixed_stars,1,6,D,E-G-B,d2,C,coordinates,4,6;d2,True
+fixed_stars,1,6,D,E-G-B,d2,C,numeric,4,6;22,True
+fixed_stars,1,6,D,E-G-B,d2,V,absolute,8,6;Em{d2},True
+fixed_stars,1,6,D,E-G-B,d2,V,roman,8,6;ii{d2},True
+fixed_stars,1,6,D,E-G-B,d2,V,coordinates,4,6;d2,True
+fixed_stars,1,6,D,E-G-B,d2,V,numeric,4,6;22,True
+fixed_stars,1,6,D,E-G-B,d2,S,absolute,8,6[d2];Em,True
+fixed_stars,1,6,D,E-G-B,d2,S,roman,8,6[d2];ii,True
+fixed_stars,1,6,D,E-G-B,d2,S,coordinates,4,6;d2,True
+fixed_stars,1,6,D,E-G-B,d2,S,numeric,4,6;22,True
+fixed_stars,1,7,D#,E-G-B,i.~37,C,absolute,4,7;Em,True
+fixed_stars,1,7,D#,E-G-B,i.~37,C,roman,4,7;#i,True
+fixed_stars,1,7,D#,E-G-B,i.~37,C,coordinates,7,7;i.~37,True
+fixed_stars,1,7,D#,E-G-B,i.~37,C,numeric,7,7;@1~37,True
+fixed_stars,1,7,D#,E-G-B,i.~37,V,absolute,11,7;Em{i.~37},True
+fixed_stars,1,7,D#,E-G-B,i.~37,V,roman,11,7;#i{i.~37},True
+fixed_stars,1,7,D#,E-G-B,i.~37,V,coordinates,7,7;i.~37,True
+fixed_stars,1,7,D#,E-G-B,i.~37,V,numeric,7,7;@1~37,True
+fixed_stars,1,7,D#,E-G-B,i.~37,S,absolute,11,7[i.~37];Em,True
+fixed_stars,1,7,D#,E-G-B,i.~37,S,roman,11,7[i.~37];#i,True
+fixed_stars,1,7,D#,E-G-B,i.~37,S,coordinates,7,7;i.~37,True
+fixed_stars,1,7,D#,E-G-B,i.~37,S,numeric,7,7;@1~37,True
+fixed_stars,1,8,E,E-G-B,i~37,C,absolute,4,8;Em,True
+fixed_stars,1,8,E,E-G-B,i~37,C,roman,3,8;i,True
+fixed_stars,1,8,E,E-G-B,i~37,C,coordinates,6,8;i~37,True
+fixed_stars,1,8,E,E-G-B,i~37,C,numeric,7,8;@0~37,True
+fixed_stars,1,8,E,E-G-B,i~37,V,absolute,10,8;Em{i~37},True
+fixed_stars,1,8,E,E-G-B,i~37,V,roman,9,8;i{i~37},True
+fixed_stars,1,8,E,E-G-B,i~37,V,coordinates,6,8;i~37,True
+fixed_stars,1,8,E,E-G-B,i~37,V,numeric,7,8;@0~37,True
+fixed_stars,1,8,E,E-G-B,i~37,S,absolute,10,8[i~37];Em,True
+fixed_stars,1,8,E,E-G-B,i~37,S,roman,9,8[i~37];i,True
+fixed_stars,1,8,E,E-G-B,i~37,S,coordinates,6,8;i~37,True
+fixed_stars,1,8,E,E-G-B,i~37,S,numeric,7,8;@0~37,True
+fixed_stars,1,9,F,E-G-B,n~37,C,absolute,4,9;Em,True
+fixed_stars,1,9,F,E-G-B,n~37,C,roman,5,9;vii,True
+fixed_stars,1,9,F,E-G-B,n~37,C,coordinates,6,9;n~37,True
+fixed_stars,1,9,F,E-G-B,n~37,C,numeric,8,9;@11~37,True
+fixed_stars,1,9,F,E-G-B,n~37,V,absolute,10,9;Em{n~37},True
+fixed_stars,1,9,F,E-G-B,n~37,V,roman,11,9;vii{n~37},True
+fixed_stars,1,9,F,E-G-B,n~37,V,coordinates,6,9;n~37,True
+fixed_stars,1,9,F,E-G-B,n~37,V,numeric,8,9;@11~37,True
+fixed_stars,1,9,F,E-G-B,n~37,S,absolute,10,9[n~37];Em,True
+fixed_stars,1,9,F,E-G-B,n~37,S,roman,11,9[n~37];vii,True
+fixed_stars,1,9,F,E-G-B,n~37,S,coordinates,6,9;n~37,True
+fixed_stars,1,9,F,E-G-B,n~37,S,numeric,8,9;@11~37,True
+fixed_stars,1,10,F#,E-G-B,a.~37,C,absolute,5,10;Em,True
+fixed_stars,1,10,F#,E-G-B,a.~37,C,roman,6,10;#vi,True
+fixed_stars,1,10,F#,E-G-B,a.~37,C,coordinates,8,10;a.~37,True
+fixed_stars,1,10,F#,E-G-B,a.~37,C,numeric,9,10;@10~37,True
+fixed_stars,1,10,F#,E-G-B,a.~37,V,absolute,12,10;Em{a.~37},True
+fixed_stars,1,10,F#,E-G-B,a.~37,V,roman,13,10;#vi{a.~37},True
+fixed_stars,1,10,F#,E-G-B,a.~37,V,coordinates,8,10;a.~37,True
+fixed_stars,1,10,F#,E-G-B,a.~37,V,numeric,9,10;@10~37,True
+fixed_stars,1,10,F#,E-G-B,a.~37,S,absolute,12,10[a.~37];Em,True
+fixed_stars,1,10,F#,E-G-B,a.~37,S,roman,13,10[a.~37];#vi,True
+fixed_stars,1,10,F#,E-G-B,a.~37,S,coordinates,8,10;a.~37,True
+fixed_stars,1,10,F#,E-G-B,a.~37,S,numeric,9,10;@10~37,True
+fixed_stars,1,11,G,E-G-B,a2,C,absolute,5,11;Em,True
+fixed_stars,1,11,G,E-G-B,a2,C,roman,5,11;vi,True
+fixed_stars,1,11,G,E-G-B,a2,C,coordinates,5,11;a2,True
+fixed_stars,1,11,G,E-G-B,a2,C,numeric,5,11;62,True
+fixed_stars,1,11,G,E-G-B,a2,V,absolute,9,11;Em{a2},True
+fixed_stars,1,11,G,E-G-B,a2,V,roman,9,11;vi{a2},True
+fixed_stars,1,11,G,E-G-B,a2,V,coordinates,5,11;a2,True
+fixed_stars,1,11,G,E-G-B,a2,V,numeric,5,11;62,True
+fixed_stars,1,11,G,E-G-B,a2,S,absolute,9,11[a2];Em,True
+fixed_stars,1,11,G,E-G-B,a2,S,roman,9,11[a2];vi,True
+fixed_stars,1,11,G,E-G-B,a2,S,coordinates,5,11;a2,True
+fixed_stars,1,11,G,E-G-B,a2,S,numeric,5,11;62,True
+fixed_stars,1,12,G#,E-G-B,x.~37,C,absolute,5,12;Em,True
+fixed_stars,1,12,G#,E-G-B,x.~37,C,roman,5,12;#v,True
+fixed_stars,1,12,G#,E-G-B,x.~37,C,coordinates,8,12;x.~37,True
+fixed_stars,1,12,G#,E-G-B,x.~37,C,numeric,8,12;@8~37,True
+fixed_stars,1,12,G#,E-G-B,x.~37,V,absolute,12,12;Em{x.~37},True
+fixed_stars,1,12,G#,E-G-B,x.~37,V,roman,12,12;#v{x.~37},True
+fixed_stars,1,12,G#,E-G-B,x.~37,V,coordinates,8,12;x.~37,True
+fixed_stars,1,12,G#,E-G-B,x.~37,V,numeric,8,12;@8~37,True
+fixed_stars,1,12,G#,E-G-B,x.~37,S,absolute,12,12[x.~37];Em,True
+fixed_stars,1,12,G#,E-G-B,x.~37,S,roman,12,12[x.~37];#v,True
+fixed_stars,1,12,G#,E-G-B,x.~37,S,coordinates,8,12;x.~37,True
+fixed_stars,1,12,G#,E-G-B,x.~37,S,numeric,8,12;@8~37,True
+fixed_stars,4,1,A,E-G-B,x~37,C,absolute,13,1;Em Em Em Em,True
+fixed_stars,4,1,A,E-G-B,x~37,C,roman,9,1;v v v v,True
+fixed_stars,4,1,A,E-G-B,x~37,C,coordinates,21,1;x~37 x~37 x~37 x~37,True
+fixed_stars,4,1,A,E-G-B,x~37,C,numeric,25,1;@7~37 @7~37 @7~37 @7~37,True
+fixed_stars,4,1,A,E-G-B,x~37,V,absolute,37,1;Em{x~37} Em{x~37} Em{x~37} Em{x~37},True
+fixed_stars,4,1,A,E-G-B,x~37,V,roman,33,1;v{x~37} v{x~37} v{x~37} v{x~37},True
+fixed_stars,4,1,A,E-G-B,x~37,V,coordinates,21,1;x~37 x~37 x~37 x~37,True
+fixed_stars,4,1,A,E-G-B,x~37,V,numeric,25,1;@7~37 @7~37 @7~37 @7~37,True
+fixed_stars,4,1,A,E-G-B,x~37,S,absolute,19,1[x~37];Em Em Em Em,True
+fixed_stars,4,1,A,E-G-B,x~37,S,roman,15,1[x~37];v v v v,True
+fixed_stars,4,1,A,E-G-B,x~37,S,coordinates,21,1;x~37 x~37 x~37 x~37,True
+fixed_stars,4,1,A,E-G-B,x~37,S,numeric,25,1;@7~37 @7~37 @7~37 @7~37,True
+fixed_stars,4,2,A#,E-G-B,y.~37,C,absolute,13,2;Em Em Em Em,True
+fixed_stars,4,2,A#,E-G-B,y.~37,C,roman,17,2;#iv #iv #iv #iv,True
+fixed_stars,4,2,A#,E-G-B,y.~37,C,coordinates,25,2;y.~37 y.~37 y.~37 y.~37,True
+fixed_stars,4,2,A#,E-G-B,y.~37,C,numeric,25,2;@6~37 @6~37 @6~37 @6~37,True
+fixed_stars,4,2,A#,E-G-B,y.~37,V,absolute,41,2;Em{y.~37} Em{y.~37} Em{y.~37} Em{y.~37},True
+fixed_stars,4,2,A#,E-G-B,y.~37,V,roman,45,2;#iv{y.~37} #iv{y.~37} #iv{y.~37} #iv{y.~37},True
+fixed_stars,4,2,A#,E-G-B,y.~37,V,coordinates,25,2;y.~37 y.~37 y.~37 y.~37,True
+fixed_stars,4,2,A#,E-G-B,y.~37,V,numeric,25,2;@6~37 @6~37 @6~37 @6~37,True
+fixed_stars,4,2,A#,E-G-B,y.~37,S,absolute,20,2[y.~37];Em Em Em Em,True
+fixed_stars,4,2,A#,E-G-B,y.~37,S,roman,24,2[y.~37];#iv #iv #iv #iv,True
+fixed_stars,4,2,A#,E-G-B,y.~37,S,coordinates,25,2;y.~37 y.~37 y.~37 y.~37,True
+fixed_stars,4,2,A#,E-G-B,y.~37,S,numeric,25,2;@6~37 @6~37 @6~37 @6~37,True
+fixed_stars,4,3,B,E-G-B,y~37,C,absolute,13,3;Em Em Em Em,True
+fixed_stars,4,3,B,E-G-B,y~37,C,roman,13,3;iv iv iv iv,True
+fixed_stars,4,3,B,E-G-B,y~37,C,coordinates,21,3;y~37 y~37 y~37 y~37,True
+fixed_stars,4,3,B,E-G-B,y~37,C,numeric,25,3;@5~37 @5~37 @5~37 @5~37,True
+fixed_stars,4,3,B,E-G-B,y~37,V,absolute,37,3;Em{y~37} Em{y~37} Em{y~37} Em{y~37},True
+fixed_stars,4,3,B,E-G-B,y~37,V,roman,37,3;iv{y~37} iv{y~37} iv{y~37} iv{y~37},True
+fixed_stars,4,3,B,E-G-B,y~37,V,coordinates,21,3;y~37 y~37 y~37 y~37,True
+fixed_stars,4,3,B,E-G-B,y~37,V,numeric,25,3;@5~37 @5~37 @5~37 @5~37,True
+fixed_stars,4,3,B,E-G-B,y~37,S,absolute,19,3[y~37];Em Em Em Em,True
+fixed_stars,4,3,B,E-G-B,y~37,S,roman,19,3[y~37];iv iv iv iv,True
+fixed_stars,4,3,B,E-G-B,y~37,S,coordinates,21,3;y~37 y~37 y~37 y~37,True
+fixed_stars,4,3,B,E-G-B,y~37,S,numeric,25,3;@5~37 @5~37 @5~37 @5~37,True
+fixed_stars,4,4,C,E-G-B,p2,C,absolute,13,4;Em Em Em Em,True
+fixed_stars,4,4,C,E-G-B,p2,C,roman,17,4;iii iii iii iii,True
+fixed_stars,4,4,C,E-G-B,p2,C,coordinates,13,4;p2 p2 p2 p2,True
+fixed_stars,4,4,C,E-G-B,p2,C,numeric,13,4;32 32 32 32,True
+fixed_stars,4,4,C,E-G-B,p2,V,absolute,29,4;Em{p2} Em{p2} Em{p2} Em{p2},True
+fixed_stars,4,4,C,E-G-B,p2,V,roman,33,4;iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_stars,4,4,C,E-G-B,p2,V,coordinates,13,4;p2 p2 p2 p2,True
+fixed_stars,4,4,C,E-G-B,p2,V,numeric,13,4;32 32 32 32,True
+fixed_stars,4,4,C,E-G-B,p2,S,absolute,17,4[p2];Em Em Em Em,True
+fixed_stars,4,4,C,E-G-B,p2,S,roman,21,4[p2];iii iii iii iii,True
+fixed_stars,4,4,C,E-G-B,p2,S,coordinates,13,4;p2 p2 p2 p2,True
+fixed_stars,4,4,C,E-G-B,p2,S,numeric,13,4;32 32 32 32,True
+fixed_stars,4,5,C#,E-G-B,d.~37,C,absolute,13,5;Em Em Em Em,True
+fixed_stars,4,5,C#,E-G-B,d.~37,C,roman,17,5;#ii #ii #ii #ii,True
+fixed_stars,4,5,C#,E-G-B,d.~37,C,coordinates,25,5;d.~37 d.~37 d.~37 d.~37,True
+fixed_stars,4,5,C#,E-G-B,d.~37,C,numeric,25,5;@3~37 @3~37 @3~37 @3~37,True
+fixed_stars,4,5,C#,E-G-B,d.~37,V,absolute,41,5;Em{d.~37} Em{d.~37} Em{d.~37} Em{d.~37},True
+fixed_stars,4,5,C#,E-G-B,d.~37,V,roman,45,5;#ii{d.~37} #ii{d.~37} #ii{d.~37} #ii{d.~37},True
+fixed_stars,4,5,C#,E-G-B,d.~37,V,coordinates,25,5;d.~37 d.~37 d.~37 d.~37,True
+fixed_stars,4,5,C#,E-G-B,d.~37,V,numeric,25,5;@3~37 @3~37 @3~37 @3~37,True
+fixed_stars,4,5,C#,E-G-B,d.~37,S,absolute,20,5[d.~37];Em Em Em Em,True
+fixed_stars,4,5,C#,E-G-B,d.~37,S,roman,24,5[d.~37];#ii #ii #ii #ii,True
+fixed_stars,4,5,C#,E-G-B,d.~37,S,coordinates,25,5;d.~37 d.~37 d.~37 d.~37,True
+fixed_stars,4,5,C#,E-G-B,d.~37,S,numeric,25,5;@3~37 @3~37 @3~37 @3~37,True
+fixed_stars,4,6,D,E-G-B,d2,C,absolute,13,6;Em Em Em Em,True
+fixed_stars,4,6,D,E-G-B,d2,C,roman,13,6;ii ii ii ii,True
+fixed_stars,4,6,D,E-G-B,d2,C,coordinates,13,6;d2 d2 d2 d2,True
+fixed_stars,4,6,D,E-G-B,d2,C,numeric,13,6;22 22 22 22,True
+fixed_stars,4,6,D,E-G-B,d2,V,absolute,29,6;Em{d2} Em{d2} Em{d2} Em{d2},True
+fixed_stars,4,6,D,E-G-B,d2,V,roman,29,6;ii{d2} ii{d2} ii{d2} ii{d2},True
+fixed_stars,4,6,D,E-G-B,d2,V,coordinates,13,6;d2 d2 d2 d2,True
+fixed_stars,4,6,D,E-G-B,d2,V,numeric,13,6;22 22 22 22,True
+fixed_stars,4,6,D,E-G-B,d2,S,absolute,17,6[d2];Em Em Em Em,True
+fixed_stars,4,6,D,E-G-B,d2,S,roman,17,6[d2];ii ii ii ii,True
+fixed_stars,4,6,D,E-G-B,d2,S,coordinates,13,6;d2 d2 d2 d2,True
+fixed_stars,4,6,D,E-G-B,d2,S,numeric,13,6;22 22 22 22,True
+fixed_stars,4,7,D#,E-G-B,i.~37,C,absolute,13,7;Em Em Em Em,True
+fixed_stars,4,7,D#,E-G-B,i.~37,C,roman,13,7;#i #i #i #i,True
+fixed_stars,4,7,D#,E-G-B,i.~37,C,coordinates,25,7;i.~37 i.~37 i.~37 i.~37,True
+fixed_stars,4,7,D#,E-G-B,i.~37,C,numeric,25,7;@1~37 @1~37 @1~37 @1~37,True
+fixed_stars,4,7,D#,E-G-B,i.~37,V,absolute,41,7;Em{i.~37} Em{i.~37} Em{i.~37} Em{i.~37},True
+fixed_stars,4,7,D#,E-G-B,i.~37,V,roman,41,7;#i{i.~37} #i{i.~37} #i{i.~37} #i{i.~37},True
+fixed_stars,4,7,D#,E-G-B,i.~37,V,coordinates,25,7;i.~37 i.~37 i.~37 i.~37,True
+fixed_stars,4,7,D#,E-G-B,i.~37,V,numeric,25,7;@1~37 @1~37 @1~37 @1~37,True
+fixed_stars,4,7,D#,E-G-B,i.~37,S,absolute,20,7[i.~37];Em Em Em Em,True
+fixed_stars,4,7,D#,E-G-B,i.~37,S,roman,20,7[i.~37];#i #i #i #i,True
+fixed_stars,4,7,D#,E-G-B,i.~37,S,coordinates,25,7;i.~37 i.~37 i.~37 i.~37,True
+fixed_stars,4,7,D#,E-G-B,i.~37,S,numeric,25,7;@1~37 @1~37 @1~37 @1~37,True
+fixed_stars,4,8,E,E-G-B,i~37,C,absolute,13,8;Em Em Em Em,True
+fixed_stars,4,8,E,E-G-B,i~37,C,roman,9,8;i i i i,True
+fixed_stars,4,8,E,E-G-B,i~37,C,coordinates,21,8;i~37 i~37 i~37 i~37,True
+fixed_stars,4,8,E,E-G-B,i~37,C,numeric,25,8;@0~37 @0~37 @0~37 @0~37,True
+fixed_stars,4,8,E,E-G-B,i~37,V,absolute,37,8;Em{i~37} Em{i~37} Em{i~37} Em{i~37},True
+fixed_stars,4,8,E,E-G-B,i~37,V,roman,33,8;i{i~37} i{i~37} i{i~37} i{i~37},True
+fixed_stars,4,8,E,E-G-B,i~37,V,coordinates,21,8;i~37 i~37 i~37 i~37,True
+fixed_stars,4,8,E,E-G-B,i~37,V,numeric,25,8;@0~37 @0~37 @0~37 @0~37,True
+fixed_stars,4,8,E,E-G-B,i~37,S,absolute,19,8[i~37];Em Em Em Em,True
+fixed_stars,4,8,E,E-G-B,i~37,S,roman,15,8[i~37];i i i i,True
+fixed_stars,4,8,E,E-G-B,i~37,S,coordinates,21,8;i~37 i~37 i~37 i~37,True
+fixed_stars,4,8,E,E-G-B,i~37,S,numeric,25,8;@0~37 @0~37 @0~37 @0~37,True
+fixed_stars,4,9,F,E-G-B,n~37,C,absolute,13,9;Em Em Em Em,True
+fixed_stars,4,9,F,E-G-B,n~37,C,roman,17,9;vii vii vii vii,True
+fixed_stars,4,9,F,E-G-B,n~37,C,coordinates,21,9;n~37 n~37 n~37 n~37,True
+fixed_stars,4,9,F,E-G-B,n~37,C,numeric,29,9;@11~37 @11~37 @11~37 @11~37,True
+fixed_stars,4,9,F,E-G-B,n~37,V,absolute,37,9;Em{n~37} Em{n~37} Em{n~37} Em{n~37},True
+fixed_stars,4,9,F,E-G-B,n~37,V,roman,41,9;vii{n~37} vii{n~37} vii{n~37} vii{n~37},True
+fixed_stars,4,9,F,E-G-B,n~37,V,coordinates,21,9;n~37 n~37 n~37 n~37,True
+fixed_stars,4,9,F,E-G-B,n~37,V,numeric,29,9;@11~37 @11~37 @11~37 @11~37,True
+fixed_stars,4,9,F,E-G-B,n~37,S,absolute,19,9[n~37];Em Em Em Em,True
+fixed_stars,4,9,F,E-G-B,n~37,S,roman,23,9[n~37];vii vii vii vii,True
+fixed_stars,4,9,F,E-G-B,n~37,S,coordinates,21,9;n~37 n~37 n~37 n~37,True
+fixed_stars,4,9,F,E-G-B,n~37,S,numeric,29,9;@11~37 @11~37 @11~37 @11~37,True
+fixed_stars,4,10,F#,E-G-B,a.~37,C,absolute,14,10;Em Em Em Em,True
+fixed_stars,4,10,F#,E-G-B,a.~37,C,roman,18,10;#vi #vi #vi #vi,True
+fixed_stars,4,10,F#,E-G-B,a.~37,C,coordinates,26,10;a.~37 a.~37 a.~37 a.~37,True
+fixed_stars,4,10,F#,E-G-B,a.~37,C,numeric,30,10;@10~37 @10~37 @10~37 @10~37,True
+fixed_stars,4,10,F#,E-G-B,a.~37,V,absolute,42,10;Em{a.~37} Em{a.~37} Em{a.~37} Em{a.~37},True
+fixed_stars,4,10,F#,E-G-B,a.~37,V,roman,46,10;#vi{a.~37} #vi{a.~37} #vi{a.~37} #vi{a.~37},True
+fixed_stars,4,10,F#,E-G-B,a.~37,V,coordinates,26,10;a.~37 a.~37 a.~37 a.~37,True
+fixed_stars,4,10,F#,E-G-B,a.~37,V,numeric,30,10;@10~37 @10~37 @10~37 @10~37,True
+fixed_stars,4,10,F#,E-G-B,a.~37,S,absolute,21,10[a.~37];Em Em Em Em,True
+fixed_stars,4,10,F#,E-G-B,a.~37,S,roman,25,10[a.~37];#vi #vi #vi #vi,True
+fixed_stars,4,10,F#,E-G-B,a.~37,S,coordinates,26,10;a.~37 a.~37 a.~37 a.~37,True
+fixed_stars,4,10,F#,E-G-B,a.~37,S,numeric,30,10;@10~37 @10~37 @10~37 @10~37,True
+fixed_stars,4,11,G,E-G-B,a2,C,absolute,14,11;Em Em Em Em,True
+fixed_stars,4,11,G,E-G-B,a2,C,roman,14,11;vi vi vi vi,True
+fixed_stars,4,11,G,E-G-B,a2,C,coordinates,14,11;a2 a2 a2 a2,True
+fixed_stars,4,11,G,E-G-B,a2,C,numeric,14,11;62 62 62 62,True
+fixed_stars,4,11,G,E-G-B,a2,V,absolute,30,11;Em{a2} Em{a2} Em{a2} Em{a2},True
+fixed_stars,4,11,G,E-G-B,a2,V,roman,30,11;vi{a2} vi{a2} vi{a2} vi{a2},True
+fixed_stars,4,11,G,E-G-B,a2,V,coordinates,14,11;a2 a2 a2 a2,True
+fixed_stars,4,11,G,E-G-B,a2,V,numeric,14,11;62 62 62 62,True
+fixed_stars,4,11,G,E-G-B,a2,S,absolute,18,11[a2];Em Em Em Em,True
+fixed_stars,4,11,G,E-G-B,a2,S,roman,18,11[a2];vi vi vi vi,True
+fixed_stars,4,11,G,E-G-B,a2,S,coordinates,14,11;a2 a2 a2 a2,True
+fixed_stars,4,11,G,E-G-B,a2,S,numeric,14,11;62 62 62 62,True
+fixed_stars,4,12,G#,E-G-B,x.~37,C,absolute,14,12;Em Em Em Em,True
+fixed_stars,4,12,G#,E-G-B,x.~37,C,roman,14,12;#v #v #v #v,True
+fixed_stars,4,12,G#,E-G-B,x.~37,C,coordinates,26,12;x.~37 x.~37 x.~37 x.~37,True
+fixed_stars,4,12,G#,E-G-B,x.~37,C,numeric,26,12;@8~37 @8~37 @8~37 @8~37,True
+fixed_stars,4,12,G#,E-G-B,x.~37,V,absolute,42,12;Em{x.~37} Em{x.~37} Em{x.~37} Em{x.~37},True
+fixed_stars,4,12,G#,E-G-B,x.~37,V,roman,42,12;#v{x.~37} #v{x.~37} #v{x.~37} #v{x.~37},True
+fixed_stars,4,12,G#,E-G-B,x.~37,V,coordinates,26,12;x.~37 x.~37 x.~37 x.~37,True
+fixed_stars,4,12,G#,E-G-B,x.~37,V,numeric,26,12;@8~37 @8~37 @8~37 @8~37,True
+fixed_stars,4,12,G#,E-G-B,x.~37,S,absolute,21,12[x.~37];Em Em Em Em,True
+fixed_stars,4,12,G#,E-G-B,x.~37,S,roman,21,12[x.~37];#v #v #v #v,True
+fixed_stars,4,12,G#,E-G-B,x.~37,S,coordinates,26,12;x.~37 x.~37 x.~37 x.~37,True
+fixed_stars,4,12,G#,E-G-B,x.~37,S,numeric,26,12;@8~37 @8~37 @8~37 @8~37,True
+fixed_stars,16,1,A,E-G-B,x~37,C,absolute,49,1;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,1,A,E-G-B,x~37,C,roman,33,1;v v v v v v v v v v v v v v v v,True
+fixed_stars,16,1,A,E-G-B,x~37,C,coordinates,81,1;x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37,True
+fixed_stars,16,1,A,E-G-B,x~37,C,numeric,97,1;@7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37,True
+fixed_stars,16,1,A,E-G-B,x~37,V,absolute,145,1;Em{x~37} Em{x~37} Em{x~37} Em{x~37} Em{x~37} Em{x~37} Em{x~37} Em{x~37} Em{x~37} Em{x~37} Em{x~37} Em{x~37} Em{x~37} Em{x~37} Em{x~37} Em{x~37},True
+fixed_stars,16,1,A,E-G-B,x~37,V,roman,129,1;v{x~37} v{x~37} v{x~37} v{x~37} v{x~37} v{x~37} v{x~37} v{x~37} v{x~37} v{x~37} v{x~37} v{x~37} v{x~37} v{x~37} v{x~37} v{x~37},True
+fixed_stars,16,1,A,E-G-B,x~37,V,coordinates,81,1;x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37,True
+fixed_stars,16,1,A,E-G-B,x~37,V,numeric,97,1;@7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37,True
+fixed_stars,16,1,A,E-G-B,x~37,S,absolute,55,1[x~37];Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,1,A,E-G-B,x~37,S,roman,39,1[x~37];v v v v v v v v v v v v v v v v,True
+fixed_stars,16,1,A,E-G-B,x~37,S,coordinates,81,1;x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37 x~37,True
+fixed_stars,16,1,A,E-G-B,x~37,S,numeric,97,1;@7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37 @7~37,True
+fixed_stars,16,2,A#,E-G-B,y.~37,C,absolute,49,2;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,2,A#,E-G-B,y.~37,C,roman,65,2;#iv #iv #iv #iv #iv #iv #iv #iv #iv #iv #iv #iv #iv #iv #iv #iv,True
+fixed_stars,16,2,A#,E-G-B,y.~37,C,coordinates,97,2;y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37,True
+fixed_stars,16,2,A#,E-G-B,y.~37,C,numeric,97,2;@6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37,True
+fixed_stars,16,2,A#,E-G-B,y.~37,V,absolute,161,2;Em{y.~37} Em{y.~37} Em{y.~37} Em{y.~37} Em{y.~37} Em{y.~37} Em{y.~37} Em{y.~37} Em{y.~37} Em{y.~37} Em{y.~37} Em{y.~37} Em{y.~37} Em{y.~37} Em{y.~37} Em{y.~37},True
+fixed_stars,16,2,A#,E-G-B,y.~37,V,roman,177,2;#iv{y.~37} #iv{y.~37} #iv{y.~37} #iv{y.~37} #iv{y.~37} #iv{y.~37} #iv{y.~37} #iv{y.~37} #iv{y.~37} #iv{y.~37} #iv{y.~37} #iv{y.~37} #iv{y.~37} #iv{y.~37} #iv{y.~37} #iv{y.~37},True
+fixed_stars,16,2,A#,E-G-B,y.~37,V,coordinates,97,2;y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37,True
+fixed_stars,16,2,A#,E-G-B,y.~37,V,numeric,97,2;@6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37,True
+fixed_stars,16,2,A#,E-G-B,y.~37,S,absolute,56,2[y.~37];Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,2,A#,E-G-B,y.~37,S,roman,72,2[y.~37];#iv #iv #iv #iv #iv #iv #iv #iv #iv #iv #iv #iv #iv #iv #iv #iv,True
+fixed_stars,16,2,A#,E-G-B,y.~37,S,coordinates,97,2;y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37 y.~37,True
+fixed_stars,16,2,A#,E-G-B,y.~37,S,numeric,97,2;@6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37 @6~37,True
+fixed_stars,16,3,B,E-G-B,y~37,C,absolute,49,3;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,3,B,E-G-B,y~37,C,roman,49,3;iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv,True
+fixed_stars,16,3,B,E-G-B,y~37,C,coordinates,81,3;y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37,True
+fixed_stars,16,3,B,E-G-B,y~37,C,numeric,97,3;@5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37,True
+fixed_stars,16,3,B,E-G-B,y~37,V,absolute,145,3;Em{y~37} Em{y~37} Em{y~37} Em{y~37} Em{y~37} Em{y~37} Em{y~37} Em{y~37} Em{y~37} Em{y~37} Em{y~37} Em{y~37} Em{y~37} Em{y~37} Em{y~37} Em{y~37},True
+fixed_stars,16,3,B,E-G-B,y~37,V,roman,145,3;iv{y~37} iv{y~37} iv{y~37} iv{y~37} iv{y~37} iv{y~37} iv{y~37} iv{y~37} iv{y~37} iv{y~37} iv{y~37} iv{y~37} iv{y~37} iv{y~37} iv{y~37} iv{y~37},True
+fixed_stars,16,3,B,E-G-B,y~37,V,coordinates,81,3;y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37,True
+fixed_stars,16,3,B,E-G-B,y~37,V,numeric,97,3;@5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37,True
+fixed_stars,16,3,B,E-G-B,y~37,S,absolute,55,3[y~37];Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,3,B,E-G-B,y~37,S,roman,55,3[y~37];iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv iv,True
+fixed_stars,16,3,B,E-G-B,y~37,S,coordinates,81,3;y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37 y~37,True
+fixed_stars,16,3,B,E-G-B,y~37,S,numeric,97,3;@5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37 @5~37,True
+fixed_stars,16,4,C,E-G-B,p2,C,absolute,49,4;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,4,C,E-G-B,p2,C,roman,65,4;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_stars,16,4,C,E-G-B,p2,C,coordinates,49,4;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_stars,16,4,C,E-G-B,p2,C,numeric,49,4;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_stars,16,4,C,E-G-B,p2,V,absolute,113,4;Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2},True
+fixed_stars,16,4,C,E-G-B,p2,V,roman,129,4;iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_stars,16,4,C,E-G-B,p2,V,coordinates,49,4;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_stars,16,4,C,E-G-B,p2,V,numeric,49,4;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_stars,16,4,C,E-G-B,p2,S,absolute,53,4[p2];Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,4,C,E-G-B,p2,S,roman,69,4[p2];iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_stars,16,4,C,E-G-B,p2,S,coordinates,49,4;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_stars,16,4,C,E-G-B,p2,S,numeric,49,4;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_stars,16,5,C#,E-G-B,d.~37,C,absolute,49,5;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,5,C#,E-G-B,d.~37,C,roman,65,5;#ii #ii #ii #ii #ii #ii #ii #ii #ii #ii #ii #ii #ii #ii #ii #ii,True
+fixed_stars,16,5,C#,E-G-B,d.~37,C,coordinates,97,5;d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37,True
+fixed_stars,16,5,C#,E-G-B,d.~37,C,numeric,97,5;@3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37,True
+fixed_stars,16,5,C#,E-G-B,d.~37,V,absolute,161,5;Em{d.~37} Em{d.~37} Em{d.~37} Em{d.~37} Em{d.~37} Em{d.~37} Em{d.~37} Em{d.~37} Em{d.~37} Em{d.~37} Em{d.~37} Em{d.~37} Em{d.~37} Em{d.~37} Em{d.~37} Em{d.~37},True
+fixed_stars,16,5,C#,E-G-B,d.~37,V,roman,177,5;#ii{d.~37} #ii{d.~37} #ii{d.~37} #ii{d.~37} #ii{d.~37} #ii{d.~37} #ii{d.~37} #ii{d.~37} #ii{d.~37} #ii{d.~37} #ii{d.~37} #ii{d.~37} #ii{d.~37} #ii{d.~37} #ii{d.~37} #ii{d.~37},True
+fixed_stars,16,5,C#,E-G-B,d.~37,V,coordinates,97,5;d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37,True
+fixed_stars,16,5,C#,E-G-B,d.~37,V,numeric,97,5;@3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37,True
+fixed_stars,16,5,C#,E-G-B,d.~37,S,absolute,56,5[d.~37];Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,5,C#,E-G-B,d.~37,S,roman,72,5[d.~37];#ii #ii #ii #ii #ii #ii #ii #ii #ii #ii #ii #ii #ii #ii #ii #ii,True
+fixed_stars,16,5,C#,E-G-B,d.~37,S,coordinates,97,5;d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37 d.~37,True
+fixed_stars,16,5,C#,E-G-B,d.~37,S,numeric,97,5;@3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37 @3~37,True
+fixed_stars,16,6,D,E-G-B,d2,C,absolute,49,6;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,6,D,E-G-B,d2,C,roman,49,6;ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii,True
+fixed_stars,16,6,D,E-G-B,d2,C,coordinates,49,6;d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2,True
+fixed_stars,16,6,D,E-G-B,d2,C,numeric,49,6;22 22 22 22 22 22 22 22 22 22 22 22 22 22 22 22,True
+fixed_stars,16,6,D,E-G-B,d2,V,absolute,113,6;Em{d2} Em{d2} Em{d2} Em{d2} Em{d2} Em{d2} Em{d2} Em{d2} Em{d2} Em{d2} Em{d2} Em{d2} Em{d2} Em{d2} Em{d2} Em{d2},True
+fixed_stars,16,6,D,E-G-B,d2,V,roman,113,6;ii{d2} ii{d2} ii{d2} ii{d2} ii{d2} ii{d2} ii{d2} ii{d2} ii{d2} ii{d2} ii{d2} ii{d2} ii{d2} ii{d2} ii{d2} ii{d2},True
+fixed_stars,16,6,D,E-G-B,d2,V,coordinates,49,6;d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2,True
+fixed_stars,16,6,D,E-G-B,d2,V,numeric,49,6;22 22 22 22 22 22 22 22 22 22 22 22 22 22 22 22,True
+fixed_stars,16,6,D,E-G-B,d2,S,absolute,53,6[d2];Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,6,D,E-G-B,d2,S,roman,53,6[d2];ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii ii,True
+fixed_stars,16,6,D,E-G-B,d2,S,coordinates,49,6;d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2 d2,True
+fixed_stars,16,6,D,E-G-B,d2,S,numeric,49,6;22 22 22 22 22 22 22 22 22 22 22 22 22 22 22 22,True
+fixed_stars,16,7,D#,E-G-B,i.~37,C,absolute,49,7;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,7,D#,E-G-B,i.~37,C,roman,49,7;#i #i #i #i #i #i #i #i #i #i #i #i #i #i #i #i,True
+fixed_stars,16,7,D#,E-G-B,i.~37,C,coordinates,97,7;i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37,True
+fixed_stars,16,7,D#,E-G-B,i.~37,C,numeric,97,7;@1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37,True
+fixed_stars,16,7,D#,E-G-B,i.~37,V,absolute,161,7;Em{i.~37} Em{i.~37} Em{i.~37} Em{i.~37} Em{i.~37} Em{i.~37} Em{i.~37} Em{i.~37} Em{i.~37} Em{i.~37} Em{i.~37} Em{i.~37} Em{i.~37} Em{i.~37} Em{i.~37} Em{i.~37},True
+fixed_stars,16,7,D#,E-G-B,i.~37,V,roman,161,7;#i{i.~37} #i{i.~37} #i{i.~37} #i{i.~37} #i{i.~37} #i{i.~37} #i{i.~37} #i{i.~37} #i{i.~37} #i{i.~37} #i{i.~37} #i{i.~37} #i{i.~37} #i{i.~37} #i{i.~37} #i{i.~37},True
+fixed_stars,16,7,D#,E-G-B,i.~37,V,coordinates,97,7;i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37,True
+fixed_stars,16,7,D#,E-G-B,i.~37,V,numeric,97,7;@1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37,True
+fixed_stars,16,7,D#,E-G-B,i.~37,S,absolute,56,7[i.~37];Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,7,D#,E-G-B,i.~37,S,roman,56,7[i.~37];#i #i #i #i #i #i #i #i #i #i #i #i #i #i #i #i,True
+fixed_stars,16,7,D#,E-G-B,i.~37,S,coordinates,97,7;i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37 i.~37,True
+fixed_stars,16,7,D#,E-G-B,i.~37,S,numeric,97,7;@1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37 @1~37,True
+fixed_stars,16,8,E,E-G-B,i~37,C,absolute,49,8;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,8,E,E-G-B,i~37,C,roman,33,8;i i i i i i i i i i i i i i i i,True
+fixed_stars,16,8,E,E-G-B,i~37,C,coordinates,81,8;i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37,True
+fixed_stars,16,8,E,E-G-B,i~37,C,numeric,97,8;@0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37,True
+fixed_stars,16,8,E,E-G-B,i~37,V,absolute,145,8;Em{i~37} Em{i~37} Em{i~37} Em{i~37} Em{i~37} Em{i~37} Em{i~37} Em{i~37} Em{i~37} Em{i~37} Em{i~37} Em{i~37} Em{i~37} Em{i~37} Em{i~37} Em{i~37},True
+fixed_stars,16,8,E,E-G-B,i~37,V,roman,129,8;i{i~37} i{i~37} i{i~37} i{i~37} i{i~37} i{i~37} i{i~37} i{i~37} i{i~37} i{i~37} i{i~37} i{i~37} i{i~37} i{i~37} i{i~37} i{i~37},True
+fixed_stars,16,8,E,E-G-B,i~37,V,coordinates,81,8;i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37,True
+fixed_stars,16,8,E,E-G-B,i~37,V,numeric,97,8;@0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37,True
+fixed_stars,16,8,E,E-G-B,i~37,S,absolute,55,8[i~37];Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,8,E,E-G-B,i~37,S,roman,39,8[i~37];i i i i i i i i i i i i i i i i,True
+fixed_stars,16,8,E,E-G-B,i~37,S,coordinates,81,8;i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37 i~37,True
+fixed_stars,16,8,E,E-G-B,i~37,S,numeric,97,8;@0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37 @0~37,True
+fixed_stars,16,9,F,E-G-B,n~37,C,absolute,49,9;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,9,F,E-G-B,n~37,C,roman,65,9;vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii,True
+fixed_stars,16,9,F,E-G-B,n~37,C,coordinates,81,9;n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37,True
+fixed_stars,16,9,F,E-G-B,n~37,C,numeric,113,9;@11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37,True
+fixed_stars,16,9,F,E-G-B,n~37,V,absolute,145,9;Em{n~37} Em{n~37} Em{n~37} Em{n~37} Em{n~37} Em{n~37} Em{n~37} Em{n~37} Em{n~37} Em{n~37} Em{n~37} Em{n~37} Em{n~37} Em{n~37} Em{n~37} Em{n~37},True
+fixed_stars,16,9,F,E-G-B,n~37,V,roman,161,9;vii{n~37} vii{n~37} vii{n~37} vii{n~37} vii{n~37} vii{n~37} vii{n~37} vii{n~37} vii{n~37} vii{n~37} vii{n~37} vii{n~37} vii{n~37} vii{n~37} vii{n~37} vii{n~37},True
+fixed_stars,16,9,F,E-G-B,n~37,V,coordinates,81,9;n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37,True
+fixed_stars,16,9,F,E-G-B,n~37,V,numeric,113,9;@11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37,True
+fixed_stars,16,9,F,E-G-B,n~37,S,absolute,55,9[n~37];Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,9,F,E-G-B,n~37,S,roman,71,9[n~37];vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii vii,True
+fixed_stars,16,9,F,E-G-B,n~37,S,coordinates,81,9;n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37 n~37,True
+fixed_stars,16,9,F,E-G-B,n~37,S,numeric,113,9;@11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37 @11~37,True
+fixed_stars,16,10,F#,E-G-B,a.~37,C,absolute,50,10;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,10,F#,E-G-B,a.~37,C,roman,66,10;#vi #vi #vi #vi #vi #vi #vi #vi #vi #vi #vi #vi #vi #vi #vi #vi,True
+fixed_stars,16,10,F#,E-G-B,a.~37,C,coordinates,98,10;a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37,True
+fixed_stars,16,10,F#,E-G-B,a.~37,C,numeric,114,10;@10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37,True
+fixed_stars,16,10,F#,E-G-B,a.~37,V,absolute,162,10;Em{a.~37} Em{a.~37} Em{a.~37} Em{a.~37} Em{a.~37} Em{a.~37} Em{a.~37} Em{a.~37} Em{a.~37} Em{a.~37} Em{a.~37} Em{a.~37} Em{a.~37} Em{a.~37} Em{a.~37} Em{a.~37},True
+fixed_stars,16,10,F#,E-G-B,a.~37,V,roman,178,10;#vi{a.~37} #vi{a.~37} #vi{a.~37} #vi{a.~37} #vi{a.~37} #vi{a.~37} #vi{a.~37} #vi{a.~37} #vi{a.~37} #vi{a.~37} #vi{a.~37} #vi{a.~37} #vi{a.~37} #vi{a.~37} #vi{a.~37} #vi{a.~37},True
+fixed_stars,16,10,F#,E-G-B,a.~37,V,coordinates,98,10;a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37,True
+fixed_stars,16,10,F#,E-G-B,a.~37,V,numeric,114,10;@10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37,True
+fixed_stars,16,10,F#,E-G-B,a.~37,S,absolute,57,10[a.~37];Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,10,F#,E-G-B,a.~37,S,roman,73,10[a.~37];#vi #vi #vi #vi #vi #vi #vi #vi #vi #vi #vi #vi #vi #vi #vi #vi,True
+fixed_stars,16,10,F#,E-G-B,a.~37,S,coordinates,98,10;a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37 a.~37,True
+fixed_stars,16,10,F#,E-G-B,a.~37,S,numeric,114,10;@10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37 @10~37,True
+fixed_stars,16,11,G,E-G-B,a2,C,absolute,50,11;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,11,G,E-G-B,a2,C,roman,50,11;vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi,True
+fixed_stars,16,11,G,E-G-B,a2,C,coordinates,50,11;a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2,True
+fixed_stars,16,11,G,E-G-B,a2,C,numeric,50,11;62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62,True
+fixed_stars,16,11,G,E-G-B,a2,V,absolute,114,11;Em{a2} Em{a2} Em{a2} Em{a2} Em{a2} Em{a2} Em{a2} Em{a2} Em{a2} Em{a2} Em{a2} Em{a2} Em{a2} Em{a2} Em{a2} Em{a2},True
+fixed_stars,16,11,G,E-G-B,a2,V,roman,114,11;vi{a2} vi{a2} vi{a2} vi{a2} vi{a2} vi{a2} vi{a2} vi{a2} vi{a2} vi{a2} vi{a2} vi{a2} vi{a2} vi{a2} vi{a2} vi{a2},True
+fixed_stars,16,11,G,E-G-B,a2,V,coordinates,50,11;a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2,True
+fixed_stars,16,11,G,E-G-B,a2,V,numeric,50,11;62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62,True
+fixed_stars,16,11,G,E-G-B,a2,S,absolute,54,11[a2];Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,11,G,E-G-B,a2,S,roman,54,11[a2];vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi vi,True
+fixed_stars,16,11,G,E-G-B,a2,S,coordinates,50,11;a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2 a2,True
+fixed_stars,16,11,G,E-G-B,a2,S,numeric,50,11;62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62,True
+fixed_stars,16,12,G#,E-G-B,x.~37,C,absolute,50,12;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,12,G#,E-G-B,x.~37,C,roman,50,12;#v #v #v #v #v #v #v #v #v #v #v #v #v #v #v #v,True
+fixed_stars,16,12,G#,E-G-B,x.~37,C,coordinates,98,12;x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37,True
+fixed_stars,16,12,G#,E-G-B,x.~37,C,numeric,98,12;@8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37,True
+fixed_stars,16,12,G#,E-G-B,x.~37,V,absolute,162,12;Em{x.~37} Em{x.~37} Em{x.~37} Em{x.~37} Em{x.~37} Em{x.~37} Em{x.~37} Em{x.~37} Em{x.~37} Em{x.~37} Em{x.~37} Em{x.~37} Em{x.~37} Em{x.~37} Em{x.~37} Em{x.~37},True
+fixed_stars,16,12,G#,E-G-B,x.~37,V,roman,162,12;#v{x.~37} #v{x.~37} #v{x.~37} #v{x.~37} #v{x.~37} #v{x.~37} #v{x.~37} #v{x.~37} #v{x.~37} #v{x.~37} #v{x.~37} #v{x.~37} #v{x.~37} #v{x.~37} #v{x.~37} #v{x.~37},True
+fixed_stars,16,12,G#,E-G-B,x.~37,V,coordinates,98,12;x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37,True
+fixed_stars,16,12,G#,E-G-B,x.~37,V,numeric,98,12;@8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37,True
+fixed_stars,16,12,G#,E-G-B,x.~37,S,absolute,57,12[x.~37];Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_stars,16,12,G#,E-G-B,x.~37,S,roman,57,12[x.~37];#v #v #v #v #v #v #v #v #v #v #v #v #v #v #v #v,True
+fixed_stars,16,12,G#,E-G-B,x.~37,S,coordinates,98,12;x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37 x.~37,True
+fixed_stars,16,12,G#,E-G-B,x.~37,S,numeric,98,12;@8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37 @8~37,True
+fixed_construction,1,1,A,C#-E-G#,p2,C,absolute,5,1;C#m,True
+fixed_construction,1,1,A,C#-E-G#,p2,C,roman,5,1;iii,True
+fixed_construction,1,1,A,C#-E-G#,p2,C,coordinates,4,1;p2,True
+fixed_construction,1,1,A,C#-E-G#,p2,C,numeric,4,1;32,True
+fixed_construction,1,1,A,C#-E-G#,p2,V,absolute,9,1;C#m{p2},True
+fixed_construction,1,1,A,C#-E-G#,p2,V,roman,9,1;iii{p2},True
+fixed_construction,1,1,A,C#-E-G#,p2,V,coordinates,4,1;p2,True
+fixed_construction,1,1,A,C#-E-G#,p2,V,numeric,4,1;32,True
+fixed_construction,1,1,A,C#-E-G#,p2,S,absolute,9,1[p2];C#m,True
+fixed_construction,1,1,A,C#-E-G#,p2,S,roman,9,1[p2];iii,True
+fixed_construction,1,1,A,C#-E-G#,p2,S,coordinates,4,1;p2,True
+fixed_construction,1,1,A,C#-E-G#,p2,S,numeric,4,1;32,True
+fixed_construction,1,2,A#,D-F-A,p2,C,absolute,4,2;Dm,True
+fixed_construction,1,2,A#,D-F-A,p2,C,roman,5,2;iii,True
+fixed_construction,1,2,A#,D-F-A,p2,C,coordinates,4,2;p2,True
+fixed_construction,1,2,A#,D-F-A,p2,C,numeric,4,2;32,True
+fixed_construction,1,2,A#,D-F-A,p2,V,absolute,8,2;Dm{p2},True
+fixed_construction,1,2,A#,D-F-A,p2,V,roman,9,2;iii{p2},True
+fixed_construction,1,2,A#,D-F-A,p2,V,coordinates,4,2;p2,True
+fixed_construction,1,2,A#,D-F-A,p2,V,numeric,4,2;32,True
+fixed_construction,1,2,A#,D-F-A,p2,S,absolute,8,2[p2];Dm,True
+fixed_construction,1,2,A#,D-F-A,p2,S,roman,9,2[p2];iii,True
+fixed_construction,1,2,A#,D-F-A,p2,S,coordinates,4,2;p2,True
+fixed_construction,1,2,A#,D-F-A,p2,S,numeric,4,2;32,True
+fixed_construction,1,3,B,D#-F#-A#,p2,C,absolute,5,3;D#m,True
+fixed_construction,1,3,B,D#-F#-A#,p2,C,roman,5,3;iii,True
+fixed_construction,1,3,B,D#-F#-A#,p2,C,coordinates,4,3;p2,True
+fixed_construction,1,3,B,D#-F#-A#,p2,C,numeric,4,3;32,True
+fixed_construction,1,3,B,D#-F#-A#,p2,V,absolute,9,3;D#m{p2},True
+fixed_construction,1,3,B,D#-F#-A#,p2,V,roman,9,3;iii{p2},True
+fixed_construction,1,3,B,D#-F#-A#,p2,V,coordinates,4,3;p2,True
+fixed_construction,1,3,B,D#-F#-A#,p2,V,numeric,4,3;32,True
+fixed_construction,1,3,B,D#-F#-A#,p2,S,absolute,9,3[p2];D#m,True
+fixed_construction,1,3,B,D#-F#-A#,p2,S,roman,9,3[p2];iii,True
+fixed_construction,1,3,B,D#-F#-A#,p2,S,coordinates,4,3;p2,True
+fixed_construction,1,3,B,D#-F#-A#,p2,S,numeric,4,3;32,True
+fixed_construction,1,4,C,E-G-B,p2,C,absolute,4,4;Em,True
+fixed_construction,1,4,C,E-G-B,p2,C,roman,5,4;iii,True
+fixed_construction,1,4,C,E-G-B,p2,C,coordinates,4,4;p2,True
+fixed_construction,1,4,C,E-G-B,p2,C,numeric,4,4;32,True
+fixed_construction,1,4,C,E-G-B,p2,V,absolute,8,4;Em{p2},True
+fixed_construction,1,4,C,E-G-B,p2,V,roman,9,4;iii{p2},True
+fixed_construction,1,4,C,E-G-B,p2,V,coordinates,4,4;p2,True
+fixed_construction,1,4,C,E-G-B,p2,V,numeric,4,4;32,True
+fixed_construction,1,4,C,E-G-B,p2,S,absolute,8,4[p2];Em,True
+fixed_construction,1,4,C,E-G-B,p2,S,roman,9,4[p2];iii,True
+fixed_construction,1,4,C,E-G-B,p2,S,coordinates,4,4;p2,True
+fixed_construction,1,4,C,E-G-B,p2,S,numeric,4,4;32,True
+fixed_construction,1,5,C#,F-G#-C,p2,C,absolute,4,5;Fm,True
+fixed_construction,1,5,C#,F-G#-C,p2,C,roman,5,5;iii,True
+fixed_construction,1,5,C#,F-G#-C,p2,C,coordinates,4,5;p2,True
+fixed_construction,1,5,C#,F-G#-C,p2,C,numeric,4,5;32,True
+fixed_construction,1,5,C#,F-G#-C,p2,V,absolute,8,5;Fm{p2},True
+fixed_construction,1,5,C#,F-G#-C,p2,V,roman,9,5;iii{p2},True
+fixed_construction,1,5,C#,F-G#-C,p2,V,coordinates,4,5;p2,True
+fixed_construction,1,5,C#,F-G#-C,p2,V,numeric,4,5;32,True
+fixed_construction,1,5,C#,F-G#-C,p2,S,absolute,8,5[p2];Fm,True
+fixed_construction,1,5,C#,F-G#-C,p2,S,roman,9,5[p2];iii,True
+fixed_construction,1,5,C#,F-G#-C,p2,S,coordinates,4,5;p2,True
+fixed_construction,1,5,C#,F-G#-C,p2,S,numeric,4,5;32,True
+fixed_construction,1,6,D,F#-A-C#,p2,C,absolute,5,6;F#m,True
+fixed_construction,1,6,D,F#-A-C#,p2,C,roman,5,6;iii,True
+fixed_construction,1,6,D,F#-A-C#,p2,C,coordinates,4,6;p2,True
+fixed_construction,1,6,D,F#-A-C#,p2,C,numeric,4,6;32,True
+fixed_construction,1,6,D,F#-A-C#,p2,V,absolute,9,6;F#m{p2},True
+fixed_construction,1,6,D,F#-A-C#,p2,V,roman,9,6;iii{p2},True
+fixed_construction,1,6,D,F#-A-C#,p2,V,coordinates,4,6;p2,True
+fixed_construction,1,6,D,F#-A-C#,p2,V,numeric,4,6;32,True
+fixed_construction,1,6,D,F#-A-C#,p2,S,absolute,9,6[p2];F#m,True
+fixed_construction,1,6,D,F#-A-C#,p2,S,roman,9,6[p2];iii,True
+fixed_construction,1,6,D,F#-A-C#,p2,S,coordinates,4,6;p2,True
+fixed_construction,1,6,D,F#-A-C#,p2,S,numeric,4,6;32,True
+fixed_construction,1,7,D#,G-A#-D,p2,C,absolute,4,7;Gm,True
+fixed_construction,1,7,D#,G-A#-D,p2,C,roman,5,7;iii,True
+fixed_construction,1,7,D#,G-A#-D,p2,C,coordinates,4,7;p2,True
+fixed_construction,1,7,D#,G-A#-D,p2,C,numeric,4,7;32,True
+fixed_construction,1,7,D#,G-A#-D,p2,V,absolute,8,7;Gm{p2},True
+fixed_construction,1,7,D#,G-A#-D,p2,V,roman,9,7;iii{p2},True
+fixed_construction,1,7,D#,G-A#-D,p2,V,coordinates,4,7;p2,True
+fixed_construction,1,7,D#,G-A#-D,p2,V,numeric,4,7;32,True
+fixed_construction,1,7,D#,G-A#-D,p2,S,absolute,8,7[p2];Gm,True
+fixed_construction,1,7,D#,G-A#-D,p2,S,roman,9,7[p2];iii,True
+fixed_construction,1,7,D#,G-A#-D,p2,S,coordinates,4,7;p2,True
+fixed_construction,1,7,D#,G-A#-D,p2,S,numeric,4,7;32,True
+fixed_construction,1,8,E,G#-B-D#,p2,C,absolute,5,8;G#m,True
+fixed_construction,1,8,E,G#-B-D#,p2,C,roman,5,8;iii,True
+fixed_construction,1,8,E,G#-B-D#,p2,C,coordinates,4,8;p2,True
+fixed_construction,1,8,E,G#-B-D#,p2,C,numeric,4,8;32,True
+fixed_construction,1,8,E,G#-B-D#,p2,V,absolute,9,8;G#m{p2},True
+fixed_construction,1,8,E,G#-B-D#,p2,V,roman,9,8;iii{p2},True
+fixed_construction,1,8,E,G#-B-D#,p2,V,coordinates,4,8;p2,True
+fixed_construction,1,8,E,G#-B-D#,p2,V,numeric,4,8;32,True
+fixed_construction,1,8,E,G#-B-D#,p2,S,absolute,9,8[p2];G#m,True
+fixed_construction,1,8,E,G#-B-D#,p2,S,roman,9,8[p2];iii,True
+fixed_construction,1,8,E,G#-B-D#,p2,S,coordinates,4,8;p2,True
+fixed_construction,1,8,E,G#-B-D#,p2,S,numeric,4,8;32,True
+fixed_construction,1,9,F,A-C-E,p2,C,absolute,4,9;Am,True
+fixed_construction,1,9,F,A-C-E,p2,C,roman,5,9;iii,True
+fixed_construction,1,9,F,A-C-E,p2,C,coordinates,4,9;p2,True
+fixed_construction,1,9,F,A-C-E,p2,C,numeric,4,9;32,True
+fixed_construction,1,9,F,A-C-E,p2,V,absolute,8,9;Am{p2},True
+fixed_construction,1,9,F,A-C-E,p2,V,roman,9,9;iii{p2},True
+fixed_construction,1,9,F,A-C-E,p2,V,coordinates,4,9;p2,True
+fixed_construction,1,9,F,A-C-E,p2,V,numeric,4,9;32,True
+fixed_construction,1,9,F,A-C-E,p2,S,absolute,8,9[p2];Am,True
+fixed_construction,1,9,F,A-C-E,p2,S,roman,9,9[p2];iii,True
+fixed_construction,1,9,F,A-C-E,p2,S,coordinates,4,9;p2,True
+fixed_construction,1,9,F,A-C-E,p2,S,numeric,4,9;32,True
+fixed_construction,1,10,F#,A#-C#-F,p2,C,absolute,6,10;A#m,True
+fixed_construction,1,10,F#,A#-C#-F,p2,C,roman,6,10;iii,True
+fixed_construction,1,10,F#,A#-C#-F,p2,C,coordinates,5,10;p2,True
+fixed_construction,1,10,F#,A#-C#-F,p2,C,numeric,5,10;32,True
+fixed_construction,1,10,F#,A#-C#-F,p2,V,absolute,10,10;A#m{p2},True
+fixed_construction,1,10,F#,A#-C#-F,p2,V,roman,10,10;iii{p2},True
+fixed_construction,1,10,F#,A#-C#-F,p2,V,coordinates,5,10;p2,True
+fixed_construction,1,10,F#,A#-C#-F,p2,V,numeric,5,10;32,True
+fixed_construction,1,10,F#,A#-C#-F,p2,S,absolute,10,10[p2];A#m,True
+fixed_construction,1,10,F#,A#-C#-F,p2,S,roman,10,10[p2];iii,True
+fixed_construction,1,10,F#,A#-C#-F,p2,S,coordinates,5,10;p2,True
+fixed_construction,1,10,F#,A#-C#-F,p2,S,numeric,5,10;32,True
+fixed_construction,1,11,G,B-D-F#,p2,C,absolute,5,11;Bm,True
+fixed_construction,1,11,G,B-D-F#,p2,C,roman,6,11;iii,True
+fixed_construction,1,11,G,B-D-F#,p2,C,coordinates,5,11;p2,True
+fixed_construction,1,11,G,B-D-F#,p2,C,numeric,5,11;32,True
+fixed_construction,1,11,G,B-D-F#,p2,V,absolute,9,11;Bm{p2},True
+fixed_construction,1,11,G,B-D-F#,p2,V,roman,10,11;iii{p2},True
+fixed_construction,1,11,G,B-D-F#,p2,V,coordinates,5,11;p2,True
+fixed_construction,1,11,G,B-D-F#,p2,V,numeric,5,11;32,True
+fixed_construction,1,11,G,B-D-F#,p2,S,absolute,9,11[p2];Bm,True
+fixed_construction,1,11,G,B-D-F#,p2,S,roman,10,11[p2];iii,True
+fixed_construction,1,11,G,B-D-F#,p2,S,coordinates,5,11;p2,True
+fixed_construction,1,11,G,B-D-F#,p2,S,numeric,5,11;32,True
+fixed_construction,1,12,G#,C-D#-G,p2,C,absolute,5,12;Cm,True
+fixed_construction,1,12,G#,C-D#-G,p2,C,roman,6,12;iii,True
+fixed_construction,1,12,G#,C-D#-G,p2,C,coordinates,5,12;p2,True
+fixed_construction,1,12,G#,C-D#-G,p2,C,numeric,5,12;32,True
+fixed_construction,1,12,G#,C-D#-G,p2,V,absolute,9,12;Cm{p2},True
+fixed_construction,1,12,G#,C-D#-G,p2,V,roman,10,12;iii{p2},True
+fixed_construction,1,12,G#,C-D#-G,p2,V,coordinates,5,12;p2,True
+fixed_construction,1,12,G#,C-D#-G,p2,V,numeric,5,12;32,True
+fixed_construction,1,12,G#,C-D#-G,p2,S,absolute,9,12[p2];Cm,True
+fixed_construction,1,12,G#,C-D#-G,p2,S,roman,10,12[p2];iii,True
+fixed_construction,1,12,G#,C-D#-G,p2,S,coordinates,5,12;p2,True
+fixed_construction,1,12,G#,C-D#-G,p2,S,numeric,5,12;32,True
+fixed_construction,4,1,A,C#-E-G#,p2,C,absolute,17,1;C#m C#m C#m C#m,True
+fixed_construction,4,1,A,C#-E-G#,p2,C,roman,17,1;iii iii iii iii,True
+fixed_construction,4,1,A,C#-E-G#,p2,C,coordinates,13,1;p2 p2 p2 p2,True
+fixed_construction,4,1,A,C#-E-G#,p2,C,numeric,13,1;32 32 32 32,True
+fixed_construction,4,1,A,C#-E-G#,p2,V,absolute,33,1;C#m{p2} C#m{p2} C#m{p2} C#m{p2},True
+fixed_construction,4,1,A,C#-E-G#,p2,V,roman,33,1;iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,4,1,A,C#-E-G#,p2,V,coordinates,13,1;p2 p2 p2 p2,True
+fixed_construction,4,1,A,C#-E-G#,p2,V,numeric,13,1;32 32 32 32,True
+fixed_construction,4,1,A,C#-E-G#,p2,S,absolute,21,1[p2];C#m C#m C#m C#m,True
+fixed_construction,4,1,A,C#-E-G#,p2,S,roman,21,1[p2];iii iii iii iii,True
+fixed_construction,4,1,A,C#-E-G#,p2,S,coordinates,13,1;p2 p2 p2 p2,True
+fixed_construction,4,1,A,C#-E-G#,p2,S,numeric,13,1;32 32 32 32,True
+fixed_construction,4,2,A#,D-F-A,p2,C,absolute,13,2;Dm Dm Dm Dm,True
+fixed_construction,4,2,A#,D-F-A,p2,C,roman,17,2;iii iii iii iii,True
+fixed_construction,4,2,A#,D-F-A,p2,C,coordinates,13,2;p2 p2 p2 p2,True
+fixed_construction,4,2,A#,D-F-A,p2,C,numeric,13,2;32 32 32 32,True
+fixed_construction,4,2,A#,D-F-A,p2,V,absolute,29,2;Dm{p2} Dm{p2} Dm{p2} Dm{p2},True
+fixed_construction,4,2,A#,D-F-A,p2,V,roman,33,2;iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,4,2,A#,D-F-A,p2,V,coordinates,13,2;p2 p2 p2 p2,True
+fixed_construction,4,2,A#,D-F-A,p2,V,numeric,13,2;32 32 32 32,True
+fixed_construction,4,2,A#,D-F-A,p2,S,absolute,17,2[p2];Dm Dm Dm Dm,True
+fixed_construction,4,2,A#,D-F-A,p2,S,roman,21,2[p2];iii iii iii iii,True
+fixed_construction,4,2,A#,D-F-A,p2,S,coordinates,13,2;p2 p2 p2 p2,True
+fixed_construction,4,2,A#,D-F-A,p2,S,numeric,13,2;32 32 32 32,True
+fixed_construction,4,3,B,D#-F#-A#,p2,C,absolute,17,3;D#m D#m D#m D#m,True
+fixed_construction,4,3,B,D#-F#-A#,p2,C,roman,17,3;iii iii iii iii,True
+fixed_construction,4,3,B,D#-F#-A#,p2,C,coordinates,13,3;p2 p2 p2 p2,True
+fixed_construction,4,3,B,D#-F#-A#,p2,C,numeric,13,3;32 32 32 32,True
+fixed_construction,4,3,B,D#-F#-A#,p2,V,absolute,33,3;D#m{p2} D#m{p2} D#m{p2} D#m{p2},True
+fixed_construction,4,3,B,D#-F#-A#,p2,V,roman,33,3;iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,4,3,B,D#-F#-A#,p2,V,coordinates,13,3;p2 p2 p2 p2,True
+fixed_construction,4,3,B,D#-F#-A#,p2,V,numeric,13,3;32 32 32 32,True
+fixed_construction,4,3,B,D#-F#-A#,p2,S,absolute,21,3[p2];D#m D#m D#m D#m,True
+fixed_construction,4,3,B,D#-F#-A#,p2,S,roman,21,3[p2];iii iii iii iii,True
+fixed_construction,4,3,B,D#-F#-A#,p2,S,coordinates,13,3;p2 p2 p2 p2,True
+fixed_construction,4,3,B,D#-F#-A#,p2,S,numeric,13,3;32 32 32 32,True
+fixed_construction,4,4,C,E-G-B,p2,C,absolute,13,4;Em Em Em Em,True
+fixed_construction,4,4,C,E-G-B,p2,C,roman,17,4;iii iii iii iii,True
+fixed_construction,4,4,C,E-G-B,p2,C,coordinates,13,4;p2 p2 p2 p2,True
+fixed_construction,4,4,C,E-G-B,p2,C,numeric,13,4;32 32 32 32,True
+fixed_construction,4,4,C,E-G-B,p2,V,absolute,29,4;Em{p2} Em{p2} Em{p2} Em{p2},True
+fixed_construction,4,4,C,E-G-B,p2,V,roman,33,4;iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,4,4,C,E-G-B,p2,V,coordinates,13,4;p2 p2 p2 p2,True
+fixed_construction,4,4,C,E-G-B,p2,V,numeric,13,4;32 32 32 32,True
+fixed_construction,4,4,C,E-G-B,p2,S,absolute,17,4[p2];Em Em Em Em,True
+fixed_construction,4,4,C,E-G-B,p2,S,roman,21,4[p2];iii iii iii iii,True
+fixed_construction,4,4,C,E-G-B,p2,S,coordinates,13,4;p2 p2 p2 p2,True
+fixed_construction,4,4,C,E-G-B,p2,S,numeric,13,4;32 32 32 32,True
+fixed_construction,4,5,C#,F-G#-C,p2,C,absolute,13,5;Fm Fm Fm Fm,True
+fixed_construction,4,5,C#,F-G#-C,p2,C,roman,17,5;iii iii iii iii,True
+fixed_construction,4,5,C#,F-G#-C,p2,C,coordinates,13,5;p2 p2 p2 p2,True
+fixed_construction,4,5,C#,F-G#-C,p2,C,numeric,13,5;32 32 32 32,True
+fixed_construction,4,5,C#,F-G#-C,p2,V,absolute,29,5;Fm{p2} Fm{p2} Fm{p2} Fm{p2},True
+fixed_construction,4,5,C#,F-G#-C,p2,V,roman,33,5;iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,4,5,C#,F-G#-C,p2,V,coordinates,13,5;p2 p2 p2 p2,True
+fixed_construction,4,5,C#,F-G#-C,p2,V,numeric,13,5;32 32 32 32,True
+fixed_construction,4,5,C#,F-G#-C,p2,S,absolute,17,5[p2];Fm Fm Fm Fm,True
+fixed_construction,4,5,C#,F-G#-C,p2,S,roman,21,5[p2];iii iii iii iii,True
+fixed_construction,4,5,C#,F-G#-C,p2,S,coordinates,13,5;p2 p2 p2 p2,True
+fixed_construction,4,5,C#,F-G#-C,p2,S,numeric,13,5;32 32 32 32,True
+fixed_construction,4,6,D,F#-A-C#,p2,C,absolute,17,6;F#m F#m F#m F#m,True
+fixed_construction,4,6,D,F#-A-C#,p2,C,roman,17,6;iii iii iii iii,True
+fixed_construction,4,6,D,F#-A-C#,p2,C,coordinates,13,6;p2 p2 p2 p2,True
+fixed_construction,4,6,D,F#-A-C#,p2,C,numeric,13,6;32 32 32 32,True
+fixed_construction,4,6,D,F#-A-C#,p2,V,absolute,33,6;F#m{p2} F#m{p2} F#m{p2} F#m{p2},True
+fixed_construction,4,6,D,F#-A-C#,p2,V,roman,33,6;iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,4,6,D,F#-A-C#,p2,V,coordinates,13,6;p2 p2 p2 p2,True
+fixed_construction,4,6,D,F#-A-C#,p2,V,numeric,13,6;32 32 32 32,True
+fixed_construction,4,6,D,F#-A-C#,p2,S,absolute,21,6[p2];F#m F#m F#m F#m,True
+fixed_construction,4,6,D,F#-A-C#,p2,S,roman,21,6[p2];iii iii iii iii,True
+fixed_construction,4,6,D,F#-A-C#,p2,S,coordinates,13,6;p2 p2 p2 p2,True
+fixed_construction,4,6,D,F#-A-C#,p2,S,numeric,13,6;32 32 32 32,True
+fixed_construction,4,7,D#,G-A#-D,p2,C,absolute,13,7;Gm Gm Gm Gm,True
+fixed_construction,4,7,D#,G-A#-D,p2,C,roman,17,7;iii iii iii iii,True
+fixed_construction,4,7,D#,G-A#-D,p2,C,coordinates,13,7;p2 p2 p2 p2,True
+fixed_construction,4,7,D#,G-A#-D,p2,C,numeric,13,7;32 32 32 32,True
+fixed_construction,4,7,D#,G-A#-D,p2,V,absolute,29,7;Gm{p2} Gm{p2} Gm{p2} Gm{p2},True
+fixed_construction,4,7,D#,G-A#-D,p2,V,roman,33,7;iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,4,7,D#,G-A#-D,p2,V,coordinates,13,7;p2 p2 p2 p2,True
+fixed_construction,4,7,D#,G-A#-D,p2,V,numeric,13,7;32 32 32 32,True
+fixed_construction,4,7,D#,G-A#-D,p2,S,absolute,17,7[p2];Gm Gm Gm Gm,True
+fixed_construction,4,7,D#,G-A#-D,p2,S,roman,21,7[p2];iii iii iii iii,True
+fixed_construction,4,7,D#,G-A#-D,p2,S,coordinates,13,7;p2 p2 p2 p2,True
+fixed_construction,4,7,D#,G-A#-D,p2,S,numeric,13,7;32 32 32 32,True
+fixed_construction,4,8,E,G#-B-D#,p2,C,absolute,17,8;G#m G#m G#m G#m,True
+fixed_construction,4,8,E,G#-B-D#,p2,C,roman,17,8;iii iii iii iii,True
+fixed_construction,4,8,E,G#-B-D#,p2,C,coordinates,13,8;p2 p2 p2 p2,True
+fixed_construction,4,8,E,G#-B-D#,p2,C,numeric,13,8;32 32 32 32,True
+fixed_construction,4,8,E,G#-B-D#,p2,V,absolute,33,8;G#m{p2} G#m{p2} G#m{p2} G#m{p2},True
+fixed_construction,4,8,E,G#-B-D#,p2,V,roman,33,8;iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,4,8,E,G#-B-D#,p2,V,coordinates,13,8;p2 p2 p2 p2,True
+fixed_construction,4,8,E,G#-B-D#,p2,V,numeric,13,8;32 32 32 32,True
+fixed_construction,4,8,E,G#-B-D#,p2,S,absolute,21,8[p2];G#m G#m G#m G#m,True
+fixed_construction,4,8,E,G#-B-D#,p2,S,roman,21,8[p2];iii iii iii iii,True
+fixed_construction,4,8,E,G#-B-D#,p2,S,coordinates,13,8;p2 p2 p2 p2,True
+fixed_construction,4,8,E,G#-B-D#,p2,S,numeric,13,8;32 32 32 32,True
+fixed_construction,4,9,F,A-C-E,p2,C,absolute,13,9;Am Am Am Am,True
+fixed_construction,4,9,F,A-C-E,p2,C,roman,17,9;iii iii iii iii,True
+fixed_construction,4,9,F,A-C-E,p2,C,coordinates,13,9;p2 p2 p2 p2,True
+fixed_construction,4,9,F,A-C-E,p2,C,numeric,13,9;32 32 32 32,True
+fixed_construction,4,9,F,A-C-E,p2,V,absolute,29,9;Am{p2} Am{p2} Am{p2} Am{p2},True
+fixed_construction,4,9,F,A-C-E,p2,V,roman,33,9;iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,4,9,F,A-C-E,p2,V,coordinates,13,9;p2 p2 p2 p2,True
+fixed_construction,4,9,F,A-C-E,p2,V,numeric,13,9;32 32 32 32,True
+fixed_construction,4,9,F,A-C-E,p2,S,absolute,17,9[p2];Am Am Am Am,True
+fixed_construction,4,9,F,A-C-E,p2,S,roman,21,9[p2];iii iii iii iii,True
+fixed_construction,4,9,F,A-C-E,p2,S,coordinates,13,9;p2 p2 p2 p2,True
+fixed_construction,4,9,F,A-C-E,p2,S,numeric,13,9;32 32 32 32,True
+fixed_construction,4,10,F#,A#-C#-F,p2,C,absolute,18,10;A#m A#m A#m A#m,True
+fixed_construction,4,10,F#,A#-C#-F,p2,C,roman,18,10;iii iii iii iii,True
+fixed_construction,4,10,F#,A#-C#-F,p2,C,coordinates,14,10;p2 p2 p2 p2,True
+fixed_construction,4,10,F#,A#-C#-F,p2,C,numeric,14,10;32 32 32 32,True
+fixed_construction,4,10,F#,A#-C#-F,p2,V,absolute,34,10;A#m{p2} A#m{p2} A#m{p2} A#m{p2},True
+fixed_construction,4,10,F#,A#-C#-F,p2,V,roman,34,10;iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,4,10,F#,A#-C#-F,p2,V,coordinates,14,10;p2 p2 p2 p2,True
+fixed_construction,4,10,F#,A#-C#-F,p2,V,numeric,14,10;32 32 32 32,True
+fixed_construction,4,10,F#,A#-C#-F,p2,S,absolute,22,10[p2];A#m A#m A#m A#m,True
+fixed_construction,4,10,F#,A#-C#-F,p2,S,roman,22,10[p2];iii iii iii iii,True
+fixed_construction,4,10,F#,A#-C#-F,p2,S,coordinates,14,10;p2 p2 p2 p2,True
+fixed_construction,4,10,F#,A#-C#-F,p2,S,numeric,14,10;32 32 32 32,True
+fixed_construction,4,11,G,B-D-F#,p2,C,absolute,14,11;Bm Bm Bm Bm,True
+fixed_construction,4,11,G,B-D-F#,p2,C,roman,18,11;iii iii iii iii,True
+fixed_construction,4,11,G,B-D-F#,p2,C,coordinates,14,11;p2 p2 p2 p2,True
+fixed_construction,4,11,G,B-D-F#,p2,C,numeric,14,11;32 32 32 32,True
+fixed_construction,4,11,G,B-D-F#,p2,V,absolute,30,11;Bm{p2} Bm{p2} Bm{p2} Bm{p2},True
+fixed_construction,4,11,G,B-D-F#,p2,V,roman,34,11;iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,4,11,G,B-D-F#,p2,V,coordinates,14,11;p2 p2 p2 p2,True
+fixed_construction,4,11,G,B-D-F#,p2,V,numeric,14,11;32 32 32 32,True
+fixed_construction,4,11,G,B-D-F#,p2,S,absolute,18,11[p2];Bm Bm Bm Bm,True
+fixed_construction,4,11,G,B-D-F#,p2,S,roman,22,11[p2];iii iii iii iii,True
+fixed_construction,4,11,G,B-D-F#,p2,S,coordinates,14,11;p2 p2 p2 p2,True
+fixed_construction,4,11,G,B-D-F#,p2,S,numeric,14,11;32 32 32 32,True
+fixed_construction,4,12,G#,C-D#-G,p2,C,absolute,14,12;Cm Cm Cm Cm,True
+fixed_construction,4,12,G#,C-D#-G,p2,C,roman,18,12;iii iii iii iii,True
+fixed_construction,4,12,G#,C-D#-G,p2,C,coordinates,14,12;p2 p2 p2 p2,True
+fixed_construction,4,12,G#,C-D#-G,p2,C,numeric,14,12;32 32 32 32,True
+fixed_construction,4,12,G#,C-D#-G,p2,V,absolute,30,12;Cm{p2} Cm{p2} Cm{p2} Cm{p2},True
+fixed_construction,4,12,G#,C-D#-G,p2,V,roman,34,12;iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,4,12,G#,C-D#-G,p2,V,coordinates,14,12;p2 p2 p2 p2,True
+fixed_construction,4,12,G#,C-D#-G,p2,V,numeric,14,12;32 32 32 32,True
+fixed_construction,4,12,G#,C-D#-G,p2,S,absolute,18,12[p2];Cm Cm Cm Cm,True
+fixed_construction,4,12,G#,C-D#-G,p2,S,roman,22,12[p2];iii iii iii iii,True
+fixed_construction,4,12,G#,C-D#-G,p2,S,coordinates,14,12;p2 p2 p2 p2,True
+fixed_construction,4,12,G#,C-D#-G,p2,S,numeric,14,12;32 32 32 32,True
+fixed_construction,16,1,A,C#-E-G#,p2,C,absolute,65,1;C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m,True
+fixed_construction,16,1,A,C#-E-G#,p2,C,roman,65,1;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,1,A,C#-E-G#,p2,C,coordinates,49,1;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,1,A,C#-E-G#,p2,C,numeric,49,1;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,1,A,C#-E-G#,p2,V,absolute,129,1;C#m{p2} C#m{p2} C#m{p2} C#m{p2} C#m{p2} C#m{p2} C#m{p2} C#m{p2} C#m{p2} C#m{p2} C#m{p2} C#m{p2} C#m{p2} C#m{p2} C#m{p2} C#m{p2},True
+fixed_construction,16,1,A,C#-E-G#,p2,V,roman,129,1;iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,16,1,A,C#-E-G#,p2,V,coordinates,49,1;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,1,A,C#-E-G#,p2,V,numeric,49,1;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,1,A,C#-E-G#,p2,S,absolute,69,1[p2];C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m C#m,True
+fixed_construction,16,1,A,C#-E-G#,p2,S,roman,69,1[p2];iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,1,A,C#-E-G#,p2,S,coordinates,49,1;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,1,A,C#-E-G#,p2,S,numeric,49,1;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,2,A#,D-F-A,p2,C,absolute,49,2;Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm,True
+fixed_construction,16,2,A#,D-F-A,p2,C,roman,65,2;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,2,A#,D-F-A,p2,C,coordinates,49,2;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,2,A#,D-F-A,p2,C,numeric,49,2;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,2,A#,D-F-A,p2,V,absolute,113,2;Dm{p2} Dm{p2} Dm{p2} Dm{p2} Dm{p2} Dm{p2} Dm{p2} Dm{p2} Dm{p2} Dm{p2} Dm{p2} Dm{p2} Dm{p2} Dm{p2} Dm{p2} Dm{p2},True
+fixed_construction,16,2,A#,D-F-A,p2,V,roman,129,2;iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,16,2,A#,D-F-A,p2,V,coordinates,49,2;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,2,A#,D-F-A,p2,V,numeric,49,2;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,2,A#,D-F-A,p2,S,absolute,53,2[p2];Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm Dm,True
+fixed_construction,16,2,A#,D-F-A,p2,S,roman,69,2[p2];iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,2,A#,D-F-A,p2,S,coordinates,49,2;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,2,A#,D-F-A,p2,S,numeric,49,2;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,3,B,D#-F#-A#,p2,C,absolute,65,3;D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m,True
+fixed_construction,16,3,B,D#-F#-A#,p2,C,roman,65,3;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,3,B,D#-F#-A#,p2,C,coordinates,49,3;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,3,B,D#-F#-A#,p2,C,numeric,49,3;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,3,B,D#-F#-A#,p2,V,absolute,129,3;D#m{p2} D#m{p2} D#m{p2} D#m{p2} D#m{p2} D#m{p2} D#m{p2} D#m{p2} D#m{p2} D#m{p2} D#m{p2} D#m{p2} D#m{p2} D#m{p2} D#m{p2} D#m{p2},True
+fixed_construction,16,3,B,D#-F#-A#,p2,V,roman,129,3;iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,16,3,B,D#-F#-A#,p2,V,coordinates,49,3;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,3,B,D#-F#-A#,p2,V,numeric,49,3;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,3,B,D#-F#-A#,p2,S,absolute,69,3[p2];D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m D#m,True
+fixed_construction,16,3,B,D#-F#-A#,p2,S,roman,69,3[p2];iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,3,B,D#-F#-A#,p2,S,coordinates,49,3;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,3,B,D#-F#-A#,p2,S,numeric,49,3;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,4,C,E-G-B,p2,C,absolute,49,4;Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_construction,16,4,C,E-G-B,p2,C,roman,65,4;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,4,C,E-G-B,p2,C,coordinates,49,4;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,4,C,E-G-B,p2,C,numeric,49,4;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,4,C,E-G-B,p2,V,absolute,113,4;Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2} Em{p2},True
+fixed_construction,16,4,C,E-G-B,p2,V,roman,129,4;iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,16,4,C,E-G-B,p2,V,coordinates,49,4;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,4,C,E-G-B,p2,V,numeric,49,4;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,4,C,E-G-B,p2,S,absolute,53,4[p2];Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em Em,True
+fixed_construction,16,4,C,E-G-B,p2,S,roman,69,4[p2];iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,4,C,E-G-B,p2,S,coordinates,49,4;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,4,C,E-G-B,p2,S,numeric,49,4;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,5,C#,F-G#-C,p2,C,absolute,49,5;Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm,True
+fixed_construction,16,5,C#,F-G#-C,p2,C,roman,65,5;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,5,C#,F-G#-C,p2,C,coordinates,49,5;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,5,C#,F-G#-C,p2,C,numeric,49,5;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,5,C#,F-G#-C,p2,V,absolute,113,5;Fm{p2} Fm{p2} Fm{p2} Fm{p2} Fm{p2} Fm{p2} Fm{p2} Fm{p2} Fm{p2} Fm{p2} Fm{p2} Fm{p2} Fm{p2} Fm{p2} Fm{p2} Fm{p2},True
+fixed_construction,16,5,C#,F-G#-C,p2,V,roman,129,5;iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,16,5,C#,F-G#-C,p2,V,coordinates,49,5;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,5,C#,F-G#-C,p2,V,numeric,49,5;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,5,C#,F-G#-C,p2,S,absolute,53,5[p2];Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm Fm,True
+fixed_construction,16,5,C#,F-G#-C,p2,S,roman,69,5[p2];iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,5,C#,F-G#-C,p2,S,coordinates,49,5;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,5,C#,F-G#-C,p2,S,numeric,49,5;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,6,D,F#-A-C#,p2,C,absolute,65,6;F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m,True
+fixed_construction,16,6,D,F#-A-C#,p2,C,roman,65,6;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,6,D,F#-A-C#,p2,C,coordinates,49,6;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,6,D,F#-A-C#,p2,C,numeric,49,6;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,6,D,F#-A-C#,p2,V,absolute,129,6;F#m{p2} F#m{p2} F#m{p2} F#m{p2} F#m{p2} F#m{p2} F#m{p2} F#m{p2} F#m{p2} F#m{p2} F#m{p2} F#m{p2} F#m{p2} F#m{p2} F#m{p2} F#m{p2},True
+fixed_construction,16,6,D,F#-A-C#,p2,V,roman,129,6;iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,16,6,D,F#-A-C#,p2,V,coordinates,49,6;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,6,D,F#-A-C#,p2,V,numeric,49,6;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,6,D,F#-A-C#,p2,S,absolute,69,6[p2];F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m F#m,True
+fixed_construction,16,6,D,F#-A-C#,p2,S,roman,69,6[p2];iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,6,D,F#-A-C#,p2,S,coordinates,49,6;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,6,D,F#-A-C#,p2,S,numeric,49,6;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,7,D#,G-A#-D,p2,C,absolute,49,7;Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm,True
+fixed_construction,16,7,D#,G-A#-D,p2,C,roman,65,7;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,7,D#,G-A#-D,p2,C,coordinates,49,7;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,7,D#,G-A#-D,p2,C,numeric,49,7;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,7,D#,G-A#-D,p2,V,absolute,113,7;Gm{p2} Gm{p2} Gm{p2} Gm{p2} Gm{p2} Gm{p2} Gm{p2} Gm{p2} Gm{p2} Gm{p2} Gm{p2} Gm{p2} Gm{p2} Gm{p2} Gm{p2} Gm{p2},True
+fixed_construction,16,7,D#,G-A#-D,p2,V,roman,129,7;iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,16,7,D#,G-A#-D,p2,V,coordinates,49,7;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,7,D#,G-A#-D,p2,V,numeric,49,7;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,7,D#,G-A#-D,p2,S,absolute,53,7[p2];Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm Gm,True
+fixed_construction,16,7,D#,G-A#-D,p2,S,roman,69,7[p2];iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,7,D#,G-A#-D,p2,S,coordinates,49,7;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,7,D#,G-A#-D,p2,S,numeric,49,7;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,8,E,G#-B-D#,p2,C,absolute,65,8;G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m,True
+fixed_construction,16,8,E,G#-B-D#,p2,C,roman,65,8;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,8,E,G#-B-D#,p2,C,coordinates,49,8;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,8,E,G#-B-D#,p2,C,numeric,49,8;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,8,E,G#-B-D#,p2,V,absolute,129,8;G#m{p2} G#m{p2} G#m{p2} G#m{p2} G#m{p2} G#m{p2} G#m{p2} G#m{p2} G#m{p2} G#m{p2} G#m{p2} G#m{p2} G#m{p2} G#m{p2} G#m{p2} G#m{p2},True
+fixed_construction,16,8,E,G#-B-D#,p2,V,roman,129,8;iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,16,8,E,G#-B-D#,p2,V,coordinates,49,8;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,8,E,G#-B-D#,p2,V,numeric,49,8;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,8,E,G#-B-D#,p2,S,absolute,69,8[p2];G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m G#m,True
+fixed_construction,16,8,E,G#-B-D#,p2,S,roman,69,8[p2];iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,8,E,G#-B-D#,p2,S,coordinates,49,8;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,8,E,G#-B-D#,p2,S,numeric,49,8;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,9,F,A-C-E,p2,C,absolute,49,9;Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am,True
+fixed_construction,16,9,F,A-C-E,p2,C,roman,65,9;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,9,F,A-C-E,p2,C,coordinates,49,9;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,9,F,A-C-E,p2,C,numeric,49,9;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,9,F,A-C-E,p2,V,absolute,113,9;Am{p2} Am{p2} Am{p2} Am{p2} Am{p2} Am{p2} Am{p2} Am{p2} Am{p2} Am{p2} Am{p2} Am{p2} Am{p2} Am{p2} Am{p2} Am{p2},True
+fixed_construction,16,9,F,A-C-E,p2,V,roman,129,9;iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,16,9,F,A-C-E,p2,V,coordinates,49,9;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,9,F,A-C-E,p2,V,numeric,49,9;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,9,F,A-C-E,p2,S,absolute,53,9[p2];Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am Am,True
+fixed_construction,16,9,F,A-C-E,p2,S,roman,69,9[p2];iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,9,F,A-C-E,p2,S,coordinates,49,9;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,9,F,A-C-E,p2,S,numeric,49,9;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,10,F#,A#-C#-F,p2,C,absolute,66,10;A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m,True
+fixed_construction,16,10,F#,A#-C#-F,p2,C,roman,66,10;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,10,F#,A#-C#-F,p2,C,coordinates,50,10;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,10,F#,A#-C#-F,p2,C,numeric,50,10;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,10,F#,A#-C#-F,p2,V,absolute,130,10;A#m{p2} A#m{p2} A#m{p2} A#m{p2} A#m{p2} A#m{p2} A#m{p2} A#m{p2} A#m{p2} A#m{p2} A#m{p2} A#m{p2} A#m{p2} A#m{p2} A#m{p2} A#m{p2},True
+fixed_construction,16,10,F#,A#-C#-F,p2,V,roman,130,10;iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,16,10,F#,A#-C#-F,p2,V,coordinates,50,10;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,10,F#,A#-C#-F,p2,V,numeric,50,10;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,10,F#,A#-C#-F,p2,S,absolute,70,10[p2];A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m A#m,True
+fixed_construction,16,10,F#,A#-C#-F,p2,S,roman,70,10[p2];iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,10,F#,A#-C#-F,p2,S,coordinates,50,10;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,10,F#,A#-C#-F,p2,S,numeric,50,10;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,11,G,B-D-F#,p2,C,absolute,50,11;Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm,True
+fixed_construction,16,11,G,B-D-F#,p2,C,roman,66,11;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,11,G,B-D-F#,p2,C,coordinates,50,11;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,11,G,B-D-F#,p2,C,numeric,50,11;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,11,G,B-D-F#,p2,V,absolute,114,11;Bm{p2} Bm{p2} Bm{p2} Bm{p2} Bm{p2} Bm{p2} Bm{p2} Bm{p2} Bm{p2} Bm{p2} Bm{p2} Bm{p2} Bm{p2} Bm{p2} Bm{p2} Bm{p2},True
+fixed_construction,16,11,G,B-D-F#,p2,V,roman,130,11;iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,16,11,G,B-D-F#,p2,V,coordinates,50,11;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,11,G,B-D-F#,p2,V,numeric,50,11;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,11,G,B-D-F#,p2,S,absolute,54,11[p2];Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm Bm,True
+fixed_construction,16,11,G,B-D-F#,p2,S,roman,70,11[p2];iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,11,G,B-D-F#,p2,S,coordinates,50,11;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,11,G,B-D-F#,p2,S,numeric,50,11;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,12,G#,C-D#-G,p2,C,absolute,50,12;Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm,True
+fixed_construction,16,12,G#,C-D#-G,p2,C,roman,66,12;iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,12,G#,C-D#-G,p2,C,coordinates,50,12;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,12,G#,C-D#-G,p2,C,numeric,50,12;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,12,G#,C-D#-G,p2,V,absolute,114,12;Cm{p2} Cm{p2} Cm{p2} Cm{p2} Cm{p2} Cm{p2} Cm{p2} Cm{p2} Cm{p2} Cm{p2} Cm{p2} Cm{p2} Cm{p2} Cm{p2} Cm{p2} Cm{p2},True
+fixed_construction,16,12,G#,C-D#-G,p2,V,roman,130,12;iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2} iii{p2},True
+fixed_construction,16,12,G#,C-D#-G,p2,V,coordinates,50,12;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,12,G#,C-D#-G,p2,V,numeric,50,12;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True
+fixed_construction,16,12,G#,C-D#-G,p2,S,absolute,54,12[p2];Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm Cm,True
+fixed_construction,16,12,G#,C-D#-G,p2,S,roman,70,12[p2];iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii iii,True
+fixed_construction,16,12,G#,C-D#-G,p2,S,coordinates,50,12;p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2 p2,True
+fixed_construction,16,12,G#,C-D#-G,p2,S,numeric,50,12;32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32,True

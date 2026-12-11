@@ -1,0 +1,184 @@
+{
+  "version": "0.29",
+  "scope": "Two operations x 12 collection frames; 1/4/16 repeated chord events per frame",
+  "tasks": {
+    "C": "Sounding notes + one shared collection declaration; optional shared modal home",
+    "V": "C plus declared current measuring origin, measurement type, ordered offsets",
+    "S": "V, but absolute/Roman may move identical construction metadata to one shared passage header"
+  },
+  "systems": {
+    "absolute": "root + minor quality; plus view annotation for V",
+    "roman": "lowercase minor Roman root degree relative to the Ionian-reference collection, # preceding degree for oceans; plus view for V",
+    "coordinates": "user-defined [idpyxan]2 regular chord; NEW explicitly marked ~37 chromatic fallback for other frames",
+    "numeric": "optimized numeric relative start + stack count; same new fallback strategy"
+  },
+  "rows_verified": 864,
+  "independent_modal_home_checks": 2016,
+  "total_characters": {
+    "fixed_stars": {
+      "1": {
+        "C": {
+          "absolute": 51,
+          "roman": 54,
+          "coordinates": 74,
+          "numeric": 80
+        },
+        "V": {
+          "absolute": 122,
+          "roman": 125,
+          "coordinates": 74,
+          "numeric": 80
+        },
+        "S": {
+          "absolute": 122,
+          "roman": 125,
+          "coordinates": 74,
+          "numeric": 80
+        }
+      },
+      "4": {
+        "C": {
+          "absolute": 159,
+          "roman": 171,
+          "coordinates": 251,
+          "numeric": 275
+        },
+        "V": {
+          "absolute": 443,
+          "roman": 455,
+          "coordinates": 251,
+          "numeric": 275
+        },
+        "S": {
+          "absolute": 230,
+          "roman": 242,
+          "coordinates": 251,
+          "numeric": 275
+        }
+      },
+      "16": {
+        "C": {
+          "absolute": 591,
+          "roman": 639,
+          "coordinates": 959,
+          "numeric": 1055
+        },
+        "V": {
+          "absolute": 1727,
+          "roman": 1775,
+          "coordinates": 959,
+          "numeric": 1055
+        },
+        "S": {
+          "absolute": 662,
+          "roman": 710,
+          "coordinates": 959,
+          "numeric": 1055
+        }
+      }
+    },
+    "fixed_construction": {
+      "1": {
+        "C": {
+          "absolute": 56,
+          "roman": 63,
+          "coordinates": 51,
+          "numeric": 51
+        },
+        "V": {
+          "absolute": 104,
+          "roman": 111,
+          "coordinates": 51,
+          "numeric": 51
+        },
+        "S": {
+          "absolute": 104,
+          "roman": 111,
+          "coordinates": 51,
+          "numeric": 51
+        }
+      },
+      "4": {
+        "C": {
+          "absolute": 179,
+          "roman": 207,
+          "coordinates": 159,
+          "numeric": 159
+        },
+        "V": {
+          "absolute": 371,
+          "roman": 399,
+          "coordinates": 159,
+          "numeric": 159
+        },
+        "S": {
+          "absolute": 227,
+          "roman": 255,
+          "coordinates": 159,
+          "numeric": 159
+        }
+      },
+      "16": {
+        "C": {
+          "absolute": 671,
+          "roman": 783,
+          "coordinates": 591,
+          "numeric": 591
+        },
+        "V": {
+          "absolute": 1439,
+          "roman": 1551,
+          "coordinates": 591,
+          "numeric": 591
+        },
+        "S": {
+          "absolute": 719,
+          "roman": 831,
+          "coordinates": 591,
+          "numeric": 591
+        }
+      }
+    }
+  },
+  "fixed_stars_plain_stack_frames": [
+    4,
+    6,
+    11
+  ],
+  "fixed_stars_chromatic_fallback_frames": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8,
+    9,
+    10,
+    12
+  ],
+  "transposed_view_labels": [
+    "p2",
+    "p2",
+    "p2",
+    "p2",
+    "p2",
+    "p2",
+    "p2",
+    "p2",
+    "p2",
+    "p2",
+    "p2",
+    "p2"
+  ],
+  "limitations": [
+    "These are two synthetic minor-triad demonstrations, not representative repertoire.",
+    "Frame cost is charged once PER passage for ALL four systems. When frame changes, all systems re-declare it.",
+    "The fallbacks marked ~37 and @...~37 are NEW benchmark conventions, NOT verified original chord shorthand.",
+    "Roman labels are a partial, explicitly limited comparator; full historical Roman syntax may differ.",
+    "Chosen viewpoints are analysis metadata; not authorial or psychological perspectives inferred from pitches.",
+    "V costs include required source instructions; conventional baselines can share such annotations in S.",
+    "Modal home changes do not change notes and are optional shared metadata, not chord roots.",
+    "Only pitch classes, not exact register/voicing, timing, spelling or enharmonic semantics, are tested.",
+    "Lean theorem source must be compiled on GitHub; Python tests do not constitute Lean verification."
+  ]
+}
