@@ -35,3 +35,6 @@ import MusicalCoordinates.ChordGrammar
 import MusicalCoordinates.LegacyCodeReview
 
 import MusicalCoordinates.LegacySurfaceGrammar
+
+-- v0.26: evidence-tagged chord semantics and template noninjectivity
+import MusicalCoordinates.SemanticRuleBridge

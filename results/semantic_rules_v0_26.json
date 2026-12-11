@@ -1,0 +1,232 @@
+{
+  "research_version": "0.26",
+  "boundary": "finite evidence-tagged semantic examples; not full historical codebook",
+  "source_supported_spellings": 5,
+  "confirmed_examples": 1,
+  "documented_blueprint_examples": 2,
+  "experimental_blueprint_examples": 2,
+  "unresolved_spellings": 11,
+  "frame_contexts": 84,
+  "label_context_checks": 1344,
+  "typed_mc23_roundtrips": 420,
+  "examples": [
+    {
+      "raw": "62",
+      "status": "confirmed_example",
+      "source_template_points": [
+        "La",
+        "Do",
+        "Mi"
+      ],
+      "sounding_location_names_in_C": [
+        "La",
+        "Do",
+        "Mi"
+      ],
+      "pitch_classes_C": [
+        9,
+        0,
+        4
+      ],
+      "typed_packet_available": true,
+      "rule_evidence": "Musical_Coordinates_Five_Minute_Demonstration.pptx, chord construction example"
+    },
+    {
+      "raw": "63",
+      "status": "documented_blueprint",
+      "source_template_points": [
+        "La",
+        "Do",
+        "Mi",
+        "Sol"
+      ],
+      "sounding_location_names_in_C": [
+        "La",
+        "Do",
+        "Mi",
+        "Sol"
+      ],
+      "pitch_classes_C": [
+        9,
+        0,
+        4,
+        7
+      ],
+      "typed_packet_available": true,
+      "rule_evidence": "Musical_Coordinates_Lean_Project_Blueprint.md §3 (2026-12-07); documented research grammar, not a fresh author ratification"
+    },
+    {
+      "raw": "53",
+      "status": "documented_blueprint",
+      "source_template_points": [
+        "Sol",
+        "Ti",
+        "Re",
+        "Fa"
+      ],
+      "sounding_location_names_in_C": [
+        "Sol",
+        "Ti",
+        "Re",
+        "Fa"
+      ],
+      "pitch_classes_C": [
+        7,
+        11,
+        2,
+        5
+      ],
+      "typed_packet_available": true,
+      "rule_evidence": "Musical_Coordinates_Lean_Project_Blueprint.md §3 (2026-12-07); documented research grammar, not a fresh author ratification"
+    },
+    {
+      "raw": "6/12",
+      "status": "experimental_blueprint",
+      "source_template_points": [
+        "Do",
+        "Mi",
+        "Sol"
+      ],
+      "sounding_location_names_in_C": [
+        "La",
+        "De",
+        "Mi"
+      ],
+      "pitch_classes_C": [
+        9,
+        1,
+        4
+      ],
+      "typed_packet_available": true,
+      "rule_evidence": "Musical_Coordinates_Lean_Project_Blueprint.md §3 (2026-12-07); documented research grammar, not a fresh author ratification"
+    },
+    {
+      "raw": "6/42",
+      "status": "experimental_blueprint",
+      "source_template_points": [
+        "Fa",
+        "La",
+        "Do"
+      ],
+      "sounding_location_names_in_C": [
+        "La",
+        "De",
+        "Mi"
+      ],
+      "pitch_classes_C": [
+        9,
+        1,
+        4
+      ],
+      "typed_packet_available": true,
+      "rule_evidence": "Musical_Coordinates_Lean_Project_Blueprint.md §3 (2026-12-07); documented research grammar, not a fresh author ratification"
+    },
+    {
+      "raw": "y034",
+      "status": "unresolved",
+      "source_template_points": null,
+      "sounding_location_names_in_C": null,
+      "pitch_classes_C": null,
+      "typed_packet_available": false,
+      "rule_evidence": null
+    },
+    {
+      "raw": "a#/y034",
+      "status": "unresolved",
+      "source_template_points": null,
+      "sounding_location_names_in_C": null,
+      "pitch_classes_C": null,
+      "typed_packet_available": false,
+      "rule_evidence": null
+    },
+    {
+      "raw": "v034",
+      "status": "unresolved",
+      "source_template_points": null,
+      "sounding_location_names_in_C": null,
+      "pitch_classes_C": null,
+      "typed_packet_available": false,
+      "rule_evidence": null
+    },
+    {
+      "raw": "i/v034",
+      "status": "unresolved",
+      "source_template_points": null,
+      "sounding_location_names_in_C": null,
+      "pitch_classes_C": null,
+      "typed_packet_available": false,
+      "rule_evidence": null
+    },
+    {
+      "raw": "i/y034",
+      "status": "unresolved",
+      "source_template_points": null,
+      "sounding_location_names_in_C": null,
+      "pitch_classes_C": null,
+      "typed_packet_available": false,
+      "rule_evidence": null
+    },
+    {
+      "raw": "4:4034",
+      "status": "unresolved",
+      "source_template_points": null,
+      "sounding_location_names_in_C": null,
+      "pitch_classes_C": null,
+      "typed_packet_available": false,
+      "rule_evidence": null
+    },
+    {
+      "raw": "i034",
+      "status": "unresolved",
+      "source_template_points": null,
+      "sounding_location_names_in_C": null,
+      "pitch_classes_C": null,
+      "typed_packet_available": false,
+      "rule_evidence": null
+    },
+    {
+      "raw": "621",
+      "status": "unresolved",
+      "source_template_points": null,
+      "sounding_location_names_in_C": null,
+      "pitch_classes_C": null,
+      "typed_packet_available": false,
+      "rule_evidence": null
+    },
+    {
+      "raw": "622.",
+      "status": "unresolved",
+      "source_template_points": null,
+      "sounding_location_names_in_C": null,
+      "pitch_classes_C": null,
+      "typed_packet_available": false,
+      "rule_evidence": null
+    },
+    {
+      "raw": "6-2",
+      "status": "unresolved",
+      "source_template_points": null,
+      "sounding_location_names_in_C": null,
+      "pitch_classes_C": null,
+      "typed_packet_available": false,
+      "rule_evidence": null
+    },
+    {
+      "raw": "6.035",
+      "status": "unresolved",
+      "source_template_points": null,
+      "sounding_location_names_in_C": null,
+      "pitch_classes_C": null,
+      "typed_packet_available": false,
+      "rule_evidence": null
+    }
+  ],
+  "caution": [
+    "A documented earlier prototype grammar is not necessarily author-ratified final shorthand.",
+    "Slash is only decoded in the two explicitly documented experimental source-template labels; no general slash rule is assumed.",
+    "The string 034, the letters y/v/i, the sharp in a#, and the numeric prefix 4:4034 remain unresolved.",
+    "The same pitch classes can arise from different construction perspectives, so pitch-only notation loses authored intent.",
+    "No bass, precise voicing, octave, duration, or note identity is inferred from shorthand.",
+    "Lean defines selected finite meanings, not the Python transport implementation."
+  ]
+}
