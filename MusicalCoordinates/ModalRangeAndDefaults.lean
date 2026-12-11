@@ -174,7 +174,6 @@ theorem endpoint_7_jumps_repeats_start (root : Point) :
     endpointAfter root (7 : Point) = endpointAfter root (0 : Point) := by
   have h : (7 : Point) = 0 := by decide
   simp only [h]
-  rfl
 
 end V31
 end MusicalCoordinates
