@@ -108,7 +108,7 @@ def materializedRelativeLabels (home : Home) : List Address :=
 
 theorem materialized_label_table_size (home : Home) :
     (materializedRelativeLabels home).length = 12 := by
-  decide
+  simp [materializedRelativeLabels, allAddresses]
 
 /-- A changed home relabels each chromatic address in the eager scheme. -/
 theorem every_relative_label_changes :
