@@ -70,8 +70,6 @@ def reviewAndRestore (chord : V23.FullChordEvent) : V23.FullChordEvent :=
 theorem reviewAndRestore_eq (chord : V23.FullChordEvent) :
     reviewAndRestore chord = chord := by
   simp only [reviewAndRestore, optional_label_roundtrip]
-  cases chord
-  rfl
 
 theorem review_preserves_registered_notes (chord : V23.FullChordEvent) :
     (reviewAndRestore chord).registeredNotes = chord.registeredNotes := by
