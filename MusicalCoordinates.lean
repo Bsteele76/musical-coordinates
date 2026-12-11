@@ -68,3 +68,6 @@ import MusicalCoordinates.MinimumChordEncoding
 
 -- v0.37: compound continental distances, chromatic and registered voices
 import MusicalCoordinates.ChromaticRegisteredConstruction
+
+-- v0.38: rule-complexity and reference-frame invariants
+import MusicalCoordinates.RuleComplexity

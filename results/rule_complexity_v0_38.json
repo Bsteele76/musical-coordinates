@@ -1,0 +1,152 @@
+{
+  "contexts": 84,
+  "chords_per_context": 14,
+  "events_per_profile": 1176,
+  "roundtrips": 8232,
+  "shared_header_and_separator_characters": 1449,
+  "transposition_opportunities_per_profile": 12936,
+  "home_change_opportunities_per_profile": 7056,
+  "profiles": {
+    "coordinate": {
+      "token_characters": 1764,
+      "total_characters": 3213,
+      "triad_characters": 588,
+      "seventh_characters": 1176,
+      "transposition_token_changes": 0,
+      "home_token_changes": 0
+    },
+    "fixed_numeric": {
+      "token_characters": 1764,
+      "total_characters": 3213,
+      "triad_characters": 588,
+      "seventh_characters": 1176,
+      "transposition_token_changes": 0,
+      "home_token_changes": 0
+    },
+    "home_numeric": {
+      "token_characters": 1764,
+      "total_characters": 3213,
+      "triad_characters": 588,
+      "seventh_characters": 1176,
+      "transposition_token_changes": 0,
+      "home_token_changes": 7056
+    },
+    "absolute_symbol": {
+      "token_characters": 3766,
+      "total_characters": 5215,
+      "triad_characters": 1337,
+      "seventh_characters": 2429,
+      "transposition_token_changes": 12936,
+      "home_token_changes": 0
+    },
+    "home_roman": {
+      "token_characters": 3696,
+      "total_characters": 5145,
+      "triad_characters": 1260,
+      "seventh_characters": 2436,
+      "transposition_token_changes": 0,
+      "home_token_changes": 7056
+    },
+    "fixed_roman": {
+      "token_characters": 3696,
+      "total_characters": 5145,
+      "triad_characters": 1260,
+      "seventh_characters": 2436,
+      "transposition_token_changes": 0,
+      "home_token_changes": 0
+    },
+    "absolute_stack": {
+      "token_characters": 2254,
+      "total_characters": 3703,
+      "triad_characters": 833,
+      "seventh_characters": 1421,
+      "transposition_token_changes": 12936,
+      "home_token_changes": 0
+    }
+  },
+  "absolute_context_census": {
+    "unique_tokens": 84,
+    "tokens_by_compatible_collection_count": {
+      "1": 36,
+      "2": 12,
+      "3": 36
+    },
+    "examples": {
+      "G": {
+        "collections": [
+          4,
+          6,
+          11
+        ],
+        "homes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "compatible_contexts": 21
+      },
+      "G7": {
+        "collections": [
+          4
+        ],
+        "homes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "compatible_contexts": 7
+      },
+      "Am": {
+        "collections": [
+          4,
+          9,
+          11
+        ],
+        "homes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "compatible_contexts": 21
+      },
+      "Bm7b5": {
+        "collections": [
+          4
+        ],
+        "homes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "compatible_contexts": 7
+      }
+    }
+  },
+  "quality_template_inventory": {
+    "triad_rows": 3,
+    "seventh_rows": 4,
+    "nonzero_interval_entries": 18,
+    "root_family_assignments": 14
+  },
+  "regular_stack_inventory": {
+    "stack_operation_schemas": 1,
+    "family_jump_parameters": 2,
+    "shared_landscape_entries": 7
+  }
+}
