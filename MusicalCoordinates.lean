@@ -29,3 +29,5 @@ import MusicalCoordinates.PublishedPolyphony
 import MusicalCoordinates.IndependentScores
 
 import MusicalCoordinates.AddressWorkloads
+
+import MusicalCoordinates.ChordGrammar
