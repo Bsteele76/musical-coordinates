@@ -27,3 +27,5 @@ import MusicalCoordinates.LongFormBenchmarks
 import MusicalCoordinates.PublishedPolyphony
 
 import MusicalCoordinates.IndependentScores
+
+import MusicalCoordinates.AddressWorkloads

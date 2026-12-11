@@ -1,0 +1,177 @@
+{
+  "research_version": "0.22",
+  "source_work_count": 3,
+  "source_modeled_events": 254,
+  "source_provenance": "Exactly the same three manually normalized score fixtures as v0.21, not three new works.",
+  "chromatic_vocabulary": [
+    "Do",
+    "De",
+    "Re",
+    "Ri",
+    "Mi",
+    "Fa",
+    "Fo",
+    "Sol",
+    "Sa",
+    "La",
+    "Li",
+    "Ti"
+  ],
+  "ocean_offsets": [
+    1,
+    3,
+    6,
+    8,
+    10
+  ],
+  "per_work_original": {
+    "bwv269_four_part_full": {
+      "events": 223,
+      "voices": 4,
+      "ocean_events": 1,
+      "home_changes": 0,
+      "frame_loads": 1,
+      "both_labels_modular_conversions_permanent_native": 223,
+      "both_labels_modular_conversions_relative_native": 223,
+      "both_labels_modular_conversions_shared_optimized": 223,
+      "eager_relative_precomputations": 12,
+      "eager_relative_writes": 12,
+      "eager_relative_table_reads": 223
+    },
+    "bwv510_two_staff_excerpt": {
+      "events": 15,
+      "voices": 2,
+      "ocean_events": 0,
+      "home_changes": 0,
+      "frame_loads": 1,
+      "both_labels_modular_conversions_permanent_native": 15,
+      "both_labels_modular_conversions_relative_native": 15,
+      "both_labels_modular_conversions_shared_optimized": 15,
+      "eager_relative_precomputations": 12,
+      "eager_relative_writes": 12,
+      "eager_relative_table_reads": 15
+    },
+    "bwv347_four_part_excerpt": {
+      "events": 16,
+      "voices": 4,
+      "ocean_events": 0,
+      "home_changes": 0,
+      "frame_loads": 1,
+      "both_labels_modular_conversions_permanent_native": 16,
+      "both_labels_modular_conversions_relative_native": 16,
+      "both_labels_modular_conversions_shared_optimized": 16,
+      "eager_relative_precomputations": 12,
+      "eager_relative_writes": 12,
+      "eager_relative_table_reads": 16
+    }
+  },
+  "per_work_analyst_modal_pivots": {
+    "bwv269_four_part_full": {
+      "events": 223,
+      "voices": 4,
+      "ocean_events": 1,
+      "home_changes": 56,
+      "frame_loads": 57,
+      "both_labels_modular_conversions_permanent_native": 223,
+      "both_labels_modular_conversions_relative_native": 223,
+      "both_labels_modular_conversions_shared_optimized": 223,
+      "eager_relative_precomputations": 684,
+      "eager_relative_writes": 684,
+      "eager_relative_table_reads": 223
+    },
+    "bwv510_two_staff_excerpt": {
+      "events": 15,
+      "voices": 2,
+      "ocean_events": 0,
+      "home_changes": 7,
+      "frame_loads": 8,
+      "both_labels_modular_conversions_permanent_native": 15,
+      "both_labels_modular_conversions_relative_native": 15,
+      "both_labels_modular_conversions_shared_optimized": 15,
+      "eager_relative_precomputations": 96,
+      "eager_relative_writes": 96,
+      "eager_relative_table_reads": 15
+    },
+    "bwv347_four_part_excerpt": {
+      "events": 16,
+      "voices": 4,
+      "ocean_events": 0,
+      "home_changes": 3,
+      "frame_loads": 4,
+      "both_labels_modular_conversions_permanent_native": 16,
+      "both_labels_modular_conversions_relative_native": 16,
+      "both_labels_modular_conversions_shared_optimized": 16,
+      "eager_relative_precomputations": 48,
+      "eager_relative_writes": 48,
+      "eager_relative_table_reads": 16
+    }
+  },
+  "synthetic_42_transition_query_loads": [
+    {
+      "ordered_distinct_modal_transitions": 42,
+      "queries_per_transition": 1,
+      "total_label_queries": 42,
+      "lazy_relative_modular_conversions": 42,
+      "eager_relative_precomputations": 504,
+      "eager_relative_table_writes": 504,
+      "eager_relative_table_reads": 42,
+      "comment": "Counts are primitive operations, not byte counts or runtime benchmarks."
+    },
+    {
+      "ordered_distinct_modal_transitions": 42,
+      "queries_per_transition": 4,
+      "total_label_queries": 168,
+      "lazy_relative_modular_conversions": 168,
+      "eager_relative_precomputations": 504,
+      "eager_relative_table_writes": 504,
+      "eager_relative_table_reads": 168,
+      "comment": "Counts are primitive operations, not byte counts or runtime benchmarks."
+    },
+    {
+      "ordered_distinct_modal_transitions": 42,
+      "queries_per_transition": 12,
+      "total_label_queries": 504,
+      "lazy_relative_modular_conversions": 504,
+      "eager_relative_precomputations": 504,
+      "eager_relative_table_writes": 504,
+      "eager_relative_table_reads": 504,
+      "comment": "Counts are primitive operations, not byte counts or runtime benchmarks."
+    },
+    {
+      "ordered_distinct_modal_transitions": 42,
+      "queries_per_transition": 24,
+      "total_label_queries": 1008,
+      "lazy_relative_modular_conversions": 1008,
+      "eager_relative_precomputations": 504,
+      "eager_relative_table_writes": 504,
+      "eager_relative_table_reads": 1008,
+      "comment": "Counts are primitive operations, not byte counts or runtime benchmarks."
+    }
+  ],
+  "total_ocean_events": 1,
+  "fixed_point_quality_lookup": {
+    "permanent_native_shared_map_lookups_per_continent_query": 1,
+    "optimized_conventional_shared_map_lookups_per_continent_query": 1,
+    "ocean_quality": "undefined unless an explicit construction/quality convention is supplied"
+  },
+  "fair_cost_symmetry": {
+    "show_both_label_types_native_permanent_modular_conversions_per_event": 1,
+    "show_both_label_types_native_relative_modular_conversions_per_event": 1,
+    "relative_only_native_relative": 0,
+    "relative_only_native_permanent": 1,
+    "permanent_only_native_permanent": 0,
+    "permanent_only_native_relative": 1,
+    "optimized_shared_stable_backing_map_can_tie_permanent": true
+  },
+  "qualifications": [
+    "The operation counts are for precisely specified algorithms, not universal runtimes or learning costs.",
+    "Original three works have no authored modal-home pivots in these model fixtures; stress pivots are invented for this experiment.",
+    "A 12-position chromatic offset is not a complete traditional notation with enharmonic spelling.",
+    "The triad dictionary is meaningful only on seven diatonic continent addresses; ocean entries remain undefined.",
+    "A materialized table trades additional precomputations and writes for cheaper per-query lookup.",
+    "Optimized conventional notation may use the same seven-point or twelve-position dictionary, removing a unique advantage.",
+    "No note-by-note independent score transcription audit or human-learning experiment has been performed.",
+    "These tests preserve modeled note events and frame properties, not all notation, articulations, or audio.",
+    "Lean proof candidates require compilation in GitHub Actions before being called verified."
+  ]
+}
