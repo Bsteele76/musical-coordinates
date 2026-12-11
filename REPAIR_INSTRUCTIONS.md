@@ -1,20 +1,14 @@
-# v0.24 Lean proof repair
+# v0.25 Lean repair — character roundtrip
 
-GitHub reported `MusicalCoordinates/LegacyCodeReview.lean:73:2: no goals to be solved`.
+GitHub reported `LegacySurfaceGrammar.lean:47:45: unsolved goals` for `unlex_lexChars`. The original one-line `simp` did not discharge the list-map reconstruction goal. The replacement proves the same statement by structural induction over the source list and reuses the induction hypothesis. No theorem statements or musical models were changed.
 
-The preceding `simp only [reviewAndRestore, optional_label_roundtrip]` already proves
-`reviewAndRestore_eq`, so the subsequent `cases chord` and `rfl` are redundant.
-This package **only removes those two tactic lines**. No theorem statement,
-mathematical model, benchmark, website file, or other module is changed.
-The unused `home` variable warning at a later line is nonfatal.
+## Install using GitHub Desktop
+1. Download and extract this ZIP.
+2. In GitHub Desktop choose `musical-coordinates` → Repository → Show in Explorer.
+3. Copy `MusicalCoordinates/LegacySurfaceGrammar.lean` from the extracted ZIP into the repo's `MusicalCoordinates` folder, replacing the existing file.
+4. GitHub Desktop should show **one modified Lean file**. Leave `.git` untouched.
+5. Commit summary: `Fix v0.25 Lean character roundtrip by induction`
+6. Commit to main and Push origin. Check GitHub Actions.
 
-## GitHub Desktop
-1. Download ZIP and Extract All.
-2. In GitHub Desktop select your `musical-coordinates` repository; Repository > Show in Explorer.
-3. Copy the ZIP's `MusicalCoordinates/LegacyCodeReview.lean` into your repository's `MusicalCoordinates` folder and replace the existing file.
-4. Verify GitHub Desktop shows exactly **one changed file**.
-5. Commit summary: `Fix v0.24 Lean proof with redundant tactics`
-6. Commit to main and Push origin. Check GitHub Actions (Lean/Python workflow).
-
-Lean is not installed in the preparation environment, so this patch is **not
-formally verified locally**. GitHub Actions will verify compilation.
+## Verification scope
+The patch was checked to touch only the proof body, and ZIP integrity was tested locally. Lean is not installed in this runtime, so the theorem has not yet been compiled here. The next GitHub Actions build will confirm whether compilation succeeds. The separate `home` unused-variable warning in an older module is unrelated and nonfatal.

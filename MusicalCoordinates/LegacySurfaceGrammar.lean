@@ -45,7 +45,11 @@ def unlexChars (tokens : List ClassifiedChar) : List Char :=
 /-- Every character, even punctuation, round-trips without normalization. -/
 theorem unlex_lexChars (source : List Char) :
     unlexChars (lexChars source) = source := by
-  simp [unlexChars, lexChars]
+  induction source with
+  | nil => rfl
+  | cons c rest ih =>
+      change c :: unlexChars (lexChars rest) = c :: rest
+      exact congrArg (List.cons c) ih
 
 /-- The classified representation does not collapse different spellings. -/
 theorem lexChars_injective : Function.Injective lexChars := by
