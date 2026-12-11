@@ -39,8 +39,16 @@ def directedStack (root : Point) (direction : Direction) (jumps : Nat) : List Po
 /-- The established clockwise v0.31 construction has NOT changed. -/
 theorem clockwise_agrees_with_v31 (root : Point) (jumps : Nat) :
     directedStack root .clockwise jumps = regularStack root jumps := by
+  have singletonFlatMap (xs : List Nat) :
+      xs.flatMap (fun a => [(a : Point)]) =
+        xs.map (fun a => (a : Point)) := by
+    induction xs with
+    | nil => rfl
+    | cons a xs ih =>
+        simp [ih]
   simp [directedStack, atJump, atDistance,
-    V31.regularStack, V31.endpointAfter, mul_comm]
+    V31.regularStack, V31.endpointAfter, mul_comm,
+    singletonFlatMap, List.map_map]
 /-- The counterclockwise point arithmetic is exactly the inverted sign. -/
 theorem counterclockwise_location (root d : Point) :
     atDistance root .counterclockwise d = root - d := by
