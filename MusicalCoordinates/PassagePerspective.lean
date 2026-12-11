@@ -39,9 +39,6 @@ def reframeSection (s : PassageSection) (newCollection : PitchClass) : PassageSe
 theorem reframe_section_preserves_pitches (s : PassageSection)
     (newCollection : PitchClass) :
     soundSection (reframeSection s newCollection) = soundSection s := by
-  change decodeSequence newCollection
-      (reframeNotes s.collection newCollection s.addresses) =
-    decodeSequence s.collection s.addresses
   exact reframe_preserves_all_notes s.collection newCollection s.addresses
 
 /-- Active transposition keeps each stored relative address unchanged. -/
@@ -51,8 +48,6 @@ def transposeSection (s : PassageSection) (t : PitchClass) : PassageSection :=
 theorem transpose_section_moves_pitches (s : PassageSection) (t : PitchClass) :
     soundSection (transposeSection s t) =
       (soundSection s).map (fun p => p + t) := by
-  change decodeSequence (s.collection + t) s.addresses =
-    (decodeSequence s.collection s.addresses).map (fun p => p + t)
   exact transposition_moves_all_notes s.collection t s.addresses
 
 /-- The modal home is NOT a transposition and is not a chord root. -/
@@ -67,47 +62,39 @@ def soundPassage (passage : Passage) : List (List PitchClass) :=
   passage.map soundSection
 
 def reframePassage (passage : Passage) (newCollection : PitchClass) : Passage :=
-  passage.map (fun section => reframeSection section newCollection)
+  passage.map (fun sec => reframeSection sec newCollection)
 
 def transposePassage (passage : Passage) (t : PitchClass) : Passage :=
-  passage.map (fun section => transposeSection section t)
+  passage.map (fun sec => transposeSection sec t)
 
 /-- Passive reframing preserves ordered sound across a multi-section passage. -/
 theorem reframe_passage_preserves_pitches (passage : Passage)
     (newCollection : PitchClass) :
     soundPassage (reframePassage passage newCollection) =
       soundPassage passage := by
-  have pointwise :
-      (fun s : PassageSection => soundSection (reframeSection s newCollection)) =
-      (fun s : PassageSection => soundSection s) := by
-    funext s
-    exact reframe_section_preserves_pitches s newCollection
-  calc
-    soundPassage (reframePassage passage newCollection)
-        = passage.map (fun s => soundSection (reframeSection s newCollection)) := by
-            simp only [soundPassage, reframePassage, List.map_map, Function.comp_def]
-    _ = passage.map soundSection :=
-          congrArg (fun f : PassageSection → List PitchClass => passage.map f) pointwise
-    _ = soundPassage passage := rfl
+  induction passage with
+  | nil => rfl
+  | cons sec rest ih =>
+      change soundSection (reframeSection sec newCollection) ::
+        soundPassage (reframePassage rest newCollection) =
+          soundSection sec :: soundPassage rest
+      rw [reframe_section_preserves_pitches]
+      exact congrArg (List.cons (soundSection sec)) ih
 
 /-- Transpose each section without rewriting the stored local addresses. -/
 theorem transpose_passage_moves_pitches (passage : Passage)
     (t : PitchClass) :
     soundPassage (transposePassage passage t) =
       (soundPassage passage).map (fun notes => notes.map (fun p => p + t)) := by
-  have pointwise :
-      (fun s : PassageSection => soundSection (transposeSection s t)) =
-      (fun s : PassageSection => (soundSection s).map (fun p => p + t)) := by
-    funext s
-    exact transpose_section_moves_pitches s t
-  calc
-    soundPassage (transposePassage passage t)
-        = passage.map (fun s => soundSection (transposeSection s t)) := by
-            simp only [soundPassage, transposePassage, List.map_map, Function.comp_def]
-    _ = passage.map (fun s => (soundSection s).map (fun p => p + t)) :=
-          congrArg (fun f : PassageSection → List PitchClass => passage.map f) pointwise
-    _ = (soundPassage passage).map (fun notes => notes.map (fun p => p + t)) := by
-          simp only [soundPassage, List.map_map, Function.comp_def]
+  induction passage with
+  | nil => rfl
+  | cons sec rest ih =>
+      change soundSection (transposeSection sec t) ::
+        soundPassage (transposePassage rest t) =
+          (soundSection sec).map (fun p => p + t) ::
+            (soundPassage rest).map (fun notes => notes.map (fun p => p + t))
+      rw [transpose_section_moves_pitches]
+      exact congrArg (List.cons ((soundSection sec).map (fun p => p + t))) ih
 
 /-- Applying active motion after a passive reframe preserves the source
 music up to the chosen transposition. -/

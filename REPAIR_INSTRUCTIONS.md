@@ -1,26 +1,31 @@
-# v0.31 — Passage congruence proof repair (revision 3)
+# Musical Coordinates v0.31 — Lean reserved-keyword repair
 
-The GitHub screenshot for the preceding repair reported two unfinished proof goals
-in `MusicalCoordinates/PassagePerspective.lean` around lines 80–87 and later
-`Invalid name after end` messages.
+## Root cause
 
-This update replaces ONLY the two passage-level theorems
-`reframe_passage_preserves_pitches` and `transpose_passage_moves_pitches`
-with explicit pointwise function equality (`funext`) lifted to a passage
-using `congrArg` on `List.map`. It does not alter either theorem statement,
-other definitions, musical rules, or benchmark data.
+The v0.30 `PassagePerspective.lean` code used `section` as a lambda binder and an induction-case variable. In Lean 4, `section` is a reserved command keyword. The parser lost track of the surrounding declarations, leading to `unexpected token ')'`, secondary unsolved goals, and `invalid name after end` errors. Earlier repairs did not eliminate this root cause.
 
-## Install
-1. Extract this ZIP.
-2. In GitHub Desktop choose Repository > Show in Explorer.
-3. Copy `MusicalCoordinates/PassagePerspective.lean` to your repository's
-   `MusicalCoordinates` folder. Replace that one file; do not touch `.git`.
-4. Commit as `Repair v0.31 passage proofs using function congruence`,
-   then Push origin.
-5. Open the newest Lean 4 proofs and Python cross-checks run in GitHub Actions.
+## What changed
+
+- Restored the compact v0.30 passage implementation and section-level theorem statements.
+- Renamed every code-level `section` binder in this file to `sec`.
+- Proved the passage-level reframing and transposition results using `List.cons` induction, `rw`, and `congrArg`, following the pattern already present in the verified `DualTransformations.lean` module.
+- Left mathematical theorem statements and the musical model unchanged.
+- Did not modify `ModalRangeAndDefaults.lean`, other modules, Python, benchmarks, or the site.
+
+## Install using GitHub Desktop
+
+1. Download and extract the ZIP.
+2. In GitHub Desktop use Repository → Show in Explorer.
+3. Copy `MusicalCoordinates/PassagePerspective.lean` from the extracted ZIP into your repo's `MusicalCoordinates` directory and replace the existing file.
+4. Make sure GitHub Desktop shows ONE modified file.
+5. Commit: `Fix Lean reserved section identifiers in passage proofs`
+6. Push origin, then inspect GitHub Actions → Lean 4 proofs and Python finite cross-checks.
 
 ## Verification
-- The package is a one-Lean-file repair.
-- No local Lean executable or mathlib installation is available in the build
-  environment, so Lean has NOT been compiled. The GitHub run is decisive.
-- If the workflow fails, use the first error with its exact file and line.
+
+- Local Python historical regression suite: 537 passed, 1 intentional skip, 0 failures.
+- Static source checks: all `section` binders removed; namespace endings balanced; no `sorry`/`admit`; proof statements unchanged from original v0.30 version.
+- ZIP CRC/integrity: checked.
+- Lean compile: **not available locally**. This is a source-level repair proposal; GitHub CI is the formal verification gate.
+
+If CI still fails, inspect the FIRST compiler `error:` entry (before final build summary), not only the bottom of the log.
