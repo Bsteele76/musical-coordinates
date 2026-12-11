@@ -38,3 +38,6 @@ import MusicalCoordinates.LegacySurfaceGrammar
 
 -- v0.26: evidence-tagged chord semantics and template noninjectivity
 import MusicalCoordinates.SemanticRuleBridge
+
+-- v0.27: perspective completeness, continental/ocean steps, and provenance
+import MusicalCoordinates.PerspectiveCompleteness

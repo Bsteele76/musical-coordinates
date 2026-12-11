@@ -1,0 +1,90 @@
+{
+  "version": "0.27",
+  "theorem_focus": [
+    "all 12 collection frames encode all 12 pitch classes",
+    "passive reframe preserves sounding notes and chromatic differences",
+    "active transposition moves notes with an unchanged relative construction",
+    "seven-continent step lengths are determined by the map and the start",
+    "ocean-origin step counting is explicit and deterministic",
+    "two distinct continental constructions can yield the same sounding notes"
+  ],
+  "counts": {
+    "absolute_pitch_frame_checks": 144,
+    "frame_pair_reframe_checks": 1728,
+    "source_step_checks": 203,
+    "ocean_step_checks": 145,
+    "ocean_five_system_checks": 145,
+    "losho_checks": 42,
+    "perspective_construction_checks": 2352
+  },
+  "mode_letter_mapping": {
+    "i": "Ionian",
+    "d": "Dorian",
+    "p": "Phrygian",
+    "y": "Lydian",
+    "x": "Mixolydian",
+    "a": "Aeolian",
+    "n": "Locrian"
+  },
+  "mode_letter_source": "User-confirmed in conversation; v not among the seven",
+  "examples": {
+    "do_perspective": {
+      "collection": 4,
+      "modal_home": 1,
+      "start_continent": 1,
+      "mode_letter": "i",
+      "step_offsets": [
+        0,
+        2,
+        4
+      ],
+      "author_tag": "analytic Do example",
+      "sounding_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    "mi_perspective": {
+      "collection": 4,
+      "modal_home": 1,
+      "start_continent": 3,
+      "mode_letter": "p",
+      "step_offsets": [
+        5,
+        0,
+        2
+      ],
+      "author_tag": "analytic Mi example",
+      "sounding_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    "six_semitones": {
+      "Lo3": 6,
+      "Sho4": 6
+    },
+    "phrygian_to_lydian": {
+      "source": "Mi",
+      "destination": "Fa",
+      "signed_semitones": 1
+    },
+    "ocean_example": {
+      "source": "Li",
+      "destination_after_1": "Ti",
+      "signed_semitones": 1
+    }
+  },
+  "important_limits": [
+    "A formal proof establishes the definitions of this model, not a cognitive or universal efficiency advantage.",
+    "The historical construction suffix 034 and slash/sharp roles are unresolved; letter names alone do not decode whole codes.",
+    "The v in earlier legacy examples is unsupported; those old strings remain preserved, not promoted to a mode.",
+    "Perspective is a declared measurement origin, not necessarily the perceived tonic.",
+    "Pitch-class equality alone omits register and cannot represent an exact signed interval without additional data.",
+    "Lo/Sho table covers six continental-step counts; six semitones has two labels (Lo3, Sho4).",
+    "The five-ocean step scheme is exploratory and independent of the seven-continent step scheme.",
+    "Python cross-checks are finite experiments. Lean source requires a GitHub build to confirm kernel verification."
+  ]
+}
