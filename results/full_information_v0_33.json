@@ -1,0 +1,71 @@
+{
+  "version": "0.33",
+  "status": "Python finite checks passed; Lean module pending GitHub compilation",
+  "full_information_contract": "Shared clock and modal home; permanent root; stack/default/modal-range provenance; all chromatic edits; deliberate omission positions; explicit voice-to-source-tone mapping; voice ordering/doubling; octave shift; and exact MIDI notes.",
+  "case_count": 3024,
+  "full_information_encodings": 15120,
+  "full_character_totals": {
+    "point": 108864,
+    "numeric": 108864,
+    "fixed_roman": 113856,
+    "conventional_augmented": 138424,
+    "annotated_absolute": 163832
+  },
+  "projection_character_totals": {
+    "pitches": 52024,
+    "registered": 64796
+  },
+  "methods": {
+    "default": 336,
+    "stack": 1344,
+    "range": 1344
+  },
+  "altered_cases": 756,
+  "omitted_cases": 756,
+  "cases_with_doubled_source_tones": 1512,
+  "counterexamples": {
+    "omitted_seventh_vs_triad": {
+      "same_pitch_multiset": true,
+      "same_exact_midi": true,
+      "different_full_contract": true,
+      "A": "4:1;i^2!b4!o-!v0@0,1@0,2@0",
+      "B": "4:1;i^3!b4!o3!v0@0,1@0,2@0"
+    },
+    "stack_vs_modal_range": {
+      "same_pitch_multiset": true,
+      "same_exact_midi": true,
+      "different_full_contract": true,
+      "A": "4:1;a^2!b4!o-!v0@0,1@0,2@0",
+      "B": "4:1;a>p!b4!o-!v0@0,1@0,2@0"
+    },
+    "octave_change": {
+      "same_pitch_multiset": true,
+      "same_exact_midi": false,
+      "different_full_contract": true,
+      "A": "4:1;a^2!b4!o-!v0@0,1@0,2@0",
+      "B": "4:1;a^2!b4!o-!v0@1,1@0,2@0"
+    }
+  },
+  "shared_context_passages": {
+    "count": 84,
+    "events_per_passage": 6,
+    "verified_full_encodings": 420,
+    "header_per_encoding": 1,
+    "character_totals": {
+      "point": 14469,
+      "numeric": 14469,
+      "fixed_roman": 15309,
+      "conventional_augmented": 18557,
+      "annotated_absolute": 22533
+    }
+  },
+  "limits": [
+    "These are defined experimental serializations. The Roman control is fixed-collection degree labeling, not conventional home-relative Roman analysis.",
+    "Conventional-augmented uses recognized triad/seventh chord symbols and an explicit N[...] fallback for all other qualities. Both require source and voicing annotations at full-information tier.",
+    "The annotated absolute control carries the same provenance metadata explicitly; a bare conventional chord name cannot infer author-declared omissions and source instructions.",
+    "Full-tier character totals are only for these four encoders; no optimality or universal superiority is claimed.",
+    "Unannotated pitch-only and registered-only note lists lack source, omission and voicing-to-source-tone metadata.",
+    "No timing, dynamics, instruments, fingering, enharmonic spelling or perceptual tonic are certified.",
+    "The original 034 and slash semantics remain unresolved; no invented legacy decoding."
+  ]
+}
