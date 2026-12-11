@@ -1,25 +1,12 @@
-# v0.29 Lean dependency repair — PerspectiveParity
+# v0.31 — Lean proof elaboration repair (best-effort; CI not yet verified)
 
-The failed job lists `MusicalCoordinates.PerspectiveParity` and the dependent
-`MusicalCoordinates.DualTransformations`. This patch changes only the
-`PerspectiveParity.lean` proof scripts. Its theorem statements, named records,
-construction definitions, sound projection, and Python benchmark are unchanged.
+The user screenshot shows build failures for `PassagePerspective` and `ModalRangeAndDefaults`, but cuts off the actual first Lean error message. This patch changes *only proof scripts* in those two modules, making existing statement rewrites more explicit. No theorem propositions, definitions, musical mapping, benchmark logic, Python tests, or GitHub Pages files change.
 
-## Install
+1. Download and extract this ZIP.
+2. Open GitHub Desktop, choose Repository > Show in Explorer.
+3. Copy the extracted `MusicalCoordinates/` folder into the repo root, **replacing only the two identically named `.lean` files**.
+4. Commit as `Make v0.30-v0.31 Lean proof steps explicit` and Push origin.
+5. Watch the Lean/Python GitHub Actions workflow.
+6. If it fails again, click `Verify every formal module` and scroll to the *first* red `error:` line **above** `Some required targets logged failures`. Send that line and the next several log lines; the visible summary cannot pinpoint the actual theorem.
 
-1. Download and extract the ZIP.
-2. Open GitHub Desktop -> Repository -> Show in Explorer.
-3. Copy `MusicalCoordinates/PerspectiveParity.lean` into the repository's
-   `MusicalCoordinates` folder, replacing that one file.
-4. Commit: `Harden v0.28 parity proofs for v0.29 Lean dependency build`.
-5. Push and check the Lean/Python workflow.
-
-## Limits
-
-The provided screenshot shows downstream failed targets but does not show
-an actual `error: file:line:column` diagnostic. This is a conservative
-proof-script repair, NOT a confirmed diagnosis. No Lean binary is available
-in this environment, so GitHub Actions must validate the patch. If the run
-still fails, capture the *first* `error:` line near the top of the job log,
-not just the final list of failed targets, and provide that line and its
-surrounding context. The root cause may be a different issue.
+IMPORTANT: This repair was constructed by source review, not compiler-validated. No Lean executable is installed in this runtime. Do not interpret this ZIP or the previously passing Python tests as Lean verification.

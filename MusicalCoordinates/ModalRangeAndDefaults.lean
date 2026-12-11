@@ -69,7 +69,8 @@ def modalRangeStack (root endpoint : Point) : List Point :=
 theorem range_equals_regular (root jumps : Point) :
     modalRangeStack root (endpointAfter root jumps) =
       regularStack root jumps.val := by
-  simp [modalRangeStack, jump_count_recovered]
+  unfold modalRangeStack
+  rw [jump_count_recovered]
 
 /-- Each continent in the seven-point collection has its fixed semitone
 offset. The final branch is unreachable for a valid ZMod 7 value. -/
@@ -99,7 +100,10 @@ theorem range_sound_equals_regular (collection : ZMod 12)
     (root jumps : Point) :
     soundRange collection root (endpointAfter root jumps) =
       soundRegular collection root jumps.val := by
-  unfold soundRange soundRegular
+  change (modalRangeStack root (endpointAfter root jumps)).map
+      (fun p => collection + pointSemitones p) =
+    (regularStack root jumps.val).map
+      (fun p => collection + pointSemitones p)
   rw [range_equals_regular]
 
 /-- Active collection rotation adds the same chromatic displacement to
@@ -155,6 +159,8 @@ theorem count_and_range_sounds_match (collection : ZMod 12)
     (root jumps : Point) :
     soundInstruction collection (.jumpCount root jumps) =
       soundInstruction collection (.modalRange root (endpointAfter root jumps)) := by
+  change soundRegular collection root jumps.val =
+    soundRange collection root (endpointAfter root jumps)
   exact (range_sound_equals_regular collection root jumps).symm
 
 theorem count_and_range_are_distinct (root jumps : Point) :
@@ -166,7 +172,9 @@ theorem count_and_range_are_distinct (root jumps : Point) :
 Thus an endpoint alone cannot recover unbounded counts or register. -/
 theorem endpoint_7_jumps_repeats_start (root : Point) :
     endpointAfter root (7 : Point) = endpointAfter root (0 : Point) := by
-  simp [endpointAfter]
+  have h : (7 : Point) = 0 := by decide
+  simp only [h]
+  rfl
 
 end V31
 end MusicalCoordinates
