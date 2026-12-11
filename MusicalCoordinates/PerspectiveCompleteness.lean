@@ -94,8 +94,13 @@ def decodeSequence (collection : PitchClass) (rs : List PitchClass) :
 theorem all_sequences_recover (collection : PitchClass)
     (ps : List PitchClass) :
     decodeSequence collection (encodeSequence collection ps) = ps := by
-  simp [decodeSequence, encodeSequence, List.map_map,
-    decode_encode_any_pitch]
+  induction ps with
+  | nil => rfl
+  | cons p rest ih =>
+      change sounding collection (address collection p) ::
+        decodeSequence collection (encodeSequence collection rest) = p :: rest
+      rw [decode_encode_any_pitch]
+      exact congrArg (List.cons p) ih
 
 /-- The seven permanently named continent offsets (C-reference pitch classes). -/
 def continentSemitones : Nat → Nat

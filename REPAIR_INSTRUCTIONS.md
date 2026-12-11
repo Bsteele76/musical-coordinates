@@ -1,14 +1,36 @@
-# v0.25 Lean repair — character roundtrip
+# v0.27 — Lean sequence round-trip proof repair
 
-GitHub reported `LegacySurfaceGrammar.lean:47:45: unsolved goals` for `unlex_lexChars`. The original one-line `simp` did not discharge the list-map reconstruction goal. The replacement proves the same statement by structural induction over the source list and reuses the induction hypothesis. No theorem statements or musical models were changed.
+GitHub failure: `MusicalCoordinates/PerspectiveCompleteness.lean:96:69: unsolved goals`.
 
-## Install using GitHub Desktop
-1. Download and extract this ZIP.
-2. In GitHub Desktop choose `musical-coordinates` → Repository → Show in Explorer.
-3. Copy `MusicalCoordinates/LegacySurfaceGrammar.lean` from the extracted ZIP into the repo's `MusicalCoordinates` folder, replacing the existing file.
-4. GitHub Desktop should show **one modified Lean file**. Leave `.git` untouched.
-5. Commit summary: `Fix v0.25 Lean character roundtrip by induction`
-6. Commit to main and Push origin. Check GitHub Actions.
+## Diagnosis
+The prior theorem `all_sequences_recover` used a `simp` script that left a
+`List.map` equality unsolved. The underlying per-pitch round-trip theorem
+`decode_encode_any_pitch` was already stated and proven earlier in the file.
 
-## Verification scope
-The patch was checked to touch only the proof body, and ZIP integrity was tested locally. Lean is not installed in this runtime, so the theorem has not yet been compiled here. The next GitHub Actions build will confirm whether compilation succeeds. The separate `home` unused-variable warning in an older module is unrelated and nonfatal.
+## Repair
+Replace only the proof of `all_sequences_recover` with structural induction
+on the input list.
+
+- Empty list: both sides are definitionally equal (`rfl`).
+- Cons list: expand both sequence functions at the head; apply the existing
+  single-pitch round-trip theorem; lift the induction hypothesis through
+  `List.cons`.
+
+The mathematical theorem statement, definitions, and all other content are
+unchanged. This ZIP carries the **entire corrected Lean source file** at its
+existing repo path; there is no need to copy any v0.27 files again.
+
+## Install in GitHub Desktop
+1. Download and extract this repair ZIP.
+2. GitHub Desktop -> Repository -> Show in Explorer.
+3. Copy `MusicalCoordinates/PerspectiveCompleteness.lean` into the matching
+   repository folder, replacing the existing file.
+4. Check that exactly one tracked Lean file is modified.
+5. Commit: `Fix v0.27 Lean sequence roundtrip proof by induction`.
+6. Push origin, then inspect the new Lean/Python GitHub Actions workflow.
+
+## Verification boundaries
+Source diff and ZIP consistency were checked locally. There is **no local
+Lean compiler**, so the corrected theorem must still be verified by GitHub
+Actions. This repair does not alter the data model, tests, benchmark, webpage,
+or the v1.0.0 application.
