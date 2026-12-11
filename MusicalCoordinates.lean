@@ -31,3 +31,5 @@ import MusicalCoordinates.IndependentScores
 import MusicalCoordinates.AddressWorkloads
 
 import MusicalCoordinates.ChordGrammar
+
+import MusicalCoordinates.LegacyCodeReview
