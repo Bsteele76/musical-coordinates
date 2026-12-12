@@ -1,0 +1,1 @@
+Research v0.45 — Stage III-A. Read docs/ARCHITECTURE_INTERACTION_v0_45.md and GITHUB_DESKTOP_STEPS_v0_45.md.

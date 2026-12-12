@@ -1,0 +1,54 @@
+{
+  "workloads": 1152,
+  "comparisons": 4608,
+  "control_comparisons": 13824,
+  "zero_interactions": 1152,
+  "strict_A_vs_D": 1152,
+  "ties_A_vs_D": 0,
+  "summary": [
+    {
+      "profile": "A",
+      "additions": 20736,
+      "corrections": 20736,
+      "correction_tests": 63360,
+      "ordinal_decodes": 11808,
+      "conversions": 11808,
+      "local_ops": 11808,
+      "total": 76896,
+      "workloads": 1152
+    },
+    {
+      "profile": "B",
+      "additions": 20736,
+      "corrections": 0,
+      "correction_tests": 0,
+      "ordinal_decodes": 0,
+      "conversions": 11808,
+      "local_ops": 11808,
+      "total": 44352,
+      "workloads": 1152
+    },
+    {
+      "profile": "C",
+      "additions": 20736,
+      "corrections": 20736,
+      "correction_tests": 63360,
+      "ordinal_decodes": 11808,
+      "conversions": 5328,
+      "local_ops": 11808,
+      "total": 70416,
+      "workloads": 1152
+    },
+    {
+      "profile": "D",
+      "additions": 20736,
+      "corrections": 0,
+      "correction_tests": 0,
+      "ordinal_decodes": 0,
+      "conversions": 5328,
+      "local_ops": 11808,
+      "total": 37872,
+      "workloads": 1152
+    }
+  ]
+}

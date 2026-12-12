@@ -89,3 +89,6 @@ import MusicalCoordinates.CollectionTransitions
 
 -- v0.44: Stage II-C, information preservation and matched communication costs
 import MusicalCoordinates.ContextTransmission
+
+-- v0.45: Stage III-A, controlled factorial comparison
+import MusicalCoordinates.ArchitectureInteraction
