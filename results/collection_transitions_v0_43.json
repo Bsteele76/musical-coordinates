@@ -1,0 +1,102 @@
+{
+  "workloads": 1536,
+  "comparisons": 6144,
+  "totals": [
+    {
+      "pattern": "ALL",
+      "contract": "all_states",
+      "profile": "dual_cache",
+      "workloads": 768,
+      "conversions": 6816,
+      "anchor_updates": 5952,
+      "coordinate_adjustments": 14784,
+      "local_ops": 6144,
+      "queries": 32160,
+      "peak_views": 2
+    },
+    {
+      "pattern": "ALL",
+      "contract": "all_states",
+      "profile": "fixed_planet",
+      "workloads": 768,
+      "conversions": 35736,
+      "anchor_updates": 5952,
+      "coordinate_adjustments": 7536,
+      "local_ops": 6144,
+      "queries": 32160,
+      "peak_views": 1
+    },
+    {
+      "pattern": "ALL",
+      "contract": "all_states",
+      "profile": "fixed_star",
+      "workloads": 768,
+      "conversions": 36168,
+      "anchor_updates": 5952,
+      "coordinate_adjustments": 7440,
+      "local_ops": 6144,
+      "queries": 32160,
+      "peak_views": 1
+    },
+    {
+      "pattern": "ALL",
+      "contract": "all_states",
+      "profile": "switching",
+      "workloads": 768,
+      "conversions": 32592,
+      "anchor_updates": 5952,
+      "coordinate_adjustments": 7536,
+      "local_ops": 6144,
+      "queries": 32160,
+      "peak_views": 1
+    },
+    {
+      "pattern": "ALL",
+      "contract": "declared_queries",
+      "profile": "dual_cache",
+      "workloads": 768,
+      "conversions": 3384,
+      "anchor_updates": 5952,
+      "coordinate_adjustments": 9360,
+      "local_ops": 6144,
+      "queries": 7776,
+      "peak_views": 2
+    },
+    {
+      "pattern": "ALL",
+      "contract": "declared_queries",
+      "profile": "fixed_planet",
+      "workloads": 768,
+      "conversions": 11352,
+      "anchor_updates": 5952,
+      "coordinate_adjustments": 7536,
+      "local_ops": 6144,
+      "queries": 7776,
+      "peak_views": 1
+    },
+    {
+      "pattern": "ALL",
+      "contract": "declared_queries",
+      "profile": "fixed_star",
+      "workloads": 768,
+      "conversions": 11784,
+      "anchor_updates": 5952,
+      "coordinate_adjustments": 7440,
+      "local_ops": 6144,
+      "queries": 7776,
+      "peak_views": 1
+    },
+    {
+      "pattern": "ALL",
+      "contract": "declared_queries",
+      "profile": "switching",
+      "workloads": 768,
+      "conversions": 8112,
+      "anchor_updates": 5952,
+      "coordinate_adjustments": 7056,
+      "local_ops": 6144,
+      "queries": 7776,
+      "peak_views": 1
+    }
+  ]
+}

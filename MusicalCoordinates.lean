@@ -83,3 +83,6 @@ import MusicalCoordinates.MeasurementSelection
 
 -- v0.42: Stage II-A, isolated bidirectional reference-frame locality
 import MusicalCoordinates.ReferenceFrameLocality
+
+-- v0.43: Stage II-B, changing collections and mixed-frame locality
+import MusicalCoordinates.CollectionTransitions
