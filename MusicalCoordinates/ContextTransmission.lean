@@ -30,42 +30,56 @@ theorem notes_star_roundtrip (a : Int) (xs : List Int) :
   induction xs with
   | nil => rfl
   | cons x xs ih =>
-    simp only [List.map_cons, ih]
+    change (a + (x - a)) :: ((xs.map (fun p => p - a)).map (fun p => a + p)) = x :: xs
     have hx : a + (x - a) = x := by omega
-    rw [hx]
+    rw [hx, ih]
 
 theorem notes_planet_roundtrip (a : Int) (xs : List Int) :
     (xs.map (fun p => a + p)).map (fun p => p - a) = xs := by
   induction xs with
   | nil => rfl
   | cons x xs ih =>
-    simp only [List.map_cons, ih]
+    change (a + x - a) :: ((xs.map (fun p => a + p)).map (fun p => p - a)) = x :: xs
     have hx : a + x - a = x := by omega
-    rw [hx]
+    rw [hx, ih]
 
 theorem events_star_roundtrip (a : Int) (xs : List (List Int)) :
     (xs.map (fun ev => ev.map (fun p => p - a))).map
       (fun ev => ev.map (fun p => a + p)) = xs := by
   induction xs with
   | nil => rfl
-  | cons x xs ih => simp only [List.map_cons, notes_star_roundtrip, ih]
+  | cons x xs ih =>
+    change ((x.map (fun p => p - a)).map (fun p => a + p)) ::
+      ((xs.map (fun ev => ev.map (fun p => p - a))).map
+        (fun ev => ev.map (fun p => a + p))) = x :: xs
+    rw [notes_star_roundtrip a x, ih]
 
 theorem events_planet_roundtrip (a : Int) (xs : List (List Int)) :
     (xs.map (fun ev => ev.map (fun p => a + p))).map
       (fun ev => ev.map (fun p => p - a)) = xs := by
   induction xs with
   | nil => rfl
-  | cons x xs ih => simp only [List.map_cons, notes_planet_roundtrip, ih]
+  | cons x xs ih =>
+    change ((x.map (fun p => a + p)).map (fun p => p - a)) ::
+      ((xs.map (fun ev => ev.map (fun p => a + p))).map
+        (fun ev => ev.map (fun p => p - a))) = x :: xs
+    rw [notes_planet_roundtrip a x, ih]
 
 theorem star_roundtrip (s : Section) : toStar (toPlanet s) = s := by
   cases s with
   | mk a h es =>
-    simp only [toStar, toPlanet, events_star_roundtrip]
+    change Section.mk a h
+      ((es.map (fun ev => ev.map (fun p => p - a))).map
+        (fun ev => ev.map (fun p => a + p))) = Section.mk a h es
+    exact congrArg (Section.mk a h) (events_star_roundtrip a es)
 
 theorem planet_roundtrip (s : PlanetSection) : toPlanet (toStar s) = s := by
   cases s with
   | mk a h es =>
-    simp only [toStar, toPlanet, events_planet_roundtrip]
+    change PlanetSection.mk a h
+      ((es.map (fun ev => ev.map (fun p => a + p))).map
+        (fun ev => ev.map (fun p => p - a))) = PlanetSection.mk a h es
+    exact congrArg (PlanetSection.mk a h) (events_planet_roundtrip a es)
 
 theorem planet_encoding_injective : Function.Injective toPlanet := by
   intro x y h
@@ -115,16 +129,16 @@ theorem no_pitch_only_decoder :
     _ = [emG] := h _
 
 /-- If metadata repairs a lossy projection, it must distinguish collisions. -/
-theorem metadata_must_distinguish {α : Type} (meta : List Section → α)
+theorem metadata_must_distinguish {α : Type} (metadata : List Section → α)
     (decode : List (List (List Int)) × α → List Section)
-    (correct : ∀ xs, decode (forgetContext xs, meta xs) = xs)
+    (correct : ∀ xs, decode (forgetContext xs, metadata xs) = xs)
     (x y : List Section) (same : forgetContext x = forgetContext y)
-    (different : x ≠ y) : meta x ≠ meta y := by
+    (different : x ≠ y) : metadata x ≠ metadata y := by
   intro hm
   apply different
   calc
-    x = decode (forgetContext x, meta x) := (correct x).symm
-    _ = decode (forgetContext y, meta y) := by rw [same, hm]
+    x = decode (forgetContext x, metadata x) := (correct x).symm
+    _ = decode (forgetContext y, metadata y) := by rw [same, hm]
     _ = y := correct y
 
 /-- No change to registered interval distances when context changes. -/
@@ -144,7 +158,14 @@ theorem repeated_query_bound (voices extraRounds : Nat) :
 theorem repeated_query_strict (voices extraRounds : Nat) (h : 0 < voices) :
     retainedConversions voices < repeatedConversions voices (extraRounds + 1 + 1) := by
   unfold retainedConversions repeatedConversions
-  rw [Nat.mul_succ, Nat.mul_succ]
+  have hexpand : voices * (extraRounds + 1 + 1) =
+      voices * extraRounds + voices + voices := by
+    calc
+      voices * (extraRounds + 1 + 1) = voices * (extraRounds + 1) + voices :=
+        Nat.mul_succ voices (extraRounds + 1)
+      _ = voices * extraRounds + voices + voices := by
+        rw [Nat.mul_succ voices extraRounds]
+  rw [hexpand]
   omega
 
 end V44
