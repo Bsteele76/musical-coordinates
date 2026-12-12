@@ -74,3 +74,6 @@ import MusicalCoordinates.RuleComplexity
 
 -- v0.39: Stage I-A, isolated signed-distance versus inclusive ordinal algebra
 import MusicalCoordinates.SinglePlaneDistanceAlgebra
+
+-- v0.40: Stage I-B, isolated permanent point identity and modal relabeling
+import MusicalCoordinates.PermanentPointIdentity
