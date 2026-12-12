@@ -23,17 +23,17 @@ function Insert-Research([string]$text, [string]$block, [string]$anchorPattern) 
 }
 try {
     if (-not (Test-Path -LiteralPath (Join-Path $root '.git'))) { throw 'Copy the ZIP contents into the existing GitHub repository before running this updater.' }
-    $paths = @('README.md','docs/index.html','docs/PLAIN_ENGLISH_THESIS_v0_49.md','docs/CONSOLIDATED_THESIS_v0_49.md','docs/THEOREM_INVENTORY_v0_49.md','docs/QUANTITATIVE_EVIDENCE_v0_49.md','docs/research-v049/index.html','docs/research-v049/plain-english.html','docs/research-v049/thesis.html','docs/research-v049/theorems.html','docs/research-v049/evidence.html','docs/research-v049/research.css','results/theorem_inventory_v0_49.csv','results/source_manifest_v0_49.json','results/consolidation_audit_v0_49.json','results/adversarial_audit_v0_48.csv','MusicalCoordinates/ArchitecturalDominance.lean','MusicalCoordinates/AdversarialAudit.lean','benchmark/consolidation_audit_v0_49.py')
+    $paths = @('README.md','docs/index.html','docs/research/index.html','docs/research/paper/index.html','docs/research/paper/musical-coordinates-research.pdf','docs/research/mathematics/index.html','docs/research/evidence/index.html','docs/research/proofs/index.html','docs/research/research.css','docs/PLAIN_ENGLISH_THESIS_v0_49.md','docs/CONSOLIDATED_THESIS_v0_49.md','docs/THEOREM_INVENTORY_v0_49.md','docs/QUANTITATIVE_EVIDENCE_v0_49.md','docs/research-v049/index.html','docs/research-v049/plain-english.html','docs/research-v049/thesis.html','docs/research-v049/theorems.html','docs/research-v049/evidence.html','docs/research-v049/research.css','results/theorem_inventory_v0_49.csv','results/source_manifest_v0_49.json','results/consolidation_audit_v0_49.json','results/adversarial_audit_v0_48.csv','MusicalCoordinates/ArchitecturalDominance.lean','MusicalCoordinates/AdversarialAudit.lean','benchmark/consolidation_audit_v0_49.py')
     foreach ($p in $paths) { if (-not (Test-Path -LiteralPath (Join-Path $root $p) -PathType Leaf)) { throw "Required file missing: $p. No existing files changed." } }
     $readmePath = Join-Path $root 'README.md'
     $sitePath = Join-Path $root 'docs/index.html'
     $oldReadme = Read-Exact $readmePath
     $oldSite = Read-Exact $sitePath
-    if ($oldReadme -notmatch '(?im)^\uFEFF?[ \t]*#[ \t]+Musical Coordinates[ \t]*(?=\r?$)') { throw 'README title did not match the expected project.' }
+    if ($oldReadme -notmatch '(?im)^\uFEFF?[ \t]*#[ \t]+Musical Coordinates[^\r\n]*(?=\r?$)') { throw 'README title did not match the expected project.' }
     if ($oldSite -notmatch '(?i)Musical Coordinates' -or $oldSite -notmatch '(?i)</body\s*>') { throw 'Website file did not match the expected homepage.' }
     $readmeBlock = Read-Exact (Join-Path $PSScriptRoot 'readme-block.md')
     $siteBlock = Read-Exact (Join-Path $PSScriptRoot 'homepage-block.html')
-    $readmePattern = '(?im)^\uFEFF?[ \t]*#[ \t]+Musical Coordinates[ \t]*(?=\r?$)'
+    $readmePattern = '(?im)^\uFEFF?[ \t]*#[ \t]+Musical Coordinates[^\r\n]*(?=\r?$)'
     $sitePattern = '(?i)<body\b[^>]*>'
     # A small self-test validates idempotence and preservation before touching real files.
     $sample = "# Musical Coordinates`r`n`r`nOld section"

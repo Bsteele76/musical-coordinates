@@ -1,14 +1,20 @@
-# Install the v0.49 public research resources
+# Install the featured research-paper update (v0.49)
 
-Prerequisite: v0.49 research already committed (432560f, as shown by green Actions). This is an additive website/navigation update, not v0.50 and not a change to mathematical sources.
+This ZIP supersedes the earlier v0.49 public research resources ZIP. It works whether or not you installed that earlier public update. Prerequisite: consolidated v0.49 research (commit 432560f). No mathematical or application code is changed.
 
-1. Extract this ZIP. In GitHub Desktop choose Repository > Show in Explorer.
-2. Copy the extracted contents (not the enclosing extraction directory) into the existing repository. Merge folders, do not replace the repository or delete `.git`. No existing files need replacement during the copy.
-3. In the repository root, double-click `UPDATE_RESEARCH_LINKS_v0_49.cmd`. It runs a local Windows PowerShell updater, with process-only execution policy setting; no administrator permission, Python, network access or manual code edits are required. Read the result. On failure do not commit until resolved.
-4. GitHub Desktop should show additions and two existing modified files: `README.md` and `docs/index.html`. Review their diffs; the only intended changes to those two are marked research blocks. Commit to main and push origin.
+1. Extract the ZIP. GitHub Desktop > Repository > Show in Explorer.
+2. Copy the extracted contents into the repository root (merge folders; never replace the repository or delete `.git`). If prompted, replace only matching resource files supplied by this ZIP.
+3. Double-click `UPDATE_RESEARCH_LINKS_v0_49.cmd` in the repository root. It runs a local PowerShell updater, with no administrator permission or manual coding. Wait for SUCCESS. On failure stop and share the message.
+4. Review the GitHub Desktop diff. The only intended changes to existing main files are the marked research blocks in README.md and docs/index.html. Commit and push.
 
-Summary: `Expose v0.49 consolidated research on GitHub and website`
+Summary: `Feature v0.49 plain English research paper and permanent research links`
 
-After GitHub Pages succeeds, open https://bsteele76.github.io/musical-coordinates/ and click Open research hub. Also check the root GitHub README at https://github.com/Bsteele76/musical-coordinates. Direct new page: https://bsteele76.github.io/musical-coordinates/research-v049/ (available after deployment).
+After GitHub Pages deployment, open the main website and verify the prominent Read the Research Paper link, PDF and research hub. Stable addresses:
+- https://bsteele76.github.io/musical-coordinates/research/paper/
+- https://bsteele76.github.io/musical-coordinates/research/paper/musical-coordinates-research.pdf
+- https://bsteele76.github.io/musical-coordinates/research/
+- https://bsteele76.github.io/musical-coordinates/research/mathematics/
+- https://bsteele76.github.io/musical-coordinates/research/evidence/
+- https://bsteele76.github.io/musical-coordinates/research/proofs/
 
-The actual current homepage source could not be retrieved in the build environment; this is why a local insertion script is used rather than a replacement homepage. It verifies required files and expected anchors before writing and is idempotent. The earlier homepage content, including all labs and scripts, is retained. Older status references remain labeled historical by the new block. The research pages are rendered from the exact v0.49 Markdown snapshots; original source links are pinned to commit 432560f. No Lean, application version, old benchmarks or workflows are changed. Windows PowerShell runtime verification and deployment remain pending.
+The prior research-v049 addresses remain accessible as versioned archives. Future releases should update the stable links without deleting the archives. The paper body is unchanged from the v0.49 Markdown; public title, PDF layout and navigation are new. The actual homepage/README source was not available for inspection; the updater checks the existing anchors and preserves content outside its marked block. Windows execution and live deployment require verification on your machine. No Lean, lab or workflow files are replaced.
