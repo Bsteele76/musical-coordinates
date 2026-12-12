@@ -92,3 +92,6 @@ import MusicalCoordinates.ContextTransmission
 
 -- v0.45: Stage III-A, controlled factorial comparison
 import MusicalCoordinates.ArchitectureInteraction
+
+-- v0.46: Stage III-B, shared shortcuts and residual costs
+import MusicalCoordinates.SharedShortcutRemedies
