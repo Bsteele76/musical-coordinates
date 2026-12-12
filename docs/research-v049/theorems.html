@@ -1,0 +1,924 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Theorem inventory | Musical Coordinates</title><link rel="stylesheet" href="research.css"></head><body><header><nav aria-label="Research navigation"><strong>Musical Coordinates · Research</strong><a href="../index.html">Interactive website</a><a href="index.html">Research hub</a><a href="https://github.com/Bsteele76/musical-coordinates">GitHub repository</a><a href="https://github.com/Bsteele76/musical-coordinates/actions">Verification</a></nav></header><main><p><a href="index.html">← Research hub</a> · <a href="https://github.com/Bsteele76/musical-coordinates/blob/432560f/docs/THEOREM_INVENTORY_v0_49.md">Original Markdown at verified commit</a></p><article><h1>Source-level theorem inventory — v0.49</h1>
+<p>Generated from the recovered release archives, including the final v0.34 and v0.44 repairs. Line numbers refer to those source snapshots. The GitHub workflow statuses for v0.39–v0.48 are documented by the supplied screenshots, not a new Lean compilation. This index lists explicit theorem/lemma declarations, not imported theorems or generated recursors.</p>
+<p><strong>Core (v0.39–48): 198 declarations. Recovered total (15 modules): 251. Root imports: 47; unrecovered source: 32.</strong></p>
+<h2>Module map</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Module</th>
+<th style="text-align:right">Declarations</th>
+<th>Direct imports</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.33</td>
+<td><code>FullInformationEquivalence</code></td>
+<td style="text-align:right">8</td>
+<td><code>ExtendedChordConstruction</code>, <code>Mathlib</code></td>
+</tr>
+<tr>
+<td>0.34</td>
+<td><code>CanonicalChordModifications</code></td>
+<td style="text-align:right">12</td>
+<td><code>FullInformationEquivalence</code>, <code>Mathlib</code></td>
+</tr>
+<tr>
+<td>0.36</td>
+<td><code>MinimumChordEncoding</code></td>
+<td style="text-align:right">10</td>
+<td><code>CanonicalChordModifications</code>, <code>Mathlib</code></td>
+</tr>
+<tr>
+<td>0.37</td>
+<td><code>ChromaticRegisteredConstruction</code></td>
+<td style="text-align:right">16</td>
+<td><code>MinimumChordEncoding</code>, <code>Mathlib</code></td>
+</tr>
+<tr>
+<td>0.38</td>
+<td><code>RuleComplexity</code></td>
+<td style="text-align:right">7</td>
+<td><code>ChromaticRegisteredConstruction</code>, <code>Mathlib</code></td>
+</tr>
+<tr>
+<td>0.39</td>
+<td><code>SinglePlaneDistanceAlgebra</code></td>
+<td style="text-align:right">22</td>
+<td><code>Mathlib</code></td>
+</tr>
+<tr>
+<td>0.40</td>
+<td><code>PermanentPointIdentity</code></td>
+<td style="text-align:right">26</td>
+<td><code>Mathlib</code></td>
+</tr>
+<tr>
+<td>0.41</td>
+<td><code>MeasurementSelection</code></td>
+<td style="text-align:right">19</td>
+<td><code>Mathlib</code></td>
+</tr>
+<tr>
+<td>0.42</td>
+<td><code>ReferenceFrameLocality</code></td>
+<td style="text-align:right">22</td>
+<td><code>Mathlib</code></td>
+</tr>
+<tr>
+<td>0.43</td>
+<td><code>CollectionTransitions</code></td>
+<td style="text-align:right">24</td>
+<td><code>ReferenceFrameLocality</code></td>
+</tr>
+<tr>
+<td>0.44</td>
+<td><code>ContextTransmission</code></td>
+<td style="text-align:right">19</td>
+<td><code>CollectionTransitions</code></td>
+</tr>
+<tr>
+<td>0.45</td>
+<td><code>ArchitectureInteraction</code></td>
+<td style="text-align:right">19</td>
+<td><code>SinglePlaneDistanceAlgebra</code>, <code>CollectionTransitions</code>, <code>ContextTransmission</code></td>
+</tr>
+<tr>
+<td>0.46</td>
+<td><code>SharedShortcutRemedies</code></td>
+<td style="text-align:right">22</td>
+<td><code>ArchitectureInteraction</code>, <code>PermanentPointIdentity</code>, <code>MeasurementSelection</code></td>
+</tr>
+<tr>
+<td>0.47</td>
+<td><code>ArchitecturalDominance</code></td>
+<td style="text-align:right">13</td>
+<td><code>SharedShortcutRemedies</code></td>
+</tr>
+<tr>
+<td>0.48</td>
+<td><code>AdversarialAudit</code></td>
+<td style="text-align:right">12</td>
+<td><code>ArchitecturalDominance</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Root modules not audited at source level</h2>
+<p>These are retained in the root import graph; their exact sources were not recovered in the available archives, so no theorem counts or statements are asserted for them.</p>
+<p><code>PointsAndDistances</code>, <code>PentatonicRotation</code>, <code>Addresses</code>, <code>ReferenceFrames</code>, <code>EfficiencyCosts</code>, <code>ChordCensus</code>, <code>SemanticEquivalence</code>, <code>ExpressiveCompleteness</code>, <code>ConstructionPerspectives</code>, <code>EqualInformationCosts</code>, <code>GeneralChordConstruction</code>, <code>CompactConstruction</code>, <code>PassageFrames</code>, <code>IndependentFrames</code>, <code>RealPassageReductions</code>, <code>RegisteredEvents</code>, <code>PermanentAddressReuse</code>, <code>VoiceRelativeReuse</code>, <code>LongFormBenchmarks</code>, <code>PublishedPolyphony</code>, <code>IndependentScores</code>, <code>AddressWorkloads</code>, <code>ChordGrammar</code>, <code>LegacyCodeReview</code>, <code>LegacySurfaceGrammar</code>, <code>SemanticRuleBridge</code>, <code>PerspectiveCompleteness</code>, <code>PerspectiveParity</code>, <code>DualTransformations</code>, <code>PassagePerspective</code>, <code>ModalRangeAndDefaults</code>, <code>ExtendedChordConstruction</code></p>
+<h2>Exact declaration headers</h2>
+<h3>0.33 — FullInformationEquivalence</h3>
+<p>Source: <code>MusicalCoordinates/FullInformationEquivalence.lean</code>. Archive: <code>Musical_Coordinates_v0_33_Full_Information_Equivalence_GitHub_Update(1).zip</code>.</p>
+<ul>
+<li>Line 51: <code>MusicalCoordinates.V33.pitch_projection_ignores_construction</code><pre><code class="language-lean">theorem pitch_projection_ignores_construction (c : FullChord) (instruction : V31.ConstructionInstruction) : pitchClasses (withConstruction c instruction) = pitchClasses c
+</code></pre>
+</li>
+<li>Line 56: <code>MusicalCoordinates.V33.registered_projection_ignores_construction</code><pre><code class="language-lean">theorem registered_projection_ignores_construction (c : FullChord) (instruction : V31.ConstructionInstruction) : registeredNotes (withConstruction c instruction) = registeredNotes c
+</code></pre>
+</li>
+<li>Line 61: <code>MusicalCoordinates.V33.source_instruction_preserved</code><pre><code class="language-lean">theorem source_instruction_preserved (c : FullChord) (instruction : V31.ConstructionInstruction) : (withConstruction c instruction).frame.declaredConstruction = instruction
+</code></pre>
+</li>
+<li>Line 68: <code>MusicalCoordinates.V33.identical_voices_can_have_distinct_sources</code><pre><code class="language-lean">theorem identical_voices_can_have_distinct_sources (c : FullChord) (a b : V31.ConstructionInstruction) (h : a ≠ b) : (withConstruction c a).emitted = (withConstruction c b).emitted ∧ withConstruction c a ≠ withConstruction c b
+</code></pre>
+</li>
+<li>Line 100: <code>MusicalCoordinates.V33.coordinate_full_round_trip</code><pre><code class="language-lean">theorem coordinate_full_round_trip (x : CoordinateEnvelope) : toCoordinate (toAnnotated x) = x
+</code></pre>
+</li>
+<li>Line 104: <code>MusicalCoordinates.V33.annotated_full_round_trip</code><pre><code class="language-lean">theorem annotated_full_round_trip (x : AnnotatedAbsoluteEnvelope) : toAnnotated (toCoordinate x) = x
+</code></pre>
+</li>
+<li>Line 110: <code>MusicalCoordinates.V33.full_record_retains_omissions</code><pre><code class="language-lean">theorem full_record_retains_omissions (x : CoordinateEnvelope) : (toCoordinate (toAnnotated x)).content.omittedIndices = x.content.omittedIndices
+</code></pre>
+</li>
+<li>Line 115: <code>MusicalCoordinates.V33.full_record_retains_voices</code><pre><code class="language-lean">theorem full_record_retains_voices (x : CoordinateEnvelope) : (toCoordinate (toAnnotated x)).content.emitted = x.content.emitted
+</code></pre>
+</li>
+</ul>
+<h3>0.34 — CanonicalChordModifications</h3>
+<p>Source: <code>MusicalCoordinates/CanonicalChordModifications.lean</code>. Archive: <code>Musical_Coordinates_v0_36_Clockwise_Proof_Repair_04.zip</code>.</p>
+<ul>
+<li>Line 46: <code>MusicalCoordinates.V34.clockwise_agrees_with_v31</code><pre><code class="language-lean">theorem clockwise_agrees_with_v31 (root : Point) (jumps : Nat) : directedStack root .clockwise jumps = regularStack root jumps
+</code></pre>
+</li>
+<li>Line 51: <code>MusicalCoordinates.V34.counterclockwise_location</code><pre><code class="language-lean">theorem counterclockwise_location (root d : Point) : atDistance root .counterclockwise d = root - d
+</code></pre>
+</li>
+<li>Line 56: <code>MusicalCoordinates.V34.clockwise_then_counterclockwise</code><pre><code class="language-lean">theorem clockwise_then_counterclockwise (root d : Point) : atDistance (atDistance root .clockwise d) .counterclockwise d = root
+</code></pre>
+</li>
+<li>Line 83: <code>MusicalCoordinates.V34.sol_omitted_fifth_equals_short_plus_six</code><pre><code class="language-lean">theorem sol_omitted_fifth_equals_short_plus_six : removePoint (directedStack (4 : Point) .clockwise 3) (atDistance (4 : Point) .clockwise (4 : Point)) = directedStack (4 : Point) .clockwise 1 ++ [atDistance (4 : Point) .clockwise (6 : Point)]
+</code></pre>
+</li>
+<li>Line 90: <code>MusicalCoordinates.V34.sol_reverse_omission_equals_short_plus_six</code><pre><code class="language-lean">theorem sol_reverse_omission_equals_short_plus_six : removePoint (directedStack (4 : Point) .counterclockwise 3) (atDistance (4 : Point) .counterclockwise (4 : Point)) = directedStack (4 : Point) .counterclockwise 1 ++ [atDistance (4 : Point) .counterclockwise (6 : Point)]
+</code></pre>
+</li>
+<li>Line 101: <code>MusicalCoordinates.V34.sounding_transposes</code><pre><code class="language-lean">theorem sounding_transposes (collection delta : ZMod 12) (points : List Point) : soundPoints (collection + delta) points = (soundPoints collection points).map (fun pitch =&gt; pitch + delta)
+</code></pre>
+</li>
+<li>Line 114: <code>MusicalCoordinates.V34.octave_replacement_keeps_address</code><pre><code class="language-lean">theorem octave_replacement_keeps_address (voice : RelativeVoice) (octaves : Int) : (raiseOctave voice octaves).distance = voice.distance
+</code></pre>
+</li>
+<li>Line 123: <code>MusicalCoordinates.V34.replacement_preserves_voice_count</code><pre><code class="language-lean">theorem replacement_preserves_voice_count (voices : List RelativeVoice) (d : Fin 7) (octaves : Int) : (replaceOctave voices d octaves).length = voices.length
+</code></pre>
+</li>
+<li>Line 131: <code>MusicalCoordinates.V34.doubling_adds_one_voice</code><pre><code class="language-lean">theorem doubling_adds_one_voice (voices : List RelativeVoice) (voice : RelativeVoice) : (duplicate voices voice).length = voices.length + 1
+</code></pre>
+</li>
+<li>Line 157: <code>MusicalCoordinates.V34.default_and_explicit_stack_are_distinct</code><pre><code class="language-lean">theorem default_and_explicit_stack_are_distinct : BaseForm.defaultTriad ≠ BaseForm.jumpCount 2
+</code></pre>
+</li>
+<li>Line 165: <code>MusicalCoordinates.V34.changing_edits_keeps_root</code><pre><code class="language-lean">theorem changing_edits_keeps_root (c : Construction) (edits : List Edit) : (withEdits c edits).root = c.root
+</code></pre>
+</li>
+<li>Line 169: <code>MusicalCoordinates.V34.changing_edits_keeps_direction</code><pre><code class="language-lean">theorem changing_edits_keeps_direction (c : Construction) (edits : List Edit) : (withEdits c edits).direction = c.direction
+</code></pre>
+</li>
+</ul>
+<h3>0.36 — MinimumChordEncoding</h3>
+<p>Source: <code>MusicalCoordinates/MinimumChordEncoding.lean</code>. Archive: <code>Musical_Coordinates_v0_36_Minimum_Cost_Encoding_GitHub_Update.zip</code>.</p>
+<ul>
+<li>Line 26: <code>MusicalCoordinates.V36.bitCost_triangle</code><pre><code class="language-lean">theorem bitCost_triangle (a b c : Bool) : bitCost a c ≤ bitCost a b + bitCost b c
+</code></pre>
+</li>
+<li>Line 37: <code>MusicalCoordinates.V36.distance_triangle</code><pre><code class="language-lean">theorem distance_triangle (a b c : Mask) : distance a c ≤ distance a b + distance b c
+</code></pre>
+</li>
+<li>Line 54: <code>MusicalCoordinates.V36.single_edit_bound</code><pre><code class="language-lean">theorem single_edit_bound (s : Mask) (e : Edit) : distance s (applyEdit s e) ≤ editCost e
+</code></pre>
+</li>
+<li>Line 74: <code>MusicalCoordinates.V36.any_path_lower_bound</code><pre><code class="language-lean">theorem any_path_lower_bound (s : Mask) (es : List Edit) : distance s (run s es) ≤ pathCost es
+</code></pre>
+</li>
+<li>Line 83: <code>MusicalCoordinates.V36.run_append</code><pre><code class="language-lean">theorem run_append (s : Mask) (a b : List Edit) : run s (a ++ b) = run (run s a) b
+</code></pre>
+</li>
+<li>Line 89: <code>MusicalCoordinates.V36.pathCost_append</code><pre><code class="language-lean">theorem pathCost_append (a b : List Edit) : pathCost (a ++ b) = pathCost a + pathCost b
+</code></pre>
+</li>
+<li>Line 98: <code>MusicalCoordinates.V36.witness_on</code><pre><code class="language-lean">theorem witness_on (selected : Finset (Fin 7)) (s t : Mask) : ∃ es : List Edit, pathCost es = ∑ p ∈ selected, bitCost (s p) (t p) ∧ ∀ p : Fin 7, run s es p = if p ∈ selected then t p else s p
+</code></pre>
+</li>
+<li>Line 134: <code>MusicalCoordinates.V36.exact_edit_cost</code><pre><code class="language-lean">theorem exact_edit_cost (s t : Mask) : ∃ es : List Edit, run s es = t ∧ pathCost es = distance s t
+</code></pre>
+</li>
+<li>Line 143: <code>MusicalCoordinates.V36.minimum_completion</code><pre><code class="language-lean">theorem minimum_completion (prefixCost : Nat) (s t : Mask) : (∃ es : List Edit, run s es = t ∧ prefixCost + pathCost es = prefixCost + distance s t) ∧ (∀ es : List Edit, run s es = t → prefixCost + distance s t ≤ prefixCost + pathCost es)
+</code></pre>
+</li>
+<li>Line 159: <code>MusicalCoordinates.V36.expandable_prefix_certificate</code><pre><code class="language-lean">theorem expandable_prefix_certificate {B : Type} (baseMask : B → Mask) (baseCost : B → Nat) (target : Mask) (winner : B) (hmin : ∀ b : B, baseCost winner + distance (baseMask winner) target ≤ baseCost b + distance (baseMask b) target) : ∃ chosen : List Edit, run (baseMask winner) chosen = target ∧ ∀ (b : B) (other : List Edit), run (baseMask b) other = target → baseCost winner + pathCost chosen ≤ baseCost b + pathCost other
+</code></pre>
+</li>
+</ul>
+<h3>0.37 — ChromaticRegisteredConstruction</h3>
+<p>Source: <code>MusicalCoordinates/ChromaticRegisteredConstruction.lean</code>. Archive: <code>Musical_Coordinates_v0_37_Chromatic_Registered_GitHub_Update.zip</code>.</p>
+<ul>
+<li>Line 27: <code>MusicalCoordinates.V37.lift_next_cycle</code><pre><code class="language-lean">theorem lift_next_cycle (n : Int) : lift (n + 7) = lift n + 12
+</code></pre>
+</li>
+<li>Line 34: <code>MusicalCoordinates.V37.lift_previous_cycle</code><pre><code class="language-lean">theorem lift_previous_cycle (n : Int) : lift (n - 7) = lift n - 12
+</code></pre>
+</li>
+<li>Line 46: <code>MusicalCoordinates.V37.clockwise_compound</code><pre><code class="language-lean">theorem clockwise_compound (anchor root d : Int) : naturalPitch anchor root .clockwise (d + 7) = naturalPitch anchor root .clockwise d + 12
+</code></pre>
+</li>
+<li>Line 53: <code>MusicalCoordinates.V37.counterclockwise_compound</code><pre><code class="language-lean">theorem counterclockwise_compound (anchor root d : Int) : naturalPitch anchor root .counterclockwise (d + 7) = naturalPitch anchor root .counterclockwise d - 12
+</code></pre>
+</li>
+<li>Line 73: <code>MusicalCoordinates.V37.shift_retains_address</code><pre><code class="language-lean">theorem shift_retains_address (v : Voice) (c q : Int) : (shift v c q).distance = v.distance
+</code></pre>
+</li>
+<li>Line 76: <code>MusicalCoordinates.V37.shift_sound</code><pre><code class="language-lean">theorem shift_sound (anchor root : Int) (dir : V34.Direction) (v : Voice) (c q : Int) : sound anchor root dir (shift v c q) = sound anchor root dir v + c + 12 * q
+</code></pre>
+</li>
+<li>Line 81: <code>MusicalCoordinates.V37.octave_keeps_pitch_class</code><pre><code class="language-lean">theorem octave_keeps_pitch_class (anchor root : Int) (dir : V34.Direction) (v : Voice) (q : Int) : sound anchor root dir (shift v 0 q) % 12 = sound anchor root dir v % 12
+</code></pre>
+</li>
+<li>Line 86: <code>MusicalCoordinates.V37.octave_changes_registered_pitch</code><pre><code class="language-lean">theorem octave_changes_registered_pitch (anchor root : Int) (dir : V34.Direction) (v : Voice) (q : Int) (hq : q ≠ 0) : sound anchor root dir (shift v 0 q) ≠ sound anchor root dir v
+</code></pre>
+</li>
+<li>Line 92: <code>MusicalCoordinates.V37.transpose_sound</code><pre><code class="language-lean">theorem transpose_sound (anchor root delta : Int) (dir : V34.Direction) (v : Voice) : sound (anchor + delta) root dir v = sound anchor root dir v + delta
+</code></pre>
+</li>
+<li>Line 103: <code>MusicalCoordinates.V37.replacement_length</code><pre><code class="language-lean">theorem replacement_length (voices : List Voice) (n : Nat) (v : Voice) : (replaceAt voices n v).length = voices.length
+</code></pre>
+</li>
+<li>Line 114: <code>MusicalCoordinates.V37.duplication_length</code><pre><code class="language-lean">theorem duplication_length (voices : List Voice) (v : Voice) : (duplicate voices v).length = voices.length + 1
+</code></pre>
+</li>
+<li>Line 118: <code>MusicalCoordinates.V37.duplication_retains_prefix</code><pre><code class="language-lean">theorem duplication_retains_prefix (voices : List Voice) (v : Voice) : duplicate voices v = voices ++ [v]
+</code></pre>
+</li>
+<li>Line 140: <code>MusicalCoordinates.V37.local_lower</code><pre><code class="language-lean">theorem local_lower (a b : Nat) (second : Bool) : min a b ≤ chooseCost a b second
+</code></pre>
+</li>
+<li>Line 145: <code>MusicalCoordinates.V37.local_attains</code><pre><code class="language-lean">theorem local_attains (a b : Nat) : chooseCost a b (if a ≤ b then false else true) = min a b
+</code></pre>
+</li>
+<li>Line 152: <code>MusicalCoordinates.V37.separable_lower</code><pre><code class="language-lean">theorem separable_lower {I : Type} (addresses : Finset I) (a b : I → Nat) (choice : I → Bool) : (∑ i ∈ addresses, min (a i) (b i)) ≤ ∑ i ∈ addresses, chooseCost (a i) (b i) (choice i)
+</code></pre>
+</li>
+<li>Line 158: <code>MusicalCoordinates.V37.separable_attained</code><pre><code class="language-lean">theorem separable_attained {I : Type} (addresses : Finset I) (a b : I → Nat) : ∃ choice : I → Bool, (∑ i ∈ addresses, chooseCost (a i) (b i) (choice i)) = ∑ i ∈ addresses, min (a i) (b i)
+</code></pre>
+</li>
+</ul>
+<h3>0.38 — RuleComplexity</h3>
+<p>Source: <code>MusicalCoordinates/RuleComplexity.lean</code>. Archive: <code>Musical_Coordinates_v0_38_Rule_Complexity_GitHub_Update.zip</code>.</p>
+<ul>
+<li>Line 31: <code>MusicalCoordinates.V38.triads_derived</code><pre><code class="language-lean">theorem triads_derived (r : Fin 7) : signature r 2 = triadTemplate r
+</code></pre>
+</li>
+<li>Line 34: <code>MusicalCoordinates.V38.sevenths_derived</code><pre><code class="language-lean">theorem sevenths_derived (r : Fin 7) : signature r 3 = seventhTemplate r
+</code></pre>
+</li>
+<li>Line 41: <code>MusicalCoordinates.V38.interval_independent_of_anchor</code><pre><code class="language-lean">theorem interval_independent_of_anchor (a b : Int) (r : Fin 7) (k : Nat) : registeredPitch a r k - registeredPitch a r 0 = registeredPitch b r k - registeredPitch b r 0
+</code></pre>
+</li>
+<li>Line 52: <code>MusicalCoordinates.V38.fixed_home_invariant</code><pre><code class="language-lean">theorem fixed_home_invariant (r h h' : Fin 7) : fixedDegree r h = fixedDegree r h'
+</code></pre>
+</li>
+<li>Line 55: <code>MusicalCoordinates.V38.home_degree_recovers_root</code><pre><code class="language-lean">theorem home_degree_recovers_root (r h : Fin 7) : (homeDegree r h + h.val) % 7 = r.val
+</code></pre>
+</li>
+<li>Line 62: <code>MusicalCoordinates.V38.home_degree_changes</code><pre><code class="language-lean">theorem home_degree_changes (r h h' : Fin 7) (hne : h ≠ h') : homeDegree r h ≠ homeDegree r h'
+</code></pre>
+</li>
+<li>Line 76: <code>MusicalCoordinates.V38.nonzero_rotation_changes_root</code><pre><code class="language-lean">theorem nonzero_rotation_changes_root (p delta : Fin 12) (hd : delta.val ≠ 0) : absoluteRoot p delta ≠ absoluteRoot p 0
+</code></pre>
+</li>
+</ul>
+<h3>0.39 — SinglePlaneDistanceAlgebra</h3>
+<p>Source: <code>MusicalCoordinates/SinglePlaneDistanceAlgebra.lean</code>. Archive: <code>Musical_Coordinates_v0_39_Single_Plane_Distance_GitHub_Update.zip</code>.</p>
+<ul>
+<li>Line 23: <code>MusicalCoordinates.V39.decode_encode</code><pre><code class="language-lean">theorem decode_encode (d : Int) : decodeOrdinal (encodeOrdinal d) = d
+</code></pre>
+</li>
+<li>Line 27: <code>MusicalCoordinates.V39.encode_valid</code><pre><code class="language-lean">theorem encode_valid (d : Int) : validOrdinal (encodeOrdinal d)
+</code></pre>
+</li>
+<li>Line 31: <code>MusicalCoordinates.V39.encode_decode</code><pre><code class="language-lean">theorem encode_decode (o : Int) (h : validOrdinal o) : encodeOrdinal (decodeOrdinal o) = o
+</code></pre>
+</li>
+<li>Line 37: <code>MusicalCoordinates.V39.ordinal_injective</code><pre><code class="language-lean">theorem ordinal_injective : Function.Injective encodeOrdinal
+</code></pre>
+</li>
+<li>Line 46: <code>MusicalCoordinates.V39.compose_correct</code><pre><code class="language-lean">theorem compose_correct (a b : Int) : composeOrdinal (encodeOrdinal a) (encodeOrdinal b) = encodeOrdinal (a + b)
+</code></pre>
+</li>
+<li>Line 52: <code>MusicalCoordinates.V39.raw_sum_ne</code><pre><code class="language-lean">theorem raw_sum_ne (a b : Int) : encodeOrdinal a + encodeOrdinal b ≠ encodeOrdinal (a + b)
+</code></pre>
+</li>
+<li>Line 59: <code>MusicalCoordinates.V39.unit_correction_suffices</code><pre><code class="language-lean">theorem unit_correction_suffices (a b : Int) : encodeOrdinal (a + b) = encodeOrdinal a + encodeOrdinal b + 1 ∨ encodeOrdinal (a + b) = encodeOrdinal a + encodeOrdinal b - 1
+</code></pre>
+</li>
+<li>Line 65: <code>MusicalCoordinates.V39.compose_associative</code><pre><code class="language-lean">theorem compose_associative (a b c : Int) : composeOrdinal (composeOrdinal a b) c = composeOrdinal a (composeOrdinal b c)
+</code></pre>
+</li>
+<li>Line 69: <code>MusicalCoordinates.V39.ordinal_identity</code><pre><code class="language-lean">theorem ordinal_identity (a : Int) (ha : validOrdinal a) : composeOrdinal a 1 = a
+</code></pre>
+</li>
+<li>Line 74: <code>MusicalCoordinates.V39.ordinal_cancellation</code><pre><code class="language-lean">theorem ordinal_cancellation (d : Int) : composeOrdinal (encodeOrdinal d) (encodeOrdinal (-d)) = 1
+</code></pre>
+</li>
+<li>Line 87: <code>MusicalCoordinates.V39.direct_compose_correct</code><pre><code class="language-lean">theorem direct_compose_correct (a b : Int) : directCompose (encodeOrdinal a) (encodeOrdinal b) = encodeOrdinal (a + b)
+</code></pre>
+</li>
+<li>Line 93: <code>MusicalCoordinates.V39.direct_matches_compose</code><pre><code class="language-lean">theorem direct_matches_compose (a b : Int) (ha : validOrdinal a) (hb : validOrdinal b) : directCompose a b = composeOrdinal a b
+</code></pre>
+</li>
+<li>Line 109: <code>MusicalCoordinates.V39.run_equivalence</code><pre><code class="language-lean">theorem run_equivalence (s : Int) (ds : List Int) : ordinalRun (encodeOrdinal s) (ds.map encodeOrdinal) = encodeOrdinal (signedRun s ds)
+</code></pre>
+</li>
+<li>Line 118: <code>MusicalCoordinates.V39.signed_run_sum</code><pre><code class="language-lean">theorem signed_run_sum (s : Int) (ds : List Int) : signedRun s ds = s + ds.sum
+</code></pre>
+</li>
+<li>Line 130: <code>MusicalCoordinates.V39.direct_run_equivalence</code><pre><code class="language-lean">theorem direct_run_equivalence (s : Int) (ds : List Int) : directRun (encodeOrdinal s) (ds.map encodeOrdinal) = encodeOrdinal (signedRun s ds)
+</code></pre>
+</li>
+<li>Line 142: <code>MusicalCoordinates.V39.continental_cycle</code><pre><code class="language-lean">theorem continental_cycle (p : Int) : (p + 7) % 7 = p % 7
+</code></pre>
+</li>
+<li>Line 144: <code>MusicalCoordinates.V39.chromatic_cycle</code><pre><code class="language-lean">theorem chromatic_cycle (p : Int) : (p + 12) % 12 = p % 12
+</code></pre>
+</li>
+<li>Line 146: <code>MusicalCoordinates.V39.continental_register</code><pre><code class="language-lean">theorem continental_register (p : Int) : (p + 7) / 7 = p / 7 + 1
+</code></pre>
+</li>
+<li>Line 148: <code>MusicalCoordinates.V39.chromatic_register</code><pre><code class="language-lean">theorem chromatic_register (p : Int) : (p - 12) / 12 = p / 12 - 1
+</code></pre>
+</li>
+<li>Line 160: <code>MusicalCoordinates.V39.direct_merge_overhead</code><pre><code class="language-lean">theorem direct_merge_overhead (n : Nat) : directOrdinalMergeCost n = signedMergeCost n + n
+</code></pre>
+</li>
+<li>Line 163: <code>MusicalCoordinates.V39.direct_merge_strict</code><pre><code class="language-lean">theorem direct_merge_strict (n : Nat) (h : 0 &lt; n) : signedMergeCost n &lt; directOrdinalMergeCost n
+</code></pre>
+</li>
+<li>Line 171: <code>MusicalCoordinates.V39.normalize_once_equivalent</code><pre><code class="language-lean">theorem normalize_once_equivalent (s : Int) (ds : List Int) : ordinalRun (encodeOrdinal s) (ds.map encodeOrdinal) = encodeOrdinal (s + ds.sum)
+</code></pre>
+</li>
+</ul>
+<h3>0.40 — PermanentPointIdentity</h3>
+<p>Source: <code>MusicalCoordinates/PermanentPointIdentity.lean</code>. Archive: <code>Musical_Coordinates_v0_40_Permanent_Point_Identity_GitHub_Update.zip</code>.</p>
+<ul>
+<li>Line 23: <code>MusicalCoordinates.V40.permanent_invariant</code><pre><code class="language-lean">theorem permanent_invariant (p h k : Int) : permanent p h = permanent p k
+</code></pre>
+</li>
+<li>Line 25: <code>MusicalCoordinates.V40.relative_roundtrip</code><pre><code class="language-lean">theorem relative_roundtrip (p h : Int) : recover (relative p h) h = p
+</code></pre>
+</li>
+<li>Line 29: <code>MusicalCoordinates.V40.recover_roundtrip</code><pre><code class="language-lean">theorem recover_roundtrip (r h : Int) : relative (recover r h) h = r
+</code></pre>
+</li>
+<li>Line 33: <code>MusicalCoordinates.V40.rehome_correct</code><pre><code class="language-lean">theorem rehome_correct (p h k : Int) : rehome (relative p h) h k = relative p k
+</code></pre>
+</li>
+<li>Line 37: <code>MusicalCoordinates.V40.rehome_composes</code><pre><code class="language-lean">theorem rehome_composes (r h k l : Int) : rehome (rehome r h k) k l = rehome r h l
+</code></pre>
+</li>
+<li>Line 41: <code>MusicalCoordinates.V40.relative_changes</code><pre><code class="language-lean">theorem relative_changes (p h k : Int) (hne : h ≠ k) : relative p h ≠ relative p k
+</code></pre>
+</li>
+<li>Line 61: <code>MusicalCoordinates.V40.continental_registered_roundtrip</code><pre><code class="language-lean">theorem continental_registered_roundtrip (p h : Int) : fromContinental (registeredContinental p h) h = p
+</code></pre>
+</li>
+<li>Line 66: <code>MusicalCoordinates.V40.chromatic_registered_roundtrip</code><pre><code class="language-lean">theorem chromatic_registered_roundtrip (p h : Int) : fromChromatic (registeredChromatic p h) h = p
+</code></pre>
+</li>
+<li>Line 71: <code>MusicalCoordinates.V40.continental_degree_changes</code><pre><code class="language-lean">theorem continental_degree_changes (p h k : Int) (hh : 0 ≤ h ∧ h &lt; 7) (hk : 0 ≤ k ∧ k &lt; 7) (hne : h ≠ k) : continentalDegree p h ≠ continentalDegree p k
+</code></pre>
+</li>
+<li>Line 77: <code>MusicalCoordinates.V40.chromatic_degree_changes</code><pre><code class="language-lean">theorem chromatic_degree_changes (p h k : Int) (hh : 0 ≤ h ∧ h &lt; 12) (hk : 0 ≤ k ∧ k &lt; 12) (hne : h ≠ k) : chromaticDegree p h ≠ chromaticDegree p k
+</code></pre>
+</li>
+<li>Line 83: <code>MusicalCoordinates.V40.continental_register_cycle</code><pre><code class="language-lean">theorem continental_register_cycle (p h : Int) : registeredContinental (p + 7) h = ((registeredContinental p h).1, (registeredContinental p h).2 + 1)
+</code></pre>
+</li>
+<li>Line 94: <code>MusicalCoordinates.V40.chromatic_register_cycle</code><pre><code class="language-lean">theorem chromatic_register_cycle (p h : Int) : registeredChromatic (p + 12) h = ((registeredChromatic p h).1, (registeredChromatic p h).2 + 1)
+</code></pre>
+</li>
+<li>Line 111: <code>MusicalCoordinates.V40.homeLocation_bounds</code><pre><code class="language-lean">theorem homeLocation_bounds (h : Fin 7) : 0 ≤ homeLocation h ∧ homeLocation h &lt; 12
+</code></pre>
+</li>
+<li>Line 114: <code>MusicalCoordinates.V40.homeLocation_injective</code><pre><code class="language-lean">theorem homeLocation_injective : Function.Injective homeLocation
+</code></pre>
+</li>
+<li>Line 118: <code>MusicalCoordinates.V40.all_chromatic_home_changes</code><pre><code class="language-lean">theorem all_chromatic_home_changes (p : Int) (h k : Fin 7) (hne : h ≠ k) : chromaticDegree p (homeLocation h) ≠ chromaticDegree p (homeLocation k)
+</code></pre>
+</li>
+<li>Line 130: <code>MusicalCoordinates.V40.fixed_labels_unchanged</code><pre><code class="language-lean">theorem fixed_labels_unchanged (h k : Int) (ps : List Int) : changedLabels permanent h k ps = 0
+</code></pre>
+</li>
+<li>Line 136: <code>MusicalCoordinates.V40.all_relative_labels_changed</code><pre><code class="language-lean">theorem all_relative_labels_changed (h k : Int) (hne : h ≠ k) (ps : List Int) : changedLabels relative h k ps = ps.length
+</code></pre>
+</li>
+<li>Line 142: <code>MusicalCoordinates.V40.all_continental_labels_changed</code><pre><code class="language-lean">theorem all_continental_labels_changed (h k : Int) (hh : 0 ≤ h ∧ h &lt; 7) (hk : 0 ≤ k ∧ k &lt; 7) (hne : h ≠ k) (ps : List Int) : changedLabels continentalDegree h k ps = ps.length
+</code></pre>
+</li>
+<li>Line 149: <code>MusicalCoordinates.V40.all_chromatic_labels_changed</code><pre><code class="language-lean">theorem all_chromatic_labels_changed (h k : Fin 7) (hne : h ≠ k) (ps : List Int) : changedLabels chromaticDegree (homeLocation h) (homeLocation k) ps = ps.length
+</code></pre>
+</li>
+<li>Line 161: <code>MusicalCoordinates.V40.view_preserves_knowledge</code><pre><code class="language-lean">theorem view_preserves_knowledge {α : Type} (knowledge : Int → α) (p h : Int) : modalView knowledge h (relative p h) = knowledge p
+</code></pre>
+</li>
+<li>Line 165: <code>MusicalCoordinates.V40.view_rehome_preserves_knowledge</code><pre><code class="language-lean">theorem view_rehome_preserves_knowledge {α : Type} (knowledge : Int → α) (p h k : Int) : modalView knowledge k (rehome (relative p h) h k) = knowledge p
+</code></pre>
+</li>
+<li>Line 175: <code>MusicalCoordinates.V40.seven_continental_maps</code><pre><code class="language-lean">theorem seven_continental_maps : materializedMapEntries 7 7 = 49
+</code></pre>
+</li>
+<li>Line 177: <code>MusicalCoordinates.V40.seven_chromatic_maps</code><pre><code class="language-lean">theorem seven_chromatic_maps : materializedMapEntries 7 12 = 84
+</code></pre>
+</li>
+<li>Line 190: <code>MusicalCoordinates.V40.fixed_trace_zero</code><pre><code class="language-lean">theorem fixed_trace_zero (ps : List Int) (h : Int) (hs : List Int) : countOverTransitions permanent ps h hs = 0
+</code></pre>
+</li>
+<li>Line 196: <code>MusicalCoordinates.V40.same_home_zero</code><pre><code class="language-lean">theorem same_home_zero (f : Int → Int → Int) (h : Int) (ps : List Int) : changedLabels f h h ps = 0
+</code></pre>
+</li>
+<li>Line 202: <code>MusicalCoordinates.V40.relative_trace_exact</code><pre><code class="language-lean">theorem relative_trace_exact (ps : List Int) (h : Int) (hs : List Int) : countOverTransitions relative ps h hs = ps.length * distinctTransitions h hs
+</code></pre>
+</li>
+</ul>
+<h3>0.41 — MeasurementSelection</h3>
+<p>Source: <code>MusicalCoordinates/MeasurementSelection.lean</code>. Archive: <code>Musical_Coordinates_v0_41_Measurement_Selection_GitHub_Update.zip</code>.</p>
+<ul>
+<li>Line 50: <code>MusicalCoordinates.V41.decode_encode</code><pre><code class="language-lean">theorem decode_encode (d : Fin 12) : decode (encode d) = d
+</code></pre>
+</li>
+<li>Line 53: <code>MusicalCoordinates.V41.encode_decode</code><pre><code class="language-lean">theorem encode_decode (m : Measure) : encode (decode m) = m
+</code></pre>
+</li>
+<li>Line 56: <code>MusicalCoordinates.V41.canonical_unique</code><pre><code class="language-lean">theorem canonical_unique : Function.Injective decode
+</code></pre>
+</li>
+<li>Line 61: <code>MusicalCoordinates.V41.canonical_complete</code><pre><code class="language-lean">theorem canonical_complete (d : Fin 12) : ∃ m : Measure, decode m = d
+</code></pre>
+</li>
+<li>Line 72: <code>MusicalCoordinates.V41.magnitude_roundtrip</code><pre><code class="language-lean">theorem magnitude_roundtrip (d : Int) : magnitudeValue (magnitudeCode d) = d
+</code></pre>
+</li>
+<li>Line 87: <code>MusicalCoordinates.V41.registered_roundtrip</code><pre><code class="language-lean">theorem registered_roundtrip (d : Int) : decodeRegistered (encodeRegistered d) = d
+</code></pre>
+</li>
+<li>Line 91: <code>MusicalCoordinates.V41.registered_injective</code><pre><code class="language-lean">theorem registered_injective : Function.Injective encodeRegistered
+</code></pre>
+</li>
+<li>Line 96: <code>MusicalCoordinates.V41.octave_extension</code><pre><code class="language-lean">theorem octave_extension (d : Int) : magnitudeCode (d + 12) = ((magnitudeCode d).1 + 1, (magnitudeCode d).2)
+</code></pre>
+</li>
+<li>Line 147: <code>MusicalCoordinates.V41.bounded_vocabulary_count</code><pre><code class="language-lean">theorem bounded_vocabulary_count : vocabulary.length = 26
+</code></pre>
+</li>
+<li>Line 151: <code>MusicalCoordinates.V41.bounded_alias_census</code><pre><code class="language-lean">theorem bounded_alias_census : ([0,1,2,3,4,5,6,7,8,9,10,11,12] : List Int).map (fun d =&gt; (aliases d).length) = List.replicate 13 2
+</code></pre>
+</li>
+<li>Line 157: <code>MusicalCoordinates.V41.spelling_collision</code><pre><code class="language-lean">theorem spelling_collision : (⟨2, .major⟩ : Spelling) ≠ ⟨3, .diminished⟩ ∧ sounding ⟨2, .major⟩ = some 4 ∧ sounding ⟨3, .diminished⟩ = some 4
+</code></pre>
+</li>
+<li>Line 161: <code>MusicalCoordinates.V41.tritone_collision</code><pre><code class="language-lean">theorem tritone_collision : (⟨3, .augmented⟩ : Spelling) ≠ ⟨4, .diminished⟩ ∧ sounding ⟨3, .augmented⟩ = some 6 ∧ sounding ⟨4, .diminished⟩ = some 6
+</code></pre>
+</li>
+<li>Line 167: <code>MusicalCoordinates.V41.no_sound_only_spelling_decoder</code><pre><code class="language-lean">theorem no_sound_only_spelling_decoder (f : Int → Spelling) : ¬ (f 4 = ⟨2, .major⟩ ∧ f 4 = ⟨3, .diminished⟩)
+</code></pre>
+</li>
+<li>Line 174: <code>MusicalCoordinates.V41.span_and_sound_determine_quality</code><pre><code class="language-lean">theorem span_and_sound_determine_quality (s : Fin 8) (a b : Quality) (d : Int) (ha : sounding ⟨s,a⟩ = some d) (hb : sounding ⟨s,b⟩ = some d) : a = b
+</code></pre>
+</li>
+<li>Line 209: <code>MusicalCoordinates.V41.finite_selector_correct</code><pre><code class="language-lean">theorem finite_selector_correct : vocabulary.all selectionValid = true
+</code></pre>
+</li>
+<li>Line 211: <code>MusicalCoordinates.V41.finite_selection_test_count</code><pre><code class="language-lean">theorem finite_selection_test_count : (vocabulary.map selectionTests).sum = 85
+</code></pre>
+</li>
+<li>Line 218: <code>MusicalCoordinates.V41.no_extra_cost_when_canonical</code><pre><code class="language-lean">theorem no_extra_cost_when_canonical (n : Nat) : traceCost n 0 = n
+</code></pre>
+</li>
+<li>Line 219: <code>MusicalCoordinates.V41.explicit_selection_cost</code><pre><code class="language-lean">theorem explicit_selection_cost (n extra : Nat) : n ≤ traceCost n extra
+</code></pre>
+</li>
+<li>Line 223: <code>MusicalCoordinates.V41.strict_trace_overhead</code><pre><code class="language-lean">theorem strict_trace_overhead (n extra : Nat) (h : 0 &lt; extra) : n &lt; traceCost n extra
+</code></pre>
+</li>
+</ul>
+<h3>0.42 — ReferenceFrameLocality</h3>
+<p>Source: <code>MusicalCoordinates/ReferenceFrameLocality.lean</code>. Archive: <code>Musical_Coordinates_v0_42_Reference_Frame_Locality_GitHub_Update.zip</code>.</p>
+<ul>
+<li>Line 16: <code>MusicalCoordinates.V42.planet_roundtrip</code><pre><code class="language-lean">theorem planet_roundtrip (a p : Int) : toPlanet a (toStar a p) = p
+</code></pre>
+</li>
+<li>Line 20: <code>MusicalCoordinates.V42.star_roundtrip</code><pre><code class="language-lean">theorem star_roundtrip (a s : Int) : toStar a (toPlanet a s) = s
+</code></pre>
+</li>
+<li>Line 24: <code>MusicalCoordinates.V42.star_injective</code><pre><code class="language-lean">theorem star_injective (a : Int) : Function.Injective (toStar a)
+</code></pre>
+</li>
+<li>Line 29: <code>MusicalCoordinates.V42.planet_injective</code><pre><code class="language-lean">theorem planet_injective (a : Int) : Function.Injective (toPlanet a)
+</code></pre>
+</li>
+<li>Line 34: <code>MusicalCoordinates.V42.signed_distance_preserved</code><pre><code class="language-lean">theorem signed_distance_preserved (a p q : Int) : toStar a q - toStar a p = q - p
+</code></pre>
+</li>
+<li>Line 39: <code>MusicalCoordinates.V42.registered_octave</code><pre><code class="language-lean">theorem registered_octave (a p : Int) : toStar a (p + 12) = toStar a p + 12
+</code></pre>
+</li>
+<li>Line 44: <code>MusicalCoordinates.V42.pitch_class_rotation</code><pre><code class="language-lean">theorem pitch_class_rotation (a p : Int) : toStar a p % 12 = (a % 12 + p % 12) % 12
+</code></pre>
+</li>
+<li>Line 53: <code>MusicalCoordinates.V42.reframe_preserves_star</code><pre><code class="language-lean">theorem reframe_preserves_star (a b p : Int) : toStar b (reframe a b p) = toStar a p
+</code></pre>
+</li>
+<li>Line 58: <code>MusicalCoordinates.V42.transpose_changes_star</code><pre><code class="language-lean">theorem transpose_changes_star (a b p : Int) : toStar b p - toStar a p = b - a
+</code></pre>
+</li>
+<li>Line 63: <code>MusicalCoordinates.V42.reframe_composes</code><pre><code class="language-lean">theorem reframe_composes (a b c p : Int) : reframe b c (reframe a b p) = reframe a c p
+</code></pre>
+</li>
+<li>Line 78: <code>MusicalCoordinates.V42.coupled_equals_retained</code><pre><code class="language-lean">theorem coupled_equals_retained (a : Int) (fs : List (Int → Int)) (s : Int) : runCoupled a fs s = toStar a (runLocal fs (toPlanet a s))
+</code></pre>
+</li>
+<li>Line 87: <code>MusicalCoordinates.V42.reverse_locality</code><pre><code class="language-lean">theorem reverse_locality (a : Int) (fs : List (Int → Int)) (p : Int) : runCoupled (-a) fs p = toPlanet a (runLocal fs (toStar a p))
+</code></pre>
+</li>
+<li>Line 99: <code>MusicalCoordinates.V42.direct_translation</code><pre><code class="language-lean">theorem direct_translation (a s d : Int) : toStar a (toPlanet a s + d) = s + d
+</code></pre>
+</li>
+<li>Line 108: <code>MusicalCoordinates.V42.retained_cost_le</code><pre><code class="language-lean">theorem retained_cost_le (n : Nat) : retainedCost n ≤ coupledCost n
+</code></pre>
+</li>
+<li>Line 112: <code>MusicalCoordinates.V42.retained_cost_strict</code><pre><code class="language-lean">theorem retained_cost_strict (n : Nat) (h : 1 &lt; n) : retainedCost n &lt; coupledCost n
+</code></pre>
+</li>
+<li>Line 117: <code>MusicalCoordinates.V42.retained_savings</code><pre><code class="language-lean">theorem retained_savings (n : Nat) : coupledCost n - retainedCost n = 2 * (n - 1)
+</code></pre>
+</li>
+<li>Line 124: <code>MusicalCoordinates.V42.block_savings</code><pre><code class="language-lean">theorem block_savings (N K : Nat) (h : K ≤ N) : 2 * K + 2 * (N - K) = 2 * N
+</code></pre>
+</li>
+<li>Line 131: <code>MusicalCoordinates.V42.all_outputs_cost_le</code><pre><code class="language-lean">theorem all_outputs_cost_le (n : Nat) : allOutputsCost n ≤ coupledCost n
+</code></pre>
+</li>
+<li>Line 135: <code>MusicalCoordinates.V42.all_outputs_savings</code><pre><code class="language-lean">theorem all_outputs_savings (n : Nat) : coupledCost n - allOutputsCost n = n - 1
+</code></pre>
+</li>
+<li>Line 153: <code>MusicalCoordinates.V42.intermediate_outputs_preserved</code><pre><code class="language-lean">theorem intermediate_outputs_preserved (a : Int) (fs : List (Int → Int)) (s : Int) : coupledOutputs a fs s = retainedOutputs a fs (toPlanet a s)
+</code></pre>
+</li>
+<li>Line 167: <code>MusicalCoordinates.V42.counted_coupled_result</code><pre><code class="language-lean">theorem counted_coupled_result (a : Int) (fs : List (Int → Int)) (s : Int) : (countedCoupled a fs s).1 = runCoupled a fs s
+</code></pre>
+</li>
+<li>Line 173: <code>MusicalCoordinates.V42.counted_coupled_cost</code><pre><code class="language-lean">theorem counted_coupled_cost (a : Int) (fs : List (Int → Int)) (s : Int) : (countedCoupled a fs s).2 = 2 * fs.length
+</code></pre>
+</li>
+</ul>
+<h3>0.43 — CollectionTransitions</h3>
+<p>Source: <code>MusicalCoordinates/CollectionTransitions.lean</code>. Archive: <code>Musical_Coordinates_v0_43_Collection_Transitions_GitHub_Update.zip</code>.</p>
+<ul>
+<li>Line 28: <code>MusicalCoordinates.V43.planet_from_star</code><pre><code class="language-lean">theorem planet_from_star (s : State) : planet s = star s - s.anchor
+</code></pre>
+</li>
+<li>Line 32: <code>MusicalCoordinates.V43.star_from_planet</code><pre><code class="language-lean">theorem star_from_planet (s : State) : star s = s.anchor + planet s
+</code></pre>
+</li>
+<li>Line 41: <code>MusicalCoordinates.V43.inFrame_star</code><pre><code class="language-lean">theorem inFrame_star (s : State) (f : Frame) : star (inFrame s f) = star s
+</code></pre>
+</li>
+<li>Line 48: <code>MusicalCoordinates.V43.inFrame_planet</code><pre><code class="language-lean">theorem inFrame_planet (s : State) (f : Frame) : planet (inFrame s f) = planet s
+</code></pre>
+</li>
+<li>Line 55: <code>MusicalCoordinates.V43.inFrame_anchor</code><pre><code class="language-lean">theorem inFrame_anchor (s : State) (f : Frame) : (inFrame s f).anchor = s.anchor
+</code></pre>
+</li>
+<li>Line 73: <code>MusicalCoordinates.V43.transpose_anchor</code><pre><code class="language-lean">theorem transpose_anchor (s : State) (d : Int) : (transpose s d).anchor = s.anchor + d
+</code></pre>
+</li>
+<li>Line 77: <code>MusicalCoordinates.V43.reframe_anchor</code><pre><code class="language-lean">theorem reframe_anchor (s : State) (d : Int) : (reframe s d).anchor = s.anchor + d
+</code></pre>
+</li>
+<li>Line 81: <code>MusicalCoordinates.V43.transpose_star</code><pre><code class="language-lean">theorem transpose_star (s : State) (d : Int) : star (transpose s d) = star s + d
+</code></pre>
+</li>
+<li>Line 85: <code>MusicalCoordinates.V43.transpose_planet</code><pre><code class="language-lean">theorem transpose_planet (s : State) (d : Int) : planet (transpose s d) = planet s
+</code></pre>
+</li>
+<li>Line 89: <code>MusicalCoordinates.V43.reframe_star</code><pre><code class="language-lean">theorem reframe_star (s : State) (d : Int) : star (reframe s d) = star s
+</code></pre>
+</li>
+<li>Line 93: <code>MusicalCoordinates.V43.reframe_planet</code><pre><code class="language-lean">theorem reframe_planet (s : State) (d : Int) : planet (reframe s d) = planet s - d
+</code></pre>
+</li>
+<li>Line 97: <code>MusicalCoordinates.V43.chromatic_anchor</code><pre><code class="language-lean">theorem chromatic_anchor (s : State) (d : Int) : (chromatic s d).anchor = s.anchor
+</code></pre>
+</li>
+<li>Line 100: <code>MusicalCoordinates.V43.chromatic_star</code><pre><code class="language-lean">theorem chromatic_star (s : State) (d : Int) : star (chromatic s d) = star s + d
+</code></pre>
+</li>
+<li>Line 104: <code>MusicalCoordinates.V43.chromatic_planet</code><pre><code class="language-lean">theorem chromatic_planet (s : State) (d : Int) : planet (chromatic s d) = planet s + d
+</code></pre>
+</li>
+<li>Line 132: <code>MusicalCoordinates.V43.step_correct</code><pre><code class="language-lean">theorem step_correct (s : State) (op : Op) : meaning (step s op) = idealStep (meaning s) op
+</code></pre>
+</li>
+<li>Line 152: <code>MusicalCoordinates.V43.run_correct</code><pre><code class="language-lean">theorem run_correct (ops : List Op) (s : State) : meaning (run ops s) = idealRun ops (meaning s)
+</code></pre>
+</li>
+<li>Line 162: <code>MusicalCoordinates.V43.observe_correct</code><pre><code class="language-lean">theorem observe_correct (s : State) : observe s = idealObserve (meaning s)
+</code></pre>
+</li>
+<li>Line 173: <code>MusicalCoordinates.V43.trace_correct</code><pre><code class="language-lean">theorem trace_correct (ops : List Op) (s : State) : trace ops s = idealTrace ops (meaning s)
+</code></pre>
+</li>
+<li>Line 182: <code>MusicalCoordinates.V43.mismatch_self</code><pre><code class="language-lean">theorem mismatch_self (f : Frame) : mismatch f f = 0
+</code></pre>
+</li>
+<li>Line 183: <code>MusicalCoordinates.V43.mismatch_symm</code><pre><code class="language-lean">theorem mismatch_symm (a b : Frame) : mismatch a b = mismatch b a
+</code></pre>
+</li>
+<li>Line 186: <code>MusicalCoordinates.V43.mismatch_triangle</code><pre><code class="language-lean">theorem mismatch_triangle (a b c : Frame) : mismatch a c ≤ mismatch a b + mismatch b c
+</code></pre>
+</li>
+<li>Line 200: <code>MusicalCoordinates.V43.retained_bound</code><pre><code class="language-lean">theorem retained_bound (home current : Frame) (fs : List Frame) : retainedVisits home current fs ≤ mismatch current home + pinnedVisits home fs
+</code></pre>
+</li>
+<li>Line 211: <code>MusicalCoordinates.V43.retained_le_pinned</code><pre><code class="language-lean">theorem retained_le_pinned (home : Frame) (fs : List Frame) : retainedVisits home home fs ≤ pinnedVisits home fs
+</code></pre>
+</li>
+<li>Line 217: <code>MusicalCoordinates.V43.strict_example</code><pre><code class="language-lean">theorem strict_example : retainedVisits .star .star [.planet, .planet] &lt; pinnedVisits .star [.planet, .planet]
+</code></pre>
+</li>
+</ul>
+<h3>0.44 — ContextTransmission</h3>
+<p>Source: <code>MusicalCoordinates/ContextTransmission.lean</code>. Archive: <code>Musical_Coordinates_v0_44_Lean_Proof_Repair_01.zip</code>.</p>
+<ul>
+<li>Line 28: <code>MusicalCoordinates.V44.notes_star_roundtrip</code><pre><code class="language-lean">theorem notes_star_roundtrip (a : Int) (xs : List Int) : (xs.map (fun p =&gt; p - a)).map (fun p =&gt; a + p) = xs
+</code></pre>
+</li>
+<li>Line 37: <code>MusicalCoordinates.V44.notes_planet_roundtrip</code><pre><code class="language-lean">theorem notes_planet_roundtrip (a : Int) (xs : List Int) : (xs.map (fun p =&gt; a + p)).map (fun p =&gt; p - a) = xs
+</code></pre>
+</li>
+<li>Line 46: <code>MusicalCoordinates.V44.events_star_roundtrip</code><pre><code class="language-lean">theorem events_star_roundtrip (a : Int) (xs : List (List Int)) : (xs.map (fun ev =&gt; ev.map (fun p =&gt; p - a))).map (fun ev =&gt; ev.map (fun p =&gt; a + p)) = xs
+</code></pre>
+</li>
+<li>Line 57: <code>MusicalCoordinates.V44.events_planet_roundtrip</code><pre><code class="language-lean">theorem events_planet_roundtrip (a : Int) (xs : List (List Int)) : (xs.map (fun ev =&gt; ev.map (fun p =&gt; a + p))).map (fun ev =&gt; ev.map (fun p =&gt; p - a)) = xs
+</code></pre>
+</li>
+<li>Line 68: <code>MusicalCoordinates.V44.star_roundtrip</code><pre><code class="language-lean">theorem star_roundtrip (s : Section) : toStar (toPlanet s) = s
+</code></pre>
+</li>
+<li>Line 76: <code>MusicalCoordinates.V44.planet_roundtrip</code><pre><code class="language-lean">theorem planet_roundtrip (s : PlanetSection) : toPlanet (toStar s) = s
+</code></pre>
+</li>
+<li>Line 84: <code>MusicalCoordinates.V44.planet_encoding_injective</code><pre><code class="language-lean">theorem planet_encoding_injective : Function.Injective toPlanet
+</code></pre>
+</li>
+<li>Line 92: <code>MusicalCoordinates.V44.passage_roundtrip</code><pre><code class="language-lean">theorem passage_roundtrip (xs : List Section) : decodePassage (encodePassage xs) = xs
+</code></pre>
+</li>
+<li>Line 107: <code>MusicalCoordinates.V44.collection_collision</code><pre><code class="language-lean">theorem collection_collision : forgetContext [emC] = forgetContext [emG]
+</code></pre>
+</li>
+<li>Line 109: <code>MusicalCoordinates.V44.distinct_collections</code><pre><code class="language-lean">theorem distinct_collections : [emC] ≠ [emG]
+</code></pre>
+</li>
+<li>Line 111: <code>MusicalCoordinates.V44.home_collision</code><pre><code class="language-lean">theorem home_collision : forgetContext [emC] = forgetContext [⟨60, some 5, [[64,67,71]]⟩]
+</code></pre>
+</li>
+<li>Line 114: <code>MusicalCoordinates.V44.home_distinct</code><pre><code class="language-lean">theorem home_distinct : emC ≠ ⟨60, some 5, [[64,67,71]]⟩
+</code></pre>
+</li>
+<li>Line 116: <code>MusicalCoordinates.V44.change_schedule_collision</code><pre><code class="language-lean">theorem change_schedule_collision : forgetContext [emC,emG,emD] = forgetContext [emC,emC,emC]
+</code></pre>
+</li>
+<li>Line 119: <code>MusicalCoordinates.V44.change_schedule_distinct</code><pre><code class="language-lean">theorem change_schedule_distinct : [emC,emG,emD] ≠ [emC,emC,emC]
+</code></pre>
+</li>
+<li>Line 121: <code>MusicalCoordinates.V44.no_pitch_only_decoder</code><pre><code class="language-lean">theorem no_pitch_only_decoder : ¬ ∃ decode : List (List (List Int)) → List Section, ∀ xs, decode (forgetContext xs) = xs
+</code></pre>
+</li>
+<li>Line 132: <code>MusicalCoordinates.V44.metadata_must_distinguish</code><pre><code class="language-lean">theorem metadata_must_distinguish {α : Type} (metadata : List Section → α) (decode : List (List (List Int)) × α → List Section) (correct : ∀ xs, decode (forgetContext xs, metadata xs) = xs) (x y : List Section) (same : forgetContext x = forgetContext y) (different : x ≠ y) : metadata x ≠ metadata y
+</code></pre>
+</li>
+<li>Line 145: <code>MusicalCoordinates.V44.displacement_preserved</code><pre><code class="language-lean">theorem displacement_preserved (a x y : Int) : (y-a)-(x-a) = y-x
+</code></pre>
+</li>
+<li>Line 152: <code>MusicalCoordinates.V44.repeated_query_bound</code><pre><code class="language-lean">theorem repeated_query_bound (voices extraRounds : Nat) : retainedConversions voices ≤ repeatedConversions voices (extraRounds + 1)
+</code></pre>
+</li>
+<li>Line 158: <code>MusicalCoordinates.V44.repeated_query_strict</code><pre><code class="language-lean">theorem repeated_query_strict (voices extraRounds : Nat) (h : 0 &lt; voices) : retainedConversions voices &lt; repeatedConversions voices (extraRounds + 1 + 1)
+</code></pre>
+</li>
+</ul>
+<h3>0.45 — ArchitectureInteraction</h3>
+<p>Source: <code>MusicalCoordinates/ArchitectureInteraction.lean</code>. Archive: <code>Musical_Coordinates_v0_45_Architecture_Interaction_GitHub_Update.zip</code>.</p>
+<ul>
+<li>Line 17: <code>MusicalCoordinates.V45.group_equivalence</code><pre><code class="language-lean">theorem group_equivalence (first : Int) (rest : List Int) : ordinalGroup first rest = signedGroup first rest
+</code></pre>
+</li>
+<li>Line 34: <code>MusicalCoordinates.V45.group_op_equivalence</code><pre><code class="language-lean">theorem group_op_equivalence (g : Group) : groupOp true g = groupOp false g
+</code></pre>
+</li>
+<li>Line 37: <code>MusicalCoordinates.V45.compiled_equivalence</code><pre><code class="language-lean">theorem compiled_equivalence (gs : List Group) : gs.map (groupOp true) = gs.map (groupOp false)
+</code></pre>
+</li>
+<li>Line 47: <code>MusicalCoordinates.V45.in_frame_meaning</code><pre><code class="language-lean">theorem in_frame_meaning (s : V43.State) (f : V43.Frame) : V43.meaning (V43.inFrame s f) = V43.meaning s
+</code></pre>
+</li>
+<li>Line 51: <code>MusicalCoordinates.V45.pinned_step_correct</code><pre><code class="language-lean">theorem pinned_step_correct (home : V43.Frame) (s : V43.State) (op : V43.Op) : V43.meaning (pinnedStep home s op) = V43.idealStep (V43.meaning s) op
+</code></pre>
+</li>
+<li>Line 59: <code>MusicalCoordinates.V45.pinned_run_correct</code><pre><code class="language-lean">theorem pinned_run_correct (home : V43.Frame) (ops : List V43.Op) (s : V43.State) : V43.meaning (pinnedRun home ops s) = V43.idealRun ops (V43.meaning s)
+</code></pre>
+</li>
+<li>Line 69: <code>MusicalCoordinates.V45.pinned_trace_correct</code><pre><code class="language-lean">theorem pinned_trace_correct (home : V43.Frame) (ops : List V43.Op) (s : V43.State) : pinnedTrace home ops s = V43.idealTrace ops (V43.meaning s)
+</code></pre>
+</li>
+<li>Line 80: <code>MusicalCoordinates.V45.four_results</code><pre><code class="language-lean">theorem four_results (ordinal coupled : Bool) (home : V43.Frame) (gs : List Group) (s : V43.State) : V43.meaning (runProfile ordinal coupled home gs s) = V43.idealRun (gs.map (groupOp false)) (V43.meaning s)
+</code></pre>
+</li>
+<li>Line 90: <code>MusicalCoordinates.V45.four_traces</code><pre><code class="language-lean">theorem four_traces (ordinal coupled : Bool) (home : V43.Frame) (gs : List Group) (s : V43.State) : traceProfile ordinal coupled home gs s = V43.idealTrace (gs.map (groupOp false)) (V43.meaning s)
+</code></pre>
+</li>
+<li>Line 101: <code>MusicalCoordinates.V45.signed_no_more</code><pre><code class="language-lean">theorem signed_no_more (coupled : Bool) (b o : Nat) (h : V43.Frame) (fs : List V43.Frame) (w : Nat) : cost false coupled b o h fs w ≤ cost true coupled b o h fs w
+</code></pre>
+</li>
+<li>Line 105: <code>MusicalCoordinates.V45.retained_no_more</code><pre><code class="language-lean">theorem retained_no_more (ordinal : Bool) (b o : Nat) (h : V43.Frame) (fs : List V43.Frame) (w : Nat) : cost ordinal false b o h fs w ≤ cost ordinal true b o h fs w
+</code></pre>
+</li>
+<li>Line 111: <code>MusicalCoordinates.V45.zero_interaction</code><pre><code class="language-lean">theorem zero_interaction (b o : Nat) (h : V43.Frame) (fs : List V43.Frame) (w : Nat) : cost true true b o h fs w + cost false false b o h fs w = cost false true b o h fs w + cost true false b o h fs w
+</code></pre>
+</li>
+<li>Line 116: <code>MusicalCoordinates.V45.corrected_dominates_model</code><pre><code class="language-lean">theorem corrected_dominates_model (ordinal coupled : Bool) (b o : Nat) (h : V43.Frame) (fs : List V43.Frame) (w : Nat) : cost false false b o h fs w ≤ cost ordinal coupled b o h fs w
+</code></pre>
+</li>
+<li>Line 126: <code>MusicalCoordinates.V45.strict_ordinal</code><pre><code class="language-lean">theorem strict_ordinal (b o : Nat) (ho : 0 &lt; o) (h : V43.Frame) (fs : List V43.Frame) (w : Nat) : cost false false b o h fs w &lt; cost true true b o h fs w
+</code></pre>
+</li>
+<li>Line 134: <code>MusicalCoordinates.V45.credit_threshold</code><pre><code class="language-lean">theorem credit_threshold (d o c credit : Int) : d ≤ d + o + c - credit ↔ credit ≤ o + c
+</code></pre>
+</li>
+<li>Line 138: <code>MusicalCoordinates.V45.isolated_not_enough</code><pre><code class="language-lean">theorem isolated_not_enough : ∃ a b c d : Nat, d &lt; b ∧ d &lt; c ∧ a &lt; d
+</code></pre>
+</li>
+<li>Line 154: <code>MusicalCoordinates.V45.measured_zero_interaction</code><pre><code class="language-lean">theorem measured_zero_interaction (home : V43.Frame) (gs : List Group) (m c d l f : Nat) : measuredCost true true home gs m c d l f + measuredCost false false home gs m c d l f = measuredCost false true home gs m c d l f + measuredCost true false home gs m c d l f
+</code></pre>
+</li>
+<li>Line 161: <code>MusicalCoordinates.V45.measured_dominance</code><pre><code class="language-lean">theorem measured_dominance (ordinal coupled : Bool) (home : V43.Frame) (gs : List Group) (m c d l f : Nat) : measuredCost false false home gs m c d l f ≤ measuredCost ordinal coupled home gs m c d l f
+</code></pre>
+</li>
+<li>Line 169: <code>MusicalCoordinates.V45.shared_translation</code><pre><code class="language-lean">theorem shared_translation (a s first : Int) (rest : List Int) : a + (s - a + ordinalGroup first rest) = s + signedGroup first rest
+</code></pre>
+</li>
+</ul>
+<h3>0.46 — SharedShortcutRemedies</h3>
+<p>Source: <code>MusicalCoordinates/SharedShortcutRemedies.lean</code>. Archive: <code>Musical_Coordinates_v0_46_Shared_Shortcut_Remedies_GitHub_Update.zip</code>.</p>
+<ul>
+<li>Line 15: <code>MusicalCoordinates.V46.functional_view_recovers</code><pre><code class="language-lean">theorem functional_view_recovers (p h : Int) : V40.fromContinental (functionalView p h) h = p
+</code></pre>
+</li>
+<li>Line 20: <code>MusicalCoordinates.V46.functional_lookup</code><pre><code class="language-lean">theorem functional_lookup {α : Type} (knowledge : Int → α) (p h : Int) : knowledge (V40.fromContinental (functionalView p h) h) = knowledge p
+</code></pre>
+</li>
+<li>Line 25: <code>MusicalCoordinates.V46.cached_star</code><pre><code class="language-lean">theorem cached_star (s : V43.State) : s.anchor + V43.planet s = V43.star s
+</code></pre>
+</li>
+<li>Line 28: <code>MusicalCoordinates.V46.cached_planet</code><pre><code class="language-lean">theorem cached_planet (s : V43.State) : V43.star s - s.anchor = V43.planet s
+</code></pre>
+</li>
+<li>Line 31: <code>MusicalCoordinates.V46.active_cache_valid</code><pre><code class="language-lean">theorem active_cache_valid (s : V43.State) (d : Int) : V43.planet (V43.transpose s d) = V43.planet s
+</code></pre>
+</li>
+<li>Line 34: <code>MusicalCoordinates.V46.passive_cache_valid</code><pre><code class="language-lean">theorem passive_cache_valid (s : V43.State) (d : Int) : V43.star (V43.reframe s d) = V43.star s
+</code></pre>
+</li>
+<li>Line 45: <code>MusicalCoordinates.V46.shape_translation</code><pre><code class="language-lean">theorem shape_translation (d : Int) (strings : List (Int × Int)) : shapePitches (moveShape d strings) = (shapePitches strings).map (fun p =&gt; p + d)
+</code></pre>
+</li>
+<li>Line 55: <code>MusicalCoordinates.V46.shape_relative_translation</code><pre><code class="language-lean">theorem shape_relative_translation (a d : Int) (ps : List Int) : (ps.map (fun p =&gt; p + d)).map (fun p =&gt; p - (a + d)) = ps.map (fun p =&gt; p - a)
+</code></pre>
+</li>
+<li>Line 65: <code>MusicalCoordinates.V46.measurement_view_roundtrip</code><pre><code class="language-lean">theorem measurement_view_roundtrip (d : Fin 12) : V41.decode (V41.encode d) = d
+</code></pre>
+</li>
+<li>Line 68: <code>MusicalCoordinates.V46.shared_signed_group</code><pre><code class="language-lean">theorem shared_signed_group (first : Int) (rest : List Int) : V45.ordinalGroup first rest = V45.signedGroup first rest
+</code></pre>
+</li>
+<li>Line 77: <code>MusicalCoordinates.V46.memo_read_correct</code><pre><code class="language-lean">theorem memo_read_correct {K V : Type} [DecidableEq K] (f : K → V) (old key : K) (value : V) (valid : value = f old) : memoRead f old key value = f key
+</code></pre>
+</li>
+<li>Line 91: <code>MusicalCoordinates.V46.misses_le_queries</code><pre><code class="language-lean">theorem misses_le_queries {K : Type} [DecidableEq K] (last : Option K) (ks : List K) : misses last ks ≤ ks.length
+</code></pre>
+</li>
+<li>Line 100: <code>MusicalCoordinates.V46.stable_key_hits</code><pre><code class="language-lean">theorem stable_key_hits {K : Type} [DecidableEq K] (key : K) (n : Nat) : misses (some key) (List.replicate n key) = 0
+</code></pre>
+</li>
+<li>Line 106: <code>MusicalCoordinates.V46.stable_key_one_miss</code><pre><code class="language-lean">theorem stable_key_one_miss {K : Type} [DecidableEq K] (key : K) (n : Nat) : misses none (key :: List.replicate n key) = 1
+</code></pre>
+</li>
+<li>Line 112: <code>MusicalCoordinates.V46.shared_cost_cancels</code><pre><code class="language-lean">theorem shared_cost_cancels (base shortcut residual : Nat) : base + shortcut ≤ base + shortcut + residual
+</code></pre>
+</li>
+<li>Line 115: <code>MusicalCoordinates.V46.residual_strict</code><pre><code class="language-lean">theorem residual_strict (base shortcut residual : Nat) (h : 0 &lt; residual) : base + shortcut &lt; base + shortcut + residual
+</code></pre>
+</li>
+<li>Line 119: <code>MusicalCoordinates.V46.ordinal_residual_exact</code><pre><code class="language-lean">theorem ordinal_residual_exact (b o : Nat) (h : V43.Frame) (fs : List V43.Frame) (w : Nat) : V45.cost true false b o h fs w = V45.cost false false b o h fs w + o
+</code></pre>
+</li>
+<li>Line 125: <code>MusicalCoordinates.V46.frame_residual_exact</code><pre><code class="language-lean">theorem frame_residual_exact (b o : Nat) (h : V43.Frame) (fs : List V43.Frame) (w : Nat) : V45.cost false true b o h fs w = V45.cost false false b o h fs w + (w * V43.pinnedVisits h fs - w * V43.retainedVisits h h fs)
+</code></pre>
+</li>
+<li>Line 133: <code>MusicalCoordinates.V46.adapter_break_even</code><pre><code class="language-lean">theorem adapter_break_even (base oldExtra adapterExtra : Nat) : base + adapterExtra ≤ base + oldExtra ↔ adapterExtra ≤ oldExtra
+</code></pre>
+</li>
+<li>Line 141: <code>MusicalCoordinates.V46.optional_direct</code><pre><code class="language-lean">theorem optional_direct (direct shared : Nat) : bestAvailable direct shared ≤ direct
+</code></pre>
+</li>
+<li>Line 144: <code>MusicalCoordinates.V46.optional_shared</code><pre><code class="language-lean">theorem optional_shared (direct shared : Nat) : bestAvailable direct shared ≤ shared
+</code></pre>
+</li>
+<li>Line 147: <code>MusicalCoordinates.V46.shared_port_dominates</code><pre><code class="language-lean">theorem shared_port_dominates (direct shared old : Nat) (h : shared ≤ old) : bestAvailable direct shared ≤ old
+</code></pre>
+</li>
+</ul>
+<h3>0.47 — ArchitecturalDominance</h3>
+<p>Source: <code>MusicalCoordinates/ArchitecturalDominance.lean</code>. Archive: <code>Musical_Coordinates_v0_47_Architectural_Dominance_GitHub_Update.zip</code>.</p>
+<ul>
+<li>Line 40: <code>MusicalCoordinates.V47.compile_one_eq</code><pre><code class="language-lean">theorem compile_one_eq (i : Instruction) : compileOne true i = compileOne false i
+</code></pre>
+</li>
+<li>Line 51: <code>MusicalCoordinates.V47.compile_eq</code><pre><code class="language-lean">theorem compile_eq (es : List Event) : compile true es = compile false es
+</code></pre>
+</li>
+<li>Line 65: <code>MusicalCoordinates.V47.visit_meaning</code><pre><code class="language-lean">theorem visit_meaning (home : V43.Frame) (pinned : Bool) (s : V43.State) (v : Visit) : V43.meaning (visitStep home pinned s v) = V43.idealStep (V43.meaning s) v.op
+</code></pre>
+</li>
+<li>Line 84: <code>MusicalCoordinates.V47.trace_correct</code><pre><code class="language-lean">theorem trace_correct (home : V43.Frame) (pinned : Bool) (vs : List (Visit × List Int)) (s : V43.State) : trace home pinned vs s = idealTrace vs (V43.meaning s)
+</code></pre>
+</li>
+<li>Line 98: <code>MusicalCoordinates.V47.run_correct</code><pre><code class="language-lean">theorem run_correct (home : V43.Frame) (pinned : Bool) (vs : List (Visit × List Int)) (s : V43.State) : V43.meaning (run home pinned vs s) = idealRun vs (V43.meaning s)
+</code></pre>
+</li>
+<li>Line 105: <code>MusicalCoordinates.V47.translation_trace</code><pre><code class="language-lean">theorem translation_trace (es : List Event) (home : V43.Frame) (s : V43.State) : trace home false (compile false es) s = trace home true (compile true es) s
+</code></pre>
+</li>
+<li>Line 109: <code>MusicalCoordinates.V47.translation_final</code><pre><code class="language-lean">theorem translation_final (es : List Event) (home : V43.Frame) (s : V43.State) : V43.meaning (run home false (compile false es) s) = V43.meaning (run home true (compile true es) s)
+</code></pre>
+</li>
+<li>Line 116: <code>MusicalCoordinates.V47.step_frame</code><pre><code class="language-lean">theorem step_frame (s : V43.State) (i : Instruction) (ordinal : Bool) : (V43.step (V43.inFrame s (compileOne ordinal i).frame) (compileOne ordinal i).op).frame = (compileOne ordinal i).frame
+</code></pre>
+</li>
+<li>Line 165: <code>MusicalCoordinates.V47.all_profiles_dominated</code><pre><code class="language-lean">theorem all_profiles_dominated (w : Weights) (home : V43.Frame) (ordinal pinned : Bool) (es : List Event) : cost w home false false es ≤ cost w home ordinal pinned es
+</code></pre>
+</li>
+<li>Line 170: <code>MusicalCoordinates.V47.strict_if_ordinal</code><pre><code class="language-lean">theorem strict_if_ordinal (w : Weights) (home : V43.Frame) (es : List Event) (h : 0 &lt; ordinalExtra w es) : cost w home false false es &lt; cost w home true true es
+</code></pre>
+</li>
+<li>Line 177: <code>MusicalCoordinates.V47.adapter_bound</code><pre><code class="language-lean">theorem adapter_bound (old new adapter : Nat) (h : new ≤ old) : new + adapter ≤ old ↔ adapter ≤ old - new
+</code></pre>
+</li>
+<li>Line 187: <code>MusicalCoordinates.V47.strict_witness</code><pre><code class="language-lean">theorem strict_witness : cost unitWeights .star false false witness &lt; cost unitWeights .star true true witness
+</code></pre>
+</li>
+<li>Line 192: <code>MusicalCoordinates.V47.architectural_dominance</code><pre><code class="language-lean">theorem architectural_dominance (es : List Event) (home : V43.Frame) (s : V43.State) (w : Weights) (_start : s.frame = home) : trace home false (compile false es) s = trace home true (compile true es) s ∧ V43.meaning (run home false (compile false es) s) = V43.meaning (run home true (compile true es) s) ∧ cost w home false false es ≤ cost w home true true es
+</code></pre>
+</li>
+</ul>
+<h3>0.48 — AdversarialAudit</h3>
+<p>Source: <code>MusicalCoordinates/AdversarialAudit.lean</code>. Archive: <code>Musical_Coordinates_v0_48_Revised_Intrinsic_Efficiency_GitHub_Update.zip</code>.</p>
+<ul>
+<li>Line 11: <code>MusicalCoordinates.V48.ordinal_bias</code><pre><code class="language-lean">theorem ordinal_bias (d : Int) : V39.encodeOrdinal d = d + bias d
+</code></pre>
+</li>
+<li>Line 16: <code>MusicalCoordinates.V48.fused_sum</code><pre><code class="language-lean">theorem fused_sum (ds : List Int) : (ds.map V39.encodeOrdinal).sum = ds.sum + (ds.map bias).sum
+</code></pre>
+</li>
+<li>Line 24: <code>MusicalCoordinates.V48.fused_decode</code><pre><code class="language-lean">theorem fused_decode (ds : List Int) : (ds.map V39.encodeOrdinal).sum - (ds.map bias).sum = ds.sum
+</code></pre>
+</li>
+<li>Line 30: <code>MusicalCoordinates.V48.nonnegative_bias</code><pre><code class="language-lean">theorem nonnegative_bias (ds : List Int) (h : ∀ d ∈ ds, 0 ≤ d) : (ds.map bias).sum = (ds.length : Int)
+</code></pre>
+</li>
+<li>Line 44: <code>MusicalCoordinates.V48.star_fusion</code><pre><code class="language-lean">theorem star_fusion (a s d : Int) : a + (s - a + d) = s + d
+</code></pre>
+</li>
+<li>Line 46: <code>MusicalCoordinates.V48.planet_fusion</code><pre><code class="language-lean">theorem planet_fusion (a p d : Int) : a + p + d - a = p + d
+</code></pre>
+</li>
+<li>Line 49: <code>MusicalCoordinates.V48.combined_fusion</code><pre><code class="language-lean">theorem combined_fusion (a s : Int) (ds : List Int) : a + (s - a + ((ds.map V39.encodeOrdinal).sum - (ds.map bias).sum)) = s + ds.sum
+</code></pre>
+</li>
+<li>Line 60: <code>MusicalCoordinates.V48.fused_beats_unfused</code><pre><code class="language-lean">theorem fused_beats_unfused : V47.cost V47.unitWeights .star true true fused &lt; V47.cost V47.unitWeights .star false false unfused
+</code></pre>
+</li>
+<li>Line 63: <code>MusicalCoordinates.V48.shared_fusion_ties</code><pre><code class="language-lean">theorem shared_fusion_ties : V47.cost V47.unitWeights .star true true fused = V47.cost V47.unitWeights .star false false fused
+</code></pre>
+</li>
+<li>Line 67: <code>MusicalCoordinates.V48.adapter_reverses_tie</code><pre><code class="language-lean">theorem adapter_reverses_tie (base fee : Nat) (h : 0 &lt; fee) : base &lt; base + fee
+</code></pre>
+</li>
+<li>Line 70: <code>MusicalCoordinates.V48.budget_exact</code><pre><code class="language-lean">theorem budget_exact (old new fee : Nat) (h : new ≤ old) : new + fee ≤ old ↔ fee ≤ old - new
+</code></pre>
+</li>
+<li>Line 75: <code>MusicalCoordinates.V48.shared_choice</code><pre><code class="language-lean">theorem shared_choice (a d a' d' : Nat) (h : d ≤ a) (h' : d' ≤ a') : min d d' ≤ min a a'
+</code></pre>
+</li>
+</ul>
+</article></main><footer>Research v0.49 · Consolidation commit <a href="https://github.com/Bsteele76/musical-coordinates/commit/432560f">432560f</a> · Preliminary research, not peer reviewed.</footer></body></html>
