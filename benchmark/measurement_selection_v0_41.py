@@ -1,0 +1,171 @@
+"""Single-plane measurement grammar; no absolute pitch, collection or tonic.
+Costs count explicit operations of the specified procedures, not CPU or cognition.
+"""
+from collections import Counter
+from dataclasses import dataclass, asdict
+from itertools import product
+from pathlib import Path
+import csv, json, math
+
+BASE = (0,2,4,5,7,9,11,12)
+PERFECT = frozenset((0,3,4,7))
+QUALITIES = ('P','M','m','A','d')
+CANON = ('0','s1','l1','s2','l2','l3','T','l4','s5','l5','s6','l6')
+PREFERRED = ('P1','m2','M2','m3','M3','P4','A4','P5','m6','M6','m7','M7','P8')
+
+@dataclass(frozen=True)
+class Spelling:
+    span: int
+    quality: str
+    @property
+    def text(self): return self.quality+str(self.span+1)
+
+def adjustment(span, quality):
+    return ({'P':0,'A':1,'d':-1} if span in PERFECT else {'M':0,'m':-1,'A':1,'d':-2}).get(quality)
+
+def sounding(s):
+    delta=adjustment(s.span,s.quality)
+    return None if delta is None else BASE[s.span]+delta
+
+VOCAB=tuple(s for i,q in product(range(8),QUALITIES) if (d:=sounding(s:=Spelling(i,q))) is not None and 0<=d<=12)
+ALIASES={d:tuple(s for s in VOCAB if sounding(s)==d) for d in range(13)}
+BY_TEXT={s.text:s for s in VOCAB}
+BY_PAIR={(sounding(s),s.span):s for s in VOCAB}
+CANON_DECODE={s:i for i,s in enumerate(CANON)}
+PREFERRED_DECODE={s:i for i,s in enumerate(PREFERRED)}
+PAIR_DECODE={s.text:(d,span) for (d,span),s in BY_PAIR.items()}
+
+def encode_registered(d):
+    """Sign, whole octaves, canonical remainder; unique for each integer."""
+    q,r=divmod(abs(d),12)
+    return (d<0,q,CANON[r])
+
+def decode_registered(c):
+    neg,q,r=c
+    if q<0 or (neg and q==0 and r=='0'): raise ValueError('noncanonical registered code')
+    return (-1 if neg else 1)*(12*q+CANON_DECODE[r])
+
+def canonical_text(d):
+    neg,q,r=encode_registered(d)
+    if not q: body=r
+    elif r=='0': body=f'{q}o'
+    else: body=f'{q}o:{r}'
+    return ('-' if neg else '')+body
+
+def canonical_simple(d):
+    if not 0<=d<=12: raise ValueError(d)
+    return CANON[d] if d<12 else 'o'
+
+def simple_decode(s): return 12 if s=='o' else CANON_DECODE[s]
+
+@dataclass
+class Cost:
+    lookups:int=0
+    arithmetic:int=0
+    tests:int=0
+    fields:int=0
+    chars:int=0
+    def add(self,b):
+        for k,v in asdict(b).items():setattr(self,k,getattr(self,k)+v)
+
+# Both functions receive the exact same chromatic magnitude. No spelling goal.
+def distance_only(d, profile):
+    if profile=='signed_numeric': out=str(d); cost=Cost(fields=1)
+    elif profile=='canonical_table': out=canonical_simple(d);cost=Cost(lookups=1,fields=1)
+    elif profile=='traditional_preferred':out=PREFERRED[d];cost=Cost(lookups=1,fields=1)
+    else: raise ValueError(profile)
+    cost.chars=len(out)
+    return out,cost
+
+def decode_distance_only(out,profile):
+    if profile=='signed_numeric':return int(out)
+    if profile=='canonical_table':return simple_decode(out)
+    if profile=='traditional_preferred':return PREFERRED_DECODE[out]
+    raise ValueError(profile)
+
+# The explicit rule trace is only used when intended diatonic span is required.
+# Count one baseline lookup, one subtraction, one family test, and each
+# equality test actually visited. No token formatting or CPU cycles counted.
+def spelling_rules(d, span):
+    c=Cost(lookups=1,arithmetic=1,tests=1,fields=1)
+    delta=d-BASE[span]
+    rules=((0,'P'),(1,'A'),(-1,'d')) if span in PERFECT else ((0,'M'),(-1,'m'),(1,'A'),(-2,'d'))
+    for target,q in rules:
+        c.tests+=1
+        if delta==target:
+            s=Spelling(span,q);c.chars=len(s.text);return s.text,c
+    raise ValueError((d,span))
+
+def spelling_required(d, span, profile):
+    if profile=='traditional_rules':return spelling_rules(d,span)
+    if profile=='traditional_pair_table':
+        s=BY_PAIR[d,span].text;return s,Cost(lookups=1,fields=1,chars=len(s))
+    if profile=='canonical_plus_span':
+        s=f'{canonical_simple(d)}:{span}';return s,Cost(lookups=1,fields=2,chars=len(s))
+    raise ValueError(profile)
+
+def decode_spelling_required(out,profile):
+    if profile=='canonical_plus_span':
+        label,span=out.split(':');return simple_decode(label),int(span)
+    if profile=='traditional_pair_table':return PAIR_DECODE[out]
+    s=Spelling(int(out[1:])-1,out[0]);return sounding(s),s.span
+
+def decoding_cost(out,profile):
+    # Input token parsing / integer formatting is excluded symmetrically.
+    if profile=='signed_numeric':return Cost(fields=1)
+    if profile in ('canonical_table','traditional_preferred','traditional_pair_table'):
+        return Cost(lookups=1,fields=1)
+    if profile=='canonical_plus_span':return Cost(lookups=1,fields=2)
+    if profile=='traditional_rules':
+        # Parse span and quality, identify family, look up baseline and adjustment,
+        # and add. Adjustment is a small family-specific dictionary lookup.
+        return Cost(lookups=2,arithmetic=1,tests=1,fields=1)
+    raise ValueError(profile)
+
+# Independent explicit reference table (not generated by adjustment or BASE).
+REFERENCE={
+    0:('P1','d2'), 1:('A1','m2'), 2:('M2','d3'),
+    3:('A2','m3'), 4:('M3','d4'), 5:('A3','P4'),
+    6:('A4','d5'),
+    7:('P5','d6'), 8:('A5','m6'), 9:('M6','d7'),
+    10:('A6','m7'),11:('M7','d8'),12:('A7','P8'),
+}
+
+def analyze():
+    rows=[];totals={}
+    # Uniform finite magnitude census. Repetition is optional, not a corpus claim.
+    for task,inputs,profiles,fn,decoder in (
+        ('distance_only', [(d,) for d in range(13)], ('signed_numeric','canonical_table','traditional_preferred'),distance_only,decode_distance_only),
+        ('spelling_required', sorted(BY_PAIR), ('traditional_rules','traditional_pair_table','canonical_plus_span'),spelling_required,decode_spelling_required)):
+        totals[task]={}
+        for profile in profiles:
+            aggregate=Cost(); dec_aggregate=Cost()
+            for inp in inputs:
+                out,c=fn(*inp,profile)
+                expected=inp[0] if task=='distance_only' else inp
+                assert decoder(out,profile)==expected,(task,profile,inp,out)
+                aggregate.add(c)
+                dc=decoding_cost(out,profile);dec_aggregate.add(dc)
+                rows.append(dict(task=task,profile=profile,distance=inp[0],span=inp[1] if len(inp)>1 else '',output=out,**{'enc_'+k:v for k,v in asdict(c).items()},**{'dec_'+k:v for k,v in asdict(dc).items()}))
+            totals[task][profile]={'encode':asdict(aggregate),'decode':asdict(dec_aggregate)}
+    multiplicities={d:len(v) for d,v in ALIASES.items()}
+    summary=dict(scope='nonnegative simple conventional intervals 1–8, singly altered, 0–12 semitones',
+      conventional_names=len(VOCAB),distances=len(ALIASES),canonical_names=13,
+      aliases_by_distance=multiplicities,alias_excess=len(VOCAB)-len(ALIASES),
+      ambiguous_distances=sum(n>1 for n in multiplicities.values()),
+      average_conditional_bits_uniform_distance_then_spelling=sum(math.log2(n) for n in multiplicities.values())/13,
+      pitch_class_residue_names=sum(multiplicities[d] for d in range(12)),
+      pitch_class_residues=12,matched_rows=len(rows),totals=totals)
+    return rows,summary
+
+def main():
+    dest=Path(__file__).resolve().parents[1]/'results';dest.mkdir(exist_ok=True)
+    rows,s=analyze()
+    with (dest/'measurement_selection_v0_41.csv').open('w',newline='') as f:
+        w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+    with (dest/'measurement_aliases_v0_41.csv').open('w',newline='') as f:
+        w=csv.writer(f);w.writerow(['semitones','canonical','traditional_spellings','count'])
+        for d,vs in ALIASES.items():w.writerow([d,canonical_simple(d),' '.join(s.text for s in vs),len(vs)])
+    (dest/'measurement_selection_v0_41.json').write_text(json.dumps(s,indent=2)+'\n')
+    print(json.dumps(s,indent=2))
+if __name__=='__main__':main()

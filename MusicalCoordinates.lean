@@ -77,3 +77,6 @@ import MusicalCoordinates.SinglePlaneDistanceAlgebra
 
 -- v0.40: Stage I-B, isolated permanent point identity and modal relabeling
 import MusicalCoordinates.PermanentPointIdentity
+
+-- v0.41: Stage I-C, canonical measurement vocabulary and spelling selection
+import MusicalCoordinates.MeasurementSelection

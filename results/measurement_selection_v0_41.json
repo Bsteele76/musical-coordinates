@@ -1,0 +1,129 @@
+{
+  "scope": "nonnegative simple conventional intervals 1\u20138, singly altered, 0\u201312 semitones",
+  "conventional_names": 26,
+  "distances": 13,
+  "canonical_names": 13,
+  "aliases_by_distance": {
+    "0": 2,
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": 2,
+    "11": 2,
+    "12": 2
+  },
+  "alias_excess": 13,
+  "ambiguous_distances": 13,
+  "average_conditional_bits_uniform_distance_then_spelling": 1.0,
+  "pitch_class_residue_names": 24,
+  "pitch_class_residues": 12,
+  "matched_rows": 117,
+  "totals": {
+    "distance_only": {
+      "signed_numeric": {
+        "encode": {
+          "lookups": 0,
+          "arithmetic": 0,
+          "tests": 0,
+          "fields": 13,
+          "chars": 16
+        },
+        "decode": {
+          "lookups": 0,
+          "arithmetic": 0,
+          "tests": 0,
+          "fields": 13,
+          "chars": 0
+        }
+      },
+      "canonical_table": {
+        "encode": {
+          "lookups": 13,
+          "arithmetic": 0,
+          "tests": 0,
+          "fields": 13,
+          "chars": 23
+        },
+        "decode": {
+          "lookups": 13,
+          "arithmetic": 0,
+          "tests": 0,
+          "fields": 13,
+          "chars": 0
+        }
+      },
+      "traditional_preferred": {
+        "encode": {
+          "lookups": 13,
+          "arithmetic": 0,
+          "tests": 0,
+          "fields": 13,
+          "chars": 26
+        },
+        "decode": {
+          "lookups": 13,
+          "arithmetic": 0,
+          "tests": 0,
+          "fields": 13,
+          "chars": 0
+        }
+      }
+    },
+    "spelling_required": {
+      "traditional_rules": {
+        "encode": {
+          "lookups": 26,
+          "arithmetic": 26,
+          "tests": 85,
+          "fields": 26,
+          "chars": 52
+        },
+        "decode": {
+          "lookups": 52,
+          "arithmetic": 26,
+          "tests": 26,
+          "fields": 26,
+          "chars": 0
+        }
+      },
+      "traditional_pair_table": {
+        "encode": {
+          "lookups": 26,
+          "arithmetic": 0,
+          "tests": 0,
+          "fields": 26,
+          "chars": 52
+        },
+        "decode": {
+          "lookups": 26,
+          "arithmetic": 0,
+          "tests": 0,
+          "fields": 26,
+          "chars": 0
+        }
+      },
+      "canonical_plus_span": {
+        "encode": {
+          "lookups": 26,
+          "arithmetic": 0,
+          "tests": 0,
+          "fields": 52,
+          "chars": 98
+        },
+        "decode": {
+          "lookups": 26,
+          "arithmetic": 0,
+          "tests": 0,
+          "fields": 52,
+          "chars": 0
+        }
+      }
+    }
+  }
+}
