@@ -95,3 +95,6 @@ import MusicalCoordinates.ArchitectureInteraction
 
 -- v0.46: Stage III-B, shared shortcuts and residual costs
 import MusicalCoordinates.SharedShortcutRemedies
+
+-- v0.47: Stage III-C, executable procedure transformation and conditional dominance
+import MusicalCoordinates.ArchitecturalDominance

@@ -1,0 +1,52 @@
+{
+  "workloads": 2880,
+  "comparisons": 11520,
+  "strict": 1800,
+  "tie": 1080,
+  "totals": {
+    "A": {
+      "merge": 24120,
+      "correction": 24120,
+      "decode": 14040,
+      "local": 21096,
+      "shortcut": 11592,
+      "switches": 24768,
+      "output_conversions": 24768,
+      "observations": 24768,
+      "total": 169272
+    },
+    "B": {
+      "merge": 24120,
+      "correction": 0,
+      "decode": 0,
+      "local": 21096,
+      "shortcut": 11592,
+      "switches": 24768,
+      "output_conversions": 24768,
+      "observations": 24768,
+      "total": 131112
+    },
+    "C": {
+      "merge": 24120,
+      "correction": 24120,
+      "decode": 14040,
+      "local": 21096,
+      "shortcut": 11592,
+      "switches": 8136,
+      "output_conversions": 24768,
+      "observations": 24768,
+      "total": 152640
+    },
+    "D": {
+      "merge": 24120,
+      "correction": 0,
+      "decode": 0,
+      "local": 21096,
+      "shortcut": 11592,
+      "switches": 8136,
+      "output_conversions": 24768,
+      "observations": 24768,
+      "total": 114480
+    }
+  }
+}
