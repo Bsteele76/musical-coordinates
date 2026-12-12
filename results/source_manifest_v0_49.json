@@ -1,0 +1,279 @@
+{
+  "baseline_commit": "ff92de8",
+  "root_imports": [
+    "PointsAndDistances",
+    "PentatonicRotation",
+    "Addresses",
+    "ReferenceFrames",
+    "EfficiencyCosts",
+    "ChordCensus",
+    "SemanticEquivalence",
+    "ExpressiveCompleteness",
+    "ConstructionPerspectives",
+    "EqualInformationCosts",
+    "GeneralChordConstruction",
+    "CompactConstruction",
+    "PassageFrames",
+    "IndependentFrames",
+    "RealPassageReductions",
+    "RegisteredEvents",
+    "PermanentAddressReuse",
+    "VoiceRelativeReuse",
+    "LongFormBenchmarks",
+    "PublishedPolyphony",
+    "IndependentScores",
+    "AddressWorkloads",
+    "ChordGrammar",
+    "LegacyCodeReview",
+    "LegacySurfaceGrammar",
+    "SemanticRuleBridge",
+    "PerspectiveCompleteness",
+    "PerspectiveParity",
+    "DualTransformations",
+    "PassagePerspective",
+    "ModalRangeAndDefaults",
+    "ExtendedChordConstruction",
+    "FullInformationEquivalence",
+    "CanonicalChordModifications",
+    "MinimumChordEncoding",
+    "ChromaticRegisteredConstruction",
+    "RuleComplexity",
+    "SinglePlaneDistanceAlgebra",
+    "PermanentPointIdentity",
+    "MeasurementSelection",
+    "ReferenceFrameLocality",
+    "CollectionTransitions",
+    "ContextTransmission",
+    "ArchitectureInteraction",
+    "SharedShortcutRemedies",
+    "ArchitecturalDominance",
+    "AdversarialAudit"
+  ],
+  "modules": [
+    {
+      "version": "0.33",
+      "module": "FullInformationEquivalence",
+      "path": "MusicalCoordinates/FullInformationEquivalence.lean",
+      "archive": "Musical_Coordinates_v0_33_Full_Information_Equivalence_GitHub_Update(1).zip",
+      "sha256": "c50ca8740d1f5540b3e7a3eb621c770b5457d39ce12c5b555478b038d7282f11",
+      "imports": [
+        "MusicalCoordinates.ExtendedChordConstruction",
+        "Mathlib"
+      ],
+      "theorems": 8,
+      "commit": "not independently checked in this audit"
+    },
+    {
+      "version": "0.34",
+      "module": "CanonicalChordModifications",
+      "path": "MusicalCoordinates/CanonicalChordModifications.lean",
+      "archive": "Musical_Coordinates_v0_36_Clockwise_Proof_Repair_04.zip",
+      "sha256": "98b87d6e9f7de4894f535085dcdfd58dfb2f078826a26c9d7598e778f93afd16",
+      "imports": [
+        "MusicalCoordinates.FullInformationEquivalence",
+        "Mathlib"
+      ],
+      "theorems": 12,
+      "commit": "not independently checked in this audit"
+    },
+    {
+      "version": "0.36",
+      "module": "MinimumChordEncoding",
+      "path": "MusicalCoordinates/MinimumChordEncoding.lean",
+      "archive": "Musical_Coordinates_v0_36_Minimum_Cost_Encoding_GitHub_Update.zip",
+      "sha256": "016f26626acb1c6194aa4dc19fd4adf6a85fe3bc2b4aeeca096eb22cd8604e16",
+      "imports": [
+        "MusicalCoordinates.CanonicalChordModifications",
+        "Mathlib"
+      ],
+      "theorems": 10,
+      "commit": "not independently checked in this audit"
+    },
+    {
+      "version": "0.37",
+      "module": "ChromaticRegisteredConstruction",
+      "path": "MusicalCoordinates/ChromaticRegisteredConstruction.lean",
+      "archive": "Musical_Coordinates_v0_37_Chromatic_Registered_GitHub_Update.zip",
+      "sha256": "dfe41754eee68715794bfd34ed86b263f2bb5d0da52abb51e80d390578804be7",
+      "imports": [
+        "MusicalCoordinates.MinimumChordEncoding",
+        "Mathlib"
+      ],
+      "theorems": 16,
+      "commit": "not independently checked in this audit"
+    },
+    {
+      "version": "0.38",
+      "module": "RuleComplexity",
+      "path": "MusicalCoordinates/RuleComplexity.lean",
+      "archive": "Musical_Coordinates_v0_38_Rule_Complexity_GitHub_Update.zip",
+      "sha256": "016f52af4e4b052334605f5c42053ae83534ef703ba94a4568ec7a4915fd2d57",
+      "imports": [
+        "MusicalCoordinates.ChromaticRegisteredConstruction",
+        "Mathlib"
+      ],
+      "theorems": 7,
+      "commit": "not independently checked in this audit"
+    },
+    {
+      "version": "0.39",
+      "module": "SinglePlaneDistanceAlgebra",
+      "path": "MusicalCoordinates/SinglePlaneDistanceAlgebra.lean",
+      "archive": "Musical_Coordinates_v0_39_Single_Plane_Distance_GitHub_Update.zip",
+      "sha256": "2dc4ad18de0bb57da4fe6d1d6b1796e96dd67fd1ec95c545d865d49213caf691",
+      "imports": [
+        "Mathlib"
+      ],
+      "theorems": 22,
+      "commit": "a50f6b8"
+    },
+    {
+      "version": "0.40",
+      "module": "PermanentPointIdentity",
+      "path": "MusicalCoordinates/PermanentPointIdentity.lean",
+      "archive": "Musical_Coordinates_v0_40_Permanent_Point_Identity_GitHub_Update.zip",
+      "sha256": "fbe00d92086fea3bf9732b41b11a0949dad41201b4f70722bef99fe3537c1eaf",
+      "imports": [
+        "Mathlib"
+      ],
+      "theorems": 26,
+      "commit": "69cbcf9"
+    },
+    {
+      "version": "0.41",
+      "module": "MeasurementSelection",
+      "path": "MusicalCoordinates/MeasurementSelection.lean",
+      "archive": "Musical_Coordinates_v0_41_Measurement_Selection_GitHub_Update.zip",
+      "sha256": "977d4cf4a214f764d6ff63594370251699fe8c5295c00ce88fac2c85b9838648",
+      "imports": [
+        "Mathlib"
+      ],
+      "theorems": 19,
+      "commit": "834bdad"
+    },
+    {
+      "version": "0.42",
+      "module": "ReferenceFrameLocality",
+      "path": "MusicalCoordinates/ReferenceFrameLocality.lean",
+      "archive": "Musical_Coordinates_v0_42_Reference_Frame_Locality_GitHub_Update.zip",
+      "sha256": "7ef73ff2859b9f66297ec242b81911390ab63d66bc32eec7b929385442cdb7e8",
+      "imports": [
+        "Mathlib"
+      ],
+      "theorems": 22,
+      "commit": "5b07aae"
+    },
+    {
+      "version": "0.43",
+      "module": "CollectionTransitions",
+      "path": "MusicalCoordinates/CollectionTransitions.lean",
+      "archive": "Musical_Coordinates_v0_43_Collection_Transitions_GitHub_Update.zip",
+      "sha256": "3c43aed378e8790e5731755251312227c7af5099b354463214a9d78e3a2ed81b",
+      "imports": [
+        "MusicalCoordinates.ReferenceFrameLocality"
+      ],
+      "theorems": 24,
+      "commit": "49cc0ea"
+    },
+    {
+      "version": "0.44",
+      "module": "ContextTransmission",
+      "path": "MusicalCoordinates/ContextTransmission.lean",
+      "archive": "Musical_Coordinates_v0_44_Lean_Proof_Repair_01.zip",
+      "sha256": "4606ffd622f74223c9871ef9713c088080277ff9d03871fe3b235c655bf1e498",
+      "imports": [
+        "MusicalCoordinates.CollectionTransitions"
+      ],
+      "theorems": 19,
+      "commit": "90f97a4"
+    },
+    {
+      "version": "0.45",
+      "module": "ArchitectureInteraction",
+      "path": "MusicalCoordinates/ArchitectureInteraction.lean",
+      "archive": "Musical_Coordinates_v0_45_Architecture_Interaction_GitHub_Update.zip",
+      "sha256": "882c6a48f64a957e12a356946abb93a268409960863416909af60543cab3c83b",
+      "imports": [
+        "MusicalCoordinates.SinglePlaneDistanceAlgebra",
+        "MusicalCoordinates.CollectionTransitions",
+        "MusicalCoordinates.ContextTransmission"
+      ],
+      "theorems": 19,
+      "commit": "ab92ac4"
+    },
+    {
+      "version": "0.46",
+      "module": "SharedShortcutRemedies",
+      "path": "MusicalCoordinates/SharedShortcutRemedies.lean",
+      "archive": "Musical_Coordinates_v0_46_Shared_Shortcut_Remedies_GitHub_Update.zip",
+      "sha256": "ba3d92894d3de1c62facaf83bf52dfb94caecfed2685bb673a285911935ce1a5",
+      "imports": [
+        "MusicalCoordinates.ArchitectureInteraction",
+        "MusicalCoordinates.PermanentPointIdentity",
+        "MusicalCoordinates.MeasurementSelection"
+      ],
+      "theorems": 22,
+      "commit": "046ab1e"
+    },
+    {
+      "version": "0.47",
+      "module": "ArchitecturalDominance",
+      "path": "MusicalCoordinates/ArchitecturalDominance.lean",
+      "archive": "Musical_Coordinates_v0_47_Architectural_Dominance_GitHub_Update.zip",
+      "sha256": "e8f4418a107131bf2792f8e5c63d973305bf62639cb81ab658f3f54810f69eb1",
+      "imports": [
+        "MusicalCoordinates.SharedShortcutRemedies"
+      ],
+      "theorems": 13,
+      "commit": "6aeec79"
+    },
+    {
+      "version": "0.48",
+      "module": "AdversarialAudit",
+      "path": "MusicalCoordinates/AdversarialAudit.lean",
+      "archive": "Musical_Coordinates_v0_48_Revised_Intrinsic_Efficiency_GitHub_Update.zip",
+      "sha256": "6947bf80da07df45d9a7c604d0ad180f284efab85fe4b59b160e49ec2e33e3e8",
+      "imports": [
+        "MusicalCoordinates.ArchitecturalDominance"
+      ],
+      "theorems": 12,
+      "commit": "ff92de8"
+    }
+  ],
+  "root_modules_without_recovered_source": [
+    "PointsAndDistances",
+    "PentatonicRotation",
+    "Addresses",
+    "ReferenceFrames",
+    "EfficiencyCosts",
+    "ChordCensus",
+    "SemanticEquivalence",
+    "ExpressiveCompleteness",
+    "ConstructionPerspectives",
+    "EqualInformationCosts",
+    "GeneralChordConstruction",
+    "CompactConstruction",
+    "PassageFrames",
+    "IndependentFrames",
+    "RealPassageReductions",
+    "RegisteredEvents",
+    "PermanentAddressReuse",
+    "VoiceRelativeReuse",
+    "LongFormBenchmarks",
+    "PublishedPolyphony",
+    "IndependentScores",
+    "AddressWorkloads",
+    "ChordGrammar",
+    "LegacyCodeReview",
+    "LegacySurfaceGrammar",
+    "SemanticRuleBridge",
+    "PerspectiveCompleteness",
+    "PerspectiveParity",
+    "DualTransformations",
+    "PassagePerspective",
+    "ModalRangeAndDefaults",
+    "ExtendedChordConstruction"
+  ],
+  "core_theorems": 198,
+  "recovered_theorems": 251
+}
