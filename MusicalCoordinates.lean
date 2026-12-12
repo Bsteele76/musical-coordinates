@@ -80,3 +80,6 @@ import MusicalCoordinates.PermanentPointIdentity
 
 -- v0.41: Stage I-C, canonical measurement vocabulary and spelling selection
 import MusicalCoordinates.MeasurementSelection
+
+-- v0.42: Stage II-A, isolated bidirectional reference-frame locality
+import MusicalCoordinates.ReferenceFrameLocality

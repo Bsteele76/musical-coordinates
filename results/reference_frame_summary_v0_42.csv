@@ -1,0 +1,13 @@
+direction,output_contract,profile,cases,conversions,local_ops
+planet_local,all,coupled,240,8160,4080
+planet_local,all,direct_chromatic,60,0,1020
+planet_local,all,retained,240,4272,4080
+planet_local,final,coupled,240,8160,4080
+planet_local,final,direct_chromatic,60,0,1020
+planet_local,final,retained,240,384,4080
+star_local,all,coupled,240,8160,4080
+star_local,all,direct_chromatic,60,0,1020
+star_local,all,retained,240,4272,4080
+star_local,final,coupled,240,8160,4080
+star_local,final,direct_chromatic,60,0,1020
+star_local,final,retained,240,384,4080

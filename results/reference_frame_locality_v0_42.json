@@ -1,0 +1,102 @@
+{
+  "workloads": 960,
+  "comparisons": 2160,
+  "summary": [
+    {
+      "direction": "planet_local",
+      "output_contract": "all",
+      "profile": "coupled",
+      "cases": 240,
+      "conversions": 8160,
+      "local_ops": 4080
+    },
+    {
+      "direction": "planet_local",
+      "output_contract": "all",
+      "profile": "direct_chromatic",
+      "cases": 60,
+      "conversions": 0,
+      "local_ops": 1020
+    },
+    {
+      "direction": "planet_local",
+      "output_contract": "all",
+      "profile": "retained",
+      "cases": 240,
+      "conversions": 4272,
+      "local_ops": 4080
+    },
+    {
+      "direction": "planet_local",
+      "output_contract": "final",
+      "profile": "coupled",
+      "cases": 240,
+      "conversions": 8160,
+      "local_ops": 4080
+    },
+    {
+      "direction": "planet_local",
+      "output_contract": "final",
+      "profile": "direct_chromatic",
+      "cases": 60,
+      "conversions": 0,
+      "local_ops": 1020
+    },
+    {
+      "direction": "planet_local",
+      "output_contract": "final",
+      "profile": "retained",
+      "cases": 240,
+      "conversions": 384,
+      "local_ops": 4080
+    },
+    {
+      "direction": "star_local",
+      "output_contract": "all",
+      "profile": "coupled",
+      "cases": 240,
+      "conversions": 8160,
+      "local_ops": 4080
+    },
+    {
+      "direction": "star_local",
+      "output_contract": "all",
+      "profile": "direct_chromatic",
+      "cases": 60,
+      "conversions": 0,
+      "local_ops": 1020
+    },
+    {
+      "direction": "star_local",
+      "output_contract": "all",
+      "profile": "retained",
+      "cases": 240,
+      "conversions": 4272,
+      "local_ops": 4080
+    },
+    {
+      "direction": "star_local",
+      "output_contract": "final",
+      "profile": "coupled",
+      "cases": 240,
+      "conversions": 8160,
+      "local_ops": 4080
+    },
+    {
+      "direction": "star_local",
+      "output_contract": "final",
+      "profile": "direct_chromatic",
+      "cases": 60,
+      "conversions": 0,
+      "local_ops": 1020
+    },
+    {
+      "direction": "star_local",
+      "output_contract": "final",
+      "profile": "retained",
+      "cases": 240,
+      "conversions": 384,
+      "local_ops": 4080
+    }
+  ]
+}
