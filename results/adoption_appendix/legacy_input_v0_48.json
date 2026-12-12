@@ -1,0 +1,11 @@
+{
+  "scope": "asymmetric legacy input; excluded from intrinsic comparison",
+  "workloads": 2914,
+  "source_native": 135195,
+  "target_native": 112986,
+  "legacy_fee": 39049,
+  "target_with_legacy_fee": 152035,
+  "target_wins": 0,
+  "ties": 2622,
+  "target_losses": 292
+}

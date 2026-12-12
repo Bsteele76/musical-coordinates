@@ -98,3 +98,6 @@ import MusicalCoordinates.SharedShortcutRemedies
 
 -- v0.47: Stage III-C, executable procedure transformation and conditional dominance
 import MusicalCoordinates.ArchitecturalDominance
+
+-- v0.48: adversarial audit, shared fusion and adapter counterexamples
+import MusicalCoordinates.AdversarialAudit

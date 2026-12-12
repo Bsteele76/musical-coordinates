@@ -1,0 +1,78 @@
+{
+  "all": {
+    "workloads": 2914,
+    "totals": {
+      "A_fixed": 173813,
+      "D_fixed": 117140,
+      "A_best": 135195,
+      "D_best": 112986
+    },
+    "optimized_source_vs_fixed_target": {
+      "first_lower": 296,
+      "tie": 1080,
+      "second_lower": 1538
+    },
+    "matched_optimized": {
+      "first_lower": 0,
+      "tie": 1301,
+      "second_lower": 1613
+    }
+  },
+  "synthetic": {
+    "workloads": 2880,
+    "totals": {
+      "A_fixed": 169272,
+      "D_fixed": 114480,
+      "A_best": 132372,
+      "D_best": 110556
+    },
+    "optimized_source_vs_fixed_target": {
+      "first_lower": 288,
+      "tie": 1080,
+      "second_lower": 1512
+    },
+    "matched_optimized": {
+      "first_lower": 0,
+      "tie": 1296,
+      "second_lower": 1584
+    }
+  },
+  "passage": {
+    "workloads": 24,
+    "totals": {
+      "A_fixed": 1976,
+      "D_fixed": 1272,
+      "A_best": 1584,
+      "D_best": 1208
+    },
+    "optimized_source_vs_fixed_target": {
+      "first_lower": 0,
+      "tie": 0,
+      "second_lower": 24
+    },
+    "matched_optimized": {
+      "first_lower": 0,
+      "tie": 0,
+      "second_lower": 24
+    }
+  },
+  "adversarial": {
+    "workloads": 10,
+    "totals": {
+      "A_fixed": 2565,
+      "D_fixed": 1388,
+      "A_best": 1239,
+      "D_best": 1222
+    },
+    "optimized_source_vs_fixed_target": {
+      "first_lower": 8,
+      "tie": 0,
+      "second_lower": 2
+    },
+    "matched_optimized": {
+      "first_lower": 0,
+      "tie": 5,
+      "second_lower": 5
+    }
+  }
+}
