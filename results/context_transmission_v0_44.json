@@ -1,0 +1,33 @@
+{
+  "workloads": 336,
+  "comparisons": 16128,
+  "census": {
+    "1": {
+      "7": 84
+    },
+    "2": {
+      "3": 36,
+      "4": 48
+    },
+    "3": {
+      "1": 12,
+      "3": 72
+    },
+    "4": {
+      "1": 24,
+      "2": 24,
+      "3": 36
+    },
+    "7": {
+      "1": 84
+    }
+  },
+  "em_collections": [
+    0,
+    2,
+    7
+  ],
+  "em_contexts_with_home": 21,
+  "em_three_section_schedules": 9261,
+  "uniform_em_context_bits": 4.392317422778761
+}

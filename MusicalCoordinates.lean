@@ -86,3 +86,6 @@ import MusicalCoordinates.ReferenceFrameLocality
 
 -- v0.43: Stage II-B, changing collections and mixed-frame locality
 import MusicalCoordinates.CollectionTransitions
+
+-- v0.44: Stage II-C, information preservation and matched communication costs
+import MusicalCoordinates.ContextTransmission
