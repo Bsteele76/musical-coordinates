@@ -71,3 +71,6 @@ import MusicalCoordinates.ChromaticRegisteredConstruction
 
 -- v0.38: rule-complexity and reference-frame invariants
 import MusicalCoordinates.RuleComplexity
+
+-- v0.39: Stage I-A, isolated signed-distance versus inclusive ordinal algebra
+import MusicalCoordinates.SinglePlaneDistanceAlgebra

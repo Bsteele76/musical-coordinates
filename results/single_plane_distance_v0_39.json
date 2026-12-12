@@ -1,0 +1,59 @@
+{
+  "version": "0.39",
+  "workload_cases": 135,
+  "profile_rows": 440,
+  "pair_cases": 5329,
+  "pair_range": [
+    -36,
+    36
+  ],
+  "totals": {
+    "signed_native": {
+      "cases": 135,
+      "moves": 6005,
+      "additions": 5870,
+      "corrections": 0,
+      "input_conversions": 0,
+      "output_conversions": 0,
+      "batch_adjustments": 0,
+      "arithmetic_total": 5870
+    },
+    "ordinal_direct": {
+      "cases": 135,
+      "moves": 6005,
+      "additions": 5870,
+      "corrections": 5870,
+      "input_conversions": 0,
+      "output_conversions": 0,
+      "batch_adjustments": 0,
+      "arithmetic_total": 11740
+    },
+    "ordinal_decode_batch": {
+      "cases": 135,
+      "moves": 6005,
+      "additions": 5870,
+      "corrections": 0,
+      "input_conversions": 6000,
+      "output_conversions": 130,
+      "batch_adjustments": 0,
+      "arithmetic_total": 12000
+    },
+    "ordinal_uniform_batch": {
+      "cases": 35,
+      "moves": 1079,
+      "additions": 1044,
+      "corrections": 0,
+      "input_conversions": 0,
+      "output_conversions": 0,
+      "batch_adjustments": 30,
+      "arithmetic_total": 1074
+    }
+  },
+  "uniform_eligible_cases": 35,
+  "uniform_eligible_arithmetic_totals": {
+    "signed_native": 1044,
+    "ordinal_direct": 2088,
+    "ordinal_uniform_batch": 1074
+  },
+  "scope": "arithmetic-only counts; signs, validation, table storage, input acquisition and character costs excluded; not a global lower bound"
+}
