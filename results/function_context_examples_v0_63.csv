@@ -1,0 +1,5 @@
+example,root,inversion,next_root,default,context_label
+IV-I,3,0,0,P,L
+IV-V,3,0,4,P,P
+I64-V,0,2,4,T,D
+I-V,0,0,4,T,T

@@ -134,3 +134,6 @@ import MusicalCoordinates.WorkflowIntegration
 
 -- v0.62: independent coordinate comparison, spelling-preserving transport
 import MusicalCoordinates.IndependentCoordinateComparison
+
+-- v0.63: harmonic-function abstraction and contextual identity
+import MusicalCoordinates.HarmonicFunctionAudit

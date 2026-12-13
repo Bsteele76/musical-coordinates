@@ -1,0 +1,144 @@
+{
+  "scope": "Pedagogical Ionian defaults; other homes are mechanical rotation controls, not a claim about modal harmonic practice.",
+  "compression": [
+    {
+      "buckets": 3,
+      "length": 1,
+      "root_sequences": 7,
+      "function_messages": 3,
+      "ambiguous_messages": 3,
+      "unique_root_sequences": 0,
+      "max_fibre": 3,
+      "conditional_entropy_bits": 1.2506982145947811,
+      "direct_bits_total": 21,
+      "function_bits_total": 14,
+      "residual_bits_total": 10,
+      "lossless_bits_total": 24
+    },
+    {
+      "buckets": 3,
+      "length": 2,
+      "root_sequences": 49,
+      "function_messages": 9,
+      "ambiguous_messages": 9,
+      "unique_root_sequences": 0,
+      "max_fibre": 9,
+      "conditional_entropy_bits": 2.5013964291895623,
+      "direct_bits_total": 294,
+      "function_bits_total": 196,
+      "residual_bits_total": 140,
+      "lossless_bits_total": 336
+    },
+    {
+      "buckets": 3,
+      "length": 4,
+      "root_sequences": 2401,
+      "function_messages": 81,
+      "ambiguous_messages": 81,
+      "unique_root_sequences": 0,
+      "max_fibre": 81,
+      "conditional_entropy_bits": 5.002792858379125,
+      "direct_bits_total": 28812,
+      "function_bits_total": 19208,
+      "residual_bits_total": 13720,
+      "lossless_bits_total": 32928
+    },
+    {
+      "buckets": 4,
+      "length": 1,
+      "root_sequences": 7,
+      "function_messages": 4,
+      "ambiguous_messages": 3,
+      "unique_root_sequences": 1,
+      "max_fibre": 2,
+      "conditional_entropy_bits": 0.8571428571428571,
+      "direct_bits_total": 21,
+      "function_bits_total": 14,
+      "residual_bits_total": 6,
+      "lossless_bits_total": 20
+    },
+    {
+      "buckets": 4,
+      "length": 2,
+      "root_sequences": 49,
+      "function_messages": 16,
+      "ambiguous_messages": 15,
+      "unique_root_sequences": 1,
+      "max_fibre": 4,
+      "conditional_entropy_bits": 1.7142857142857142,
+      "direct_bits_total": 294,
+      "function_bits_total": 196,
+      "residual_bits_total": 84,
+      "lossless_bits_total": 280
+    },
+    {
+      "buckets": 4,
+      "length": 4,
+      "root_sequences": 2401,
+      "function_messages": 256,
+      "ambiguous_messages": 255,
+      "unique_root_sequences": 1,
+      "max_fibre": 16,
+      "conditional_entropy_bits": 3.4285714285714284,
+      "direct_bits_total": 28812,
+      "function_bits_total": 19208,
+      "residual_bits_total": 8232,
+      "lossless_bits_total": 27440
+    }
+  ],
+  "home_summary": {
+    "3": {
+      "root_events": 3528,
+      "permanent_relabels": 0,
+      "degree_relabels": 3528,
+      "function_changes": 2688
+    },
+    "4": {
+      "root_events": 3528,
+      "permanent_relabels": 0,
+      "degree_relabels": 3528,
+      "function_changes": 3024
+    }
+  },
+  "search_messages": 337,
+  "search_candidates": 809137,
+  "search_outputs": 4802,
+  "search_comparisons": 1104460,
+  "indexed_bucket_reads": 1348,
+  "workflow_profile_sessions": 23520,
+  "workflow_profile_events": 188160,
+  "context_examples": [
+    {
+      "example": "IV-I",
+      "root": 3,
+      "inversion": 0,
+      "next_root": 0,
+      "default": "P",
+      "context_label": "L"
+    },
+    {
+      "example": "IV-V",
+      "root": 3,
+      "inversion": 0,
+      "next_root": 4,
+      "default": "P",
+      "context_label": "P"
+    },
+    {
+      "example": "I64-V",
+      "root": 0,
+      "inversion": 2,
+      "next_root": 4,
+      "default": "T",
+      "context_label": "D"
+    },
+    {
+      "example": "I-V",
+      "root": 0,
+      "inversion": 0,
+      "next_root": 4,
+      "default": "T",
+      "context_label": "T"
+    }
+  ]
+}
