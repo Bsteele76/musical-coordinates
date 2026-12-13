@@ -23,29 +23,55 @@ theorem payload_roundtrip (c : Code) (a h : Int) (p : Payload) :
   rcases p with ⟨root, ds⟩
   change (V57.decodePoint c.1 a h (V57.encodePoint c.1 a h root),
     (ds.map (V57.encodeDistance c.2)).map (V57.decodeDistance c.2)) = (root, ds)
-  rw [V57.point_roundtrip, List.map_map]
-  exact congrArg (fun xs : List Int => (root, xs)) (V58.distance_list_roundtrip c.2 ds)
+  have hr : V57.decodePoint c.1 a h (V57.encodePoint c.1 a h root) = root :=
+    V57.point_roundtrip c.1 a h root
+  have hd : (ds.map (V57.encodeDistance c.2)).map (V57.decodeDistance c.2) = ds := by
+    induction ds with
+    | nil => rfl
+    | cons d rest ih =>
+      change V57.decodeDistance c.2 (V57.encodeDistance c.2 d) ::
+        (rest.map (V57.encodeDistance c.2)).map (V57.decodeDistance c.2) = d :: rest
+      rw [V57.distance_roundtrip c.2 d, ih]
+  rw [hr, hd]
 
 theorem native_encode (a h : Int) (p : Payload) : encodePayload nativeCode a h p = p := by
   rcases p with ⟨root, ds⟩
-  simp [encodePayload, nativeCode, V57.encodePoint, V57.encodeDistance]
+  change (root, ds.map (fun d : Int => d)) = (root, ds)
+  have hm : ds.map (fun d : Int => d) = ds := by
+    induction ds with
+    | nil => rfl
+    | cons d rest ih =>
+      change d :: rest.map (fun x : Int => x) = d :: rest
+      rw [ih]
+  exact congrArg (fun xs : List Int => (root, xs)) hm
 
 theorem native_decode (a h : Int) (p : Payload) : decodePayload nativeCode a h p = p := by
   rcases p with ⟨root, ds⟩
-  simp [decodePayload, nativeCode, V57.decodePoint, V57.decodeDistance]
+  change (root, ds.map (fun d : Int => d)) = (root, ds)
+  have hm : ds.map (fun d : Int => d) = ds := by
+    induction ds with
+    | nil => rfl
+    | cons d rest ih =>
+      change d :: rest.map (fun x : Int => x) = d :: rest
+      rw [ih]
+  exact congrArg (fun xs : List Int => (root, xs)) hm
 
 def transcode (src dst : Code) (a h : Int) (p : Payload) : Payload :=
   encodePayload dst a h (decodePayload src a h p)
 
 theorem handoff_preserves (src dst : Code) (a h : Int) (p : Payload) :
     transcode src dst a h (encodePayload src a h p) = encodePayload dst a h p := by
-  unfold transcode
-  rw [payload_roundtrip]
+  change encodePayload dst a h (decodePayload src a h (encodePayload src a h p)) =
+    encodePayload dst a h p
+  exact congrArg (encodePayload dst a h) (payload_roundtrip src a h p)
 
 theorem consecutive_handoff (src mid dst : Code) (a h : Int) (p : Payload) :
     transcode mid dst a h (transcode src mid a h p) = transcode src dst a h p := by
-  unfold transcode
-  rw [payload_roundtrip]
+  change encodePayload dst a h
+    (decodePayload mid a h (encodePayload mid a h (decodePayload src a h p))) =
+    encodePayload dst a h (decodePayload src a h p)
+  exact congrArg (encodePayload dst a h)
+    (payload_roundtrip mid a h (decodePayload src a h p))
 
 -- Each stage may apply an arbitrary semantic edit on the same object.
 -- Fixed frame parameters here; the Python model also changes anchor/home.
@@ -68,12 +94,25 @@ theorem workflow_observation (a h : Int) (src : Code) (p : Payload)
     change runWorkflow a h st.1
       (encodePayload st.1 a h (st.2 (decodePayload src a h p))) rest =
       semanticRun (st.2 (decodePayload src a h p)) rest
-    rw [ih, payload_roundtrip]
+    calc
+      runWorkflow a h st.1
+        (encodePayload st.1 a h (st.2 (decodePayload src a h p))) rest =
+          semanticRun (decodePayload st.1 a h
+            (encodePayload st.1 a h (st.2 (decodePayload src a h p)))) rest :=
+        ih st.1 (encodePayload st.1 a h (st.2 (decodePayload src a h p)))
+      _ = semanticRun (st.2 (decodePayload src a h p)) rest :=
+        congrArg (fun x => semanticRun x rest)
+          (payload_roundtrip st.1 a h (st.2 (decodePayload src a h p)))
 
 theorem workflow_from_known (a h : Int) (src : Code) (p : Payload)
     (stages : List (Code × (Payload → Payload))) :
     runWorkflow a h src (encodePayload src a h p) stages = semanticRun p stages := by
-  rw [workflow_observation, payload_roundtrip]
+  calc
+    runWorkflow a h src (encodePayload src a h p) stages =
+      semanticRun (decodePayload src a h (encodePayload src a h p)) stages :=
+        workflow_observation a h src (encodePayload src a h p) stages
+    _ = semanticRun p stages :=
+        congrArg (fun x => semanticRun x stages) (payload_roundtrip src a h p)
 
 theorem arbitrary_workflow_parity (a h : Int) (src dst : Code) (p : Payload)
     (stages : List (Code × (Payload → Payload))) :
@@ -99,8 +138,8 @@ theorem no_uniform_code_in_restricted_domains : ¬ ∃ c : Code, ∀ t : Bool, p
   rintro ⟨c, hc⟩
   have ha : c.1 = V57.View.absolute := hc true
   have ht : c.1 = V57.View.tonic := hc false
-  have contra : V57.View.absolute = V57.View.tonic := ha.symm.trans ht
-  cases contra
+  have hconflict : V57.View.absolute = V57.View.tonic := ha.symm.trans ht
+  cases hconflict
 
 def switchCount (src : Code) : List Code → Nat
   | [] => 0
@@ -110,7 +149,10 @@ theorem uniform_switch_zero (c : Code) (n : Nat) :
     switchCount c (List.replicate n c) = 0 := by
   induction n with
   | zero => rfl
-  | succ n ih => simp [List.replicate_succ, switchCount, ih]
+  | succ n ih =>
+    rw [List.replicate_succ]
+    change (if c = c then 0 else 1) + switchCount c (List.replicate n c) = 0
+    simp only [if_pos rfl, ih, Nat.add_zero]
 
 theorem switch_count_bound (src : Code) (path : List Code) :
     switchCount src path ≤ path.length := by
