@@ -140,3 +140,6 @@ import MusicalCoordinates.HarmonicFunctionAudit
 
 -- v0.64: descriptive knowledge on preserved musical geography
 import MusicalCoordinates.DescriptiveKnowledge
+
+-- v0.65: registered passage transformations and observation preservation
+import MusicalCoordinates.RepresentativeWorkloads
