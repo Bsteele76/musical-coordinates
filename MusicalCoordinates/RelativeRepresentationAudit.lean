@@ -67,8 +67,8 @@ theorem requested_view_parity (p h : Int) :
   unfold requestedTonic
   rw [registered_collection_roundtrip]
 
--- Anchor is a registered semitone orientation, local is already a semitone value.
-def sounding (anchor local : Int) : Int := anchor + local
+-- Anchor is a registered semitone orientation; offset is a semitone value.
+def sounding (anchor offset : Int) : Int := anchor + offset
 
 def contextualize (anchor pitch : Int) : Int := pitch - anchor
 
