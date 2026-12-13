@@ -1,3 +1,4 @@
+import Mathlib
 import MusicalCoordinates.RemedyKnowledgeAudit
 
 /-! v0.58: integration of the point codec, distance codec, and cost ledger.
@@ -30,39 +31,40 @@ theorem local_policy_parity (v w : View) (b c : Bool) (a h p : Int) (ds : List I
   simp only [registered_communication]
 
 -- Membership and any other deterministic observation are preserved.
-theorem observation_parity (observe : List Int → α) (v : View) (b : Bool)
+theorem observation_parity (obsFn : List Int → α) (v : View) (b : Bool)
     (a h p : Int) (ds : List Int) :
-    observe (communicate v b a h p ds) = observe (reconstruct p ds) := by
-  rw [registered_communication]
+    obsFn (communicate v b a h p ds) = obsFn (reconstruct p ds) := by
+  simp only [registered_communication]
 
 -- Independent shared signed templates can bypass inclusive distance fields.
-def distanceResidual (native shared : Bool) (n : Nat) : Nat :=
-  if native || shared then 0 else n
+def distanceResidual (useDirect useTemplate : Bool) (n : Nat) : Nat :=
+  if useDirect || useTemplate then 0 else n
 
-theorem distance_residual_bound (native shared : Bool) (n : Nat) :
-    distanceResidual native shared n ≤ n := by
-  cases native <;> cases shared <;> simp [distanceResidual]
+theorem distance_residual_bound (useDirect useTemplate : Bool) (n : Nat) :
+    distanceResidual useDirect useTemplate n ≤ n := by
+  cases useDirect <;> cases useTemplate <;> simp [distanceResidual]
 
-theorem shared_bypass (native : Bool) (n : Nat) : distanceResidual native true n = 0 := by
-  cases native <;> rfl
+theorem shared_bypass (useDirect : Bool) (n : Nat) : distanceResidual useDirect true n = 0 := by
+  cases useDirect <;> rfl
 
-theorem native_bypass (shared : Bool) (n : Nat) : distanceResidual true shared n = 0 := rfl
+theorem native_bypass (useTemplate : Bool) (n : Nat) : distanceResidual true useTemplate n = 0 := by
+  cases useTemplate <;> rfl
 
 -- A limited frame remedy may overlap with another limited remedy and a full
 -- one. Two identical masks do not provide two distinct credits.
-def frameResidual (limited alternate full : Bool) (chord other : Nat) : Nat :=
-  if full then 0 else (if limited || alternate then 0 else chord) + other
+def frameResidual (usePartial useAlternate useComplete : Bool) (chord other : Nat) : Nat :=
+  if useComplete then 0 else (if usePartial || useAlternate then 0 else chord) + other
 
-theorem duplicate_partial (limited full : Bool) (chord other : Nat) :
-    frameResidual limited limited full chord other = frameResidual limited false full chord other := by
-  cases limited <;> cases full <;> rfl
+theorem duplicate_partial (usePartial useComplete : Bool) (chord other : Nat) :
+    frameResidual usePartial usePartial useComplete chord other = frameResidual usePartial false useComplete chord other := by
+  cases usePartial <;> cases useComplete <;> rfl
 
-theorem frame_bound (limited alternate full : Bool) (chord other : Nat) :
-    frameResidual limited alternate full chord other ≤ chord + other := by
-  cases limited <;> cases alternate <;> cases full <;> simp [frameResidual] <;> omega
+theorem frame_bound (usePartial useAlternate useComplete : Bool) (chord other : Nat) :
+    frameResidual usePartial useAlternate useComplete chord other ≤ chord + other := by
+  cases usePartial <;> cases useAlternate <;> cases useComplete <;> simp [frameResidual] <;> omega
 
-theorem full_frame_saturation (limited alternate : Bool) (chord other : Nat) :
-    frameResidual limited alternate true chord other = 0 := rfl
+theorem full_frame_saturation (usePartial useAlternate : Bool) (chord other : Nat) :
+    frameResidual usePartial useAlternate true chord other = 0 := rfl
 
 -- Shared template and signed-distance savings cover the same distance work.
 theorem distance_overlap (n : Nat) :
