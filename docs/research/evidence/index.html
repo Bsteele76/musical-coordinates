@@ -1,276 +1,197 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Quantitative evidence | Musical Coordinates</title><link href="../research.css" rel="stylesheet"/></head><body><header><nav aria-label="Research navigation"><strong>Musical Coordinates · Research</strong><a href="../../index.html">Interactive website</a><a href="../paper/">Read the research paper</a><a href="../">Research hub</a><a href="https://github.com/Bsteele76/musical-coordinates">GitHub repository</a><a href="https://github.com/Bsteele76/musical-coordinates/actions">Verification</a></nav></header><main><p><a href="../paper/">Start with the plain-English research paper →</a></p><p><a href="../">← Research hub</a> · <a href="https://github.com/Bsteele76/musical-coordinates/blob/432560f/docs/QUANTITATIVE_EVIDENCE_v0_49.md">Original Markdown at verified commit</a></p><article><h1>Intrinsic quantitative evidence — v0.49</h1>
-<p>These figures are measurements of the named procedures, not a pooled experiment. Lower is better only within a matched task and metric. Percentages compare the specified baseline to the specified alternative; different baselines, workload distributions, units and required outputs prevent pooling. Source paths are relative to the existing repository. The v0.48 data were independently reaggregated from all 11,656 CSV rows in this release; earlier rows below were extracted from recovered benchmark summaries and documentation.</p>
-<div class="table-wrap"><table>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quantitative evidence and limitations | Musical Coordinates</title><link rel="stylesheet" href="../research.css"></head><body><header><nav aria-label="Research navigation"><strong>Musical Coordinates</strong><a href="../">Research hub</a><a href="../paper/">Paper</a><a href="../mathematics/">Formal thesis</a><a href="../evidence/">Evidence</a><a href="../proofs/">Proofs</a><a href="../references/">References</a><a href="../../index.html">Interactive site</a></nav></header><main><section class="hero"><div class="eyebrow">Research v0.61</div><h1>Quantitative evidence and limitations</h1></section><div class="actions"><a class="button" href="workflow_totals_v0_60.csv">Download workflow aggregate CSV</a><a href="intrinsic_assessment_v0_59.json">Assessment JSON</a></div><article><p>These ledgers compare specified operations, storage fields or rule inventories under explicitly defined contracts. Do not aggregate percentages across experiments. A lower count of one resource is not a Pareto result across every resource. The verified source checkpoint reported by the author is <code>aadc390</code>.</p>
+<h2>Primary architectural tests</h2>
+<table>
 <thead>
 <tr>
-<th>Version</th>
-<th>Metric and matched comparison</th>
-<th style="text-align:right">Baseline</th>
-<th style="text-align:right">Alternative</th>
-<th>Reduction / interpretation</th>
+  <th>Release and measure</th>
+  <th style="text-align:right">Original</th>
+  <th style="text-align:right">Corrected or matched alternative</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>.39</td>
-<td>Arithmetic units, direct ordinal vs native signed (135 cases)</td>
-<td style="text-align:right">11,740</td>
-<td style="text-align:right">5,870</td>
-<td>50%; signs/validation excluded</td>
+  <td>v0.39 direct signed inclusive arithmetic</td>
+  <td style="text-align:right">11,740</td>
+  <td style="text-align:right">5,870</td>
 </tr>
 <tr>
-<td>.39</td>
-<td>Arithmetic units, uniform-direction batch vs native signed (35 cases)</td>
-<td style="text-align:right">1,074</td>
-<td style="text-align:right">1,044</td>
-<td>2.79%; batch shortcut narrows gap</td>
+  <td>v0.39 eligible batch arithmetic</td>
+  <td style="text-align:right">1,074</td>
+  <td style="text-align:right">1,044</td>
 </tr>
 <tr>
-<td>.40</td>
-<td>Materialized point rewrites, eager vs permanent (96 cases)</td>
-<td style="text-align:right">13,376</td>
-<td style="text-align:right">0</td>
-<td>100% of writes; lazy ordinal also zero</td>
+  <td>v0.40 continental label changes</td>
+  <td style="text-align:right">294</td>
+  <td style="text-align:right">0</td>
 </tr>
 <tr>
-<td>.40</td>
-<td>Summed map entries, seven modal tables vs permanent map</td>
-<td style="text-align:right">6,384</td>
-<td style="text-align:right">912</td>
-<td>85.71% of materialized entries; not unique stored facts or cognition</td>
+  <td>v0.40 chromatic label changes</td>
+  <td style="text-align:right">504</td>
+  <td style="text-align:right">0</td>
 </tr>
 <tr>
-<td>.41</td>
-<td>Registered magnitude label vocabulary, 0–12</td>
-<td style="text-align:right">26</td>
-<td style="text-align:right">13</td>
-<td>50% fewer labels; extra spelling is meaningful if requested</td>
+  <td>v0.42 final-output frame conversions</td>
+  <td style="text-align:right">16,320</td>
+  <td style="text-align:right">768</td>
 </tr>
 <tr>
-<td>.41</td>
-<td>Encoding lookups, preferred traditional vs short/long</td>
-<td style="text-align:right">13</td>
-<td style="text-align:right">13</td>
-<td>tie</td>
+  <td>v0.42 all-intermediate frame conversions</td>
+  <td style="text-align:right">16,320</td>
+  <td style="text-align:right">8,544</td>
 </tr>
 <tr>
-<td>.41</td>
-<td>Characters, distance-only preferred vs short/long</td>
-<td style="text-align:right">26</td>
-<td style="text-align:right">23</td>
-<td>11.54%; semitone numeric control uses 16</td>
+  <td>v0.48 matched logical units, all 2,914 cases</td>
+  <td style="text-align:right">135,195</td>
+  <td style="text-align:right">112,986</td>
 </tr>
 <tr>
-<td>.41</td>
-<td>Characters, spelling-required conventional vs separate fields</td>
-<td style="text-align:right">52</td>
-<td style="text-align:right">98</td>
-<td>separate-field representation longer; shared display .46 restores 52</td>
+  <td>v0.48 synthetic subset</td>
+  <td style="text-align:right">132,372</td>
+  <td style="text-align:right">110,556</td>
 </tr>
 <tr>
-<td>.42</td>
-<td>Conversions, final output</td>
-<td style="text-align:right">16,320</td>
-<td style="text-align:right">768</td>
-<td>95.29% of conversions</td>
+  <td>v0.48 musical-passage subset</td>
+  <td style="text-align:right">1,584</td>
+  <td style="text-align:right">1,208</td>
 </tr>
 <tr>
-<td>.42</td>
-<td>Conversions, all outputs</td>
-<td style="text-align:right">16,320</td>
-<td style="text-align:right">8,544</td>
-<td>47.65% of conversions</td>
-</tr>
-<tr>
-<td>.43</td>
-<td>Conversions, declared queries, fixed star vs dual cache</td>
-<td style="text-align:right">11,784</td>
-<td style="text-align:right">3,384</td>
-<td>71.28%; adjustments 7,440 vs 9,360</td>
-</tr>
-<tr>
-<td>.43</td>
-<td>Conversions, all states, fixed star vs dual cache</td>
-<td style="text-align:right">36,168</td>
-<td style="text-align:right">6,816</td>
-<td>81.16%; adjustments 7,440 vs 14,784</td>
-</tr>
-<tr>
-<td>.44</td>
-<td>Numeric transmission characters, absolute vs contextual</td>
-<td style="text-align:right">32,340</td>
-<td style="text-align:right">27,720</td>
-<td>14.29%; equal headers and declared context</td>
-</tr>
-<tr>
-<td>.44</td>
-<td>Opposite-frame derivations, 8 rounds, uncached vs retained</td>
-<td style="text-align:right">59,136</td>
-<td style="text-align:right">7,392</td>
-<td>87.5%; cache reads/writes extra</td>
-</tr>
-<tr>
-<td>.45</td>
-<td>Logical units, A vs D (1,152 cases)</td>
-<td style="text-align:right">76,896</td>
-<td style="text-align:right">37,872</td>
-<td>50.75%; separable base model</td>
-</tr>
-<tr>
-<td>.46</td>
-<td>Functional view derivations, optimized traditional vs coordinate cache</td>
-<td style="text-align:right">1,628</td>
-<td style="text-align:right">1,628</td>
-<td>tie; common mechanism</td>
-</tr>
-<tr>
-<td>.46</td>
-<td>Physical template arithmetic operations, 360 tasks</td>
-<td style="text-align:right">3,744</td>
-<td style="text-align:right">3,744</td>
-<td>tie; common geometry</td>
-</tr>
-<tr>
-<td>.46</td>
-<td>Characters, compact display with required spelling</td>
-<td style="text-align:right">52</td>
-<td style="text-align:right">52</td>
-<td>tie; shared compact display</td>
-</tr>
-<tr>
-<td>.47</td>
-<td>Logical units, A vs D (2,880 cases)</td>
-<td style="text-align:right">169,272</td>
-<td style="text-align:right">114,480</td>
-<td>32.37%; full observation contract</td>
-</tr>
-<tr>
-<td>.48</td>
-<td>Logical units, matched optimized (2,914 cases)</td>
-<td style="text-align:right">135,195</td>
-<td style="text-align:right">112,986</td>
-<td>16.43%; finite policy family</td>
-</tr>
-<tr>
-<td>.48</td>
-<td>Logical units, matched optimized, 24 passage variants</td>
-<td style="text-align:right">1,584</td>
-<td style="text-align:right">1,208</td>
-<td>23.74%; two reductions and one original example</td>
+  <td>v0.48 adversarial subset</td>
+  <td style="text-align:right">1,239</td>
+  <td style="text-align:right">1,222</td>
 </tr>
 </tbody>
-</table></div>
-<h2>Strongest comparison: revised v0.48</h2>
-<div class="table-wrap"><table>
+</table>
+<p>The v0.48 total is a 16.43% reduction in counted units, with 1,613 wins, 1,301 ties and no losses in the matched comparison; the optimized original beats fixed coordinates in 296 cases. Materialized labels are not necessarily physical writes. Refer to <a href="https://github.com/Bsteele76/musical-coordinates/blob/aadc390/docs/INTRINSIC_EFFICIENCY_ASSESSMENT_v0_59.md">v0.59 assessment</a> for original source provenance and detailed contracts.</p>
+<h2>Compensation and independent compression</h2>
+<table>
 <thead>
 <tr>
-<th>Workload group</th>
-<th style="text-align:right">Cases</th>
-<th style="text-align:right">A optimized</th>
-<th style="text-align:right">D optimized</th>
-<th style="text-align:right">Savings</th>
-<th style="text-align:right">Reduction</th>
-<th>D wins / ties / losses</th>
+  <th>v0.58, 8,064 events</th>
+  <th style="text-align:right">Value</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Synthetic</td>
-<td style="text-align:right">2,880</td>
-<td style="text-align:right">132,372</td>
-<td style="text-align:right">110,556</td>
-<td style="text-align:right">21,816</td>
-<td style="text-align:right">16.4808%</td>
-<td>1,584 / 1,296 / 0</td>
+  <td>Explicit baseline</td>
+  <td style="text-align:right">146,496</td>
 </tr>
 <tr>
-<td>Passage</td>
-<td style="text-align:right">24</td>
-<td style="text-align:right">1,584</td>
-<td style="text-align:right">1,208</td>
-<td style="text-align:right">376</td>
-<td style="text-align:right">23.7374%</td>
-<td>24 / 0 / 0</td>
+  <td>Ordinal / identity overhead</td>
+  <td style="text-align:right">65,184</td>
 </tr>
 <tr>
-<td>Adversarial</td>
-<td style="text-align:right">10</td>
-<td style="text-align:right">1,239</td>
-<td style="text-align:right">1,222</td>
-<td style="text-align:right">17</td>
-<td style="text-align:right">1.3721%</td>
-<td>5 / 5 / 0</td>
+  <td>Frame overhead</td>
+  <td style="text-align:right">4,032</td>
 </tr>
 <tr>
-<td>All</td>
-<td style="text-align:right">2,914</td>
-<td style="text-align:right">135,195</td>
-<td style="text-align:right">112,986</td>
-<td style="text-align:right">22,209</td>
-<td style="text-align:right">16.4274%</td>
-<td>1,613 / 1,301 / 0</td>
+  <td>Gross individual remedy credits</td>
+  <td style="text-align:right">73,248</td>
+</tr>
+<tr>
+  <td>Duplicate credits</td>
+  <td style="text-align:right">4,032</td>
+</tr>
+<tr>
+  <td>Net correction</td>
+  <td style="text-align:right">69,216</td>
+</tr>
+<tr>
+  <td>Fully corrected explicit total</td>
+  <td style="text-align:right">77,280</td>
+</tr>
+<tr>
+  <td>Shared-template forced total</td>
+  <td style="text-align:right">101,472</td>
+</tr>
+<tr>
+  <td>Shared-template corrected total</td>
+  <td style="text-align:right">93,408</td>
+</tr>
+<tr>
+  <td>Template accesses, each template profile</td>
+  <td style="text-align:right">16,128</td>
+</tr>
+<tr>
+  <td>Explicit fields</td>
+  <td style="text-align:right">46,704</td>
+</tr>
+<tr>
+  <td>Template fields including dictionary</td>
+  <td style="text-align:right">16,271</td>
 </tr>
 </tbody>
-</table></div>
-<p>A source-only optimization beats fixed D in 296 cases (288 synthetic, 8 stress). Matched optimized profiles tie or favor D in the census. Fixed A totals 173,813; fixed D 117,140. No legacy fee is present in these rows. Costs include the modeled cache resources; offline optimization search excluded. The comparison uses equivalent native operands and observations, not translation of a legacy corpus. Migration is in <code>results/adoption_appendix/</code>, deliberately not included in the table.</p>
-<h2>Source map</h2>
-<div class="table-wrap"><table>
+</table>
+<p>Explicit and template reductions: 47.25% and 7.95% respectively. The dictionary contains 23 signed patterns and 143 stored fields. It bypasses the same 61,152 ordinal operations targeted by normalization, so do not credit both separately. Fully corrected conventional and native cores tie. The field reduction is separate from arithmetic and lookup counts. <a href="https://github.com/Bsteele76/musical-coordinates/blob/aadc390/docs/CUMULATIVE_RECONCILIATION_v0_58.md">v0.58 report</a> · <a href="https://github.com/Bsteele76/musical-coordinates/tree/aadc390/results">policy totals and evidence</a>.</p>
+<h2>Stateful integration: v0.60</h2>
+<p>96 starting objects × four orders × two edit modes × two output contracts × seven policies = 10,752 sessions; 16 stages each = 172,032 task executions. Tables below are specific groups of 96 sessions, not all runs combined.</p>
+<table>
 <thead>
 <tr>
-<th>Version</th>
-<th>Existing evidence source</th>
+  <th>Local-only interleaved relay</th>
+  <th style="text-align:right">Codec operations</th>
+  <th style="text-align:right">Cache lookups</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>.39</td>
-<td><code>results/single_plane_distance_v0_39.json</code></td>
+  <td>Forced</td>
+  <td style="text-align:right">8,704</td>
+  <td style="text-align:right">0</td>
 </tr>
 <tr>
-<td>.40</td>
-<td><code>results/permanent_point_identity_v0_40.json</code></td>
+  <td>Whole-object cache</td>
+  <td style="text-align:right">2,272</td>
+  <td style="text-align:right">1,536</td>
 </tr>
 <tr>
-<td>.41</td>
-<td><code>results/measurement_selection_v0_41.json</code></td>
+  <td>Component cache</td>
+  <td style="text-align:right">1,184</td>
+  <td style="text-align:right">1,920</td>
 </tr>
 <tr>
-<td>.42</td>
-<td><code>results/reference_frame_locality_v0_42.json</code> (sum across both directions for each output contract)</td>
+  <td>Optimized menu</td>
+  <td style="text-align:right">1,152</td>
+  <td style="text-align:right">0</td>
 </tr>
 <tr>
-<td>.43</td>
-<td><code>results/collection_transitions_v0_43.json</code></td>
-</tr>
-<tr>
-<td>.44</td>
-<td><code>results/context_transmission_v0_44.csv</code>, <code>.json</code>; <code>docs/CONTEXT_TRANSMISSION_v0_44.md</code></td>
-</tr>
-<tr>
-<td>.45</td>
-<td><code>results/architecture_interaction_v0_45.json</code></td>
-</tr>
-<tr>
-<td>.46</td>
-<td><code>results/shared_shortcuts_v0_46.json</code></td>
-</tr>
-<tr>
-<td>.47</td>
-<td><code>results/architectural_dominance_v0_47.json</code></td>
-</tr>
-<tr>
-<td>.48</td>
-<td><code>results/adversarial_audit_v0_48.csv</code>, <code>.json</code>; <code>docs/ADVERSARIAL_AUDIT_v0_48.md</code></td>
+  <td>Native / conventional retained-local</td>
+  <td style="text-align:right">0</td>
+  <td style="text-align:right">0</td>
 </tr>
 </tbody>
-</table></div>
-<h2>Phase II measurement priorities</h2>
-<ol>
-<li>Preserve required musical information before counting costs.</li>
-<li>Separate primitive mathematical arithmetic, reference-frame switches, coordinate updates, label selection, reads/writes, storage, rule inventories and transmission lengths.</li>
-<li>Include matched best-known controls, native setup costs and optimizer search/selection if they are part of the workload. Distinguish offline compilation from online execution.</li>
-<li>Expand to full registered multi-voice chord and melodic tasks with explicit rhythm/context contracts and representative passages, not just transposed copies of two reductions.</li>
-<li>Report distributions, ties, losses, worst/best cases and sensitivity to weights; do not report one universal efficiency percentage. Study education with separate empirical methods.</li>
-</ol>
-</article></main><footer>Research v0.49 · Consolidation commit <a href="https://github.com/Bsteele76/musical-coordinates/commit/432560f">432560f</a> · Preliminary research, not peer reviewed.</footer></body></html>
+</table>
+<p>Forced entry 96, between-task 8,608, within-task and exit zero. Blocked forced relay 4,352 with the same task multiset. Forced edited interleaved 10,624; whole cache 10,624; component cache 7,456; optimized menu 1,536; native / retained-local zero. All edited local profiles perform 1,152 common edit macros. Zero codec operations are not zero musical work.</p>
+<table>
+<thead>
+<tr>
+  <th>Required-view edited interleaving</th>
+  <th style="text-align:right">Codec operations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Forced</td>
+  <td style="text-align:right">10,624</td>
+</tr>
+<tr>
+  <td>Component cache</td>
+  <td style="text-align:right">7,456</td>
+</tr>
+<tr>
+  <td>Optimized menu</td>
+  <td style="text-align:right">7,104</td>
+</tr>
+<tr>
+  <td>Native uncached</td>
+  <td style="text-align:right">6,336</td>
+</tr>
+<tr>
+  <td>Native component cache</td>
+  <td style="text-align:right">4,256</td>
+</tr>
+</tbody>
+</table>
+<p>In the blocked relay required-view case, forced 4,352 beats uncached native 6,336. Rendering required output is legitimate. Cache hits, writes, peak fields, offline candidate edges and invalidation remain separate. Source: <a href="https://github.com/Bsteele76/musical-coordinates/blob/aadc390/docs/WORKFLOW_INTEGRATION_v0_60.md">v0.60 report</a>, <a href="https://github.com/Bsteele76/musical-coordinates/blob/aadc390/results/workflow_totals_v0_60.csv">aggregate CSV</a>, <a href="https://github.com/Bsteele76/musical-coordinates/blob/aadc390/results/workflow_sessions_v0_60.csv">full session CSV</a>.</p>
+<h2>Reproduction and scope</h2>
+<p>Use the scripts under <code>benchmark/</code> and tests under <code>tests/</code> at the verified checkpoint. With the project's Lean toolchain and Mathlib available, run <code>lake build</code> and the repository's CI verification; follow the workflow's exact commands. The prior local QA reports 314 available Python tests passed (<code>python -m unittest discover -s tests</code> in the recovered regression workspace); a complete historical suite could require additional dependencies. v0.59 recalculated 11,656 v0.48 CSV rows and 64 v0.58 policy aggregates. v0.61 is a publication update only; it has not independently rerun all benchmark suites or compiled Lean. See the archived results and new source inventory. No human-time, adoption-economics or representative-population estimates have been established.</p>
+</article></main><footer>Musical Coordinates · v0.61 · Preliminary research, not peer reviewed · <a href="https://github.com/Bsteele76/musical-coordinates/tree/aadc390">Formal checkpoint aadc390</a> · <a href="https://github.com/Bsteele76/musical-coordinates/actions">Verification</a></footer></body></html>

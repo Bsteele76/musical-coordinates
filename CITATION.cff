@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite this version."
+title: "Musical Coordinates: intrinsic efficiency and workflow integration"
+authors:
+  - family-names: Steele
+    given-names: Robert
+version: "0.61"
+date-released: 2026-12-13
+repository-code: "https://github.com/Bsteele76/musical-coordinates"
+url: "https://bsteele76.github.io/musical-coordinates/research/"
+abstract: "Preliminary research on permanent point identities, signed distances, reference-frame locality, compensatory compression and workflow integration."
+preferred-citation:
+  type: report
+  title: "Is there a more efficient way to represent music?"
+  authors:
+    - family-names: Steele
+      given-names: Robert
+  year: 2026
+  version: "0.61"
+  url: "https://bsteele76.github.io/musical-coordinates/research/paper/"
