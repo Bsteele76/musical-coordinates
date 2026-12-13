@@ -158,3 +158,6 @@ import MusicalCoordinates.CohortEconomics
 
 -- v0.72: exact conversion, ambiguity and verification economics
 import MusicalCoordinates.TranslationInteroperability
+
+-- v0.73: shared human/computational semantics and interface integration
+import MusicalCoordinates.TechnologyIntegration
