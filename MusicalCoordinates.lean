@@ -122,3 +122,6 @@ import MusicalCoordinates.GeneralizedCollectionConstruction
 
 -- v0.56: instrument geometry, shared context and conditional shortcuts
 import MusicalCoordinates.InstrumentGeometryAudit
+
+-- v0.57: remedy selection and explicit knowledge dependencies
+import MusicalCoordinates.RemedyKnowledgeAudit

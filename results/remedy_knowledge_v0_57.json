@@ -1,0 +1,145 @@
+{
+  "cases": 24192,
+  "executions": 193536,
+  "totals": {
+    "siloed/local": {
+      "home_additions": 12096,
+      "ordinal_predicates": 18144,
+      "ordinal_additions": 18144,
+      "common_additions": 24192,
+      "common_membership": 24192,
+      "cases": 24192,
+      "frame_additions": 12096
+    },
+    "siloed/requested_view": {
+      "home_additions": 12096,
+      "ordinal_predicates": 18144,
+      "ordinal_additions": 18144,
+      "common_additions": 24192,
+      "common_membership": 24192,
+      "cases": 24192,
+      "frame_additions": 12096
+    },
+    "factored/local": {
+      "home_additions": 12096,
+      "ordinal_predicates": 18144,
+      "ordinal_additions": 18144,
+      "common_additions": 24192,
+      "common_membership": 24192,
+      "cases": 24192,
+      "frame_additions": 12096
+    },
+    "factored/requested_view": {
+      "home_additions": 12096,
+      "ordinal_predicates": 18144,
+      "ordinal_additions": 18144,
+      "common_additions": 24192,
+      "common_membership": 24192,
+      "cases": 24192,
+      "frame_additions": 12096
+    },
+    "native/local": {
+      "common_additions": 24192,
+      "common_membership": 24192,
+      "cases": 24192
+    },
+    "native/requested_view": {
+      "home_additions": 12096,
+      "ordinal_predicates": 18144,
+      "ordinal_additions": 18144,
+      "common_additions": 24192,
+      "common_membership": 24192,
+      "cases": 24192,
+      "frame_additions": 12096
+    },
+    "retained_local/local": {
+      "common_additions": 24192,
+      "common_membership": 24192,
+      "cases": 24192
+    },
+    "retained_local/requested_view": {
+      "home_additions": 12096,
+      "ordinal_predicates": 18144,
+      "ordinal_additions": 18144,
+      "common_additions": 24192,
+      "common_membership": 24192,
+      "cases": 24192,
+      "frame_additions": 12096
+    }
+  },
+  "knowledge": {
+    "siloed/local": {
+      "common": 6,
+      "adapter_rules": 14,
+      "route_associations": 8,
+      "dependency_edges": 40,
+      "total_nodes": 28
+    },
+    "siloed/requested_view": {
+      "common": 6,
+      "adapter_rules": 6,
+      "route_associations": 8,
+      "dependency_edges": 28,
+      "total_nodes": 20
+    },
+    "factored/local": {
+      "common": 6,
+      "adapter_rules": 6,
+      "route_associations": 8,
+      "dependency_edges": 28,
+      "total_nodes": 20
+    },
+    "factored/requested_view": {
+      "common": 6,
+      "adapter_rules": 6,
+      "route_associations": 8,
+      "dependency_edges": 28,
+      "total_nodes": 20
+    },
+    "native/local": {
+      "common": 6,
+      "adapter_rules": 0,
+      "route_associations": 0,
+      "dependency_edges": 4,
+      "total_nodes": 6
+    },
+    "native/requested_view": {
+      "common": 6,
+      "adapter_rules": 6,
+      "route_associations": 8,
+      "dependency_edges": 28,
+      "total_nodes": 20
+    },
+    "retained_local/local": {
+      "common": 6,
+      "adapter_rules": 0,
+      "route_associations": 0,
+      "dependency_edges": 4,
+      "total_nodes": 6
+    },
+    "retained_local/requested_view": {
+      "common": 6,
+      "adapter_rules": 6,
+      "route_associations": 8,
+      "dependency_edges": 28,
+      "total_nodes": 20
+    }
+  },
+  "ordered_distinct_task_pairs": 56,
+  "numeric_interface_changes": {
+    "siloed/local": 50,
+    "siloed/requested_view": 50,
+    "factored/local": 50,
+    "factored/requested_view": 50,
+    "native/local": 0,
+    "native/requested_view": 50,
+    "retained_local/local": 0,
+    "retained_local/requested_view": 50
+  },
+  "dispatcher": {
+    "linear_predicates": 108864,
+    "direct_lookups": 24192,
+    "preselected_runtime_selection": 0
+  },
+  "subset_rows": 2048
+}
