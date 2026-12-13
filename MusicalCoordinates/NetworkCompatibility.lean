@@ -32,8 +32,10 @@ theorem access_gap (p q : ℝ) : 1-access p q = (1-p)*(1-q) := by
 theorem access_improves (p q r : ℝ) (hp : p ≤ 1) (hqr : q ≤ r) :
     access p q ≤ access p r := by
   have h : 0 ≤ (1-p)*(r-q) := mul_nonneg (sub_nonneg.mpr hp) (sub_nonneg.mpr hqr)
-  unfold access
-  nlinarith only [h]
+  apply sub_nonneg.mp
+  calc
+    0 ≤ (1-p)*(r-q) := h
+    _ = access p r - access p q := by unfold access; ring
 
 theorem full_access_can_cost (v c : ℝ) : burden v 1 c = c := by
   unfold burden
@@ -65,18 +67,31 @@ theorem independent_channel_reconciliation (p z ad sd ar sr g u : ℝ) :
 theorem share_monotone (p r a s g u : ℝ) (hpr : p ≤ r) (h : 0 ≤ a+s) :
     tiedFlow p a s g u ≤ tiedFlow r a s g u := by
   simp only [tied_share_reconciliation]
-  have hm := mul_le_mul_of_nonneg_right hpr h
-  linarith
+  exact add_le_add_left (mul_le_mul_of_nonneg_right hpr h) (g-u-a)
 
 theorem zero_share_viable (a s g u k : ℝ) :
     k ≤ tiedFlow 0 a s g u ↔ k+u+a ≤ g := by
-  unfold tiedFlow penalty
-  constructor <;> intro h <;> linarith
+  have hz : tiedFlow 0 a s g u = g-u-a := by
+    unfold tiedFlow penalty
+    ring
+  rw [hz]
+  constructor <;> intro h <;> linarith only [h]
 
 theorem threshold_equivalence (p a s g u k : ℝ) (h : 0 < a+s) :
     k ≤ tiedFlow p a s g u ↔ (k+u+a-g)/(a+s) ≤ p := by
-  rw [tied_share_reconciliation, div_le_iff₀ h]
-  constructor <;> intro hx <;> linarith
+  rw [tied_share_reconciliation]
+  constructor
+  · intro hk
+    apply (div_le_iff₀ h).2
+    calc
+      k+u+a-g = k-(g-u-a) := by ring
+      _ ≤ (g-u-a+p*(a+s))-(g-u-a) := sub_le_sub_right hk (g-u-a)
+      _ = p*(a+s) := by ring
+  · intro hp
+    have hh : k+u+a-g ≤ p*(a+s) := (div_le_iff₀ h).1 hp
+    calc
+      k = (g-u-a)+(k+u+a-g) := by ring
+      _ ≤ (g-u-a)+p*(a+s) := add_le_add_left hh (g-u-a)
 
 theorem free_full_bridge (p z g u : ℝ) :
     netFlow p z 0 0 0 0 g u = g-u := by
