@@ -107,3 +107,6 @@ import MusicalCoordinates.CompressionReconciliation
 
 -- v0.51: executable conditional remedies and shared optimization
 import MusicalCoordinates.CompressionPortability
+
+-- v0.52: relative musical representations, matched observations and relabeling
+import MusicalCoordinates.RelativeRepresentationAudit

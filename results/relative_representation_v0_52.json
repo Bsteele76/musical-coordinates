@@ -1,0 +1,146 @@
+{
+  "records": 18144,
+  "profiles": {
+    "chord/absolute": {
+      "rows": 2016,
+      "events": 11592,
+      "rehome_writes": 0,
+      "transpose_writes": 11592,
+      "major_minor_rows": 96,
+      "major_minor_writes": 0
+    },
+    "chord/roman_tonic": {
+      "rows": 2016,
+      "events": 11592,
+      "rehome_writes": 11592,
+      "transpose_writes": 0,
+      "major_minor_rows": 96,
+      "major_minor_writes": 552
+    },
+    "chord/nashville_collection": {
+      "rows": 2016,
+      "events": 11592,
+      "rehome_writes": 0,
+      "transpose_writes": 0,
+      "major_minor_rows": 96,
+      "major_minor_writes": 0
+    },
+    "chord/nashville_tonic_control": {
+      "rows": 2016,
+      "events": 11592,
+      "rehome_writes": 11592,
+      "transpose_writes": 0,
+      "major_minor_rows": 96,
+      "major_minor_writes": 552
+    },
+    "chord/coordinate": {
+      "rows": 2016,
+      "events": 11592,
+      "rehome_writes": 0,
+      "transpose_writes": 0,
+      "major_minor_rows": 96,
+      "major_minor_writes": 0
+    },
+    "melody/absolute": {
+      "rows": 2016,
+      "events": 15120,
+      "rehome_writes": 0,
+      "transpose_writes": 15120,
+      "major_minor_rows": 96,
+      "major_minor_writes": 0
+    },
+    "melody/solfege_do": {
+      "rows": 2016,
+      "events": 15120,
+      "rehome_writes": 15120,
+      "transpose_writes": 0,
+      "major_minor_rows": 96,
+      "major_minor_writes": 720
+    },
+    "melody/solfege_la_collection": {
+      "rows": 2016,
+      "events": 15120,
+      "rehome_writes": 0,
+      "transpose_writes": 0,
+      "major_minor_rows": 96,
+      "major_minor_writes": 0
+    },
+    "melody/coordinate": {
+      "rows": 2016,
+      "events": 15120,
+      "rehome_writes": 0,
+      "transpose_writes": 0,
+      "major_minor_rows": 96,
+      "major_minor_writes": 0
+    }
+  },
+  "storage": [
+    {
+      "kind": "chord",
+      "pattern": "axis",
+      "events": 4,
+      "orientations": 12,
+      "absolute_slots": 72,
+      "shared_slots": 28
+    },
+    {
+      "kind": "chord",
+      "pattern": "minor_axis",
+      "events": 4,
+      "orientations": 12,
+      "absolute_slots": 72,
+      "shared_slots": 28
+    },
+    {
+      "kind": "chord",
+      "pattern": "census",
+      "events": 7,
+      "orientations": 12,
+      "absolute_slots": 108,
+      "shared_slots": 31
+    },
+    {
+      "kind": "chord",
+      "pattern": "repeated",
+      "events": 8,
+      "orientations": 12,
+      "absolute_slots": 120,
+      "shared_slots": 32
+    },
+    {
+      "kind": "melody",
+      "pattern": "ascent",
+      "events": 7,
+      "orientations": 12,
+      "absolute_slots": 108,
+      "shared_slots": 31
+    },
+    {
+      "kind": "melody",
+      "pattern": "descent",
+      "events": 7,
+      "orientations": 12,
+      "absolute_slots": 108,
+      "shared_slots": 31
+    },
+    {
+      "kind": "melody",
+      "pattern": "phrase",
+      "events": 8,
+      "orientations": 12,
+      "absolute_slots": 120,
+      "shared_slots": 32
+    },
+    {
+      "kind": "melody",
+      "pattern": "registered",
+      "events": 8,
+      "orientations": 12,
+      "absolute_slots": 120,
+      "shared_slots": 32
+    }
+  ],
+  "absolute_slots": 828,
+  "shared_slots": 245,
+  "scope": "materialized event records, common anchor/home headers; not character counts or runtime lower bounds"
+}
