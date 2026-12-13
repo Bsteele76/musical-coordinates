@@ -128,3 +128,6 @@ import MusicalCoordinates.RemedyKnowledgeAudit
 
 -- v0.58: integrated remedy reconciliation
 import MusicalCoordinates.CumulativeReconciliation
+
+-- v0.60: stateful workflow integration and uniform correction
+import MusicalCoordinates.WorkflowIntegration

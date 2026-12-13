@@ -1,0 +1,2 @@
+# Install v0.60
+Requires verified v0.58 repair (8fd5d45). v0.59 assessment is additive and may be installed first. Extract ZIP, GitHub Desktop > Repository > Show in Explorer, copy contents into repository root, replace MusicalCoordinates.lean. The prior 56 imports are retained with one appended import. Commit summary: `Add v0.60 stateful workflow integration and code switching audit`. Commit to main, push origin, inspect https://github.com/Bsteele76/musical-coordinates/actions. No manual editing or website updater. Lean compilation pending CI.
