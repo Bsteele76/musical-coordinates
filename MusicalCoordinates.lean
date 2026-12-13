@@ -143,3 +143,6 @@ import MusicalCoordinates.DescriptiveKnowledge
 
 -- v0.65: registered passage transformations and observation preservation
 import MusicalCoordinates.RepresentativeWorkloads
+
+-- v0.66: curriculum dependency closure and reusable knowledge
+import MusicalCoordinates.CurriculumEfficiency
