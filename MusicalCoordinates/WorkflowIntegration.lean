@@ -152,7 +152,7 @@ theorem uniform_switch_zero (c : Code) (n : Nat) :
   | succ n ih =>
     rw [List.replicate_succ]
     change (if c = c then 0 else 1) + switchCount c (List.replicate n c) = 0
-    simp only [if_pos rfl, ih, Nat.add_zero]
+    simp [ih]
 
 theorem switch_count_bound (src : Code) (path : List Code) :
     switchCount src path ≤ path.length := by
