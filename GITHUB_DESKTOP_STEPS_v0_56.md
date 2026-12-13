@@ -1,0 +1,3 @@
+# Install v0.56
+
+Requires v0.55 including the verified v0.54/v0.55 repair (commit bab4046). Extract the ZIP, open GitHub Desktop > Repository > Show in Explorer, and copy the extracted contents into the repository root. Replace MusicalCoordinates.lean when prompted; it is the v0.55 root plus one import. No earlier module is replaced. Commit summary: `Add v0.56 instrument geometry and shared context audit`. Commit to main, push origin, check https://github.com/Bsteele76/musical-coordinates/actions. Lean is not locally installed; formal verification is pending. No website changes, no updater script, no manual coding.

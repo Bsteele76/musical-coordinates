@@ -1,0 +1,230 @@
+{
+  "signature_carry_vs_keyless": {
+    "wins": 55,
+    "ties": 10,
+    "losses": 70
+  },
+  "version": "0.56",
+  "records": 4671,
+  "unique_cases": 987,
+  "shape_dictionary_fields": 52,
+  "uniform_walk_matched": {
+    "signed": 864,
+    "ordinal_direct": 1728,
+    "ordinal_uniform": 1080
+  },
+  "summary": {
+    "map": {
+      "absolute_roundtrip": {
+        "cases": 504,
+        "fields": 0,
+        "header": 0,
+        "marks": 0,
+        "lookups": 0,
+        "arithmetic": 0,
+        "voices": 39312,
+        "conversions": 78624,
+        "rewrites": 0,
+        "cache_entries": 0
+      },
+      "absolute_cached": {
+        "cases": 504,
+        "fields": 0,
+        "header": 0,
+        "marks": 0,
+        "lookups": 78624,
+        "arithmetic": 0,
+        "voices": 39312,
+        "conversions": 18648,
+        "rewrites": 0,
+        "cache_entries": 37296
+      },
+      "absolute_retained": {
+        "cases": 504,
+        "fields": 0,
+        "header": 0,
+        "marks": 0,
+        "lookups": 78624,
+        "arithmetic": 0,
+        "voices": 39312,
+        "conversions": 444,
+        "rewrites": 0,
+        "cache_entries": 888
+      },
+      "tonic_materialized": {
+        "cases": 504,
+        "fields": 0,
+        "header": 0,
+        "marks": 0,
+        "lookups": 0,
+        "arithmetic": 0,
+        "voices": 39312,
+        "conversions": 78624,
+        "rewrites": 39312,
+        "cache_entries": 0
+      },
+      "permanent": {
+        "cases": 504,
+        "fields": 0,
+        "header": 0,
+        "marks": 0,
+        "lookups": 0,
+        "arithmetic": 0,
+        "voices": 39312,
+        "conversions": 0,
+        "rewrites": 0,
+        "cache_entries": 0
+      },
+      "conventional_lazy": {
+        "cases": 504,
+        "fields": 0,
+        "header": 0,
+        "marks": 0,
+        "lookups": 0,
+        "arithmetic": 0,
+        "voices": 39312,
+        "conversions": 0,
+        "rewrites": 0,
+        "cache_entries": 0
+      }
+    },
+    "shapes": {
+      "explicit": {
+        "cases": 60,
+        "fields": 624,
+        "header": 0,
+        "marks": 0,
+        "lookups": 0,
+        "arithmetic": 0,
+        "voices": 312,
+        "conversions": 0,
+        "rewrites": 0,
+        "cache_entries": 0
+      },
+      "caged_template": {
+        "cases": 60,
+        "fields": 120,
+        "header": 0,
+        "marks": 0,
+        "lookups": 60,
+        "arithmetic": 312,
+        "voices": 312,
+        "conversions": 0,
+        "rewrites": 0,
+        "cache_entries": 0
+      },
+      "coordinate_template": {
+        "cases": 60,
+        "fields": 120,
+        "header": 0,
+        "marks": 0,
+        "lookups": 60,
+        "arithmetic": 312,
+        "voices": 312,
+        "conversions": 0,
+        "rewrites": 0,
+        "cache_entries": 0
+      }
+    },
+    "signature": {
+      "explicit_sparse": {
+        "cases": 135,
+        "fields": 6884,
+        "header": 0,
+        "marks": 6884,
+        "lookups": 0,
+        "arithmetic": 0,
+        "voices": 13230,
+        "conversions": 0,
+        "rewrites": 0,
+        "cache_entries": 0
+      },
+      "key_signature": {
+        "cases": 135,
+        "fields": 3588,
+        "header": 1008,
+        "marks": 2580,
+        "lookups": 0,
+        "arithmetic": 0,
+        "voices": 13230,
+        "conversions": 0,
+        "rewrites": 0,
+        "cache_entries": 0
+      },
+      "keyless_carry": {
+        "cases": 135,
+        "fields": 5948,
+        "header": 0,
+        "marks": 5948,
+        "lookups": 0,
+        "arithmetic": 0,
+        "voices": 13230,
+        "conversions": 0,
+        "rewrites": 0,
+        "cache_entries": 0
+      },
+      "signature_carry": {
+        "cases": 135,
+        "fields": 5988,
+        "header": 1008,
+        "marks": 4980,
+        "lookups": 0,
+        "arithmetic": 0,
+        "voices": 13230,
+        "conversions": 0,
+        "rewrites": 0,
+        "cache_entries": 0
+      },
+      "shared_context_carry": {
+        "cases": 135,
+        "fields": 4980,
+        "header": 0,
+        "marks": 4980,
+        "lookups": 0,
+        "arithmetic": 0,
+        "voices": 13230,
+        "conversions": 0,
+        "rewrites": 0,
+        "cache_entries": 0
+      }
+    },
+    "walk": {
+      "signed": {
+        "cases": 288,
+        "fields": 0,
+        "header": 0,
+        "marks": 0,
+        "lookups": 0,
+        "arithmetic": 1152,
+        "voices": 1440,
+        "conversions": 0,
+        "rewrites": 0,
+        "cache_entries": 0
+      },
+      "ordinal_direct": {
+        "cases": 288,
+        "fields": 0,
+        "header": 0,
+        "marks": 0,
+        "lookups": 0,
+        "arithmetic": 2304,
+        "voices": 1440,
+        "conversions": 0,
+        "rewrites": 0,
+        "cache_entries": 0
+      },
+      "ordinal_uniform": {
+        "cases": 216,
+        "fields": 0,
+        "header": 0,
+        "marks": 0,
+        "lookups": 0,
+        "arithmetic": 1080,
+        "voices": 1080,
+        "conversions": 0,
+        "rewrites": 0,
+        "cache_entries": 0
+      }
+    }
+  }
+}

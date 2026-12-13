@@ -119,3 +119,6 @@ import MusicalCoordinates.ChordCompressionAudit
 
 -- v0.55: generalized collection construction and contextual information
 import MusicalCoordinates.GeneralizedCollectionConstruction
+
+-- v0.56: instrument geometry, shared context and conditional shortcuts
+import MusicalCoordinates.InstrumentGeometryAudit
