@@ -1,0 +1,7 @@
+# Local QA — v0.67
+
+- Reconstructed archive-based source tree, not a live full repository checkout. Pinned source checkpoint reported by user's Actions screenshot: `421f98d` (Lean/Python #101, browser #46, Pages #98).
+- 30 recovered modules, 481 theorem/lemma declarations; 62 root imports; 32 imports not individually inventoried. Recovered source hashes match archived manifest. v0.60 final repair included. No new Lean or root imports.
+- Re-executed existing available regression suite: 400 tests passed in 23.808 seconds. Historical v0.33 suite not included (missing v0.32 dependency).
+- Ran cross-release assessment script successfully against recovered archive tree: v0.48 11,656 rows and v0.58 64 policies via existing audit helper; v0.60 10,752 session rows / 112 aggregate groups; v0.62 4,095 pitch sets and frame ledger checks; v0.63 369 fibre rows and coverage register; v0.64 84 weighted rows; v0.65 5,040 session rows / 168 weighted comparisons; v0.66 465 rule rows / 6,144 subset rows / 1,344 transfer rows / 144 weighted rows / 24 order summary bounds and mean first-four via dynamic programming. No fresh execution of upstream Prismriver, no fresh exhaustive v0.66 permutation enumeration, no learner experiment.
+- No website or prior mathematical module changes. Lean compiler not available locally; no new formal claims to compile. Deployment/CI remain to be checked after installation.

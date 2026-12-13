@@ -1,0 +1,2 @@
+Musical Coordinates v0.67 — consolidated educational efficiency assessment
+Assessment-only, additive GitHub update. Start with docs/EDUCATIONAL_EFFICIENCY_ASSESSMENT_v0_67.md. Proposed prospective learner study in docs/EDUCATIONAL_VALIDATION_PLAN_v0_67.md. Reproduce ledger checks using benchmark/educational_assessment_v0_67.py and prior installed results. See GITHUB_DESKTOP_STEPS_v0_67.md and LOCAL_QA_v0_67.md. No existing Lean files changed; no learner data or universal efficiency estimate.
