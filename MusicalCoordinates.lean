@@ -137,3 +137,6 @@ import MusicalCoordinates.IndependentCoordinateComparison
 
 -- v0.63: harmonic-function abstraction and contextual identity
 import MusicalCoordinates.HarmonicFunctionAudit
+
+-- v0.64: descriptive knowledge on preserved musical geography
+import MusicalCoordinates.DescriptiveKnowledge

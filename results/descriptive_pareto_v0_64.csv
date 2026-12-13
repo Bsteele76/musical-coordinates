@@ -1,0 +1,15 @@
+contract,profile,dominated_by
+local,siloed,factored;native;conventional_local
+required_view,siloed,factored;native;conventional_local
+local,factored,native;conventional_local
+required_view,factored,native;conventional_local
+local,native,
+required_view,native,
+local,conventional_local,
+required_view,conventional_local,
+local,factored_cached,native_cached;conventional_cached
+required_view,factored_cached,native_cached;conventional_cached
+local,native_cached,
+required_view,native_cached,
+local,conventional_cached,
+required_view,conventional_cached,

@@ -1,0 +1,13 @@
+change,view,transitions,associations,attachment_rewrites,legitimate_role_changes,resident_entries
+home,absolute,504,3528,0,3024,7
+home,tonic,504,3528,3528,3024,7
+home,collection,504,3528,0,3024,7
+home,lazy_conventional,504,3528,0,3024,7
+anchor,absolute,924,6468,6468,0,7
+anchor,tonic,924,6468,0,0,7
+anchor,collection,924,6468,0,0,7
+anchor,lazy_conventional,924,6468,0,0,7
+both,absolute,5544,38808,38808,33264,7
+both,tonic,5544,38808,38808,33264,7
+both,collection,5544,38808,0,33264,7
+both,lazy_conventional,5544,38808,0,33264,7
