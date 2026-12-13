@@ -152,3 +152,6 @@ import MusicalCoordinates.MigrationEconomics
 
 -- v0.70: installed-base access and compatibility thresholds
 import MusicalCoordinates.NetworkCompatibility
+
+-- v0.71: prior knowledge transfer and cohort adoption economics
+import MusicalCoordinates.CohortEconomics
