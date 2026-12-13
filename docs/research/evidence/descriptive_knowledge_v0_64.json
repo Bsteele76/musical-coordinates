@@ -1,0 +1,457 @@
+{
+  "resources": [
+    "adapter_arithmetic",
+    "adapter_predicates",
+    "classifier_calls",
+    "cache_reads",
+    "cache_writes",
+    "peak_session_entries",
+    "adapter_rules",
+    "route_associations"
+  ],
+  "weights": {
+    "arithmetic_only": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "equal_runtime": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "classification_expensive": [
+      1,
+      1,
+      8,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "cache_expensive": [
+      1,
+      1,
+      1,
+      6,
+      6,
+      100,
+      0,
+      0
+    ],
+    "knowledge_weighted": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      10,
+      1000,
+      1000
+    ],
+    "storage_only": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "workflows": [
+    {
+      "profile": "siloed",
+      "contract": "local",
+      "sessions": 14112,
+      "task_events": 56448,
+      "adapter_arithmetic": 141120,
+      "adapter_predicates": 56448,
+      "classifier_calls": 56448,
+      "cache_reads": 0,
+      "cache_writes": 0,
+      "peak_session_entries": 0,
+      "adapter_rules": 10,
+      "route_associations": 3
+    },
+    {
+      "profile": "siloed",
+      "contract": "required_view",
+      "sessions": 14112,
+      "task_events": 56448,
+      "adapter_arithmetic": 141120,
+      "adapter_predicates": 56448,
+      "classifier_calls": 56448,
+      "cache_reads": 0,
+      "cache_writes": 0,
+      "peak_session_entries": 0,
+      "adapter_rules": 10,
+      "route_associations": 3
+    },
+    {
+      "profile": "factored",
+      "contract": "local",
+      "sessions": 14112,
+      "task_events": 56448,
+      "adapter_arithmetic": 141120,
+      "adapter_predicates": 56448,
+      "classifier_calls": 56448,
+      "cache_reads": 0,
+      "cache_writes": 0,
+      "peak_session_entries": 0,
+      "adapter_rules": 6,
+      "route_associations": 3
+    },
+    {
+      "profile": "factored",
+      "contract": "required_view",
+      "sessions": 14112,
+      "task_events": 56448,
+      "adapter_arithmetic": 141120,
+      "adapter_predicates": 56448,
+      "classifier_calls": 56448,
+      "cache_reads": 0,
+      "cache_writes": 0,
+      "peak_session_entries": 0,
+      "adapter_rules": 6,
+      "route_associations": 3
+    },
+    {
+      "profile": "native",
+      "contract": "local",
+      "sessions": 14112,
+      "task_events": 56448,
+      "adapter_arithmetic": 0,
+      "adapter_predicates": 0,
+      "classifier_calls": 56448,
+      "cache_reads": 0,
+      "cache_writes": 0,
+      "peak_session_entries": 0,
+      "adapter_rules": 0,
+      "route_associations": 0
+    },
+    {
+      "profile": "native",
+      "contract": "required_view",
+      "sessions": 14112,
+      "task_events": 56448,
+      "adapter_arithmetic": 70560,
+      "adapter_predicates": 28224,
+      "classifier_calls": 56448,
+      "cache_reads": 0,
+      "cache_writes": 0,
+      "peak_session_entries": 0,
+      "adapter_rules": 3,
+      "route_associations": 3
+    },
+    {
+      "profile": "conventional_local",
+      "contract": "local",
+      "sessions": 14112,
+      "task_events": 56448,
+      "adapter_arithmetic": 0,
+      "adapter_predicates": 0,
+      "classifier_calls": 56448,
+      "cache_reads": 0,
+      "cache_writes": 0,
+      "peak_session_entries": 0,
+      "adapter_rules": 0,
+      "route_associations": 0
+    },
+    {
+      "profile": "conventional_local",
+      "contract": "required_view",
+      "sessions": 14112,
+      "task_events": 56448,
+      "adapter_arithmetic": 70560,
+      "adapter_predicates": 28224,
+      "classifier_calls": 56448,
+      "cache_reads": 0,
+      "cache_writes": 0,
+      "peak_session_entries": 0,
+      "adapter_rules": 3,
+      "route_associations": 3
+    },
+    {
+      "profile": "factored_cached",
+      "contract": "local",
+      "sessions": 14112,
+      "task_events": 56448,
+      "adapter_arithmetic": 141120,
+      "adapter_predicates": 56448,
+      "classifier_calls": 14112,
+      "cache_reads": 56448,
+      "cache_writes": 14112,
+      "peak_session_entries": 1,
+      "adapter_rules": 6,
+      "route_associations": 3
+    },
+    {
+      "profile": "factored_cached",
+      "contract": "required_view",
+      "sessions": 14112,
+      "task_events": 56448,
+      "adapter_arithmetic": 141120,
+      "adapter_predicates": 56448,
+      "classifier_calls": 14112,
+      "cache_reads": 56448,
+      "cache_writes": 14112,
+      "peak_session_entries": 1,
+      "adapter_rules": 6,
+      "route_associations": 3
+    },
+    {
+      "profile": "native_cached",
+      "contract": "local",
+      "sessions": 14112,
+      "task_events": 56448,
+      "adapter_arithmetic": 0,
+      "adapter_predicates": 0,
+      "classifier_calls": 14112,
+      "cache_reads": 56448,
+      "cache_writes": 14112,
+      "peak_session_entries": 1,
+      "adapter_rules": 0,
+      "route_associations": 0
+    },
+    {
+      "profile": "native_cached",
+      "contract": "required_view",
+      "sessions": 14112,
+      "task_events": 56448,
+      "adapter_arithmetic": 70560,
+      "adapter_predicates": 28224,
+      "classifier_calls": 14112,
+      "cache_reads": 56448,
+      "cache_writes": 14112,
+      "peak_session_entries": 1,
+      "adapter_rules": 3,
+      "route_associations": 3
+    },
+    {
+      "profile": "conventional_cached",
+      "contract": "local",
+      "sessions": 14112,
+      "task_events": 56448,
+      "adapter_arithmetic": 0,
+      "adapter_predicates": 0,
+      "classifier_calls": 14112,
+      "cache_reads": 56448,
+      "cache_writes": 14112,
+      "peak_session_entries": 1,
+      "adapter_rules": 0,
+      "route_associations": 0
+    },
+    {
+      "profile": "conventional_cached",
+      "contract": "required_view",
+      "sessions": 14112,
+      "task_events": 56448,
+      "adapter_arithmetic": 70560,
+      "adapter_predicates": 28224,
+      "classifier_calls": 14112,
+      "cache_reads": 56448,
+      "cache_writes": 14112,
+      "peak_session_entries": 1,
+      "adapter_rules": 3,
+      "route_associations": 3
+    }
+  ],
+  "attachments": [
+    {
+      "change": "home",
+      "view": "absolute",
+      "transitions": 504,
+      "associations": 3528,
+      "attachment_rewrites": 0,
+      "legitimate_role_changes": 3024,
+      "resident_entries": 7
+    },
+    {
+      "change": "home",
+      "view": "tonic",
+      "transitions": 504,
+      "associations": 3528,
+      "attachment_rewrites": 3528,
+      "legitimate_role_changes": 3024,
+      "resident_entries": 7
+    },
+    {
+      "change": "home",
+      "view": "collection",
+      "transitions": 504,
+      "associations": 3528,
+      "attachment_rewrites": 0,
+      "legitimate_role_changes": 3024,
+      "resident_entries": 7
+    },
+    {
+      "change": "home",
+      "view": "lazy_conventional",
+      "transitions": 504,
+      "associations": 3528,
+      "attachment_rewrites": 0,
+      "legitimate_role_changes": 3024,
+      "resident_entries": 7
+    },
+    {
+      "change": "anchor",
+      "view": "absolute",
+      "transitions": 924,
+      "associations": 6468,
+      "attachment_rewrites": 6468,
+      "legitimate_role_changes": 0,
+      "resident_entries": 7
+    },
+    {
+      "change": "anchor",
+      "view": "tonic",
+      "transitions": 924,
+      "associations": 6468,
+      "attachment_rewrites": 0,
+      "legitimate_role_changes": 0,
+      "resident_entries": 7
+    },
+    {
+      "change": "anchor",
+      "view": "collection",
+      "transitions": 924,
+      "associations": 6468,
+      "attachment_rewrites": 0,
+      "legitimate_role_changes": 0,
+      "resident_entries": 7
+    },
+    {
+      "change": "anchor",
+      "view": "lazy_conventional",
+      "transitions": 924,
+      "associations": 6468,
+      "attachment_rewrites": 0,
+      "legitimate_role_changes": 0,
+      "resident_entries": 7
+    },
+    {
+      "change": "both",
+      "view": "absolute",
+      "transitions": 5544,
+      "associations": 38808,
+      "attachment_rewrites": 38808,
+      "legitimate_role_changes": 33264,
+      "resident_entries": 7
+    },
+    {
+      "change": "both",
+      "view": "tonic",
+      "transitions": 5544,
+      "associations": 38808,
+      "attachment_rewrites": 38808,
+      "legitimate_role_changes": 33264,
+      "resident_entries": 7
+    },
+    {
+      "change": "both",
+      "view": "collection",
+      "transitions": 5544,
+      "associations": 38808,
+      "attachment_rewrites": 0,
+      "legitimate_role_changes": 33264,
+      "resident_entries": 7
+    },
+    {
+      "change": "both",
+      "view": "lazy_conventional",
+      "transitions": 5544,
+      "associations": 38808,
+      "attachment_rewrites": 0,
+      "legitimate_role_changes": 33264,
+      "resident_entries": 7
+    }
+  ],
+  "pareto": [
+    {
+      "contract": "local",
+      "profile": "siloed",
+      "dominated_by": "factored;native;conventional_local"
+    },
+    {
+      "contract": "required_view",
+      "profile": "siloed",
+      "dominated_by": "factored;native;conventional_local"
+    },
+    {
+      "contract": "local",
+      "profile": "factored",
+      "dominated_by": "native;conventional_local"
+    },
+    {
+      "contract": "required_view",
+      "profile": "factored",
+      "dominated_by": "native;conventional_local"
+    },
+    {
+      "contract": "local",
+      "profile": "native",
+      "dominated_by": ""
+    },
+    {
+      "contract": "required_view",
+      "profile": "native",
+      "dominated_by": ""
+    },
+    {
+      "contract": "local",
+      "profile": "conventional_local",
+      "dominated_by": ""
+    },
+    {
+      "contract": "required_view",
+      "profile": "conventional_local",
+      "dominated_by": ""
+    },
+    {
+      "contract": "local",
+      "profile": "factored_cached",
+      "dominated_by": "native_cached;conventional_cached"
+    },
+    {
+      "contract": "required_view",
+      "profile": "factored_cached",
+      "dominated_by": "native_cached;conventional_cached"
+    },
+    {
+      "contract": "local",
+      "profile": "native_cached",
+      "dominated_by": ""
+    },
+    {
+      "contract": "required_view",
+      "profile": "native_cached",
+      "dominated_by": ""
+    },
+    {
+      "contract": "local",
+      "profile": "conventional_cached",
+      "dominated_by": ""
+    },
+    {
+      "contract": "required_view",
+      "profile": "conventional_cached",
+      "dominated_by": ""
+    }
+  ],
+  "session_executions": 197568,
+  "task_executions": 790272,
+  "notes": "Numeric proxy views; common descriptor algorithms not expanded into primitive operations. Counts are logical resources. No cognitive estimates."
+}

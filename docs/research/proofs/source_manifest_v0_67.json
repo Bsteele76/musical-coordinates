@@ -1,0 +1,225 @@
+{
+  "baseline_commit_reported_in_user_screenshot": "421f98d",
+  "archives": [
+    "Musical_Coordinates_v0_33_Full_Information_Equivalence_GitHub_Update(1).zip",
+    "Musical_Coordinates_v0_36_Minimum_Cost_Encoding_GitHub_Update.zip",
+    "Musical_Coordinates_v0_37_Chromatic_Registered_GitHub_Update.zip",
+    "Musical_Coordinates_v0_38_Rule_Complexity_GitHub_Update.zip",
+    "Musical_Coordinates_v0_39_Single_Plane_Distance_GitHub_Update.zip",
+    "Musical_Coordinates_v0_40_Permanent_Point_Identity_GitHub_Update.zip",
+    "Musical_Coordinates_v0_41_Measurement_Selection_GitHub_Update.zip",
+    "Musical_Coordinates_v0_42_Reference_Frame_Locality_GitHub_Update.zip",
+    "Musical_Coordinates_v0_43_Collection_Transitions_GitHub_Update.zip",
+    "Musical_Coordinates_v0_44_Context_Transmission_GitHub_Update.zip",
+    "Musical_Coordinates_v0_45_Architecture_Interaction_GitHub_Update.zip",
+    "Musical_Coordinates_v0_46_Shared_Shortcut_Remedies_GitHub_Update.zip",
+    "Musical_Coordinates_v0_47_Architectural_Dominance_GitHub_Update.zip",
+    "Musical_Coordinates_v0_48_Revised_Intrinsic_Efficiency_GitHub_Update.zip",
+    "Musical_Coordinates_v0_49_Consolidated_Intrinsic_Thesis_GitHub_Update.zip",
+    "Musical_Coordinates_v0_50_Compression_Reconciliation_GitHub_Update.zip",
+    "Musical_Coordinates_v0_51_Compression_Portability_GitHub_Update.zip",
+    "Musical_Coordinates_v0_52_Relative_Representation_Audit_GitHub_Update.zip",
+    "Musical_Coordinates_v0_53_Modal_Knowledge_Reuse_GitHub_Update.zip",
+    "Musical_Coordinates_v0_54_Chord_Compression_Audit_GitHub_Update.zip",
+    "Musical_Coordinates_v0_55_Generalized_Collection_Construction_GitHub_Update.zip",
+    "Musical_Coordinates_v0_56_Instrument_Geometry_Audit_GitHub_Update.zip",
+    "Musical_Coordinates_v0_57_Remedy_Knowledge_Audit_GitHub_Update.zip",
+    "Musical_Coordinates_v0_58_Cumulative_Reconciliation_GitHub_Update.zip",
+    "Musical_Coordinates_v0_36_Clockwise_Proof_Repair_04.zip",
+    "Musical_Coordinates_v0_44_Lean_Proof_Repair_01.zip",
+    "Musical_Coordinates_v0_52_Lean_Proof_Repair_01.zip",
+    "Musical_Coordinates_v0_55_Lean_Proof_Repair_01.zip",
+    "Musical_Coordinates_v0_58_Lean_Proof_Repair_02.zip",
+    "Musical_Coordinates_v0_60_Lean_Proof_Repair_01.zip",
+    "Musical_Coordinates_v0_60_Lean_Proof_Repair_02.zip",
+    "Musical_Coordinates_v0_60_Workflow_Integration_GitHub_Update.zip",
+    "Musical_Coordinates_v0_62_Independent_Prismriver_Comparison_GitHub_Update.zip",
+    "Musical_Coordinates_v0_63_Harmonic_Function_Audit_GitHub_Update.zip",
+    "Musical_Coordinates_v0_64_Descriptive_Knowledge_GitHub_Update.zip",
+    "Musical_Coordinates_v0_65_Representative_Workloads_GitHub_Update.zip",
+    "Musical_Coordinates_v0_66_Curriculum_Efficiency_GitHub_Update.zip"
+  ],
+  "modules": [
+    {
+      "version": "0.33",
+      "path": "MusicalCoordinates/FullInformationEquivalence.lean",
+      "archive": "Musical_Coordinates_v0_33_Full_Information_Equivalence_GitHub_Update(1).zip",
+      "sha256": "c50ca8740d1f5540b3e7a3eb621c770b5457d39ce12c5b555478b038d7282f11"
+    },
+    {
+      "version": "0.34",
+      "path": "MusicalCoordinates/CanonicalChordModifications.lean",
+      "archive": "Musical_Coordinates_v0_36_Clockwise_Proof_Repair_04.zip",
+      "sha256": "98b87d6e9f7de4894f535085dcdfd58dfb2f078826a26c9d7598e778f93afd16"
+    },
+    {
+      "version": "0.36",
+      "path": "MusicalCoordinates/MinimumChordEncoding.lean",
+      "archive": "Musical_Coordinates_v0_36_Minimum_Cost_Encoding_GitHub_Update.zip",
+      "sha256": "016f26626acb1c6194aa4dc19fd4adf6a85fe3bc2b4aeeca096eb22cd8604e16"
+    },
+    {
+      "version": "0.37",
+      "path": "MusicalCoordinates/ChromaticRegisteredConstruction.lean",
+      "archive": "Musical_Coordinates_v0_37_Chromatic_Registered_GitHub_Update.zip",
+      "sha256": "dfe41754eee68715794bfd34ed86b263f2bb5d0da52abb51e80d390578804be7"
+    },
+    {
+      "version": "0.38",
+      "path": "MusicalCoordinates/RuleComplexity.lean",
+      "archive": "Musical_Coordinates_v0_38_Rule_Complexity_GitHub_Update.zip",
+      "sha256": "016f52af4e4b052334605f5c42053ae83534ef703ba94a4568ec7a4915fd2d57"
+    },
+    {
+      "version": "0.39",
+      "path": "MusicalCoordinates/SinglePlaneDistanceAlgebra.lean",
+      "archive": "Musical_Coordinates_v0_39_Single_Plane_Distance_GitHub_Update.zip",
+      "sha256": "2dc4ad18de0bb57da4fe6d1d6b1796e96dd67fd1ec95c545d865d49213caf691"
+    },
+    {
+      "version": "0.40",
+      "path": "MusicalCoordinates/PermanentPointIdentity.lean",
+      "archive": "Musical_Coordinates_v0_40_Permanent_Point_Identity_GitHub_Update.zip",
+      "sha256": "fbe00d92086fea3bf9732b41b11a0949dad41201b4f70722bef99fe3537c1eaf"
+    },
+    {
+      "version": "0.41",
+      "path": "MusicalCoordinates/MeasurementSelection.lean",
+      "archive": "Musical_Coordinates_v0_41_Measurement_Selection_GitHub_Update.zip",
+      "sha256": "977d4cf4a214f764d6ff63594370251699fe8c5295c00ce88fac2c85b9838648"
+    },
+    {
+      "version": "0.42",
+      "path": "MusicalCoordinates/ReferenceFrameLocality.lean",
+      "archive": "Musical_Coordinates_v0_42_Reference_Frame_Locality_GitHub_Update.zip",
+      "sha256": "7ef73ff2859b9f66297ec242b81911390ab63d66bc32eec7b929385442cdb7e8"
+    },
+    {
+      "version": "0.43",
+      "path": "MusicalCoordinates/CollectionTransitions.lean",
+      "archive": "Musical_Coordinates_v0_43_Collection_Transitions_GitHub_Update.zip",
+      "sha256": "3c43aed378e8790e5731755251312227c7af5099b354463214a9d78e3a2ed81b"
+    },
+    {
+      "version": "0.44",
+      "path": "MusicalCoordinates/ContextTransmission.lean",
+      "archive": "Musical_Coordinates_v0_44_Lean_Proof_Repair_01.zip",
+      "sha256": "4606ffd622f74223c9871ef9713c088080277ff9d03871fe3b235c655bf1e498"
+    },
+    {
+      "version": "0.45",
+      "path": "MusicalCoordinates/ArchitectureInteraction.lean",
+      "archive": "Musical_Coordinates_v0_45_Architecture_Interaction_GitHub_Update.zip",
+      "sha256": "882c6a48f64a957e12a356946abb93a268409960863416909af60543cab3c83b"
+    },
+    {
+      "version": "0.46",
+      "path": "MusicalCoordinates/SharedShortcutRemedies.lean",
+      "archive": "Musical_Coordinates_v0_46_Shared_Shortcut_Remedies_GitHub_Update.zip",
+      "sha256": "ba3d92894d3de1c62facaf83bf52dfb94caecfed2685bb673a285911935ce1a5"
+    },
+    {
+      "version": "0.47",
+      "path": "MusicalCoordinates/ArchitecturalDominance.lean",
+      "archive": "Musical_Coordinates_v0_47_Architectural_Dominance_GitHub_Update.zip",
+      "sha256": "e8f4418a107131bf2792f8e5c63d973305bf62639cb81ab658f3f54810f69eb1"
+    },
+    {
+      "version": "0.48",
+      "path": "MusicalCoordinates/AdversarialAudit.lean",
+      "archive": "Musical_Coordinates_v0_48_Revised_Intrinsic_Efficiency_GitHub_Update.zip",
+      "sha256": "6947bf80da07df45d9a7c604d0ad180f284efab85fe4b59b160e49ec2e33e3e8"
+    },
+    {
+      "version": "0.50",
+      "path": "MusicalCoordinates/CompressionReconciliation.lean",
+      "archive": "Musical_Coordinates_v0_50_Compression_Reconciliation_GitHub_Update.zip",
+      "sha256": "bca81d214d968ddba49b74e5981780739187a719470f944355067c7f55cd18dd"
+    },
+    {
+      "version": "0.51",
+      "path": "MusicalCoordinates/CompressionPortability.lean",
+      "archive": "Musical_Coordinates_v0_51_Compression_Portability_GitHub_Update.zip",
+      "sha256": "e8c9bfa3700e10511aed950bf17b50cf93365b2ef58349a734e5c8daa45e283d"
+    },
+    {
+      "version": "0.52",
+      "path": "MusicalCoordinates/RelativeRepresentationAudit.lean",
+      "archive": "Musical_Coordinates_v0_52_Lean_Proof_Repair_01.zip",
+      "sha256": "41e52ac801717b438d0106b8d5250c9613770e36c6ffd87db1e9882c93fbd9db"
+    },
+    {
+      "version": "0.53",
+      "path": "MusicalCoordinates/ModalKnowledgeReuse.lean",
+      "archive": "Musical_Coordinates_v0_53_Modal_Knowledge_Reuse_GitHub_Update.zip",
+      "sha256": "7cd376819544beae263c0cde1f13f2041a7d8b04aaa35aae181e95a0f4117b5c"
+    },
+    {
+      "version": "0.54",
+      "path": "MusicalCoordinates/ChordCompressionAudit.lean",
+      "archive": "Musical_Coordinates_v0_55_Lean_Proof_Repair_01.zip",
+      "sha256": "9f7729e64a4e9adf50a7be11a4dd622b8c9ff99f1159f90dd9dfb478c9c95118"
+    },
+    {
+      "version": "0.55",
+      "path": "MusicalCoordinates/GeneralizedCollectionConstruction.lean",
+      "archive": "Musical_Coordinates_v0_55_Lean_Proof_Repair_01.zip",
+      "sha256": "a2d65d25e6047397e456ec32085a23b77368ad3608059408654cc50ea4c55723"
+    },
+    {
+      "version": "0.56",
+      "path": "MusicalCoordinates/InstrumentGeometryAudit.lean",
+      "archive": "Musical_Coordinates_v0_56_Instrument_Geometry_Audit_GitHub_Update.zip",
+      "sha256": "5397f64dbed3696c7d3c74cede01965c7f98638d92b48fa4776329ee288ea614"
+    },
+    {
+      "version": "0.57",
+      "path": "MusicalCoordinates/RemedyKnowledgeAudit.lean",
+      "archive": "Musical_Coordinates_v0_57_Remedy_Knowledge_Audit_GitHub_Update.zip",
+      "sha256": "07848466eebb4a86b8da8536399d8a3f2a8cc11bebf181576fd516757f75d090"
+    },
+    {
+      "version": "0.58",
+      "path": "MusicalCoordinates/CumulativeReconciliation.lean",
+      "archive": "Musical_Coordinates_v0_58_Lean_Proof_Repair_02.zip",
+      "sha256": "c5201d8c3d842bc7d2dff53928a0e6de2461f6586938361c2bdfde173719e255"
+    },
+    {
+      "version": "0.60",
+      "path": "MusicalCoordinates/WorkflowIntegration.lean",
+      "archive": "Musical_Coordinates_v0_60_Lean_Proof_Repair_02.zip",
+      "sha256": "7694bcfb7a6213adf45e3e6215837f15f87dd1156ed53611b850456c434afda3"
+    },
+    {
+      "version": "0.62",
+      "path": "MusicalCoordinates/IndependentCoordinateComparison.lean",
+      "archive": "Musical_Coordinates_v0_62_Independent_Prismriver_Comparison_GitHub_Update.zip",
+      "sha256": "b5a9dc3bfd9acad72dccf58ffa3dda4c4e5b2fcd2a3e4f58d3ea71158f7799e8"
+    },
+    {
+      "version": "0.63",
+      "path": "MusicalCoordinates/HarmonicFunctionAudit.lean",
+      "archive": "Musical_Coordinates_v0_63_Harmonic_Function_Audit_GitHub_Update.zip",
+      "sha256": "0ddac46ccc0629563fda62d95c08acb58151f3b0f44d03768e7a2fd4cbee7d44"
+    },
+    {
+      "version": "0.64",
+      "path": "MusicalCoordinates/DescriptiveKnowledge.lean",
+      "archive": "Musical_Coordinates_v0_64_Descriptive_Knowledge_GitHub_Update.zip",
+      "sha256": "bdce1d9f4c0c306851bc5de8d9b3125713479365b6e4359c2848653c456ca391"
+    },
+    {
+      "version": "0.65",
+      "path": "MusicalCoordinates/RepresentativeWorkloads.lean",
+      "archive": "Musical_Coordinates_v0_65_Representative_Workloads_GitHub_Update.zip",
+      "sha256": "7cb422eee4d0d0be7ff51e0c637d9ac97a5bb3ac52e8ebb977c2db6c789fe81c"
+    },
+    {
+      "version": "0.66",
+      "path": "MusicalCoordinates/CurriculumEfficiency.lean",
+      "archive": "Musical_Coordinates_v0_66_Curriculum_Efficiency_GitHub_Update.zip",
+      "sha256": "11163a38f3f6950fcbbb6276b6407061799670b68c15a5a2b842e6e114306a47"
+    }
+  ],
+  "scope": "Recovered archive sources through v0.66 including v0.60 repair 02; not a full checkout."
+}

@@ -1,0 +1,17 @@
+contract,granularity,baseline,comparison,full_baseline,full_comparison,nonempty_subsets,comparison_wins,ties,comparison_losses,max_saving,max_penalty
+local,fine,siloed,native,62,30,255,254,1,0,32,0
+local,fine,shared,native,40,30,255,254,1,0,12,0
+local,fine,preselected,native_preselected,33,30,255,254,1,0,9,0
+local,fine,retained_conventional,native,30,30,255,0,255,0,0,0
+local,coarse,siloed,native,48,29,255,254,1,0,19,0
+local,coarse,shared,native,37,29,255,254,1,0,9,0
+local,coarse,preselected,native_preselected,30,29,255,238,17,0,6,0
+local,coarse,retained_conventional,native,29,29,255,0,255,0,0,0
+external,fine,siloed,native,62,37,255,254,1,0,25,0
+external,fine,shared,native,40,37,255,254,1,0,8,0
+external,fine,preselected,native_preselected,33,31,255,254,1,0,8,0
+external,fine,retained_conventional,native,37,37,255,0,255,0,0,0
+external,coarse,siloed,native,48,36,255,254,1,0,12,0
+external,coarse,shared,native,37,36,255,164,91,0,5,0
+external,coarse,preselected,native_preselected,30,30,255,60,195,0,5,0
+external,coarse,retained_conventional,native,36,36,255,0,255,0,0,0

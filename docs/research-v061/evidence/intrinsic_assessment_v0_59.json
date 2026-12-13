@@ -1,0 +1,125 @@
+{
+  "root_imports": 56,
+  "audited_modules": 24,
+  "unaudited_imports": [
+    "AddressWorkloads",
+    "Addresses",
+    "ChordCensus",
+    "ChordGrammar",
+    "CompactConstruction",
+    "ConstructionPerspectives",
+    "DualTransformations",
+    "EfficiencyCosts",
+    "EqualInformationCosts",
+    "ExpressiveCompleteness",
+    "ExtendedChordConstruction",
+    "GeneralChordConstruction",
+    "IndependentFrames",
+    "IndependentScores",
+    "LegacyCodeReview",
+    "LegacySurfaceGrammar",
+    "LongFormBenchmarks",
+    "ModalRangeAndDefaults",
+    "PassageFrames",
+    "PassagePerspective",
+    "PentatonicRotation",
+    "PermanentAddressReuse",
+    "PerspectiveCompleteness",
+    "PerspectiveParity",
+    "PointsAndDistances",
+    "PublishedPolyphony",
+    "RealPassageReductions",
+    "ReferenceFrames",
+    "RegisteredEvents",
+    "SemanticEquivalence",
+    "SemanticRuleBridge",
+    "VoiceRelativeReuse"
+  ],
+  "declarations": 398,
+  "source_mismatches": [],
+  "v048_csv_rows": 11656,
+  "v048": {
+    "all": {
+      "workloads": 2914,
+      "totals": {
+        "A_fixed": 173813,
+        "D_fixed": 117140,
+        "A_best": 135195,
+        "D_best": 112986
+      },
+      "D_wins": 1613,
+      "ties": 1301,
+      "D_losses": 0,
+      "A_best_beats_D_fixed": 296,
+      "reduction_pct": 16.42738266947742
+    },
+    "synthetic": {
+      "workloads": 2880,
+      "totals": {
+        "A_fixed": 169272,
+        "D_fixed": 114480,
+        "A_best": 132372,
+        "D_best": 110556
+      },
+      "D_wins": 1584,
+      "ties": 1296,
+      "D_losses": 0,
+      "A_best_beats_D_fixed": 288,
+      "reduction_pct": 16.480826760946425
+    },
+    "passage": {
+      "workloads": 24,
+      "totals": {
+        "A_fixed": 1976,
+        "D_fixed": 1272,
+        "A_best": 1584,
+        "D_best": 1208
+      },
+      "D_wins": 24,
+      "ties": 0,
+      "D_losses": 0,
+      "A_best_beats_D_fixed": 0,
+      "reduction_pct": 23.737373737373737
+    },
+    "adversarial": {
+      "workloads": 10,
+      "totals": {
+        "A_fixed": 2565,
+        "D_fixed": 1388,
+        "A_best": 1239,
+        "D_best": 1222
+      },
+      "D_wins": 5,
+      "ties": 5,
+      "D_losses": 0,
+      "A_best_beats_D_fixed": 8,
+      "reduction_pct": 1.3720742534301857
+    }
+  },
+  "v058_policy_rows": 64,
+  "v058": {
+    "False": {
+      "baseline_operations": 146496,
+      "corrected_operations": 77280,
+      "overhead": 69216,
+      "full_overlap": 4032,
+      "reduction_pct": 47.24770642201835,
+      "storage_fields_including_dictionary": 46704,
+      "events": 8064
+    },
+    "True": {
+      "baseline_operations": 101472,
+      "corrected_operations": 93408,
+      "overhead": 8064,
+      "full_overlap": 4032,
+      "reduction_pct": 7.947019867549669,
+      "storage_fields_including_dictionary": 16271,
+      "events": 8064
+    }
+  },
+  "mechanism_coverage": {
+    "bounded direct": 15,
+    "partial": 4,
+    "open": 1
+  }
+}
