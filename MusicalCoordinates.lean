@@ -149,3 +149,6 @@ import MusicalCoordinates.CurriculumEfficiency
 
 -- v0.69: incremental migration and discounted break-even economics
 import MusicalCoordinates.MigrationEconomics
+
+-- v0.70: installed-base access and compatibility thresholds
+import MusicalCoordinates.NetworkCompatibility

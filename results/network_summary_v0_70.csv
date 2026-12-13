@@ -1,0 +1,7 @@
+policy,scenarios,adopt,stay,tie,zero_share_scenarios,zero_share_adopt,zero_share_tie
+isolated,360,200,142,18,24,0,0
+partial,360,226,134,0,24,6,0
+perfect_costly,360,214,134,12,24,6,0
+perfect_cheap,360,210,150,0,24,14,0
+asymmetric,360,268,90,2,24,10,0
+perfect_free,360,210,150,0,24,14,0
