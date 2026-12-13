@@ -101,3 +101,6 @@ import MusicalCoordinates.ArchitecturalDominance
 
 -- v0.48: adversarial audit, shared fusion and adapter counterexamples
 import MusicalCoordinates.AdversarialAudit
+
+-- v0.50: compression inventory and residual-overhead ledger
+import MusicalCoordinates.CompressionReconciliation

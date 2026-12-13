@@ -1,0 +1,21 @@
+mechanism,mechanism_benefit,candidate_attribution,applicability,information_or_cost_boundary,portability_candidate,planned_stage,status
+Roman numerals,Tonic-relative chord addresses,F; may retain O-label,Declared collection/home and qualities,Does not imply exact voicing; tonic-relative addresses may change,Shared relative chord template; optional functional view,v0.52,coverage proxy
+Nashville numbers,Relative chord instructions,F; may retain O-label,Declared anchor and convention,"Quality, inversions, rhythm depend on chart; six-based variant",Shared relative pattern; preserve requested chart,v0.52,coverage proxy
+Movable solfege,Relative melodic addresses,F; may retain O-label,Declared home and solfege convention,Chromatic syllables and modal convention matter,Permanent solfege geography plus optional functional view,v0.52,coverage proxy
+La-/six-based minor,Preserve relative-major labels in relative minor,O-label,Relative major/minor pair,Other tonal cases require explicit conventions; not universally fixed,One fixed seven-point map,v0.53,coverage proxy
+Major/minor third buckets,Classify by tonic third,"Abstraction, possibly O-selection",Requested third quality or staged full classification,Three major-third and four minor-third modes; full identity omitted,Same optional classification from fixed map,v0.53,collision tested
+Parallel-mode formulas,Reuse scale formula,O-label candidate / shared,Declared tonic and alterations,Mode identity and spelling must survive,One landscape with home-relative view,v0.53,planned
+Chord symbols,Compress pitch-set construction,Independent,Chord grammar and defaults,Exact register/voicing often omitted,Same construction rule with explicit voicing if requested,v0.54,planned
+Figured bass,Relative bass intervals and inversion,Independent / F candidate,"Bass, context, convention",Voicing and realization not necessarily specified,Same bass-relative construction information,v0.54,planned
+CAGED,Physical template reuse,Independent / F candidate,Tuning and template,"Physical reach, voicing, fingerings",Same physical templates,v0.55,prior limited test
+Movable barre shapes,Reuse finger geometry,Independent,Tuning and fret shift,"Open strings, range and fingering constraints",Same movable shapes,v0.55,planned
+Key signatures,Shared accidental defaults,Independent / F candidate,"Section boundaries, spelling",May not uniquely specify mode,Shared context and explicit modal home,v0.55,planned
+Inclusive batch correction,Remove repeated ordinal corrections,O-arithmetic,"Uniform known direction, length",One correction remains; mixed direction needs bias,Native signed accumulation,v0.51,coverage proxy
+Ordinal normalization,Compute in signed distances,O-arithmetic,Equivalent native operands or count conversion,Normalization/output cost not free,Native signed arithmetic,v0.51,coverage proxy
+Preferred interval names,Canonicalize chromatic measure,O-selection candidate,Distance-only contract,Cannot omit required diatonic spelling,"Canonical distances, optional spelling",v0.55,prior limited test
+Circle of fifths,Reuse collection geometry,Independent / F candidate,"Known tuning, direction and orientation",Enharmonic distinctions may matter,Same group-action geometry,v0.55,planned
+MIDI pitch numbers,Direct chromatic coordinates,F / O-arithmetic candidate,12-TET registered pitch,Spelling and context not inherently present,Same direct star frame,v0.55,planned
+Pitch-class set theory,Abstract register or transposition,Abstraction / independent,Explicit equivalence relation,Cannot credit omitted register if required,Same quotient operation,v0.55,planned
+Harmonic function families,Group chord roles,Abstraction / independent,Explicit functional model,May omit chord identity; functions not universal,Optional function view,v0.53,planned
+Retained-frame cache,Avoid repeated conversions,F,Valid orientation and retained view,"Reads, writes, invalidation, memory",Same locality/cache policy,v0.56,coverage proxy
+Lazy modal view,Avoid eager relabeling,O-label,Permanent backing map,Functional outputs still need derivation,Fixed addresses plus optional view,v0.56,coverage proxy

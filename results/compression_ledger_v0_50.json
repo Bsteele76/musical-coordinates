@@ -1,0 +1,92 @@
+{
+  "workloads": 504,
+  "profiles": 256,
+  "ledger_records": 129024,
+  "original_overhead": 9072,
+  "original_ordinal": 5376,
+  "original_frame": 3696,
+  "single_removals": {
+    "roman": 1848,
+    "nashville": 1848,
+    "solfa": 1848,
+    "six_based": 168,
+    "batch": 672,
+    "normalized": 1848,
+    "retain_frame": 3696,
+    "lazy_modal": 3528
+  },
+  "cumulative": [
+    {
+      "profile": "none",
+      "removed": 0,
+      "residual": 9072,
+      "overlap": 0
+    },
+    {
+      "profile": "roman",
+      "removed": 1848,
+      "residual": 7224,
+      "overlap": 0
+    },
+    {
+      "profile": "roman+nashville",
+      "removed": 1848,
+      "residual": 7224,
+      "overlap": 1848
+    },
+    {
+      "profile": "roman+nashville+solfa",
+      "removed": 3696,
+      "residual": 5376,
+      "overlap": 1848
+    },
+    {
+      "profile": "roman+nashville+solfa+six_based",
+      "removed": 3864,
+      "residual": 5208,
+      "overlap": 1848
+    },
+    {
+      "profile": "roman+nashville+solfa+six_based+batch",
+      "removed": 4536,
+      "residual": 4536,
+      "overlap": 1848
+    },
+    {
+      "profile": "roman+nashville+solfa+six_based+batch+normalized",
+      "removed": 5712,
+      "residual": 3360,
+      "overlap": 2520
+    },
+    {
+      "profile": "roman+nashville+solfa+six_based+batch+normalized+retain_frame",
+      "removed": 5712,
+      "residual": 3360,
+      "overlap": 6216
+    },
+    {
+      "profile": "roman+nashville+solfa+six_based+batch+normalized+retain_frame+lazy_modal",
+      "removed": 9072,
+      "residual": 0,
+      "overlap": 6384
+    }
+  ],
+  "dispatcher_tests": {
+    "roman>nashville>solfa": 1008,
+    "solfa>roman>nashville": 756,
+    "direct_tag_one_test": 504,
+    "preselected": 0
+  },
+  "bucket_counts": [
+    3,
+    4
+  ],
+  "uniform_mode_entropy": 2.807354922057604,
+  "conditional_mode_entropy": 1.8221267860233525,
+  "shared_pattern_example": {
+    "explicit_slots": 48,
+    "pattern_plus_anchors": 16,
+    "both_relative_systems": 16
+  },
+  "status": "illustrative coverage accounting; excludes remedy implementation costs, not an intrinsic-efficiency percentage"
+}
