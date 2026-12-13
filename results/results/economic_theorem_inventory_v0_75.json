@@ -1,0 +1,134 @@
+{
+  "modules": [
+    {
+      "version": "0.69",
+      "module": "MusicalCoordinates/MigrationEconomics.lean",
+      "declarations": 13,
+      "names": [
+        "common_recurring_cancels",
+        "common_initial_cancels",
+        "incremental_reconciliation",
+        "constant_break_even",
+        "no_positive_saving_no_payback",
+        "one_period_increment",
+        "annuity_nonnegative",
+        "annuity_positive",
+        "annuity_no_discount",
+        "discounted_break_even",
+        "discounted_threshold",
+        "discounted_saving_monotone",
+        "crossing_can_reverse"
+      ],
+      "sha256": "f8fea849a8139b8043b0f82ca96aefbd6d01e01460a7afca72ffefe952b294b6"
+    },
+    {
+      "version": "0.70",
+      "module": "MusicalCoordinates/NetworkCompatibility.lean",
+      "declarations": 14,
+      "names": [
+        "access_full",
+        "access_without_bridge",
+        "access_gap",
+        "access_improves",
+        "full_access_can_cost",
+        "burden_change",
+        "penalty_endpoints",
+        "equal_bridge_not_equal_penalty",
+        "tied_share_reconciliation",
+        "independent_channel_reconciliation",
+        "share_monotone",
+        "zero_share_viable",
+        "threshold_equivalence",
+        "free_full_bridge"
+      ],
+      "sha256": "a1a8e42e477133f42e1f2456366119719060e1ac964ec9072f8a46474f465b2c"
+    },
+    {
+      "version": "0.71",
+      "module": "MusicalCoordinates/CohortEconomics.lean",
+      "declarations": 12,
+      "names": [
+        "novice_requires_all",
+        "full_transfer_no_learning",
+        "prior_knowledge_reduces_novelty",
+        "transfer_count_monotone",
+        "matched_requirement_subset",
+        "matched_requirement_count",
+        "cohort_reconciliation",
+        "historical_common_cost_cancels",
+        "break_even_condition",
+        "learning_transfer_improves_benefit",
+        "prior_learning_can_reduce_adoption_advantage",
+        "equivalent_foundation_no_gain"
+      ],
+      "sha256": "8895eaeba703bc8ba9510b7338408d0184aef6d7af27210478320beb61279081"
+    },
+    {
+      "version": "0.72",
+      "module": "MusicalCoordinates/TranslationInteroperability.lean",
+      "declarations": 14,
+      "names": [
+        "exact_translation",
+        "exact_composition",
+        "classifier_preserved",
+        "projection_collision",
+        "consistency_does_not_identify",
+        "direct_frame_conversion",
+        "error_partition",
+        "missed_nonnegative",
+        "complete_detection",
+        "detection_monotone",
+        "expected_cost_reconciliation",
+        "perfect_verification_cost",
+        "reuse_break_even",
+        "equal_technology_gains_cancel"
+      ],
+      "sha256": "898eec449c2039f9e28e00ab703625943f056a6c3f533f0a92081c68b877a1f4"
+    },
+    {
+      "version": "0.73",
+      "module": "MusicalCoordinates/TechnologyIntegration.lean",
+      "declarations": 13,
+      "names": [
+        "registered_transpose",
+        "registered_octave",
+        "shared_distance",
+        "root_roundtrip",
+        "root_rehome",
+        "distance_list_roundtrip",
+        "shared_command_semantics",
+        "shared_construction_semantics",
+        "shared_external_view",
+        "innovation_reconciliation",
+        "full_reuse",
+        "equal_primitives_no_gain",
+        "innovation_break_even"
+      ],
+      "sha256": "8e1f4e43845e63f747b6f549122d588f46ffbb40bf0ead319ee7820f9b890c1c"
+    },
+    {
+      "version": "0.74",
+      "module": "MusicalCoordinates/StagedMigration.lean",
+      "declarations": 13,
+      "names": [
+        "period_ledger",
+        "stay_zero",
+        "hybrid_penalty",
+        "complement_gain",
+        "discounted_penalty",
+        "setup_monotonic",
+        "bundle_saving",
+        "split_budget",
+        "two_period_deferral",
+        "two_period_reversal",
+        "reversal_profitable",
+        "policy_inclusion",
+        "baseline_option"
+      ],
+      "sha256": "b89a60d00fecd3f6b9b2d50a176993bffac06b3472b8fa10fe5aa49b1bc48b1d"
+    }
+  ],
+  "total": 79,
+  "root_imports": 68,
+  "note": "Source inventory only. GitHub success observed from user screenshots; no local Lean compilation."
+}
