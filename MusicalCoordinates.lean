@@ -125,3 +125,6 @@ import MusicalCoordinates.InstrumentGeometryAudit
 
 -- v0.57: remedy selection and explicit knowledge dependencies
 import MusicalCoordinates.RemedyKnowledgeAudit
+
+-- v0.58: integrated remedy reconciliation
+import MusicalCoordinates.CumulativeReconciliation

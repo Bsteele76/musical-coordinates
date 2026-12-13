@@ -1,0 +1,21 @@
+mechanism,evidence_version,coverage,scope_and_limit
+Roman numerals,v0.52,bounded direct,Tonic-relative labels rewrite; collection-relative patterns compress equally.
+Nashville numbers,v0.52,bounded direct,Collection-based control ties on local root identity; chart grammar excluded.
+Movable solfege,v0.52,bounded direct,Do-based versus La-based; exact chromatic syllable grammar excluded.
+La-/six-based minor,v0.52–53,bounded direct,Local identity preservation; generalization across modes is a modeled control.
+Major/minor third buckets,v0.53,bounded direct,Noninjective two buckets; optimal adaptive third-first tree is portable.
+Parallel-mode formulas,v0.53,bounded direct,42 vs 24 vs 6 numeric slots; shared conventional rotation ties.
+Chord symbols,v0.54–55,bounded direct,Quality and parallel templates tie on shared identifier; contextual query costs separate.
+Figured bass,v0.54,bounded direct,Exact bass-relative fields tie; abbreviation portable; full realization excluded.
+CAGED,v0.56,bounded direct,Five shape dictionary ties; ergonomics excluded.
+Movable barre shapes,v0.56,partial,Translated shape geometry; actual barre fingerings not independently audited.
+Key signatures,v0.56,bounded direct,Exact accidental state; dense chromatic cases can lose.
+Inclusive batch correction,"v0.39, v0.56",bounded direct,Same-direction batch eliminates part of overhead; signed control.
+Ordinal normalization,"v0.39, v0.51",bounded direct,Explicit signed normalization and conditional rewrite; required ordinal outputs remain.
+Preferred interval names,"v0.41, v0.46",bounded direct,Canonical measurement; required spelling can reverse comparison.
+Circle of fifths,v0.43,partial,Frame transitions tested; circle-specific curriculum not independently audited.
+MIDI pitch numbers,"v0.42, v0.55",partial,Absolute chromatic coordinates and direct signed construction; no MIDI protocol audit.
+Pitch-class set theory,v0.55,partial,All 4095 pitch-class subsets recovered; full set-theory equivalences not audited.
+Harmonic function families,"v0.53, v0.52",open,Modal bucket and root-label results do not establish a harmonic-function model.
+Retained-frame cache,"v0.43, v0.56",bounded direct,"Cache builds, access and retained local map controls."
+Lazy modal view,"v0.40, v0.52, v0.56",bounded direct,Permanent backing map and required view parity.

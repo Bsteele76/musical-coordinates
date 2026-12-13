@@ -1,0 +1,2 @@
+# Install v0.58
+Requires verified v0.57 (5006c2c). Extract ZIP, GitHub Desktop > Repository > Show in Explorer, copy extracted contents into repository root, replace MusicalCoordinates.lean. This is exactly the v0.57 root with one appended import; no prior proof files replaced. Commit summary: `Add v0.58 cumulative compression reconciliation and dominance audit`. Commit to main, push origin, check https://github.com/Bsteele76/musical-coordinates/actions. No manual code edits or website updater. Lean verification pending CI.

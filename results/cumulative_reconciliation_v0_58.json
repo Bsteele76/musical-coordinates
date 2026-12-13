@@ -1,0 +1,121 @@
+{
+  "sessions": 1008,
+  "events": 8064,
+  "policy_executions": 516096,
+  "required_executions": 16128,
+  "template_count": 23,
+  "dictionary_fields": 143,
+  "explicit_base": {
+    "templates": false,
+    "remedies": "",
+    "events": 8064,
+    "fields": 46704,
+    "common_additions": 38640,
+    "common_membership": 38640,
+    "frame_additions": 4032,
+    "home_additions": 4032,
+    "ordinal_additions": 30576,
+    "ordinal_predicates": 30576,
+    "template_lookups": 0,
+    "template_encode_lookups": 0,
+    "dictionary_fields": 0,
+    "primary_removed": 0,
+    "primary_residual": 69216,
+    "overlap": 0
+  },
+  "explicit_full": {
+    "templates": false,
+    "remedies": "permanent_home;relative_chords;relative_chords_alias;retain_frame;signed_distance",
+    "events": 8064,
+    "fields": 46704,
+    "common_additions": 38640,
+    "common_membership": 38640,
+    "frame_additions": 0,
+    "home_additions": 0,
+    "ordinal_additions": 0,
+    "ordinal_predicates": 0,
+    "template_lookups": 0,
+    "template_encode_lookups": 0,
+    "dictionary_fields": 0,
+    "primary_removed": 69216,
+    "primary_residual": 0,
+    "overlap": 4032
+  },
+  "template_base": {
+    "templates": true,
+    "remedies": "",
+    "events": 8064,
+    "fields": 16128,
+    "common_additions": 38640,
+    "common_membership": 38640,
+    "frame_additions": 4032,
+    "home_additions": 4032,
+    "ordinal_additions": 0,
+    "ordinal_predicates": 0,
+    "template_lookups": 8064,
+    "template_encode_lookups": 8064,
+    "dictionary_fields": 143,
+    "primary_removed": 0,
+    "primary_residual": 8064,
+    "overlap": 0
+  },
+  "template_full": {
+    "templates": true,
+    "remedies": "permanent_home;relative_chords;relative_chords_alias;retain_frame;signed_distance",
+    "events": 8064,
+    "fields": 16128,
+    "common_additions": 38640,
+    "common_membership": 38640,
+    "frame_additions": 0,
+    "home_additions": 0,
+    "ordinal_additions": 0,
+    "ordinal_predicates": 0,
+    "template_lookups": 8064,
+    "template_encode_lookups": 8064,
+    "dictionary_fields": 143,
+    "primary_removed": 8064,
+    "primary_residual": 0,
+    "overlap": 4032
+  },
+  "required": {
+    "home_additions": 4032,
+    "ordinal_predicates": 30576,
+    "ordinal_additions": 30576,
+    "common_additions": 38640,
+    "common_membership": 38640,
+    "fields": 46704,
+    "events": 8064,
+    "frame_additions": 4032
+  },
+  "single_credits": {
+    "relative_chords": 2016,
+    "relative_chords_alias": 2016,
+    "retain_frame": 4032,
+    "permanent_home": 4032,
+    "signed_distance": 61152
+  },
+  "knowledge_base": {
+    "common": 6,
+    "adapters": 6,
+    "route_associations": 5,
+    "optional_direct_dispatches_per_session": 5
+  },
+  "knowledge_full": {
+    "common": 6,
+    "adapters": 0,
+    "route_associations": 0,
+    "optional_direct_dispatches_per_session": 0
+  },
+  "knowledge_template_base": {
+    "common": 6,
+    "adapters": 4,
+    "route_associations": 4,
+    "optional_direct_dispatches_per_session": 4
+  },
+  "knowledge_template_full": {
+    "common": 6,
+    "adapters": 0,
+    "route_associations": 0,
+    "optional_direct_dispatches_per_session": 0
+  }
+}

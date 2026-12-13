@@ -1,0 +1,58 @@
+[
+  {
+    "version": "0.50",
+    "module": "CompressionReconciliation.lean",
+    "source": "CompressionReconciliation.lean",
+    "sha256": "bca81d214d968ddba49b74e5981780739187a719470f944355067c7f55cd18dd",
+    "declarations": 16
+  },
+  {
+    "version": "0.51",
+    "module": "CompressionPortability.lean",
+    "source": "CompressionPortability.lean",
+    "sha256": "e8c9bfa3700e10511aed950bf17b50cf93365b2ef58349a734e5c8daa45e283d",
+    "declarations": 15
+  },
+  {
+    "version": "0.52",
+    "module": "RelativeRepresentationAudit.lean",
+    "source": "Musical_Coordinates_v0_52_Lean_Proof_Repair_01.zip",
+    "sha256": "41e52ac801717b438d0106b8d5250c9613770e36c6ffd87db1e9882c93fbd9db",
+    "declarations": 16
+  },
+  {
+    "version": "0.53",
+    "module": "ModalKnowledgeReuse.lean",
+    "source": "ModalKnowledgeReuse.lean",
+    "sha256": "7cd376819544beae263c0cde1f13f2041a7d8b04aaa35aae181e95a0f4117b5c",
+    "declarations": 14
+  },
+  {
+    "version": "0.54",
+    "module": "ChordCompressionAudit.lean",
+    "source": "Musical_Coordinates_v0_55_Lean_Proof_Repair_01.zip",
+    "sha256": "9f7729e64a4e9adf50a7be11a4dd622b8c9ff99f1159f90dd9dfb478c9c95118",
+    "declarations": 16
+  },
+  {
+    "version": "0.55",
+    "module": "GeneralizedCollectionConstruction.lean",
+    "source": "Musical_Coordinates_v0_55_Lean_Proof_Repair_01.zip",
+    "sha256": "a2d65d25e6047397e456ec32085a23b77368ad3608059408654cc50ea4c55723",
+    "declarations": 19
+  },
+  {
+    "version": "0.56",
+    "module": "InstrumentGeometryAudit.lean",
+    "source": "InstrumentGeometryAudit.lean",
+    "sha256": "5397f64dbed3696c7d3c74cede01965c7f98638d92b48fa4776329ee288ea614",
+    "declarations": 18
+  },
+  {
+    "version": "0.57",
+    "module": "RemedyKnowledgeAudit.lean",
+    "source": "RemedyKnowledgeAudit.lean",
+    "sha256": "07848466eebb4a86b8da8536399d8a3f2a8cc11bebf181576fd516757f75d090",
+    "declarations": 17
+  }
+]
