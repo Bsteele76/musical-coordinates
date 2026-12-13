@@ -1,0 +1,10 @@
+steps,cases,profile,scalar_add_sub,gap_add,gap_lookup,natural_evaluations,boundary_add_sub,boundary_natural_evaluations
+1,290,source_gap_walk,870,1305,1305,0,0,0
+1,290,closed_distance_control,1160,0,0,580,0,0
+1,290,flat_spelling_core,580,0,0,0,580,580
+4,290,source_gap_walk,3480,4205,4205,0,0,0
+4,290,closed_distance_control,4640,0,0,2320,0,0
+4,290,flat_spelling_core,2320,0,0,0,580,580
+12,290,source_gap_walk,10440,11600,11600,0,0,0
+12,290,closed_distance_control,13920,0,0,6960,0,0
+12,290,flat_spelling_core,6960,0,0,0,580,580

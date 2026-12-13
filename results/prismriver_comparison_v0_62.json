@@ -1,0 +1,448 @@
+{
+  "scope": "source-derived replicas; upstream not executed",
+  "interval": {
+    "cases": 625,
+    "spelling_pair_cases": 50625,
+    "scalar_add_sub": 625,
+    "projected_pair_add_sub": 625,
+    "source_pair_add_sub": 101250,
+    "matched_pair_add_sub": 101250
+  },
+  "spelling": {
+    "cases": 71485,
+    "costs": {
+      "source_gap_walk": {
+        "scalar_add_sub": 214455,
+        "gap_add": 517650,
+        "gap_lookup": 517650
+      },
+      "closed_distance_control": {
+        "scalar_add_sub": 285940,
+        "natural_evaluations": 142970
+      },
+      "flat_spelling_core": {
+        "scalar_add_sub": 142970
+      }
+    }
+  },
+  "context": {
+    "nonempty_sets": 4095,
+    "fits_any": 762,
+    "fits_multiple": 390,
+    "histogram": {
+      "0": 3333,
+      "1": 372,
+      "2": 198,
+      "3": 96,
+      "4": 48,
+      "5": 24,
+      "6": 12,
+      "7": 12
+    },
+    "C_major_triad_collections": [
+      0,
+      5,
+      7
+    ]
+  },
+  "frame": [
+    {
+      "contract": "absolute",
+      "profile": "deferred_absolute",
+      "steps": 1,
+      "cases": 1152,
+      "anchor_updates": 1152,
+      "resident_note_updates": 6336,
+      "frame_additions": 0,
+      "shift_derivations": 1152,
+      "noncommon_add_sub": 7488
+    },
+    {
+      "contract": "absolute",
+      "profile": "deferred_absolute",
+      "steps": 4,
+      "cases": 1152,
+      "anchor_updates": 4608,
+      "resident_note_updates": 6336,
+      "frame_additions": 0,
+      "shift_derivations": 1152,
+      "noncommon_add_sub": 7488
+    },
+    {
+      "contract": "absolute",
+      "profile": "deferred_absolute",
+      "steps": 12,
+      "cases": 1152,
+      "anchor_updates": 13824,
+      "resident_note_updates": 6336,
+      "frame_additions": 0,
+      "shift_derivations": 1152,
+      "noncommon_add_sub": 7488
+    },
+    {
+      "contract": "absolute",
+      "profile": "eager_absolute",
+      "steps": 1,
+      "cases": 1152,
+      "anchor_updates": 1152,
+      "resident_note_updates": 6336,
+      "frame_additions": 0,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 6336
+    },
+    {
+      "contract": "absolute",
+      "profile": "eager_absolute",
+      "steps": 4,
+      "cases": 1152,
+      "anchor_updates": 4608,
+      "resident_note_updates": 25344,
+      "frame_additions": 0,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 25344
+    },
+    {
+      "contract": "absolute",
+      "profile": "eager_absolute",
+      "steps": 12,
+      "cases": 1152,
+      "anchor_updates": 13824,
+      "resident_note_updates": 76032,
+      "frame_additions": 0,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 76032
+    },
+    {
+      "contract": "absolute",
+      "profile": "local",
+      "steps": 1,
+      "cases": 1152,
+      "anchor_updates": 1152,
+      "resident_note_updates": 0,
+      "frame_additions": 12672,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 12672
+    },
+    {
+      "contract": "absolute",
+      "profile": "local",
+      "steps": 4,
+      "cases": 1152,
+      "anchor_updates": 4608,
+      "resident_note_updates": 0,
+      "frame_additions": 12672,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 12672
+    },
+    {
+      "contract": "absolute",
+      "profile": "local",
+      "steps": 12,
+      "cases": 1152,
+      "anchor_updates": 13824,
+      "resident_note_updates": 0,
+      "frame_additions": 12672,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 12672
+    },
+    {
+      "contract": "both",
+      "profile": "deferred_absolute",
+      "steps": 1,
+      "cases": 1152,
+      "anchor_updates": 1152,
+      "resident_note_updates": 6336,
+      "frame_additions": 6336,
+      "shift_derivations": 1152,
+      "noncommon_add_sub": 13824
+    },
+    {
+      "contract": "both",
+      "profile": "deferred_absolute",
+      "steps": 4,
+      "cases": 1152,
+      "anchor_updates": 4608,
+      "resident_note_updates": 6336,
+      "frame_additions": 6336,
+      "shift_derivations": 1152,
+      "noncommon_add_sub": 13824
+    },
+    {
+      "contract": "both",
+      "profile": "deferred_absolute",
+      "steps": 12,
+      "cases": 1152,
+      "anchor_updates": 13824,
+      "resident_note_updates": 6336,
+      "frame_additions": 6336,
+      "shift_derivations": 1152,
+      "noncommon_add_sub": 13824
+    },
+    {
+      "contract": "both",
+      "profile": "eager_absolute",
+      "steps": 1,
+      "cases": 1152,
+      "anchor_updates": 1152,
+      "resident_note_updates": 6336,
+      "frame_additions": 6336,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 12672
+    },
+    {
+      "contract": "both",
+      "profile": "eager_absolute",
+      "steps": 4,
+      "cases": 1152,
+      "anchor_updates": 4608,
+      "resident_note_updates": 25344,
+      "frame_additions": 6336,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 31680
+    },
+    {
+      "contract": "both",
+      "profile": "eager_absolute",
+      "steps": 12,
+      "cases": 1152,
+      "anchor_updates": 13824,
+      "resident_note_updates": 76032,
+      "frame_additions": 6336,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 82368
+    },
+    {
+      "contract": "both",
+      "profile": "local",
+      "steps": 1,
+      "cases": 1152,
+      "anchor_updates": 1152,
+      "resident_note_updates": 0,
+      "frame_additions": 12672,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 12672
+    },
+    {
+      "contract": "both",
+      "profile": "local",
+      "steps": 4,
+      "cases": 1152,
+      "anchor_updates": 4608,
+      "resident_note_updates": 0,
+      "frame_additions": 12672,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 12672
+    },
+    {
+      "contract": "both",
+      "profile": "local",
+      "steps": 12,
+      "cases": 1152,
+      "anchor_updates": 13824,
+      "resident_note_updates": 0,
+      "frame_additions": 12672,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 12672
+    },
+    {
+      "contract": "local",
+      "profile": "deferred_absolute",
+      "steps": 1,
+      "cases": 1152,
+      "anchor_updates": 1152,
+      "resident_note_updates": 0,
+      "frame_additions": 6336,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 6336
+    },
+    {
+      "contract": "local",
+      "profile": "deferred_absolute",
+      "steps": 4,
+      "cases": 1152,
+      "anchor_updates": 4608,
+      "resident_note_updates": 0,
+      "frame_additions": 6336,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 6336
+    },
+    {
+      "contract": "local",
+      "profile": "deferred_absolute",
+      "steps": 12,
+      "cases": 1152,
+      "anchor_updates": 13824,
+      "resident_note_updates": 0,
+      "frame_additions": 6336,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 6336
+    },
+    {
+      "contract": "local",
+      "profile": "eager_absolute",
+      "steps": 1,
+      "cases": 1152,
+      "anchor_updates": 1152,
+      "resident_note_updates": 6336,
+      "frame_additions": 6336,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 12672
+    },
+    {
+      "contract": "local",
+      "profile": "eager_absolute",
+      "steps": 4,
+      "cases": 1152,
+      "anchor_updates": 4608,
+      "resident_note_updates": 25344,
+      "frame_additions": 6336,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 31680
+    },
+    {
+      "contract": "local",
+      "profile": "eager_absolute",
+      "steps": 12,
+      "cases": 1152,
+      "anchor_updates": 13824,
+      "resident_note_updates": 76032,
+      "frame_additions": 6336,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 82368
+    },
+    {
+      "contract": "local",
+      "profile": "local",
+      "steps": 1,
+      "cases": 1152,
+      "anchor_updates": 1152,
+      "resident_note_updates": 0,
+      "frame_additions": 6336,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 6336
+    },
+    {
+      "contract": "local",
+      "profile": "local",
+      "steps": 4,
+      "cases": 1152,
+      "anchor_updates": 4608,
+      "resident_note_updates": 0,
+      "frame_additions": 6336,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 6336
+    },
+    {
+      "contract": "local",
+      "profile": "local",
+      "steps": 12,
+      "cases": 1152,
+      "anchor_updates": 13824,
+      "resident_note_updates": 0,
+      "frame_additions": 6336,
+      "shift_derivations": 0,
+      "noncommon_add_sub": 6336
+    }
+  ],
+  "spelling_sequences": [
+    {
+      "steps": 1,
+      "cases": 290,
+      "profile": "source_gap_walk",
+      "scalar_add_sub": 870,
+      "gap_add": 1305,
+      "gap_lookup": 1305,
+      "natural_evaluations": 0,
+      "boundary_add_sub": 0,
+      "boundary_natural_evaluations": 0
+    },
+    {
+      "steps": 1,
+      "cases": 290,
+      "profile": "closed_distance_control",
+      "scalar_add_sub": 1160,
+      "gap_add": 0,
+      "gap_lookup": 0,
+      "natural_evaluations": 580,
+      "boundary_add_sub": 0,
+      "boundary_natural_evaluations": 0
+    },
+    {
+      "steps": 1,
+      "cases": 290,
+      "profile": "flat_spelling_core",
+      "scalar_add_sub": 580,
+      "gap_add": 0,
+      "gap_lookup": 0,
+      "natural_evaluations": 0,
+      "boundary_add_sub": 580,
+      "boundary_natural_evaluations": 580
+    },
+    {
+      "steps": 4,
+      "cases": 290,
+      "profile": "source_gap_walk",
+      "scalar_add_sub": 3480,
+      "gap_add": 4205,
+      "gap_lookup": 4205,
+      "natural_evaluations": 0,
+      "boundary_add_sub": 0,
+      "boundary_natural_evaluations": 0
+    },
+    {
+      "steps": 4,
+      "cases": 290,
+      "profile": "closed_distance_control",
+      "scalar_add_sub": 4640,
+      "gap_add": 0,
+      "gap_lookup": 0,
+      "natural_evaluations": 2320,
+      "boundary_add_sub": 0,
+      "boundary_natural_evaluations": 0
+    },
+    {
+      "steps": 4,
+      "cases": 290,
+      "profile": "flat_spelling_core",
+      "scalar_add_sub": 2320,
+      "gap_add": 0,
+      "gap_lookup": 0,
+      "natural_evaluations": 0,
+      "boundary_add_sub": 580,
+      "boundary_natural_evaluations": 580
+    },
+    {
+      "steps": 12,
+      "cases": 290,
+      "profile": "source_gap_walk",
+      "scalar_add_sub": 10440,
+      "gap_add": 11600,
+      "gap_lookup": 11600,
+      "natural_evaluations": 0,
+      "boundary_add_sub": 0,
+      "boundary_natural_evaluations": 0
+    },
+    {
+      "steps": 12,
+      "cases": 290,
+      "profile": "closed_distance_control",
+      "scalar_add_sub": 13920,
+      "gap_add": 0,
+      "gap_lookup": 0,
+      "natural_evaluations": 6960,
+      "boundary_add_sub": 0,
+      "boundary_natural_evaluations": 0
+    },
+    {
+      "steps": 12,
+      "cases": 290,
+      "profile": "flat_spelling_core",
+      "scalar_add_sub": 6960,
+      "gap_add": 0,
+      "gap_lookup": 0,
+      "natural_evaluations": 0,
+      "boundary_add_sub": 580,
+      "boundary_natural_evaluations": 580
+    }
+  ]
+}

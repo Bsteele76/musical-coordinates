@@ -131,3 +131,6 @@ import MusicalCoordinates.CumulativeReconciliation
 
 -- v0.60: stateful workflow integration and uniform correction
 import MusicalCoordinates.WorkflowIntegration
+
+-- v0.62: independent coordinate comparison, spelling-preserving transport
+import MusicalCoordinates.IndependentCoordinateComparison
