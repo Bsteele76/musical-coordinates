@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quantitative evidence and limitations | Musical Coordinates</title><link rel="stylesheet" href="../research.css"></head><body><header><nav aria-label="Research navigation"><strong>Musical Coordinates</strong><a href="../">Research hub</a><a href="../paper/">Paper</a><a href="../mathematics/">Formal thesis</a><a href="../education/">Education</a><a href="../evidence/">Evidence</a><a href="../proofs/">Proofs</a><a href="../references/">References</a><a href="../../index.html">Interactive site</a></nav></header><main><section class="hero"><div class="eyebrow">Research v0.68</div><h1>Quantitative evidence and limitations</h1></section><div class="actions"><a class="button" href="educational_assessment_v0_67.json">Assessment JSON</a><a href="educational_subset_comparison_v0_67.csv">Matched subset CSV</a><a href="curriculum_rules_v0_66.csv">Prerequisite register</a><a href="curriculum_inventory_v0_66.csv">Curriculum inventory</a></div><p>Earlier ledgers: <a href="workflow_totals_v0_60.csv">workflow totals</a> · <a href="intrinsic_assessment_v0_59.json">intrinsic assessment</a> · <a href="representative_workloads_v0_65.json">passages</a> · <a href="descriptive_knowledge_v0_64.json">descriptions</a> · <a href="harmonic_function_v0_63.json">functions</a>. <a href="../../research-v061/evidence/">Archived v0.61 evidence.</a></p><article><p><strong>Assessment v0.67, publication v0.68 · 13 December 2026 · Robert (Bob) Steele research project</strong></p>
-<p><strong>Scope.</strong> Assessment of the existing mathematical architecture and declared educational requirements, through v0.66. The user-supplied GitHub Actions screenshot reports successful Lean/Python #101, browser #46 and Pages #98 at commit <code>421f98d</code>. The v0.67 assessment introduced no new Lean statements, no learner validation and no website changes. The v0.68 publication updates the website and papers only. This is not a peer-reviewed assessment. It neither measures human learning time nor evaluates migration or network effects. This assessment is reproduced as the evidence companion to publication v0.68. The v0.61 papers are preserved as a snapshot.</p>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quantitative evidence and limitations | Musical Coordinates</title><link rel="stylesheet" href="../research.css"></head><body><header><nav aria-label="Research navigation"><strong>Musical Coordinates</strong><a href="../">Research hub</a><a href="../paper/">Paper</a><a href="../mathematics/">Formal thesis</a><a href="../education/">Education</a><a href="../economics/">Economics</a><a href="../evidence/">Evidence</a><a href="../proofs/">Proofs</a><a href="../references/">References</a><a href="../../index.html">Interactive site</a></nav></header><main><section class="hero"><div class="eyebrow">Research v0.76</div><h1>Quantitative evidence and limitations</h1></section><h2>Economic assessment (v0.75)</h2><div class="actions"><a class="button" href="economic_assessment_v0_75.json">Economic audit JSON</a><a href="economic_stakeholders_v0_75.csv">Stakeholder CSV</a></div><ul><li>v0.69: <a href="migration_economics_v0_69.json">summary JSON</a> · <a href="migration_scenarios_v0_69.csv">primary economic CSV</a></li><li>v0.70: <a href="network_compatibility_v0_70.json">summary JSON</a> · <a href="network_scenarios_v0_70.csv">primary economic CSV</a></li><li>v0.71: <a href="cohort_economics_v0_71.json">summary JSON</a> · <a href="cohort_scenarios_v0_71.csv">primary economic CSV</a></li><li>v0.72: <a href="translation_summary_v0_72.json">summary JSON</a> · <a href="translation_economics_v0_72.csv">primary economic CSV</a></li><li>v0.73: <a href="technology_summary_v0_73.json">summary JSON</a> · <a href="technology_economics_v0_73.csv">primary economic CSV</a></li><li>v0.74: <a href="staged_migration_summary_v0_74.json">summary JSON</a> · <a href="staged_migration_paths_v0_74.csv">primary economic CSV</a></li></ul><h2>Intrinsic and educational evidence (v0.67)</h2><div class="actions"><a class="button" href="educational_assessment_v0_67.json">Assessment JSON</a><a href="educational_subset_comparison_v0_67.csv">Matched subset CSV</a><a href="curriculum_rules_v0_66.csv">Prerequisite register</a><a href="curriculum_inventory_v0_66.csv">Curriculum inventory</a></div><p>Earlier ledgers: <a href="workflow_totals_v0_60.csv">workflow totals</a> · <a href="intrinsic_assessment_v0_59.json">intrinsic assessment</a> · <a href="representative_workloads_v0_65.json">passages</a> · <a href="descriptive_knowledge_v0_64.json">descriptions</a> · <a href="harmonic_function_v0_63.json">functions</a>.</p><article><p><strong>Assessment v0.67, original publication v0.68 · 13 December 2026 · Robert (Bob) Steele research project</strong></p>
+<p><strong>Scope.</strong> Assessment of the existing mathematical architecture and declared educational requirements, through v0.66. The user-supplied GitHub Actions screenshot reports successful Lean/Python #101, browser #46 and Pages #98 at commit <code>421f98d</code>. The v0.67 assessment introduced no new Lean statements, no learner validation and no website changes. The v0.68 publication updates the website and papers only. This is not a peer-reviewed assessment. It neither measures human learning time nor evaluates migration or network effects. This assessment is reproduced as the evidence companion to original publication v0.68. The v0.61 papers are preserved as a snapshot.</p>
 <h2>1. Central thesis and the two problems</h2>
 <ol>
 <li>Don't ordinalize — coordinatize: distinguish permanent points from distances, and use signed differences rather than inclusive counts for arithmetic. Distinguish the identity of a geographical point from its distance to a movable home. These are separable aspects of problem I.</li>
@@ -160,4 +160,54 @@
 <p>Publication v0.68 updates the public educational thesis and evidence register using this assessment, clearly labeled preliminary and scoped. Then proceed to an empirical design/recruitment phase when feasible and an analytically separate migration-economics phase. Migration includes initial learning and conversion, ongoing interoperability, recurring avoidable internal translation, and AI translation errors/verification. No economic or human learning benefit is asserted in v0.67.</p>
 <h2>Reproduce</h2>
 <p>From installed repository: <code>python benchmark/educational_assessment_v0_67.py --root . --out results</code>. It imports the installed v0.59 audit helper and reads the existing result files; no new external dependencies. The pinned recovered-source manifest is intentionally strict; changes to these files in a later release require a fresh manifest or a checkout of the archived checkpoint. The audit is not a new Lean proof. Full regression: <code>python -m unittest discover -s tests</code>.</p>
-</article></main><footer>Musical Coordinates · v0.68 · Preliminary research, not peer reviewed · <a href="https://github.com/Bsteele76/musical-coordinates/tree/8265c35">Assessment checkpoint 8265c35</a> · <a href="https://github.com/Bsteele76/musical-coordinates/actions">Verification</a></footer></body></html>
+<h2>Economic evidence (v0.75; added in publication v0.76)</h2>
+<p>The following are separate stored-record audits, not one pooled statistical experiment. All economic inputs are hypothetical unless explicitly identified as a measured operation or count.</p>
+<table>
+<thead>
+<tr>
+  <th>Release</th>
+  <th style="text-align:right">Primary records</th>
+  <th>Result / qualification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>v0.69</td>
+  <td style="text-align:right">1,296</td>
+  <td>347 adopt, 930 stay, 19 ties; 21 positive-initial-cost payback reversals</td>
+</tr>
+<tr>
+  <td>v0.70</td>
+  <td style="text-align:right">2,160</td>
+  <td>1,328 adopt, 800 stay, 32 ties; compatibility costs and access distinct</td>
+</tr>
+<tr>
+  <td>v0.71</td>
+  <td style="text-align:right">11,520</td>
+  <td>5,600 adopt, 5,368 stay, 552 ties; 6,144 separate prior-knowledge comparisons</td>
+</tr>
+<tr>
+  <td>v0.72</td>
+  <td style="text-align:right">1,728</td>
+  <td>864 zero-residual-error scenarios; no actual AI model tested</td>
+</tr>
+<tr>
+  <td>v0.73</td>
+  <td style="text-align:right">324</td>
+  <td>73 adopt, 214 stay, 37 ties; engineering valuations hypothetical</td>
+</tr>
+<tr>
+  <td>v0.74</td>
+  <td style="text-align:right">2,592</td>
+  <td>432 settings × six policies; 216 immediate infeasible</td>
+</tr>
+<tr>
+  <td>Total</td>
+  <td style="text-align:right">19,620</td>
+  <td>Reconciled primary records, not a pooled sample</td>
+</tr>
+</tbody>
+</table>
+<p>The new v0.75 stakeholder grid contains 216 scenarios: 120 both favor adoption, 44 group favors adoption while musician prefers remaining, 52 both favor remaining. Internal fees cancel only inside the modeled boundary. See the economic companion for ledger definitions, non-overlap register and controls. The v0.75 audit recomputed stored ledgers and selected path feasibility, not every historical optimum or every executable workload.</p>
+<p><strong>Publication checkpoint:</strong> v0.75 assessment <code>6e719ee</code>; v0.74 mathematical checkpoint <code>5382fdd</code>. Author-supplied screenshots show Lean/Python #112 and browser #55 green for v0.75; Pages #108 was green for v0.74, and v0.75 Pages status was not visible. The recovered inventory contains 560 theorem/lemma declarations in 36 of 68 imported modules (32 not individually inventoried); 527 available local regression tests passed in v0.75. These are not counts of independent discoveries, participants or actual learner trials. No new Lean statements or regression execution are claimed for publication v0.76. See the <a href="https://github.com/Bsteele76/musical-coordinates/blob/6e719ee/docs/ECONOMIC_ASSESSMENT_v0_75.md">economic assessment</a> and <a href="https://bsteele76.github.io/musical-coordinates/research/">research hub</a>.</p>
+</article></main><footer>Musical Coordinates · v0.76 · Preliminary research, not peer reviewed · <a href="https://github.com/Bsteele76/musical-coordinates/tree/6e719ee">Assessment checkpoint 6e719ee</a> · <a href="https://github.com/Bsteele76/musical-coordinates/actions">Verification</a></footer></body></html>

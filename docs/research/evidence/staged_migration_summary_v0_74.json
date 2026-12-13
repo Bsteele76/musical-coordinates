@@ -1,0 +1,76 @@
+{
+  "scenarios": 432,
+  "policy_results": 2592,
+  "counts": {
+    "stay": {
+      "positive": 0,
+      "zero": 432,
+      "negative": 0,
+      "infeasible": 0
+    },
+    "immediate": {
+      "positive": 156,
+      "zero": 3,
+      "negative": 57,
+      "infeasible": 216
+    },
+    "deferred": {
+      "positive": 180,
+      "zero": 252,
+      "negative": 0,
+      "infeasible": 0
+    },
+    "monotone": {
+      "positive": 288,
+      "zero": 144,
+      "negative": 0,
+      "infeasible": 0
+    },
+    "single_step": {
+      "positive": 244,
+      "zero": 188,
+      "negative": 0,
+      "infeasible": 0
+    },
+    "reversible": {
+      "positive": 358,
+      "zero": 74,
+      "negative": 0,
+      "infeasible": 0
+    }
+  },
+  "comparisons": {
+    "monotone_vs_deferred": {
+      "higher": 109,
+      "equal": 323,
+      "lower": 0,
+      "unmatched": 0
+    },
+    "reversible_vs_monotone": {
+      "higher": 111,
+      "equal": 321,
+      "lower": 0,
+      "unmatched": 0
+    },
+    "single_step_vs_deferred": {
+      "higher": 109,
+      "equal": 145,
+      "lower": 178,
+      "unmatched": 0
+    },
+    "deferred_vs_immediate": {
+      "higher": 72,
+      "equal": 144,
+      "lower": 0,
+      "unmatched": 216
+    }
+  },
+  "immediate_infeasible_positive_monotone": 108,
+  "optimal_reversible_end_states": {
+    "legacy": 185,
+    "ordinal": 4,
+    "frames": 18,
+    "both": 225
+  },
+  "enumerated_paths": 940032
+}

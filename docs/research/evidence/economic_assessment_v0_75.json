@@ -1,0 +1,158 @@
+{
+  "v0.69": {
+    "rows": 1296,
+    "outcomes": {
+      "tie": 19,
+      "stay": 930,
+      "adopt": 347
+    },
+    "positive_initial_reversals": 21
+  },
+  "v0.70": {
+    "rows": 2160,
+    "outcomes": {
+      "stay": 800,
+      "adopt": 1328,
+      "tie": 32
+    },
+    "zero_native_by_policy": {
+      "asymmetric": {
+        "stay": 14,
+        "adopt": 10
+      },
+      "isolated": {
+        "stay": 24
+      },
+      "partial": {
+        "stay": 18,
+        "adopt": 6
+      },
+      "perfect_cheap": {
+        "stay": 10,
+        "adopt": 14
+      },
+      "perfect_costly": {
+        "stay": 18,
+        "adopt": 6
+      },
+      "perfect_free": {
+        "stay": 10,
+        "adopt": 14
+      }
+    }
+  },
+  "v0.71": {
+    "rows": 11520,
+    "outcomes": {
+      "adopt": 5600,
+      "stay": 5368,
+      "tie": 552
+    },
+    "subset_count_reconciliations": 6144,
+    "matched_beginner_local": {
+      "comparison": "matched_preselected",
+      "contract": "local",
+      "grain": "fine",
+      "stay_new": "33",
+      "adopt_new": "30"
+    }
+  },
+  "v0.72": {
+    "rows": 1728,
+    "direct": {
+      "assist": 1128,
+      "human": 579,
+      "tie": 21
+    },
+    "cached": {
+      "assist": 845,
+      "human": 872,
+      "tie": 11
+    },
+    "zero_error_rows": 864,
+    "zero_error_direct": {
+      "assist": 699,
+      "human": 153,
+      "tie": 12
+    },
+    "zero_error_cached": {
+      "assist": 576,
+      "human": 279,
+      "tie": 9
+    },
+    "conversion_rows": 1536,
+    "reference_ops": 50880,
+    "direct_ops": 34176,
+    "ambiguity_candidates": 9888,
+    "wrong_consistent": 9600
+  },
+  "v0.73": {
+    "rows": 324,
+    "outcomes": {
+      "tie": 37,
+      "stay": 214,
+      "adopt": 73
+    },
+    "workflow_rows": 29880,
+    "stages": 209160,
+    "extension_rows": 4980,
+    "adapter_operations": {
+      "native_local": 0,
+      "ordinal_shared_local": 101952,
+      "conventional_direct_local": 0,
+      "native_external": 184260,
+      "ordinal_shared_external": 286212,
+      "conventional_direct_external": 184260
+    }
+  },
+  "v0.74": {
+    "rows": 2592,
+    "scenarios": 432,
+    "policy_outcomes": {
+      "stay": {
+        "tie": 432
+      },
+      "immediate": {
+        "adopt": 156,
+        "infeasible": 216,
+        "tie": 3,
+        "stay": 57
+      },
+      "deferred": {
+        "adopt": 180,
+        "tie": 252
+      },
+      "monotone": {
+        "adopt": 288,
+        "tie": 144
+      },
+      "single_step": {
+        "adopt": 244,
+        "tie": 188
+      },
+      "reversible": {
+        "adopt": 358,
+        "tie": 74
+      }
+    },
+    "flexible_better": 109,
+    "reversible_better": 111,
+    "mandatory_worse": 178
+  },
+  "integrated": {
+    "rows": 216,
+    "private": {
+      "stay": 96,
+      "adopt": 120
+    },
+    "group": {
+      "adopt": 164,
+      "stay": 52
+    },
+    "joint": {
+      "stay_adopt": 44,
+      "stay_stay": 52,
+      "adopt_adopt": 120
+    }
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "records": 96,
+  "conversions": 1536,
+  "exact": 1536,
+  "conversion_by_pair": [
+    {
+      "source": "absolute",
+      "target": "absolute",
+      "records": 96,
+      "pitch_arithmetic": 0,
+      "origin_adds": 0,
+      "input_bytes": 41472,
+      "output_bytes": 41472,
+      "direct_pitch_arithmetic": 0,
+      "direct_origin_adds": 0
+    },
+    {
+      "source": "absolute",
+      "target": "collection",
+      "records": 96,
+      "pitch_arithmetic": 2088,
+      "origin_adds": 0,
+      "input_bytes": 41472,
+      "output_bytes": 40920,
+      "direct_pitch_arithmetic": 2088,
+      "direct_origin_adds": 96
+    },
+    {
+      "source": "absolute",
+      "target": "tonic",
+      "records": 96,
+      "pitch_arithmetic": 2088,
+      "origin_adds": 96,
+      "input_bytes": 41472,
+      "output_bytes": 40656,
+      "direct_pitch_arithmetic": 2088,
+      "direct_origin_adds": 192
+    },
+    {
+      "source": "absolute",
+      "target": "delta",
+      "records": 96,
+      "pitch_arithmetic": 2088,
+      "origin_adds": 0,
+      "input_bytes": 41472,
+      "output_bytes": 39936,
+      "direct_pitch_arithmetic": 2088,
+      "direct_origin_adds": 0
+    },
+    {
+      "source": "collection",
+      "target": "absolute",
+      "records": 96,
+      "pitch_arithmetic": 2088,
+      "origin_adds": 0,
+      "input_bytes": 40920,
+      "output_bytes": 41472,
+      "direct_pitch_arithmetic": 2088,
+      "direct_origin_adds": 0
+    },
+    {
+      "source": "collection",
+      "target": "collection",
+      "records": 96,
+      "pitch_arithmetic": 4176,
+      "origin_adds": 0,
+      "input_bytes": 40920,
+      "output_bytes": 40920,
+      "direct_pitch_arithmetic": 0,
+      "direct_origin_adds": 0
+    },
+    {
+      "source": "collection",
+      "target": "tonic",
+      "records": 96,
+      "pitch_arithmetic": 4176,
+      "origin_adds": 96,
+      "input_bytes": 40920,
+      "output_bytes": 40656,
+      "direct_pitch_arithmetic": 2088,
+      "direct_origin_adds": 96
+    },
+    {
+      "source": "collection",
+      "target": "delta",
+      "records": 96,
+      "pitch_arithmetic": 4176,
+      "origin_adds": 0,
+      "input_bytes": 40920,
+      "output_bytes": 39936,
+      "direct_pitch_arithmetic": 4176,
+      "direct_origin_adds": 0
+    },
+    {
+      "source": "tonic",
+      "target": "absolute",
+      "records": 96,
+      "pitch_arithmetic": 2088,
+      "origin_adds": 96,
+      "input_bytes": 40656,
+      "output_bytes": 41472,
+      "direct_pitch_arithmetic": 2088,
+      "direct_origin_adds": 96
+    },
+    {
+      "source": "tonic",
+      "target": "collection",
+      "records": 96,
+      "pitch_arithmetic": 4176,
+      "origin_adds": 96,
+      "input_bytes": 40656,
+      "output_bytes": 40920,
+      "direct_pitch_arithmetic": 2088,
+      "direct_origin_adds": 96
+    },
+    {
+      "source": "tonic",
+      "target": "tonic",
+      "records": 96,
+      "pitch_arithmetic": 4176,
+      "origin_adds": 192,
+      "input_bytes": 40656,
+      "output_bytes": 40656,
+      "direct_pitch_arithmetic": 0,
+      "direct_origin_adds": 0
+    },
+    {
+      "source": "tonic",
+      "target": "delta",
+      "records": 96,
+      "pitch_arithmetic": 4176,
+      "origin_adds": 96,
+      "input_bytes": 40656,
+      "output_bytes": 39936,
+      "direct_pitch_arithmetic": 4176,
+      "direct_origin_adds": 96
+    },
+    {
+      "source": "delta",
+      "target": "absolute",
+      "records": 96,
+      "pitch_arithmetic": 2088,
+      "origin_adds": 0,
+      "input_bytes": 39936,
+      "output_bytes": 41472,
+      "direct_pitch_arithmetic": 2088,
+      "direct_origin_adds": 0
+    },
+    {
+      "source": "delta",
+      "target": "collection",
+      "records": 96,
+      "pitch_arithmetic": 4176,
+      "origin_adds": 0,
+      "input_bytes": 39936,
+      "output_bytes": 40920,
+      "direct_pitch_arithmetic": 4176,
+      "direct_origin_adds": 0
+    },
+    {
+      "source": "delta",
+      "target": "tonic",
+      "records": 96,
+      "pitch_arithmetic": 4176,
+      "origin_adds": 96,
+      "input_bytes": 39936,
+      "output_bytes": 40656,
+      "direct_pitch_arithmetic": 4176,
+      "direct_origin_adds": 96
+    },
+    {
+      "source": "delta",
+      "target": "delta",
+      "records": 96,
+      "pitch_arithmetic": 4176,
+      "origin_adds": 0,
+      "input_bytes": 39936,
+      "output_bytes": 39936,
+      "direct_pitch_arithmetic": 0,
+      "direct_origin_adds": 0
+    }
+  ],
+  "ambiguity": {
+    "anchor_hidden": {
+      "candidate_count": 1152,
+      "heuristic_correct": 86,
+      "oracle_accepts": 96,
+      "consistency_accepts": 1152,
+      "wrong_consistent": 1056,
+      "best_score_ties": 120,
+      "records": 96
+    },
+    "home_hidden": {
+      "candidate_count": 672,
+      "heuristic_correct": 36,
+      "oracle_accepts": 96,
+      "consistency_accepts": 672,
+      "wrong_consistent": 576,
+      "best_score_ties": 96,
+      "records": 96
+    },
+    "both_hidden": {
+      "candidate_count": 8064,
+      "heuristic_correct": 24,
+      "oracle_accepts": 96,
+      "consistency_accepts": 8064,
+      "wrong_consistent": 7968,
+      "best_score_ties": 144,
+      "records": 96
+    }
+  },
+  "economic_scenarios": 1728,
+  "economics": {
+    "direct_outcome": {
+      "assist": 1128,
+      "human": 579,
+      "tie": 21
+    },
+    "direct_outcome_zero_error": {
+      "assist": 699,
+      "human": 153,
+      "tie": 12
+    },
+    "cached_outcome": {
+      "assist": 845,
+      "human": 872,
+      "tie": 11
+    },
+    "cached_outcome_zero_error": {
+      "assist": 576,
+      "human": 279,
+      "tie": 9
+    },
+    "zero_error_scenarios": 864
+  }
+}

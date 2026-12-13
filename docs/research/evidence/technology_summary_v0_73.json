@@ -1,0 +1,127 @@
+{
+  "workflows": 29880,
+  "stages": 209160,
+  "configurations": 4980,
+  "exact": true,
+  "features": [
+    "base_12edo_two_homes",
+    "all_seven_homes",
+    "pentatonic",
+    "whole_tone",
+    "31edo_diatonic",
+    "chromatic_grid",
+    "extended_altered",
+    "drop_d"
+  ],
+  "totals": [
+    {
+      "feature": "ALL",
+      "profile": "conventional_direct",
+      "contract": "external",
+      "workflows": 4980,
+      "stages": 34860,
+      "ordinal_arithmetic": 74700,
+      "sign_predicates": 74700,
+      "frame_arithmetic": 34860
+    },
+    {
+      "feature": "ALL",
+      "profile": "conventional_direct",
+      "contract": "local",
+      "workflows": 4980,
+      "stages": 34860,
+      "ordinal_arithmetic": 0,
+      "sign_predicates": 0,
+      "frame_arithmetic": 0
+    },
+    {
+      "feature": "ALL",
+      "profile": "native",
+      "contract": "external",
+      "workflows": 4980,
+      "stages": 34860,
+      "ordinal_arithmetic": 74700,
+      "sign_predicates": 74700,
+      "frame_arithmetic": 34860
+    },
+    {
+      "feature": "ALL",
+      "profile": "native",
+      "contract": "local",
+      "workflows": 4980,
+      "stages": 34860,
+      "ordinal_arithmetic": 0,
+      "sign_predicates": 0,
+      "frame_arithmetic": 0
+    },
+    {
+      "feature": "ALL",
+      "profile": "ordinal_shared",
+      "contract": "external",
+      "workflows": 4980,
+      "stages": 34860,
+      "ordinal_arithmetic": 115716,
+      "sign_predicates": 115716,
+      "frame_arithmetic": 54780
+    },
+    {
+      "feature": "ALL",
+      "profile": "ordinal_shared",
+      "contract": "local",
+      "workflows": 4980,
+      "stages": 34860,
+      "ordinal_arithmetic": 41016,
+      "sign_predicates": 41016,
+      "frame_arithmetic": 19920
+    }
+  ],
+  "graphs": [
+    {
+      "profile": "conventional_direct",
+      "contract": "external",
+      "functions": 8,
+      "edges": 8
+    },
+    {
+      "profile": "conventional_direct",
+      "contract": "local",
+      "functions": 5,
+      "edges": 5
+    },
+    {
+      "profile": "native",
+      "contract": "external",
+      "functions": 8,
+      "edges": 8
+    },
+    {
+      "profile": "native",
+      "contract": "local",
+      "functions": 5,
+      "edges": 5
+    },
+    {
+      "profile": "ordinal_shared",
+      "contract": "external",
+      "functions": 10,
+      "edges": 10
+    },
+    {
+      "profile": "ordinal_shared",
+      "contract": "local",
+      "functions": 7,
+      "edges": 7
+    }
+  ],
+  "extension_cases": 4980,
+  "stale_extension_matches": 0,
+  "extension_exact": true,
+  "extension_ordinal_arithmetic": 19920,
+  "extension_sign_predicates": 19920,
+  "economic_cases": 324,
+  "economic_outcomes": {
+    "tie": 37,
+    "stay": 214,
+    "adopt": 73
+  }
+}
