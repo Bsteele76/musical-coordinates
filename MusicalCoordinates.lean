@@ -161,3 +161,6 @@ import MusicalCoordinates.TranslationInteroperability
 
 -- v0.73: shared human/computational semantics and interface integration
 import MusicalCoordinates.TechnologyIntegration
+
+-- v0.74: partial adoption and staged migration economics
+import MusicalCoordinates.StagedMigration

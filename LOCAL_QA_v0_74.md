@@ -1,0 +1,6 @@
+# Local verification v0.74
+- Full census: 432 scenarios, 2,592 policy rows, 940,032 candidate paths considered before budget filtering. Exact rational discounted scores; dynamic programming agrees with independent exhaustive enumeration for values and lexicographically first maximizing paths. Both share a payoff matrix; each feasible optimum also reconciles full cost ledgers separately.
+- 19 new Python tests passed (0.091 seconds alone). All 514 available local regression tests passed in 30.248 seconds. Initial full-suite attempt timed out at the new full-census test; full census is now a separate executable audit, with selected independent path checks in the regular tests. Historical v0.33 test with missing v0.32 dependency remains excluded locally; local suite is not complete GitHub suite.
+- 13 Lean theorem candidates; Lean unavailable locally. GitHub must compile; no placeholders introduced. Statements are accounting and conditional policy-inclusion results, not a verified dynamic programming implementation.
+- Root import file preserves exact v0.73 bytes and appends one import/comment. All other prior modules and website resources untouched.
+- Hypothetical inputs, perfect foresight, no terminal value, setup cap per period, equivalent musical service stipulated. No real human or developer costs measured. No actual trial or AI model evaluated.
