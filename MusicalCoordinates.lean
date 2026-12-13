@@ -113,3 +113,9 @@ import MusicalCoordinates.RelativeRepresentationAudit
 
 -- v0.53: exact modal information and knowledge reuse
 import MusicalCoordinates.ModalKnowledgeReuse
+
+-- v0.54: exact chord construction, shared shorthand and figured intervals
+import MusicalCoordinates.ChordCompressionAudit
+
+-- v0.55: generalized collection construction and contextual information
+import MusicalCoordinates.GeneralizedCollectionConstruction

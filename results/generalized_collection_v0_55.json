@@ -1,0 +1,194 @@
+{
+  "matched_subsets": {
+    "parallel": {
+      "quality": {
+        "records": 7056,
+        "slots": 21168,
+        "construction_additions": 18144,
+        "encoder_tag_checks": 0,
+        "decoder_membership_checks": 25200,
+        "decoder_residues": 25200,
+        "decoder_tag_reads": 0,
+        "decoder_lookups": 7056,
+        "delta_comparisons": 14700,
+        "delta_subtractions": 4368,
+        "delta_base_lookups": 4116,
+        "delta_edit_reads": 0
+      },
+      "parallel": {
+        "records": 7056,
+        "slots": 21168,
+        "construction_additions": 18144,
+        "encoder_tag_checks": 0,
+        "decoder_membership_checks": 25200,
+        "decoder_residues": 25200,
+        "decoder_tag_reads": 0,
+        "decoder_lookups": 7056,
+        "delta_comparisons": 14700,
+        "delta_subtractions": 4368,
+        "delta_base_lookups": 4116,
+        "delta_edit_reads": 0
+      }
+    },
+    "natural_edit": {
+      "quality": {
+        "records": 5880,
+        "slots": 17640,
+        "construction_additions": 16464,
+        "encoder_tag_checks": 0,
+        "decoder_membership_checks": 22344,
+        "decoder_residues": 22344,
+        "decoder_tag_reads": 0,
+        "decoder_lookups": 5880,
+        "delta_comparisons": 22344,
+        "delta_subtractions": 10500,
+        "delta_base_lookups": 5880,
+        "delta_edit_reads": 0
+      },
+      "natural_edit": {
+        "records": 5880,
+        "slots": 38640,
+        "construction_additions": 10500,
+        "encoder_tag_checks": 0,
+        "decoder_membership_checks": 22344,
+        "decoder_residues": 22344,
+        "decoder_tag_reads": 0,
+        "decoder_lookups": 5880,
+        "delta_comparisons": 0,
+        "delta_subtractions": 0,
+        "delta_base_lookups": 0,
+        "delta_edit_reads": 10500
+      }
+    }
+  },
+  "signed_distance_fields": 38304,
+  "inclusive_control_roundtrip_conversions": 76608,
+  "context_free_template_cases": 120,
+  "tasks": 10080,
+  "records": 53256,
+  "profiles": {
+    "quality": {
+      "records": 10080,
+      "slots": 30240,
+      "construction_additions": 28224,
+      "encoder_tag_checks": 0,
+      "decoder_membership_checks": 38304,
+      "decoder_residues": 38304,
+      "decoder_tag_reads": 0,
+      "decoder_lookups": 10080,
+      "delta_comparisons": 22344,
+      "delta_subtractions": 10500,
+      "delta_base_lookups": 5880,
+      "delta_edit_reads": 0
+    },
+    "marked": {
+      "records": 10080,
+      "slots": 58464,
+      "construction_additions": 0,
+      "encoder_tag_checks": 38304,
+      "decoder_membership_checks": 0,
+      "decoder_residues": 0,
+      "decoder_tag_reads": 38304,
+      "decoder_lookups": 0,
+      "delta_comparisons": 22344,
+      "delta_subtractions": 10500,
+      "delta_base_lookups": 5880,
+      "delta_edit_reads": 0
+    },
+    "cached_quality": {
+      "records": 10080,
+      "slots": 30240,
+      "construction_additions": 28224,
+      "encoder_tag_checks": 0,
+      "decoder_membership_checks": 0,
+      "decoder_residues": 0,
+      "decoder_tag_reads": 0,
+      "decoder_lookups": 20160,
+      "delta_comparisons": 22344,
+      "delta_subtractions": 10500,
+      "delta_base_lookups": 5880,
+      "delta_edit_reads": 0
+    },
+    "natural_edit": {
+      "records": 5880,
+      "slots": 38640,
+      "construction_additions": 10500,
+      "encoder_tag_checks": 0,
+      "decoder_membership_checks": 22344,
+      "decoder_residues": 22344,
+      "decoder_tag_reads": 0,
+      "decoder_lookups": 5880,
+      "delta_comparisons": 0,
+      "delta_subtractions": 0,
+      "delta_base_lookups": 0,
+      "delta_edit_reads": 10500
+    },
+    "parallel": {
+      "records": 7056,
+      "slots": 21168,
+      "construction_additions": 18144,
+      "encoder_tag_checks": 0,
+      "decoder_membership_checks": 25200,
+      "decoder_residues": 25200,
+      "decoder_tag_reads": 0,
+      "decoder_lookups": 7056,
+      "delta_comparisons": 14700,
+      "delta_subtractions": 4368,
+      "delta_base_lookups": 4116,
+      "delta_edit_reads": 0
+    },
+    "direct_offsets": {
+      "records": 10080,
+      "slots": 58464,
+      "construction_additions": 28224,
+      "encoder_tag_checks": 0,
+      "decoder_membership_checks": 38304,
+      "decoder_residues": 38304,
+      "decoder_tag_reads": 0,
+      "decoder_lookups": 0,
+      "delta_comparisons": 22344,
+      "delta_subtractions": 10500,
+      "delta_base_lookups": 5880,
+      "delta_edit_reads": 0
+    }
+  },
+  "root_roundtrip_arithmetic": {
+    "absolute": 20160,
+    "home": 20160,
+    "permanent": 0
+  },
+  "natural_base_entries": 21,
+  "natural_base_voice_slots": 91,
+  "cache_entries": 120,
+  "cache_ocean_voice_slots": 190,
+  "cache_build_membership_checks": 456,
+  "nonempty_pitch_class_subsets": 4095,
+  "orbit_cases": 4921,
+  "landscape_examples": {
+    "pentatonic": [
+      0,
+      4,
+      9
+    ],
+    "diatonic": [
+      0,
+      4,
+      7
+    ],
+    "whole": [
+      0,
+      4,
+      8
+    ],
+    "chromatic": [
+      0,
+      2,
+      4
+    ],
+    "31edo": [
+      0,
+      2,
+      4
+    ]
+  }
+}
