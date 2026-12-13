@@ -146,3 +146,6 @@ import MusicalCoordinates.RepresentativeWorkloads
 
 -- v0.66: curriculum dependency closure and reusable knowledge
 import MusicalCoordinates.CurriculumEfficiency
+
+-- v0.69: incremental migration and discounted break-even economics
+import MusicalCoordinates.MigrationEconomics

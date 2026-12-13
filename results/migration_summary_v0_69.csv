@@ -1,0 +1,5 @@
+pattern,cases,adopt,stay,tie,first_crossing_then_negative,positive_initial_crossing_then_negative,first_diff_sustained
+all,1296,347,930,19,261,21,300
+steady,432,150,271,11,63,0,63
+ramp,432,131,301,0,78,0,117
+late_burden,432,66,358,8,120,21,120

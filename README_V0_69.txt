@@ -1,0 +1,2 @@
+Musical Coordinates v0.69 — migration economics
+Phase III starts with exact illustrative cost ledgers, discounted break-even conditions, and a first-payback reversal counterexample. No empirical estimates or adoption recommendation. See docs/MIGRATION_ECONOMICS_v0_69.md for scope, results and limitations. Follow GITHUB_DESKTOP_STEPS_v0_69.md to install. Prior root imports preserved; new module appended. Lean compilation pending CI.
