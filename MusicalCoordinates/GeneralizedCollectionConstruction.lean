@@ -1,5 +1,4 @@
 import Mathlib
-import MusicalCoordinates.ChordCompressionAudit
 
 /-! v0.55. Ordered registered point walks, unrestricted signed offsets,
 optional analytical context, and separate root/reference transformations.
@@ -41,16 +40,16 @@ theorem offset_roundtrip (r : Int) (vs : List Int) : realize r (offsets r vs) = 
   | nil => rfl
   | cons v vs ih =>
     change (r + (v - r)) :: realize r (offsets r vs) = v :: vs
-    rw [ih]
-    congr 1 <;> omega
+    have hv : r + (v - r) = v := by omega
+    rw [ih, hv]
 
 theorem realize_roundtrip (r : Int) (ds : List Int) : offsets r (realize r ds) = ds := by
   induction ds with
   | nil => rfl
   | cons d ds ih =>
     change (r + d - r) :: offsets r (realize r ds) = d :: ds
-    rw [ih]
-    congr 1 <;> omega
+    have hd : r + d - r = d := by omega
+    rw [ih, hd]
 
 theorem realize_transpose (r delta : Int) (ds : List Int) :
     realize (r + delta) ds = (realize r ds).map (fun v => v + delta) := by
@@ -59,8 +58,8 @@ theorem realize_transpose (r delta : Int) (ds : List Int) :
   | cons d ds ih =>
     change (r + delta + d) :: realize (r + delta) ds =
       (r + d + delta) :: (realize r ds).map (fun v => v + delta)
-    rw [ih]
-    congr 1 <;> ring
+    have hd : r + delta + d = r + d + delta := by omega
+    rw [ih, hd]
 
 def toStar (a p : Int) : Int := a + p
 def toPlanet (a v : Int) : Int := v - a
