@@ -1,0 +1,534 @@
+{
+  "encoding_records": 2016,
+  "probe_records": 448,
+  "formulas": {
+    "Ionian": [
+      2,
+      4,
+      5,
+      7,
+      9,
+      11
+    ],
+    "Dorian": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      10
+    ],
+    "Phrygian": [
+      1,
+      3,
+      5,
+      7,
+      8,
+      10
+    ],
+    "Lydian": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11
+    ],
+    "Mixolydian": [
+      2,
+      4,
+      5,
+      7,
+      9,
+      10
+    ],
+    "Aeolian": [
+      2,
+      3,
+      5,
+      7,
+      8,
+      10
+    ],
+    "Locrian": [
+      1,
+      3,
+      5,
+      6,
+      8,
+      10
+    ]
+  },
+  "patch_entries": 6,
+  "storage": {
+    "explicit_values": 42,
+    "bucket_values_and_deltas": 18,
+    "bucket_patch_position_slots": 6,
+    "bucket_numeric_payload_with_positions": 24,
+    "bucket_base_selector_entries_if_tabulated": 7,
+    "ring_values": 6,
+    "conventional_rotation_values": 6
+  },
+  "bucket": {
+    "prior_bits": 2.807354922057604,
+    "remaining_bits": 1.8221267860233525,
+    "information_bits": 0.9852281360342516,
+    "uncertainty_remaining_percent": 64.90546570035593
+  },
+  "adaptive": {
+    "optimal_total": 20,
+    "optimal_worst": 3,
+    "optimal_expected": 2.857142857142857,
+    "forced_first": {
+      "2": {
+        "total_queries": 21,
+        "worst": 4,
+        "tree": {
+          "degree": 2,
+          "branches": {
+            "1": {
+              "degree": 5,
+              "branches": {
+                "6": {
+                  "mode": "Locrian"
+                },
+                "7": {
+                  "mode": "Phrygian"
+                }
+              }
+            },
+            "2": {
+              "degree": 3,
+              "branches": {
+                "3": {
+                  "degree": 6,
+                  "branches": {
+                    "8": {
+                      "mode": "Aeolian"
+                    },
+                    "9": {
+                      "mode": "Dorian"
+                    }
+                  }
+                },
+                "4": {
+                  "degree": 4,
+                  "branches": {
+                    "5": {
+                      "degree": 7,
+                      "branches": {
+                        "10": {
+                          "mode": "Mixolydian"
+                        },
+                        "11": {
+                          "mode": "Ionian"
+                        }
+                      }
+                    },
+                    "6": {
+                      "mode": "Lydian"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "3": {
+        "total_queries": 20,
+        "worst": 3,
+        "tree": {
+          "degree": 3,
+          "branches": {
+            "3": {
+              "degree": 2,
+              "branches": {
+                "1": {
+                  "degree": 5,
+                  "branches": {
+                    "6": {
+                      "mode": "Locrian"
+                    },
+                    "7": {
+                      "mode": "Phrygian"
+                    }
+                  }
+                },
+                "2": {
+                  "degree": 6,
+                  "branches": {
+                    "8": {
+                      "mode": "Aeolian"
+                    },
+                    "9": {
+                      "mode": "Dorian"
+                    }
+                  }
+                }
+              }
+            },
+            "4": {
+              "degree": 4,
+              "branches": {
+                "5": {
+                  "degree": 7,
+                  "branches": {
+                    "10": {
+                      "mode": "Mixolydian"
+                    },
+                    "11": {
+                      "mode": "Ionian"
+                    }
+                  }
+                },
+                "6": {
+                  "mode": "Lydian"
+                }
+              }
+            }
+          }
+        }
+      },
+      "4": {
+        "total_queries": 23,
+        "worst": 4,
+        "tree": {
+          "degree": 4,
+          "branches": {
+            "5": {
+              "degree": 2,
+              "branches": {
+                "1": {
+                  "degree": 5,
+                  "branches": {
+                    "6": {
+                      "mode": "Locrian"
+                    },
+                    "7": {
+                      "mode": "Phrygian"
+                    }
+                  }
+                },
+                "2": {
+                  "degree": 3,
+                  "branches": {
+                    "3": {
+                      "degree": 6,
+                      "branches": {
+                        "8": {
+                          "mode": "Aeolian"
+                        },
+                        "9": {
+                          "mode": "Dorian"
+                        }
+                      }
+                    },
+                    "4": {
+                      "degree": 7,
+                      "branches": {
+                        "10": {
+                          "mode": "Mixolydian"
+                        },
+                        "11": {
+                          "mode": "Ionian"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "6": {
+              "mode": "Lydian"
+            }
+          }
+        }
+      },
+      "5": {
+        "total_queries": 23,
+        "worst": 4,
+        "tree": {
+          "degree": 5,
+          "branches": {
+            "6": {
+              "mode": "Locrian"
+            },
+            "7": {
+              "degree": 3,
+              "branches": {
+                "3": {
+                  "degree": 2,
+                  "branches": {
+                    "1": {
+                      "mode": "Phrygian"
+                    },
+                    "2": {
+                      "degree": 6,
+                      "branches": {
+                        "8": {
+                          "mode": "Aeolian"
+                        },
+                        "9": {
+                          "mode": "Dorian"
+                        }
+                      }
+                    }
+                  }
+                },
+                "4": {
+                  "degree": 4,
+                  "branches": {
+                    "5": {
+                      "degree": 7,
+                      "branches": {
+                        "10": {
+                          "mode": "Mixolydian"
+                        },
+                        "11": {
+                          "mode": "Ionian"
+                        }
+                      }
+                    },
+                    "6": {
+                      "mode": "Lydian"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "6": {
+        "total_queries": 20,
+        "worst": 3,
+        "tree": {
+          "degree": 6,
+          "branches": {
+            "8": {
+              "degree": 2,
+              "branches": {
+                "1": {
+                  "degree": 5,
+                  "branches": {
+                    "6": {
+                      "mode": "Locrian"
+                    },
+                    "7": {
+                      "mode": "Phrygian"
+                    }
+                  }
+                },
+                "2": {
+                  "mode": "Aeolian"
+                }
+              }
+            },
+            "9": {
+              "degree": 7,
+              "branches": {
+                "10": {
+                  "degree": 3,
+                  "branches": {
+                    "3": {
+                      "mode": "Dorian"
+                    },
+                    "4": {
+                      "mode": "Mixolydian"
+                    }
+                  }
+                },
+                "11": {
+                  "degree": 4,
+                  "branches": {
+                    "5": {
+                      "mode": "Ionian"
+                    },
+                    "6": {
+                      "mode": "Lydian"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "7": {
+        "total_queries": 21,
+        "worst": 4,
+        "tree": {
+          "degree": 7,
+          "branches": {
+            "10": {
+              "degree": 2,
+              "branches": {
+                "1": {
+                  "degree": 5,
+                  "branches": {
+                    "6": {
+                      "mode": "Locrian"
+                    },
+                    "7": {
+                      "mode": "Phrygian"
+                    }
+                  }
+                },
+                "2": {
+                  "degree": 3,
+                  "branches": {
+                    "3": {
+                      "degree": 6,
+                      "branches": {
+                        "8": {
+                          "mode": "Aeolian"
+                        },
+                        "9": {
+                          "mode": "Dorian"
+                        }
+                      }
+                    },
+                    "4": {
+                      "mode": "Mixolydian"
+                    }
+                  }
+                }
+              }
+            },
+            "11": {
+              "degree": 4,
+              "branches": {
+                "5": {
+                  "mode": "Ionian"
+                },
+                "6": {
+                  "mode": "Lydian"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "optimal_tree": {
+      "degree": 3,
+      "branches": {
+        "3": {
+          "degree": 2,
+          "branches": {
+            "1": {
+              "degree": 5,
+              "branches": {
+                "6": {
+                  "mode": "Locrian"
+                },
+                "7": {
+                  "mode": "Phrygian"
+                }
+              }
+            },
+            "2": {
+              "degree": 6,
+              "branches": {
+                "8": {
+                  "mode": "Aeolian"
+                },
+                "9": {
+                  "mode": "Dorian"
+                }
+              }
+            }
+          }
+        },
+        "4": {
+          "degree": 4,
+          "branches": {
+            "5": {
+              "degree": 7,
+              "branches": {
+                "10": {
+                  "mode": "Mixolydian"
+                },
+                "11": {
+                  "mode": "Ionian"
+                }
+              }
+            },
+            "6": {
+              "mode": "Lydian"
+            }
+          }
+        }
+      }
+    }
+  },
+  "minimum_fixed_cues": 6,
+  "omission_witnesses": {
+    "2": [
+      "Phrygian",
+      "Aeolian"
+    ],
+    "3": [
+      "Dorian",
+      "Mixolydian"
+    ],
+    "4": [
+      "Ionian",
+      "Lydian"
+    ],
+    "5": [
+      "Phrygian",
+      "Locrian"
+    ],
+    "6": [
+      "Dorian",
+      "Aeolian"
+    ],
+    "7": [
+      "Ionian",
+      "Mixolydian"
+    ]
+  },
+  "third_sixth_seventh": {
+    "compatible": {
+      "Ionian": [
+        "Ionian",
+        "Lydian"
+      ],
+      "Dorian": [
+        "Dorian"
+      ],
+      "Phrygian": [
+        "Phrygian",
+        "Aeolian",
+        "Locrian"
+      ],
+      "Lydian": [
+        "Ionian",
+        "Lydian"
+      ],
+      "Mixolydian": [
+        "Mixolydian"
+      ],
+      "Aeolian": [
+        "Phrygian",
+        "Aeolian",
+        "Locrian"
+      ],
+      "Locrian": [
+        "Phrygian",
+        "Aeolian",
+        "Locrian"
+      ]
+    }
+  },
+  "identity": {
+    "distinct_home_pairs": 42,
+    "tonic_labels_changed": 294,
+    "collection_labels_changed": 0,
+    "ionian_aeolian_tonic_labels_changed": 14,
+    "ionian_aeolian_collection_labels_changed": 0
+  },
+  "scope": "exact diatonic intervals, uniform modal prior, equal cue costs; no measured cognition; table entries are not bits or learning time"
+}

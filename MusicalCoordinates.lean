@@ -110,3 +110,6 @@ import MusicalCoordinates.CompressionPortability
 
 -- v0.52: relative musical representations, matched observations and relabeling
 import MusicalCoordinates.RelativeRepresentationAudit
+
+-- v0.53: exact modal information and knowledge reuse
+import MusicalCoordinates.ModalKnowledgeReuse
