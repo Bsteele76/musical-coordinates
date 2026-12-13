@@ -15,7 +15,7 @@ def netFlow (p z ad sd ar sr gain upkeep : ℝ) : ℝ :=
 
 def tiedFlow (p a s gain upkeep : ℝ) : ℝ := gain-upkeep-penalty p a s
 
-def hurdle (migration annuity : ℝ) : ℝ := migration / annuity
+noncomputable def hurdle (migration annuity : ℝ) : ℝ := migration / annuity
 
 theorem access_full (p : ℝ) : access p 1 = 1 := by
   unfold access
@@ -67,7 +67,8 @@ theorem independent_channel_reconciliation (p z ad sd ar sr g u : ℝ) :
 theorem share_monotone (p r a s g u : ℝ) (hpr : p ≤ r) (h : 0 ≤ a+s) :
     tiedFlow p a s g u ≤ tiedFlow r a s g u := by
   simp only [tied_share_reconciliation]
-  exact add_le_add_left (mul_le_mul_of_nonneg_right hpr h) (g-u-a)
+  have hm : p*(a+s) ≤ r*(a+s) := mul_le_mul_of_nonneg_right hpr h
+  linarith only [hm]
 
 theorem zero_share_viable (a s g u k : ℝ) :
     k ≤ tiedFlow 0 a s g u ↔ k+u+a ≤ g := by
@@ -91,7 +92,7 @@ theorem threshold_equivalence (p a s g u k : ℝ) (h : 0 < a+s) :
     have hh : k+u+a-g ≤ p*(a+s) := (div_le_iff₀ h).1 hp
     calc
       k = (g-u-a)+(k+u+a-g) := by ring
-      _ ≤ (g-u-a)+p*(a+s) := add_le_add_left hh (g-u-a)
+      _ ≤ (g-u-a)+p*(a+s) := by linarith only [hh]
 
 theorem free_full_bridge (p z g u : ℝ) :
     netFlow p z 0 0 0 0 g u = g-u := by
