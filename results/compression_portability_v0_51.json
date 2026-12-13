@@ -1,0 +1,112 @@
+{
+  "tasks": 1296,
+  "policies": 8,
+  "records": 10368,
+  "counts": {
+    "000": {
+      "add": 3888,
+      "encode": 4536,
+      "decode": 3888,
+      "enter": 3888,
+      "exit": 3888,
+      "ordinal_credit": 0,
+      "frame_credit": 0,
+      "independent_credit": 0,
+      "total": 20088
+    },
+    "001": {
+      "add": 2592,
+      "encode": 4536,
+      "decode": 3888,
+      "enter": 3888,
+      "exit": 3888,
+      "ordinal_credit": 0,
+      "frame_credit": 0,
+      "independent_credit": 1296,
+      "total": 18792
+    },
+    "010": {
+      "add": 3888,
+      "encode": 4536,
+      "decode": 3888,
+      "enter": 1296,
+      "exit": 1296,
+      "ordinal_credit": 0,
+      "frame_credit": 5184,
+      "independent_credit": 0,
+      "total": 14904
+    },
+    "011": {
+      "add": 2592,
+      "encode": 4536,
+      "decode": 3888,
+      "enter": 1296,
+      "exit": 1296,
+      "ordinal_credit": 0,
+      "frame_credit": 5184,
+      "independent_credit": 1296,
+      "total": 13608
+    },
+    "100": {
+      "add": 3888,
+      "encode": 648,
+      "decode": 0,
+      "enter": 3888,
+      "exit": 3888,
+      "ordinal_credit": 7776,
+      "frame_credit": 0,
+      "independent_credit": 0,
+      "total": 12312
+    },
+    "101": {
+      "add": 2592,
+      "encode": 648,
+      "decode": 0,
+      "enter": 3888,
+      "exit": 3888,
+      "ordinal_credit": 7776,
+      "frame_credit": 0,
+      "independent_credit": 1296,
+      "total": 11016
+    },
+    "110": {
+      "add": 3888,
+      "encode": 648,
+      "decode": 0,
+      "enter": 1296,
+      "exit": 1296,
+      "ordinal_credit": 7776,
+      "frame_credit": 5184,
+      "independent_credit": 0,
+      "total": 7128
+    },
+    "111": {
+      "add": 2592,
+      "encode": 648,
+      "decode": 0,
+      "enter": 1296,
+      "exit": 1296,
+      "ordinal_credit": 7776,
+      "frame_credit": 5184,
+      "independent_credit": 1296,
+      "total": 5832
+    }
+  },
+  "corrected_vs_raw": {
+    "win": 1296
+  },
+  "matched_shared": {
+    "win": 1296
+  },
+  "asymmetric_on_workload": {
+    "win": 1296
+  },
+  "compiler_traversal": {
+    "separate_node_visits": 34344,
+    "fused_node_visits": 14904
+  },
+  "asymmetric_witness": {
+    "old_shared": 0,
+    "new_no_shared": 1
+  }
+}

@@ -104,3 +104,6 @@ import MusicalCoordinates.AdversarialAudit
 
 -- v0.50: compression inventory and residual-overhead ledger
 import MusicalCoordinates.CompressionReconciliation
+
+-- v0.51: executable conditional remedies and shared optimization
+import MusicalCoordinates.CompressionPortability
