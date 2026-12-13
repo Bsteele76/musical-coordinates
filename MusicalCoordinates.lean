@@ -155,3 +155,6 @@ import MusicalCoordinates.NetworkCompatibility
 
 -- v0.71: prior knowledge transfer and cohort adoption economics
 import MusicalCoordinates.CohortEconomics
+
+-- v0.72: exact conversion, ambiguity and verification economics
+import MusicalCoordinates.TranslationInteroperability
