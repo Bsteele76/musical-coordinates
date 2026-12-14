@@ -1,7 +1,15 @@
 # Musical Coordinates
 
+<!-- MC-RESEARCH-V089-START -->
+## Latest research supplement — v0.89: Experimental learning laboratory
+
+**[Open the local-only learning laboratory](https://bsteele76.github.io/musical-coordinates/research/v089/)** · [Design and export specification](docs/LEARNING_LAB_v0_89.md)
+
+Four candidate instructional conditions, identical neutral assessment forms from v0.83, and exploratory nonmusical transfer exercises. Adult demonstration only; no recruitment, telemetry, efficacy claims or new Lean theorems. Baseline expanded v0.88 `6ce56ac` (author-reported); check Actions for v0.89.
+<!-- MC-RESEARCH-V089-END -->
+
 <!-- MC-RESEARCH-V088-START -->
-## Latest research supplement — v0.88: Music as a foundational educational discipline
+## Research supplement — v0.88: Music as a foundational educational discipline
 
 **[Read v0.88 →](https://bsteele76.github.io/musical-coordinates/research/v088/)** · [Markdown](docs/INTERDISCIPLINARY_OVERLAP_v0_88.md) · [Lean](MusicalCoordinates/InterdisciplinaryOverlap.lean) · [Python](benchmark/interdisciplinary_overlap_v0_88.py) · [Exact results](results/interdisciplinary_overlap_v0_88.json)
 
