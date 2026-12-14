@@ -1,0 +1,209 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Universal pitch geography | v0.84</title><link rel="stylesheet" href="../research.css"></head><body><header><nav><strong>Musical Coordinates</strong><a href="../">Research hub</a><a href="../../index.html">Interactive site</a><a href="../paper/">Earlier paper</a></nav></header><main><article><h1
+id="musical-coordinates-v0.84-universal-generative-pitch-geography">Musical
+Coordinates v0.84 — Universal generative pitch geography</h1>
+<p>Robert Steele (Bob Steele) · December 14, 2026 · Preliminary
+research, not peer reviewed. Baseline v0.83 (bcfbecc); new formal module
+pending CI.</p>
+<h2 id="abstract">Abstract</h2>
+<p>The project asks how to organize pitch knowledge across activities
+rather than merely optimize individual notational operations. Its two
+corrections are permanent point identity with signed distances, and
+independent absolute/relative reference frames. Together these support a
+dual registered lattice, selective projections and instrument mappings.
+We consolidate the earlier mathematical, computational, economic and
+cognitive findings, and add a finite comparison of alternative interval
+axes. The semitone and fourth/fifth pair is uniquely independently
+full-cycle among distinct undirected constant interval axes in 12-TET.
+It is not a universal shortest-path or human learning optimum. The
+proposed geography is a mathematical representation of pitch relations,
+not an arbitrary mnemonic. We do not assert completeness for rhythm,
+timbre, spelling, interpretation or all musical systems.</p>
+<h2 id="i.-correct-ordinalization">I. Correct ordinalization</h2>
+<p>A point is a persistent address; a distance is a signed displacement.
+Inclusive ordinal labels are valid descriptions from a selected origin,
+but must not substitute for invariant identities or additive distances.
+Changing modal home changes measurements, not landmarks. Earlier
+v0.39–41 and v0.45–49 isolate the costs of literal inclusive arithmetic,
+relabeling, and optimized alternatives. v0.77–78 establish the
+non-injective projections and conditional need for equivalent
+distinctions. An ordinal plus its home can recover a permanent identity;
+the impossibility concerns the ordinal alone. Conventional musicians may
+retain exactly this information internally.</p>
+<h2 id="ii.-separate-stars-and-planet">II. Separate stars and
+planet</h2>
+<p>Use two congruent presentations of registered integer pitch. Define
+L(x,y)=x+5y for integer x,y, horizontal +1 semitone and downward
+vertical +5. The star plane is a fixed absolute reference; the planet
+plane contains twelve permanent relative pitch-class identities. Its
+foreground contains seven continents D={0,2,4,5,7,9,11} and five oceans
+O={1,3,6,8,10}. All twelve locations remain available for chromatic
+relationships and chord construction. Stable names, colors, shapes and
+identifiers are pedagogical choices, not the theorem. The star
+realization of registered local pitch r is s=A+r. A is the registered
+alignment; its residue a=A mod 12 chooses one of twelve collections. The
+public clock starts at A=1 (pitch A), C=4; this user-facing index is not
+the internal C-zero residue. Given alignment, local distances need no
+stars: (A+q)-(A+p)=q-p. Absolute-only operations require no planet.
+Cross-plane readout requires alignment; changing alignment or reading an
+externally required absolute output is legitimate work, not avoidable
+overhead.</p>
+<p>The two planes are semantic reference frames, not two independent
+acoustic dimensions. ‘Triangulation’ describes conversion between them
+rather than literal trigonometry. Modal home h is independent of
+alignment; it selects a reference for tonic-relative measurements, not
+an alternative spelling of all twelve points. Chord roots can be
+independent local construction origins. Octave registration is the third
+independent control: e.g. A=a+12k under a C-zero origin convention, with
+local registered addresses carrying their own octave information when
+needed. Register cannot be recovered from a pitch class alone.</p>
+<h2 id="iii.-construct-the-geography">III. Construct the geography</h2>
+<p>Translation by (u,v) gives L(x+u,y+v)=L(x,y)+u+5v. The alignment
+residue is (u+5v) mod 12; both individual axes visit all twelve classes,
+and each residue has twelve translation representatives in the 144-cell
+tile. Registered horizontal +12 adds an octave; vertical +12 adds five
+octaves. The registered map has redundancy L(x+5k,y-k)=L(x,y); the 2D
+lattice is a presentation of an integer pitch line, not two independent
+pitch dimensions. The pitch-class tile has 144 positions but twelve
+pitch identities, repeated to expose useful relationships. A torus is
+the periodic two-axis quotient; spherical equatorial and polar belts are
+intuitive views, not a global topological equivalence. See v0.77–80 for
+the existing algebra and selective task contracts.</p>
+<h3 id="axis-selection-an-explicit-design-theorem">Axis selection: an
+explicit design theorem</h3>
+<p>An interval s visits 12/gcd(12,s) distinct classes before returning.
+Among the six distinct undirected nonzero interval representatives 1..6,
+only 1 and 5 are coprime to 12. Thus, if two distinct constant interval
+directions must each independently traverse all twelve pitch classes,
+the pair {1,5} is unique up to reversal and ordering. This is a
+conditional optimal-design result, not proof that two independent full
+cycles are required by all learners. Fourth/fifth ratios approximate 4:3
+and 3:2 in 12-TET; common string tunings and harmonic applications
+motivate prioritizing this axis independently of the cycle property.
+Adding thirds can expose harmonic shapes without adding new pitch-class
+identities.</p>
+<p>The new benchmark enumerates all 15 pairs of undirected interval
+classes, with 11 connected graphs. Each allowed edge is one move, both
+directions allowed; distances are shortest path lengths on pitch
+classes, averaged over 12 destinations including zero. The chromatic
+cycle alone sums 36 (mean 3); {1,5} sums 20 (mean 1.667, diameter 3).
+{2,3} sums 18 (mean 1.5, diameter 2), but neither axis independently
+covers all twelve. {1,4} sums 19. A three-direction Tonnetz-style graph
+{3,4,5} sums 16 (diameter 2), but does not expose a chromatic edge. This
+is not a fair claim of superiority at equal numbers of directions; it is
+a tradeoff. Across 729 hypothetical weight profiles (each undirected
+class independently weighted 1,2,4; applied to both signed destinations
+except tritone), {1,5} is a co-winner in 113, unique winner in 53.
+Profiles are not a probability distribution. A criterion requiring both
+full cycles selects {1,5} regardless of weights. Neither geometry graph
+nor weighting models cognitive latency, perceived visual complexity, or
+task-switching. Exact results are in
+<code>results/universal_geometry_v0_84.json</code>.</p>
+<h2 id="iv.-derive-views-not-independent-foundations">IV. Derive views,
+not independent foundations</h2>
+<p>A fixed row with octave suppressed gives the chromatic circle; a
+fixed column gives fourths, reversed gives fifths modulo 12. The reverse
+registered fourth is not an ascending registered fifth: the octave must
+be restored to express the latter. A registered row gives the full
+integer pitch line. Selecting a foreground preserves all twelve
+addresses and permits permanent five-point coordinates. The complement O
+equals D5+6 mod 12 with D5={0,2,4,7,9}. A change of pentatonic home is
+not a renumbering of those fixed points. If no collection foreground is
+wanted, the twelve-point plane remains usable. A Tonnetz generated by
+major thirds and fifths has registered pitch 4u+7v, expressible by
+rectangular coordinates (4u+2v,v). This preserves registered pitch, not
+Euclidean distances, adjacency counts or bijectivity of the finite
+tiles; its third/fifth triangles remain useful harmonic views. The
+Tonnetz comparison uses a modern 12-TET interval graph, not a claim
+about historical just intonation. See <a
+href="https://doi.org/10.1080/17459737.2024.2362132">Generalizations of
+Euler’s Tonnetz on triangulated surfaces</a>.</p>
+<p>Physical instruments map into this geography. For a string with open
+pitch b at row y and fret f, choose x=f+b-A-5y, so
+A+L(x,y)=b+f. Standard guitar’s tuning discontinuity is a physical
+mapping adjustment; violin fifths, bass fourths and keyboard pitches
+likewise map without changing abstract identities. The finite tests
+check 438 registered positions across standard guitar, violin, bass and
+88-key piano. They are pitch mappings, not fingering recommendations or
+continuous-pitch models. Ear training, fixed relative solfège, melody,
+harmony and voice leading use the common addresses; auditory recognition
+and instrumental skill require practice and are not furnished by algebra
+alone. Selective views are mathematical projections or transformations,
+not necessarily zero-cost mental actions.</p>
+<h2 id="v.-global-rather-than-local-efficiency">V. Global rather than
+local efficiency</h2>
+<p>The first research phase investigates conventional compensatory
+interfaces: Roman numerals, Nashville numbers, scale degrees,
+major/minor buckets, movable-do, chord symbols, staff and instrument
+patterns. They have valuable independent functions as well as corrective
+roles. Grant all portable optimizations. The second phase investigates
+whether separately optimized interfaces still impose additional boundary
+translations. v0.57–60 already compare codec factoring, retained cores
+and required output: a conventional retained-local core can tie. An
+interface change is not necessarily an executed conversion. A uniform
+latent representation can avoid gratuitous translations even when
+speaking traditional labels; external output requirements still cost
+work. Under the restricted conditions of v0.78, the stable geography
+requires equivalent semantic distinctions; this is not a prohibition on
+conventional labels or alternative algorithms.</p>
+<p>For complete workflows, count learning/setup, task work, transition
+work, storage, retrieval and maintenance separately. The v0.80 audit
+retained 29,673 correct answers with 30.37% fewer exposed field
+occurrences. v0.81 retained-on-demand saved 49.73% field acquisitions
+versus isolated tasks; optimal static retention can tie across
+architectures. v0.82 compared five strategies across 1,088,640 exact
+outputs and 90,720 overlapping sensitivity scenarios. In the 336-session
+static interleaved 64-slot example, component reuse cut arithmetic
+54,288 to 33,792 (37.75%), but equal-weight total work rose 126,864 to
+151,728 versus retained reconstruction; arithmetic-heavy work fell
+529,056 to 399,360. Acquisition benefits are shared by all retained
+strategies. Break-even requires savings greater than added
+retrieval/maintenance and setup. These counts cannot be combined into a
+human learning percentage. This release adds geometry experiments, not a
+new measured cross-task cost experiment; earlier v0.60 and v0.81–82
+remain the evidence for that question.</p>
+<h2 id="vi.-knowledge-organization-and-cognition">VI. Knowledge
+organization and cognition</h2>
+<p>The proposed Musical Mansion is the abstract pitch geography itself:
+relationships between locations encode pitch relations rather than
+merely cue unrelated memorized facts. ‘House’ is explanatory language,
+not a claim of physical space. A learner may pan, zoom, suppress
+register or hide stars while retaining a common relational model. Larkin
+and Simon (1987), <a
+href="https://doi.org/10.1111/j.1551-6708.1987.tb00863.x">doi:10.1111/j.1551-6708.1987.tb00863.x</a>,
+distinguish informational equivalence from the effectiveness of
+representation-specific operators. This motivates the hypothesis that
+equivalent cached answers and accessible geometry can differ in learning
+and retrieval costs. It does not test Musical Coordinates. v0.83 reviews
+18 selected sources and supplies 184 candidate assessment prompts; no
+participants have been studied. Spatial visualization need not be vivid
+imagery; auditory, tactile and relational routes may work. Encourage
+both memorization and generation. Compare conventional instruction,
+conventional labels over integrated geometry, nonspatial coordinate
+semantics, and full geometry; the proposed protocol needs piloting and
+ethical review. Add future direct comparison of alternative axis
+geometries and instrument transfer. No result here establishes human
+cognitive optimality.</p>
+<h2 id="vii.-conclusion-and-falsification">VII. Conclusion and
+falsification</h2>
+<p>The architecture supports one retained pitch geography and multiple
+derived views. The full-cycle axis theorem gives a clear reason for the
+rectangular foundational choice; shortest-path tradeoffs expose its
+limits. Test whether switching and learning savings survive optimized
+conventional cores, alternative geometry and realistic output contracts;
+if a conventional core achieves parity, record convergence. If
+alternative axes improve learning or transfer, revise the foundational
+choice. Historical network effects, interoperability and staged adoption
+remain separate issues analyzed in v0.76. The next phase should
+independently audit the formal and empirical assumptions, then build and
+pilot matched learning tasks. Keep all previous sources and results as
+archived evidence.</p>
+<h2 id="reproduction-and-lineage">Reproduction and lineage</h2>
+<p>Run <code>python benchmark/universal_geometry_v0_84.py</code>,
+<code>python -m unittest discover -s tests -p 'test_universal_geometry_v0_84.py'</code>,
+and <code>lake build</code> (pinned toolchain). See
+<code>MusicalCoordinates/UniversalPitchGeography.lean</code>, the v0.76
+consolidated thesis and quantitative evidence, v0.77–82
+geometry/efficiency reports, and v0.83 cognitive
+evidence/register/protocol. GitHub verification for new Lean
+declarations remains pending until the update is pushed.</p>
+<h2>All fifteen two-axis candidates</h2><table><thead><tr><th>Axes</th><th>Cycle lengths</th><th>Reachable</th><th>Mean steps</th><th>Diameter</th></tr></thead><tbody><tr><td>[1, 2]</td><td>[12, 6]</td><td>12</td><td>1.750</td><td>3</td></tr><tr><td>[1, 3]</td><td>[12, 4]</td><td>12</td><td>1.667</td><td>3</td></tr><tr><td>[1, 4]</td><td>[12, 3]</td><td>12</td><td>1.583</td><td>3</td></tr><tr><td>[1, 5]</td><td>[12, 12]</td><td>12</td><td>1.667</td><td>3</td></tr><tr><td>[1, 6]</td><td>[12, 2]</td><td>12</td><td>1.917</td><td>3</td></tr><tr><td>[2, 3]</td><td>[6, 4]</td><td>12</td><td>1.500</td><td>2</td></tr><tr><td>[2, 4]</td><td>[6, 3]</td><td>6</td><td>—</td><td>—</td></tr><tr><td>[2, 5]</td><td>[6, 12]</td><td>12</td><td>1.750</td><td>3</td></tr><tr><td>[2, 6]</td><td>[6, 2]</td><td>6</td><td>—</td><td>—</td></tr><tr><td>[3, 4]</td><td>[4, 3]</td><td>12</td><td>1.667</td><td>3</td></tr><tr><td>[3, 5]</td><td>[4, 12]</td><td>12</td><td>1.667</td><td>3</td></tr><tr><td>[3, 6]</td><td>[4, 2]</td><td>4</td><td>—</td><td>—</td></tr><tr><td>[4, 5]</td><td>[3, 12]</td><td>12</td><td>1.583</td><td>3</td></tr><tr><td>[4, 6]</td><td>[3, 2]</td><td>6</td><td>—</td><td>—</td></tr><tr><td>[5, 6]</td><td>[12, 2]</td><td>12</td><td>1.917</td><td>3</td></tr></tbody></table><p><a href="https://github.com/Bsteele76/musical-coordinates/blob/main/results/universal_geometry_v0_84.json">Exact results</a> · <a href="https://github.com/Bsteele76/musical-coordinates/blob/main/MusicalCoordinates/UniversalPitchGeography.lean">Lean source</a> · <a href="https://github.com/Bsteele76/musical-coordinates/blob/main/docs/COGNITIVE_EXPERIMENT_PROTOCOL_v0_83.md">Experimental protocol</a></p></article></main><footer>v0.84 · Preliminary research · <a href="https://github.com/Bsteele76/musical-coordinates/actions">Verification</a></footer></body></html>

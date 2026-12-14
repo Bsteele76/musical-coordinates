@@ -181,3 +181,6 @@ import MusicalCoordinates.SharedTaskInformation
 
 -- v0.82: matched workflow strategies and conditional cost thresholds
 import MusicalCoordinates.WorkflowStrategyCosts
+
+-- v0.84: dual lattice and full-cycle axes
+import MusicalCoordinates.UniversalPitchGeography

@@ -1,0 +1,539 @@
+{
+  "pairs": [
+    {
+      "axes": [
+        1,
+        2
+      ],
+      "cycles": [
+        12,
+        6
+      ],
+      "reachable": 12,
+      "distances": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "distance_sum": 21,
+      "diameter": 3,
+      "direct_chromatic": true,
+      "direct_fourth": false
+    },
+    {
+      "axes": [
+        1,
+        3
+      ],
+      "cycles": [
+        12,
+        4
+      ],
+      "reachable": 12,
+      "distances": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        1,
+        2,
+        1
+      ],
+      "distance_sum": 20,
+      "diameter": 3,
+      "direct_chromatic": true,
+      "direct_fourth": false
+    },
+    {
+      "axes": [
+        1,
+        4
+      ],
+      "cycles": [
+        12,
+        3
+      ],
+      "reachable": 12,
+      "distances": [
+        0,
+        1,
+        2,
+        2,
+        1,
+        2,
+        3,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "distance_sum": 19,
+      "diameter": 3,
+      "direct_chromatic": true,
+      "direct_fourth": false
+    },
+    {
+      "axes": [
+        1,
+        5
+      ],
+      "cycles": [
+        12,
+        12
+      ],
+      "reachable": 12,
+      "distances": [
+        0,
+        1,
+        2,
+        3,
+        2,
+        1,
+        2,
+        1,
+        2,
+        3,
+        2,
+        1
+      ],
+      "distance_sum": 20,
+      "diameter": 3,
+      "direct_chromatic": true,
+      "direct_fourth": true
+    },
+    {
+      "axes": [
+        1,
+        6
+      ],
+      "cycles": [
+        12,
+        2
+      ],
+      "reachable": 12,
+      "distances": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        2,
+        1,
+        2,
+        3,
+        3,
+        2,
+        1
+      ],
+      "distance_sum": 23,
+      "diameter": 3,
+      "direct_chromatic": true,
+      "direct_fourth": false
+    },
+    {
+      "axes": [
+        2,
+        3
+      ],
+      "cycles": [
+        6,
+        4
+      ],
+      "reachable": 12,
+      "distances": [
+        0,
+        2,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "distance_sum": 18,
+      "diameter": 2,
+      "direct_chromatic": false,
+      "direct_fourth": false
+    },
+    {
+      "axes": [
+        2,
+        4
+      ],
+      "cycles": [
+        6,
+        3
+      ],
+      "reachable": 6,
+      "distances": [
+        0,
+        null,
+        1,
+        null,
+        1,
+        null,
+        2,
+        null,
+        1,
+        null,
+        1,
+        null
+      ],
+      "distance_sum": null,
+      "diameter": null,
+      "direct_chromatic": false,
+      "direct_fourth": false
+    },
+    {
+      "axes": [
+        2,
+        5
+      ],
+      "cycles": [
+        6,
+        12
+      ],
+      "reachable": 12,
+      "distances": [
+        0,
+        3,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        2,
+        1,
+        3
+      ],
+      "distance_sum": 21,
+      "diameter": 3,
+      "direct_chromatic": false,
+      "direct_fourth": true
+    },
+    {
+      "axes": [
+        2,
+        6
+      ],
+      "cycles": [
+        6,
+        2
+      ],
+      "reachable": 6,
+      "distances": [
+        0,
+        null,
+        1,
+        null,
+        2,
+        null,
+        1,
+        null,
+        2,
+        null,
+        1,
+        null
+      ],
+      "distance_sum": null,
+      "diameter": null,
+      "direct_chromatic": false,
+      "direct_fourth": false
+    },
+    {
+      "axes": [
+        3,
+        4
+      ],
+      "cycles": [
+        4,
+        3
+      ],
+      "reachable": 12,
+      "distances": [
+        0,
+        2,
+        3,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        3,
+        2
+      ],
+      "distance_sum": 20,
+      "diameter": 3,
+      "direct_chromatic": false,
+      "direct_fourth": false
+    },
+    {
+      "axes": [
+        3,
+        5
+      ],
+      "cycles": [
+        4,
+        12
+      ],
+      "reachable": 12,
+      "distances": [
+        0,
+        3,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        3
+      ],
+      "distance_sum": 20,
+      "diameter": 3,
+      "direct_chromatic": false,
+      "direct_fourth": true
+    },
+    {
+      "axes": [
+        3,
+        6
+      ],
+      "cycles": [
+        4,
+        2
+      ],
+      "reachable": 4,
+      "distances": [
+        0,
+        null,
+        null,
+        1,
+        null,
+        null,
+        1,
+        null,
+        null,
+        1,
+        null,
+        null
+      ],
+      "distance_sum": null,
+      "diameter": null,
+      "direct_chromatic": false,
+      "direct_fourth": false
+    },
+    {
+      "axes": [
+        4,
+        5
+      ],
+      "cycles": [
+        3,
+        12
+      ],
+      "reachable": 12,
+      "distances": [
+        0,
+        2,
+        2,
+        2,
+        1,
+        1,
+        3,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "distance_sum": 19,
+      "diameter": 3,
+      "direct_chromatic": false,
+      "direct_fourth": true
+    },
+    {
+      "axes": [
+        4,
+        6
+      ],
+      "cycles": [
+        3,
+        2
+      ],
+      "reachable": 6,
+      "distances": [
+        0,
+        null,
+        2,
+        null,
+        1,
+        null,
+        1,
+        null,
+        1,
+        null,
+        2,
+        null
+      ],
+      "distance_sum": null,
+      "diameter": null,
+      "direct_chromatic": false,
+      "direct_fourth": false
+    },
+    {
+      "axes": [
+        5,
+        6
+      ],
+      "cycles": [
+        12,
+        2
+      ],
+      "reachable": 12,
+      "distances": [
+        0,
+        2,
+        2,
+        3,
+        3,
+        1,
+        1,
+        1,
+        3,
+        3,
+        2,
+        2
+      ],
+      "distance_sum": 23,
+      "diameter": 3,
+      "direct_chromatic": false,
+      "direct_fourth": true
+    }
+  ],
+  "chromatic_line": {
+    "axes": [
+      1
+    ],
+    "cycles": [
+      12
+    ],
+    "reachable": 12,
+    "distances": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "distance_sum": 36,
+    "diameter": 6,
+    "direct_chromatic": true,
+    "direct_fourth": false
+  },
+  "tonnetz_graph": {
+    "axes": [
+      3,
+      4,
+      5
+    ],
+    "cycles": [
+      4,
+      3,
+      12
+    ],
+    "reachable": 12,
+    "distances": [
+      0,
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "distance_sum": 16,
+    "diameter": 2,
+    "direct_chromatic": false,
+    "direct_fourth": true
+  },
+  "weight_values": [
+    1,
+    2,
+    4
+  ],
+  "weight_scenarios": 729,
+  "co_wins": {
+    "(1, 2)": 16,
+    "(1, 3)": 65,
+    "(1, 4)": 147,
+    "(1, 5)": 113,
+    "(1, 6)": 3,
+    "(2, 3)": 368,
+    "(2, 5)": 16,
+    "(3, 4)": 84,
+    "(3, 5)": 65,
+    "(4, 5)": 147,
+    "(5, 6)": 3
+  },
+  "unique_wins": {
+    "(1, 2)": 7,
+    "(1, 3)": 27,
+    "(1, 4)": 68,
+    "(1, 5)": 53,
+    "(1, 6)": 0,
+    "(2, 3)": 249,
+    "(2, 5)": 7,
+    "(3, 4)": 22,
+    "(3, 5)": 27,
+    "(4, 5)": 68,
+    "(5, 6)": 0
+  },
+  "tied_scenarios": 201,
+  "checks": {
+    "alignment_cells": 20736,
+    "local_distances": 28812,
+    "axis_cycles": 3456,
+    "pentatonic_alignments": 144,
+    "modal_contexts": 1008,
+    "tonnetz_registered": 625,
+    "instrument_positions": 438
+  }
+}

@@ -1,27 +1,22 @@
 # Musical Coordinates
 
-<!-- MC-RESEARCH-V049-START -->
-## Featured research paper — v0.49
+<!-- MC-RESEARCH-V084-START -->
+## Featured research — v0.84: Universal generative pitch geography
 
-### [Read the Plain-English Research Paper →](https://bsteele76.github.io/musical-coordinates/research/paper/)
+**[Read the consolidated v0.84 thesis →](https://bsteele76.github.io/musical-coordinates/research/v084/)** · [Markdown](docs/CONSOLIDATED_THESIS_v0_84.md) · [Research hub](https://bsteele76.github.io/musical-coordinates/research/) · [Earlier paper PDF](https://bsteele76.github.io/musical-coordinates/research/paper/musical-coordinates-research.pdf)
 
-**Is there a more efficient way to represent music?** Start with the accessible explanation of the architectural argument, measured results and limitations. No programming or advanced mathematics required.
+Permanent points and independent reference frames support two congruent registered pitch lattices. Semitones and fourths/fifths are the unique distinct undirected constant interval axes that each traverse all twelve pitch classes. This conditional result is not a universal shortest-path or cognitive optimum.
 
-[Download PDF](https://bsteele76.github.io/musical-coordinates/research/paper/musical-coordinates-research.pdf) · **[Open the research hub](https://bsteele76.github.io/musical-coordinates/research/)** · [Interactive musical labs](https://bsteele76.github.io/musical-coordinates/) · [GitHub Actions](https://github.com/Bsteele76/musical-coordinates/actions)
-
-| Resource | Start here |
+| Resource | Source |
 |---|---|
-| Plain-English explanation | [Read paper](https://bsteele76.github.io/musical-coordinates/research/paper/) · [Markdown](docs/PLAIN_ENGLISH_THESIS_v0_49.md) |
-| Consolidated mathematical argument | [Read the thesis](docs/CONSOLIDATED_THESIS_v0_49.md) |
-| Exact theorem inventory | [Browse statements](docs/THEOREM_INVENTORY_v0_49.md) · [CSV](results/theorem_inventory_v0_49.csv) |
-| Quantitative results | [Evidence and limitations](docs/QUANTITATIVE_EVIDENCE_v0_49.md) · [Audit JSON](results/consolidation_audit_v0_49.json) |
-| Formal proof | [Architectural dominance](MusicalCoordinates/ArchitecturalDominance.lean) · [Adversarial audit](MusicalCoordinates/AdversarialAudit.lean) |
-| Reproduction | [Source manifest](results/source_manifest_v0_49.json) · [Audit script](benchmark/consolidation_audit_v0_49.py) |
+| Formal module | [UniversalPitchGeography.lean](MusicalCoordinates/UniversalPitchGeography.lean) |
+| Geometry comparison | [Python audit](benchmark/universal_geometry_v0_84.py) · [Exact results](results/universal_geometry_v0_84.json) |
+| Cross-task evidence | [v0.81](docs/SHARED_TASK_INFORMATION_v0_81.md) · [v0.82](docs/WORKFLOW_STRATEGY_COSTS_v0_82.md) |
+| Human learning research | [v0.83 evidence](docs/COGNITIVE_EVIDENCE_v0_83.md) · [Proposed experiment](docs/COGNITIVE_EXPERIMENT_PROTOCOL_v0_83.md) |
+| Earlier consolidation | [v0.76](docs/CONSOLIDATED_THESIS_v0_76.md) · [v0.49](docs/CONSOLIDATED_THESIS_v0_49.md) |
 
-The three-stage argument isolates ordinalization, isolates unnecessary reference-frame coupling, then investigates compensating synergy. The v0.49 inventory covers 198 core declarations (251 indexed in 15 recovered modules). The matched optimized v0.48 census used 16.43% fewer modeled logical units across 2,914 workloads, with 1,613 improvements, 1,301 ties and no higher-cost cases. These are conditional results, not universal superiority or measured human learning. Historical adoption costs are separate and deferred.
-
-Verified research snapshot: [`432560f`](https://github.com/Bsteele76/musical-coordinates/commit/432560f). The material below is the earlier project overview; older version and verification references are historical, not the current research status.
-<!-- MC-RESEARCH-V049-END -->
+Verified baseline: v0.83 `bcfbecc`. New v0.84 Lean module awaits [GitHub Actions](https://github.com/Bsteele76/musical-coordinates/actions). Earlier references below are historical. No human learning superiority is claimed.
+<!-- MC-RESEARCH-V084-END -->
 
 
 
