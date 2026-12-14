@@ -24,7 +24,8 @@ theorem invariant_key_exact {K : Type} (key : ℤ → ℤ → ℤ → K)
   rw [invariant_key_factors key hh ha p h a,
       invariant_key_factors key hh ha q k b]
   constructor
-  · exact hi
+  · intro he
+    exact hi he
   · intro he
     rw [he]
 
