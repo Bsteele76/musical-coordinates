@@ -184,3 +184,6 @@ import MusicalCoordinates.WorkflowStrategyCosts
 
 -- v0.84: dual lattice and full-cycle axes
 import MusicalCoordinates.UniversalPitchGeography
+
+-- v0.85: invariant keys, displaced information and transition accounting
+import MusicalCoordinates.RepresentationalInvariance

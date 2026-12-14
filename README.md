@@ -1,5 +1,13 @@
 # Musical Coordinates
 
+<!-- MC-RESEARCH-V085-START -->
+## Latest research supplement — v0.85: Architectural invariance and global knowledge efficiency
+
+**[Read v0.85 →](https://bsteele76.github.io/musical-coordinates/research/v085/)** · [Markdown](docs/REPRESENTATIONAL_INVARIANCE_v0_85.md) · [Lean](MusicalCoordinates/RepresentationalInvariance.lean) · [Python](benchmark/representational_invariance_v0_85.py) · [Exact results](results/representational_invariance_v0_85.json)
+
+Equal local task costs are assumed. The finite audit separates displacement, label churn, typed overlap, cache recovery and architectural convergence. Fixed-context conventional charts can tie; shared invariant cores tie by construction. No universal operation or cognitive advantage is claimed. Baseline v0.84 `96b1879`; check Actions for verification of v0.85. The consolidated v0.84 thesis below remains the foundation.
+<!-- MC-RESEARCH-V085-END -->
+
 <!-- MC-RESEARCH-V084-START -->
 ## Featured research — v0.84: Universal generative pitch geography
 
@@ -15,7 +23,7 @@ Permanent points and independent reference frames support two congruent register
 | Human learning research | [v0.83 evidence](docs/COGNITIVE_EVIDENCE_v0_83.md) · [Proposed experiment](docs/COGNITIVE_EXPERIMENT_PROTOCOL_v0_83.md) |
 | Earlier consolidation | [v0.76](docs/CONSOLIDATED_THESIS_v0_76.md) · [v0.49](docs/CONSOLIDATED_THESIS_v0_49.md) |
 
-Verified baseline: v0.83 `bcfbecc`. New v0.84 Lean module awaits [GitHub Actions](https://github.com/Bsteele76/musical-coordinates/actions). Earlier references below are historical. No human learning superiority is claimed.
+Verified v0.84 baseline: `96b1879` (author-reported successful workflows). Consult [GitHub Actions](https://github.com/Bsteele76/musical-coordinates/actions). Earlier references below are historical. No human learning superiority is claimed.
 <!-- MC-RESEARCH-V084-END -->
 
 

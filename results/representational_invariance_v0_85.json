@@ -1,0 +1,495 @@
+{
+  "assumptions": [
+    "same local task costs",
+    "same semantic scopes",
+    "oracle shared-point matching",
+    "pitch classes only, not registered note events",
+    "all native output costs excluded equally",
+    "typed descriptor equality defines direct reuse",
+    "unbounded reversible cold cache per session or globally precomputed bridge table",
+    "shared keys assumed available for convergent control; sidecar exposure counted, acquisition not priced"
+  ],
+  "churn": {
+    "anchor_only": {
+      "changed_labels": {
+        "degree7": 0,
+        "point": 0,
+        "star": 11088,
+        "tonic12": 0
+      },
+      "transitions": 924
+    },
+    "both": {
+      "changed_labels": {
+        "degree7": 38808,
+        "point": 0,
+        "star": 66528,
+        "tonic12": 66528
+      },
+      "transitions": 5544
+    },
+    "home_only": {
+      "changed_labels": {
+        "degree7": 3528,
+        "point": 0,
+        "star": 0,
+        "tonic12": 6048
+      },
+      "transitions": 504
+    }
+  },
+  "displacement": {
+    "absolute12": {
+      "fiber_size_histogram": {
+        "12": 12
+      },
+      "max_candidate_points": 12,
+      "raw_labels": 12,
+      "states": 1008,
+      "uniform_conditional_bits": 3.584962501
+    },
+    "ordinal7": {
+      "fiber_size_histogram": {
+        "7": 7
+      },
+      "max_candidate_points": 7,
+      "raw_labels": 7,
+      "states": 588,
+      "uniform_conditional_bits": 2.807354922
+    },
+    "ordinal_and_star": {
+      "fiber_size_histogram": {
+        "7": 84
+      },
+      "max_candidate_points": 7,
+      "raw_labels": 84,
+      "states": 588,
+      "uniform_conditional_bits": 2.807354922
+    },
+    "permanent12": {
+      "fiber_size_histogram": {
+        "1": 12
+      },
+      "max_candidate_points": 1,
+      "raw_labels": 12,
+      "states": 1008,
+      "uniform_conditional_bits": 0.0
+    },
+    "tonic12": {
+      "fiber_size_histogram": {
+        "7": 12
+      },
+      "max_candidate_points": 7,
+      "raw_labels": 12,
+      "states": 1008,
+      "uniform_conditional_bits": 2.807354922
+    },
+    "tonic_and_star": {
+      "fiber_size_histogram": {
+        "7": 144
+      },
+      "max_candidate_points": 7,
+      "raw_labels": 144,
+      "states": 1008,
+      "uniform_conditional_bits": 2.807354922
+    }
+  },
+  "native_descriptor_count": 26,
+  "sessions_per_regime": 1764,
+  "tasks_per_session": 16,
+  "warm_bridge_table_entries": 6260,
+  "workflows": {
+    "anchor": {
+      "cached_patchwork": {
+        "cache_entries_at_end": 172200,
+        "cache_hits": 19992,
+        "changed_descriptor_transitions": 25956,
+        "codec_evaluations": 86100,
+        "direct_pair_bindings": 1512,
+        "direct_points": 1512,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "recovery_points": 106092,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "convergent": {
+        "cache_entries_at_end": 0,
+        "direct_pair_bindings": 187572,
+        "direct_points": 107604,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "sidecar_key_occurrences": 134064,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "coordinates": {
+        "cache_entries_at_end": 0,
+        "direct_pair_bindings": 187572,
+        "direct_points": 107604,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "patchwork": {
+        "cache_entries_at_end": 0,
+        "changed_descriptor_transitions": 25956,
+        "codec_evaluations": 106092,
+        "direct_pair_bindings": 1512,
+        "direct_points": 1512,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "recovery_points": 106092,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "star_common": {
+        "cache_entries_at_end": 0,
+        "changed_descriptor_transitions": 26460,
+        "codec_evaluations": 107604,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "recovery_points": 107604,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "tonic_common": {
+        "cache_entries_at_end": 0,
+        "direct_pair_bindings": 187572,
+        "direct_points": 107604,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "warm_patchwork": {
+        "cache_entries_at_end": 0,
+        "cache_hits": 106092,
+        "changed_descriptor_transitions": 25956,
+        "direct_pair_bindings": 1512,
+        "direct_points": 1512,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "recovery_points": 106092,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      }
+    },
+    "home": {
+      "cached_patchwork": {
+        "cache_entries_at_end": 149352,
+        "cache_hits": 13776,
+        "changed_descriptor_transitions": 22428,
+        "codec_evaluations": 74676,
+        "direct_pair_bindings": 36792,
+        "direct_points": 19152,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "recovery_points": 88452,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "convergent": {
+        "cache_entries_at_end": 0,
+        "direct_pair_bindings": 187572,
+        "direct_points": 107604,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "sidecar_key_occurrences": 134064,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "coordinates": {
+        "cache_entries_at_end": 0,
+        "direct_pair_bindings": 187572,
+        "direct_points": 107604,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "patchwork": {
+        "cache_entries_at_end": 0,
+        "changed_descriptor_transitions": 22428,
+        "codec_evaluations": 88452,
+        "direct_pair_bindings": 36792,
+        "direct_points": 19152,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "recovery_points": 88452,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "star_common": {
+        "cache_entries_at_end": 0,
+        "direct_pair_bindings": 187572,
+        "direct_points": 107604,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "tonic_common": {
+        "cache_entries_at_end": 0,
+        "changed_descriptor_transitions": 26460,
+        "codec_evaluations": 107604,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "recovery_points": 107604,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "warm_patchwork": {
+        "cache_entries_at_end": 0,
+        "cache_hits": 88452,
+        "changed_descriptor_transitions": 22428,
+        "direct_pair_bindings": 36792,
+        "direct_points": 19152,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "recovery_points": 88452,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      }
+    },
+    "mixed": {
+      "cached_patchwork": {
+        "cache_entries_at_end": 209160,
+        "cache_hits": 1512,
+        "changed_descriptor_transitions": 25956,
+        "codec_evaluations": 104580,
+        "direct_pair_bindings": 1512,
+        "direct_points": 1512,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "recovery_points": 106092,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "convergent": {
+        "cache_entries_at_end": 0,
+        "direct_pair_bindings": 187572,
+        "direct_points": 107604,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "sidecar_key_occurrences": 134064,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "coordinates": {
+        "cache_entries_at_end": 0,
+        "direct_pair_bindings": 187572,
+        "direct_points": 107604,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "patchwork": {
+        "cache_entries_at_end": 0,
+        "changed_descriptor_transitions": 25956,
+        "codec_evaluations": 106092,
+        "direct_pair_bindings": 1512,
+        "direct_points": 1512,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "recovery_points": 106092,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "star_common": {
+        "cache_entries_at_end": 0,
+        "changed_descriptor_transitions": 26460,
+        "codec_evaluations": 107604,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "recovery_points": 107604,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "tonic_common": {
+        "cache_entries_at_end": 0,
+        "changed_descriptor_transitions": 26460,
+        "codec_evaluations": 107604,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "recovery_points": 107604,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "warm_patchwork": {
+        "cache_entries_at_end": 0,
+        "cache_hits": 106092,
+        "changed_descriptor_transitions": 25956,
+        "direct_pair_bindings": 1512,
+        "direct_points": 1512,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "recovery_points": 106092,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      }
+    },
+    "static": {
+      "cached_patchwork": {
+        "cache_entries_at_end": 59976,
+        "cache_hits": 58464,
+        "changed_descriptor_transitions": 22428,
+        "codec_evaluations": 29988,
+        "direct_pair_bindings": 36792,
+        "direct_points": 19152,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "recovery_points": 88452,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "convergent": {
+        "cache_entries_at_end": 0,
+        "direct_pair_bindings": 187572,
+        "direct_points": 107604,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "sidecar_key_occurrences": 134064,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "coordinates": {
+        "cache_entries_at_end": 0,
+        "direct_pair_bindings": 187572,
+        "direct_points": 107604,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "patchwork": {
+        "cache_entries_at_end": 0,
+        "changed_descriptor_transitions": 22428,
+        "codec_evaluations": 88452,
+        "direct_pair_bindings": 36792,
+        "direct_points": 19152,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "recovery_points": 88452,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "star_common": {
+        "cache_entries_at_end": 0,
+        "direct_pair_bindings": 187572,
+        "direct_points": 107604,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "tonic_common": {
+        "cache_entries_at_end": 0,
+        "direct_pair_bindings": 187572,
+        "direct_points": 107604,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      },
+      "warm_patchwork": {
+        "cache_entries_at_end": 0,
+        "cache_hits": 88452,
+        "changed_descriptor_transitions": 22428,
+        "direct_pair_bindings": 36792,
+        "direct_points": 19152,
+        "local_tasks": 28224,
+        "new_to_view": 19992,
+        "outside_view": 18816,
+        "recovery_points": 88452,
+        "shared_pairs": 187572,
+        "shared_points": 107604,
+        "transitions": 26460,
+        "visible_point_occurrences": 134064
+      }
+    }
+  }
+}
