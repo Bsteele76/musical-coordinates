@@ -44,6 +44,7 @@ theorem sufficient_refinement {S V W R : Type} (view : S → V) (fine : S → W)
   obtain ⟨decode, hd⟩ := h
   refine ⟨fun w => decode (project w), ?_⟩
   intro s
+  change decode (project (fine s)) = answer s
   rw [hp s, hd s]
 
 theorem joint_sufficiency {S V R T : Type} (view : S → V) (a : S → R) (b : S → T)
@@ -53,6 +54,7 @@ theorem joint_sufficiency {S V R T : Type} (view : S → V) (a : S → R) (b : S
   obtain ⟨db, hdb⟩ := hb
   refine ⟨fun v => (da v, db v), ?_⟩
   intro s
+  change (da (view s), db (view s)) = (a s, b s)
   rw [hda s, hdb s]
 
 -- When all readout values are possible, an exact decoder must cover them.
