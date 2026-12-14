@@ -1,7 +1,15 @@
 # Musical Coordinates
 
+<!-- MC-RESEARCH-V091-START -->
+## Latest research — v0.91: Consolidated thesis and adversarial review
+
+**[Read the consolidated publication](https://bsteele76.github.io/musical-coordinates/research/v091/)** · [Thesis source](docs/CONSOLIDATED_THESIS_v0_91.md) · [Claim-level evidence index](docs/EVIDENCE_INDEX_v0_91.md) · [Counterarguments](docs/ADVERSARIAL_REVIEW_v0_91.md) · [Educational research guide](docs/EDUCATIONAL_RESEARCH_GUIDE_v0_91.md).
+
+A 12-chapter standalone synthesis with 25 scoped claim entries and 18 internal critical objections. Mathematical results, finite models and untested educational hypotheses remain distinct. No new Lean declarations, human trial or independent peer review. Baseline v0.90 `23b8347` (author-reported).
+<!-- MC-RESEARCH-V091-END -->
+
 <!-- MC-RESEARCH-V090-START -->
-## Latest research supplement — v0.90: Experimental protocol and pilot preparation
+## Research supplement — v0.90: Experimental protocol and pilot preparation
 
 **[Open the synthetic pilot rehearsal](https://bsteele76.github.io/musical-coordinates/research/v090/)** · [Draft protocol](docs/PILOT_PROTOCOL_v0_90.md). Candidate baseline, fixed-context switching blocks, balanced synthetic allocation, feasibility summaries and missing-score bounds. No recruitment, human data, efficacy findings, preregistration or ethics approval. Baseline v0.89 `ea65552` (author-reported).
 <!-- MC-RESEARCH-V090-END -->

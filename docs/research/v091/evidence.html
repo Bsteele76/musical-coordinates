@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Formal and computational evidence index | Musical Coordinates v0.91</title><link rel="stylesheet" href="../research.css"><style>main{max-width:1040px;overflow-wrap:anywhere}article{max-width:900px;overflow-wrap:anywhere}.contents ol{columns:2;column-gap:36px}.contents li{break-inside:avoid;margin:5px 0}nav a[aria-current=page]{font-weight:750;color:white}.table-scroll table{min-width:500px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:white;padding:8px;z-index:10}@media(max-width:650px){.contents ol{columns:1}}@media print{header,footer,.contents,.cards{display:none}body{background:white}main{padding:0;max-width:none}.table-scroll{overflow:visible}.table-scroll table{min-width:0}}</style></head>
+<body><a class="skip" href="#main">Skip to content</a><header><nav aria-label="Publication navigation"><strong>Musical Coordinates</strong><a href="index.html">The Musical Coordinates thesis</a><a href="evidence.html" aria-current="page">Formal and computational evidence index</a><a href="review.html">Counterarguments and limitations</a><a href="education.html">Educational research and learning laboratory</a><a href="../">Research hub</a><a href="../../">Interactive site</a></nav></header><main id="main"><section class="hero"><div class="eyebrow">Research publication draft · v0.91</div><h1>Claim-level evidence index</h1><p>Preliminary research · No human efficacy results · Baseline 23b8347 (author-reported CI)</p></section><p><a href="evidence.json" download>Download machine-readable evidence index (JSON)</a></p><details class="contents" ><summary>Contents</summary><ol><li><a href="#section-1">F01 — Formal</a></li><li><a href="#section-2">F02 — Formal</a></li><li><a href="#section-3">F03 — Formal</a></li><li><a href="#section-4">F04 — Formal</a></li><li><a href="#section-5">F05 — Formal</a></li><li><a href="#section-6">F06 — Formal</a></li><li><a href="#section-7">F07 — Formal</a></li><li><a href="#section-8">F08 — Formal</a></li><li><a href="#section-9">F09 — Formal</a></li><li><a href="#section-10">F10 — Formal</a></li><li><a href="#section-11">F11 — Formal</a></li><li><a href="#section-12">F12 — Formal</a></li><li><a href="#section-13">M01 — Finite model</a></li><li><a href="#section-14">M02 — Finite model</a></li><li><a href="#section-15">M03 — Finite model</a></li><li><a href="#section-16">M04 — Finite model</a></li><li><a href="#section-17">M05 — Finite model</a></li><li><a href="#section-18">M06 — Finite model</a></li><li><a href="#section-19">M07 — Finite model</a></li><li><a href="#section-20">M08 — Finite model</a></li><li><a href="#section-21">M09 — Finite model</a></li><li><a href="#section-22">P01 — Design hypothesis</a></li><li><a href="#section-23">P02 — Prototype</a></li><li><a href="#section-24">P03 — Draft protocol</a></li><li><a href="#section-25">P04 — Design hypothesis</a></li></ol></details><article>
+<p><strong>v0.91 · 25 scoped entries.</strong> Links pin the existing source checkpoint <code>23b8347</code>; theorem links point to declaration lines in the reconstructed baseline. This is a curated index, not a complete inventory or independent proof certification.</p>
+<p>Formal = theorem under its hypotheses; finite model = computed result under a declared contract; prototype/draft/design = untested educational or software work. Successful CI is author-reported from the screenshot, not independent replication.</p>
+<h2 id="section-1">F01 — Formal</h2>
+<p>An invariant distinguishing key factors through permanent identity.</p>
+<p><strong>Scope:</strong> Requires invariance under both contexts and injectivity at fixed context; not a unique storage format.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/ArchitecturalNecessity.lean#L10">MusicalCoordinates.V78.invariant_key_factors</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/ArchitecturalNecessity.lean#L19">MusicalCoordinates.V78.invariant_key_exact</a></li>
+</ul>
+<h2 id="section-2">F02 — Formal</h2>
+<p>Ordinal-only and absolute-only keys cannot recover invariant relative identity under unrestricted changing contexts.</p>
+<p><strong>Scope:</strong> Context-complete codecs do recover identity; fixed context is a counterexample to an unrestricted inefficiency claim.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/RepresentationalInvariance.lean#L10">MusicalCoordinates.V85.ordinal_only_not_point_key</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/RepresentationalInvariance.lean#L24">MusicalCoordinates.V85.star_only_not_point_key</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/RepresentationalInvariance.lean#L41">MusicalCoordinates.V85.ordinal_overlay_recover</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/RepresentationalInvariance.lean#L46">MusicalCoordinates.V85.star_overlay_recover</a></li>
+</ul>
+<h2 id="section-3">F03 — Formal</h2>
+<p>Calibrated additive displacement is endpoint subtraction.</p>
+<p><strong>Scope:</strong> Assumes additive composition and the given calibration; inclusive labels can encode distance via a different law.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/ArchitecturalNecessity.lean#L71">MusicalCoordinates.V78.calibrated_distance_unique</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/ArchitecturalNecessity.lean#L86">MusicalCoordinates.V78.positive_label_composition</a></li>
+</ul>
+<h2 id="section-4">F04 — Formal</h2>
+<p>Local registered distance cancels absolute alignment.</p>
+<p><strong>Scope:</strong> Common alignment only; cross-frame operations need the difference of alignments.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/GenerativeGeometry.lean#L55">MusicalCoordinates.V77.local_distance</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/GenerativeGeometry.lean#L59">MusicalCoordinates.V77.cross_frame_distance</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/GenerativeGeometry.lean#L51">MusicalCoordinates.V77.align_once</a></li>
+</ul>
+<h2 id="section-5">F05 — Formal</h2>
+<p>The lattice generates registered pitches; translations add u+5v.</p>
+<p><strong>Scope:</strong> Redundant presentation, not independent pitch dimensions.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/UniversalPitchGeography.lean#L14">MusicalCoordinates.V84.horizontal_register</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/UniversalPitchGeography.lean#L19">MusicalCoordinates.V84.vertical_register</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/UniversalPitchGeography.lean#L24">MusicalCoordinates.V84.translated_alignment</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/UniversalPitchGeography.lean#L29">MusicalCoordinates.V84.same_pitch_alias</a></li>
+</ul>
+<h2 id="section-6">F06 — Formal</h2>
+<p>Only undirected constant axes 1 and 5 independently traverse all twelve classes.</p>
+<p><strong>Scope:</strong> Conditional on two distinct full-cycle axes in 12-TET, not shortest-path or learning optimality.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/UniversalPitchGeography.lean#L10">MusicalCoordinates.V84.full_cycle_axes</a></li>
+</ul>
+<h2 id="section-7">F07 — Formal</h2>
+<p>A task answer is recoverable from a view exactly when it is constant on view fibers.</p>
+<p><strong>Scope:</strong> Sufficiency is task-specific, not a statement of mental effort.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/TaskInformationSufficiency.lean#L25">MusicalCoordinates.V79.sufficient_iff_fibers</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/TaskInformationSufficiency.lean#L103">MusicalCoordinates.V79.class_pair_insufficient_for_registered_distance</a></li>
+</ul>
+<h2 id="section-8">F08 — Formal</h2>
+<p>Changing camera or modal home can preserve source pitch data.</p>
+<p><strong>Scope:</strong> No claim that panning or attention is free.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/SelectiveVisualization.lean#L37">MusicalCoordinates.V80.camera_source_unchanged</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/SelectiveVisualization.lean#L87">MusicalCoordinates.V80.rehome_pitch_invariant</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/SelectiveVisualization.lean#L93">MusicalCoordinates.V80.local_distance_without_stars</a></li>
+</ul>
+<h2 id="section-9">F09 — Formal</h2>
+<p>Known and additional facts partition a required set.</p>
+<p><strong>Scope:</strong> Requires stable fact identity and valid retained information.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/KnowledgeAcquisition.lean#L8">MusicalCoordinates.V86.marginal_partition</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/KnowledgeAcquisition.lean#L14">MusicalCoordinates.V86.pooled_le_private</a></li>
+</ul>
+<h2 id="section-10">F10 — Formal</h2>
+<p>Cost comparison depends on setup, work and overhead.</p>
+<p><strong>Scope:</strong> Declared scalar costs; no empirically calibrated weights.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/WorkflowStrategyCosts.lean#L22">MusicalCoordinates.V82.reuse_break_even</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/WorkflowStrategyCosts.lean#L25">MusicalCoordinates.V82.setup_break_even</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/WorkflowStrategyCosts.lean#L28">MusicalCoordinates.V82.cache_break_even</a></li>
+</ul>
+<h2 id="section-11">F11 — Formal</h2>
+<p>Scoped compatibility maps invert when supplied context; economic break-even is conditional.</p>
+<p><strong>Scope:</strong> Does not show asymmetry of human learning.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/CurriculumEconomics.lean#L18">MusicalCoordinates.V87.alignment_roundtrip</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/CurriculumEconomics.lean#L22">MusicalCoordinates.V87.home_roundtrip</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/CurriculumEconomics.lean#L26">MusicalCoordinates.V87.compatibility_break_even</a></li>
+</ul>
+<h2 id="section-12">F12 — Formal</h2>
+<p>Shared signed differences, translations, cyclic shifts and registered quotient/remainder are exact.</p>
+<p><strong>Scope:</strong> Only the specified operations, not literal equivalence of music, history or astronomy.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/InterdisciplinaryOverlap.lean#L10">MusicalCoordinates.V88.translation_preserves_difference</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/InterdisciplinaryOverlap.lean#L16">MusicalCoordinates.V88.cyclic_shift_composition</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/InterdisciplinaryOverlap.lean#L23">MusicalCoordinates.V88.quotient_remainder_register</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/MusicalCoordinates/InterdisciplinaryOverlap.lean#L46">MusicalCoordinates.V88.historical_cross_epoch_adjustment</a></li>
+</ul>
+<h2 id="section-13">M01 — Finite model</h2>
+<p>Selective exposure: 30.37% fewer field occurrences with 29,673 correct outputs.</p>
+<p><strong>Scope:</strong> Declared field exposure ledger, not time.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/benchmark/selective_visualization_v0_80.py">benchmark/selective_visualization_v0_80.py</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/results/selective_visualization_v0_80.json">results/selective_visualization_v0_80.json</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/SELECTIVE_VISUALIZATION_v0_80.md">docs/SELECTIVE_VISUALIZATION_v0_80.md</a></li>
+</ul>
+<h2 id="section-14">M02 — Finite model</h2>
+<p>Retention: 49.73% fewer field acquisitions versus isolated tasks.</p>
+<p><strong>Scope:</strong> Available to all retained controls with the same field requirements.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/benchmark/shared_task_information_v0_81.py">benchmark/shared_task_information_v0_81.py</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/results/shared_task_information_v0_81.json">results/shared_task_information_v0_81.json</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/SHARED_TASK_INFORMATION_v0_81.md">docs/SHARED_TASK_INFORMATION_v0_81.md</a></li>
+</ul>
+<h2 id="section-15">M03 — Finite model</h2>
+<p>Component reuse reduces arithmetic 54,288→33,792 but increases equal-weight cost 126,864→151,728 in the stated static workflow.</p>
+<p><strong>Scope:</strong> Cost weights can reverse winner; no universal dominance.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/benchmark/workflow_strategy_v0_82.py">benchmark/workflow_strategy_v0_82.py</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/results/workflow_strategy_v0_82.json">results/workflow_strategy_v0_82.json</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/WORKFLOW_STRATEGY_COSTS_v0_82.md">docs/WORKFLOW_STRATEGY_COSTS_v0_82.md</a></li>
+</ul>
+<h2 id="section-16">M04 — Finite model</h2>
+<p>The unweighted class graph {2,3} has mean path length 1.5 versus 1.667 for {1,5}.</p>
+<p><strong>Scope:</strong> All 15 axis pairs; includes zero-distance destination, not visual complexity.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/benchmark/universal_geometry_v0_84.py">benchmark/universal_geometry_v0_84.py</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/results/universal_geometry_v0_84.json">results/universal_geometry_v0_84.json</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/CONSOLIDATED_THESIS_v0_84.md">docs/CONSOLIDATED_THESIS_v0_84.md</a></li>
+</ul>
+<h2 id="section-17">M05 — Finite model</h2>
+<p>Static patchwork preserves 19,152/107,604 shared occurrences; invariant key preserves all.</p>
+<p><strong>Scope:</strong> Typed-key contract; fixed-context common charts and convergent core can tie. Cache can avoid all online codec work.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/benchmark/representational_invariance_v0_85.py">benchmark/representational_invariance_v0_85.py</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/results/representational_invariance_v0_85.json">results/representational_invariance_v0_85.json</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/REPRESENTATIONAL_INVARIANCE_v0_85.md">docs/REPRESENTATIONAL_INVARIANCE_v0_85.md</a></li>
+</ul>
+<h2 id="section-18">M06 — Finite model</h2>
+<p>Materialized records: 4,312 private, 1,953 native pooled, 325 canonical; both generators require zero precomputed answers.</p>
+<p><strong>Scope:</strong> Record counts not minimum information or human learning costs.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/benchmark/knowledge_acquisition_v0_86.py">benchmark/knowledge_acquisition_v0_86.py</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/results/knowledge_acquisition_v0_86.json">results/knowledge_acquisition_v0_86.json</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/KNOWLEDGE_ACQUISITION_v0_86.md">docs/KNOWLEDGE_ACQUISITION_v0_86.md</a></li>
+</ul>
+<h2 id="section-19">M07 — Finite model</h2>
+<p>Matched schedules: all math-ready at 8 vs 16, first conventional communication at 10 vs 6; balanced tie 177.</p>
+<p><strong>Scope:</strong> 22 equal-cost bundles; fixed sequencing policy and selected prerequisites.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/benchmark/curriculum_economics_v0_87.py">benchmark/curriculum_economics_v0_87.py</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/results/curriculum_economics_v0_87.json">results/curriculum_economics_v0_87.json</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/CURRICULUM_ECONOMICS_v0_87.md">docs/CURRICULUM_ECONOMICS_v0_87.md</a></li>
+</ul>
+<h2 id="section-20">M08 — Finite model</h2>
+<p>Six scoped subjects: 52 separate vs 26 shared-core units.</p>
+<p><strong>Scope:</strong> Perfect reuse, equal costs, zero bridge overhead; not measured transfer.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/benchmark/interdisciplinary_overlap_v0_88.py">benchmark/interdisciplinary_overlap_v0_88.py</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/results/interdisciplinary_overlap_v0_88.json">results/interdisciplinary_overlap_v0_88.json</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/INTERDISCIPLINARY_OVERLAP_v0_88.md">docs/INTERDISCIPLINARY_OVERLAP_v0_88.md</a></li>
+</ul>
+<h2 id="section-21">M09 — Finite model</h2>
+<p>Expanded representation audit: 3,257 state occurrences; enriched labels can remove ambiguity and pitch-only encoding may omit spelling.</p>
+<p><strong>Scope:</strong> Bounded input/output contracts; full historical date and directed cyclic pitch-distance controls.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/benchmark/educational_barriers_v0_88.py">benchmark/educational_barriers_v0_88.py</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/results/educational_barriers_v0_88.json">results/educational_barriers_v0_88.json</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/INTERDISCIPLINARY_OVERLAP_v0_88.md">docs/INTERDISCIPLINARY_OVERLAP_v0_88.md</a></li>
+</ul>
+<h2 id="section-22">P01 — Design hypothesis</h2>
+<p>Stable geography may aid acquisition, retention and generalization.</p>
+<p><strong>Scope:</strong> Targeted external research motivates experiment; no effect estimate or human outcomes.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/COGNITIVE_EVIDENCE_v0_83.md">docs/COGNITIVE_EVIDENCE_v0_83.md</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/results/cognitive_evidence_register_v0_83.csv">results/cognitive_evidence_register_v0_83.csv</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/COGNITIVE_EXPERIMENT_PROTOCOL_v0_83.md">docs/COGNITIVE_EXPERIMENT_PROTOCOL_v0_83.md</a></li>
+</ul>
+<h2 id="section-23">P02 — Prototype</h2>
+<p>Four instructional conditions and common candidate forms with exploratory transfer questions.</p>
+<p><strong>Scope:</strong> Self-paced adult demonstration, not validated assessment or causal experiment.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/LEARNING_LAB_v0_89.md">docs/LEARNING_LAB_v0_89.md</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/research/v089/lab-core.js">docs/research/v089/lab-core.js</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/integration/model/learning_lab.test.js">integration/model/learning_lab.test.js</a></li>
+</ul>
+<h2 id="section-24">P03 — Draft protocol</h2>
+<p>Adult feasibility design, synthetic allocation, fixed-context transitions and missing-score bounds.</p>
+<p><strong>Scope:</strong> No ethics approval, recruitment, participants or efficacy estimate; later independent review required.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/PILOT_PROTOCOL_v0_90.md">docs/PILOT_PROTOCOL_v0_90.md</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/research/v090/pilot-core.js">docs/research/v090/pilot-core.js</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/integration/model/pilot_protocol.test.js">integration/model/pilot_protocol.test.js</a></li>
+</ul>
+<h2 id="section-25">P04 — Design hypothesis</h2>
+<p>Foundation-first and cross-subject instruction may improve lifetime acquisition and transfer.</p>
+<p><strong>Scope:</strong> Separate controlled studies needed; school-age outcomes untested.</p>
+<ul>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/CURRICULUM_ECONOMICS_v0_87.md">docs/CURRICULUM_ECONOMICS_v0_87.md</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/INTERDISCIPLINARY_OVERLAP_v0_88.md">docs/INTERDISCIPLINARY_OVERLAP_v0_88.md</a></li>
+<li><a href="https://github.com/Bsteele76/musical-coordinates/blob/23b8347/docs/PILOT_PROTOCOL_v0_90.md">docs/PILOT_PROTOCOL_v0_90.md</a></li>
+</ul>
+<p><a href="index.html">Main thesis</a> · <a href="review.html">Adversarial review</a> · <a href="education.html">Education guide</a>.</p>
+</article><p><a href="#main">Back to top</a></p></main><footer><a href="https://github.com/Bsteele76/musical-coordinates/actions">Verification workflows</a> · <a href="https://github.com/Bsteele76/musical-coordinates/tree/23b8347">Baseline source</a> · Preliminary, not peer reviewed</footer></body></html>

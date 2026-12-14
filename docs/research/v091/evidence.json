@@ -1,0 +1,559 @@
+{
+  "baseline": "23b8347",
+  "claims": [
+    {
+      "id": "F01",
+      "kind": "Formal",
+      "claim": "An invariant distinguishing key factors through permanent identity.",
+      "scope": "Requires invariance under both contexts and injectivity at fixed context; not a unique storage format.",
+      "sources": [
+        {
+          "path": "MusicalCoordinates/ArchitecturalNecessity.lean",
+          "line": 10,
+          "declaration": "MusicalCoordinates.V78.invariant_key_factors",
+          "sha256": "02498c1772d58e56f47b82dc3a9215b11b7c0ea43a83d5923554201c432a0d40"
+        },
+        {
+          "path": "MusicalCoordinates/ArchitecturalNecessity.lean",
+          "line": 19,
+          "declaration": "MusicalCoordinates.V78.invariant_key_exact",
+          "sha256": "02498c1772d58e56f47b82dc3a9215b11b7c0ea43a83d5923554201c432a0d40"
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "Formal",
+      "claim": "Ordinal-only and absolute-only keys cannot recover invariant relative identity under unrestricted changing contexts.",
+      "scope": "Context-complete codecs do recover identity; fixed context is a counterexample to an unrestricted inefficiency claim.",
+      "sources": [
+        {
+          "path": "MusicalCoordinates/RepresentationalInvariance.lean",
+          "line": 10,
+          "declaration": "MusicalCoordinates.V85.ordinal_only_not_point_key",
+          "sha256": "4a7012b29d112238de322441b7afc102107dc6c0497aea120394efe578587051"
+        },
+        {
+          "path": "MusicalCoordinates/RepresentationalInvariance.lean",
+          "line": 24,
+          "declaration": "MusicalCoordinates.V85.star_only_not_point_key",
+          "sha256": "4a7012b29d112238de322441b7afc102107dc6c0497aea120394efe578587051"
+        },
+        {
+          "path": "MusicalCoordinates/RepresentationalInvariance.lean",
+          "line": 41,
+          "declaration": "MusicalCoordinates.V85.ordinal_overlay_recover",
+          "sha256": "4a7012b29d112238de322441b7afc102107dc6c0497aea120394efe578587051"
+        },
+        {
+          "path": "MusicalCoordinates/RepresentationalInvariance.lean",
+          "line": 46,
+          "declaration": "MusicalCoordinates.V85.star_overlay_recover",
+          "sha256": "4a7012b29d112238de322441b7afc102107dc6c0497aea120394efe578587051"
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "Formal",
+      "claim": "Calibrated additive displacement is endpoint subtraction.",
+      "scope": "Assumes additive composition and the given calibration; inclusive labels can encode distance via a different law.",
+      "sources": [
+        {
+          "path": "MusicalCoordinates/ArchitecturalNecessity.lean",
+          "line": 71,
+          "declaration": "MusicalCoordinates.V78.calibrated_distance_unique",
+          "sha256": "02498c1772d58e56f47b82dc3a9215b11b7c0ea43a83d5923554201c432a0d40"
+        },
+        {
+          "path": "MusicalCoordinates/ArchitecturalNecessity.lean",
+          "line": 86,
+          "declaration": "MusicalCoordinates.V78.positive_label_composition",
+          "sha256": "02498c1772d58e56f47b82dc3a9215b11b7c0ea43a83d5923554201c432a0d40"
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "Formal",
+      "claim": "Local registered distance cancels absolute alignment.",
+      "scope": "Common alignment only; cross-frame operations need the difference of alignments.",
+      "sources": [
+        {
+          "path": "MusicalCoordinates/GenerativeGeometry.lean",
+          "line": 55,
+          "declaration": "MusicalCoordinates.V77.local_distance",
+          "sha256": "c18f0b96c7a9696ad3cc5faef7f090a5713da62caa50616d2a634436e99a47f0"
+        },
+        {
+          "path": "MusicalCoordinates/GenerativeGeometry.lean",
+          "line": 59,
+          "declaration": "MusicalCoordinates.V77.cross_frame_distance",
+          "sha256": "c18f0b96c7a9696ad3cc5faef7f090a5713da62caa50616d2a634436e99a47f0"
+        },
+        {
+          "path": "MusicalCoordinates/GenerativeGeometry.lean",
+          "line": 51,
+          "declaration": "MusicalCoordinates.V77.align_once",
+          "sha256": "c18f0b96c7a9696ad3cc5faef7f090a5713da62caa50616d2a634436e99a47f0"
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "kind": "Formal",
+      "claim": "The lattice generates registered pitches; translations add u+5v.",
+      "scope": "Redundant presentation, not independent pitch dimensions.",
+      "sources": [
+        {
+          "path": "MusicalCoordinates/UniversalPitchGeography.lean",
+          "line": 14,
+          "declaration": "MusicalCoordinates.V84.horizontal_register",
+          "sha256": "fb91964cfd11436c8ddf03cde0f0db69b662f7f2ff5db38a57349953fc898977"
+        },
+        {
+          "path": "MusicalCoordinates/UniversalPitchGeography.lean",
+          "line": 19,
+          "declaration": "MusicalCoordinates.V84.vertical_register",
+          "sha256": "fb91964cfd11436c8ddf03cde0f0db69b662f7f2ff5db38a57349953fc898977"
+        },
+        {
+          "path": "MusicalCoordinates/UniversalPitchGeography.lean",
+          "line": 24,
+          "declaration": "MusicalCoordinates.V84.translated_alignment",
+          "sha256": "fb91964cfd11436c8ddf03cde0f0db69b662f7f2ff5db38a57349953fc898977"
+        },
+        {
+          "path": "MusicalCoordinates/UniversalPitchGeography.lean",
+          "line": 29,
+          "declaration": "MusicalCoordinates.V84.same_pitch_alias",
+          "sha256": "fb91964cfd11436c8ddf03cde0f0db69b662f7f2ff5db38a57349953fc898977"
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "kind": "Formal",
+      "claim": "Only undirected constant axes 1 and 5 independently traverse all twelve classes.",
+      "scope": "Conditional on two distinct full-cycle axes in 12-TET, not shortest-path or learning optimality.",
+      "sources": [
+        {
+          "path": "MusicalCoordinates/UniversalPitchGeography.lean",
+          "line": 10,
+          "declaration": "MusicalCoordinates.V84.full_cycle_axes",
+          "sha256": "fb91964cfd11436c8ddf03cde0f0db69b662f7f2ff5db38a57349953fc898977"
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "kind": "Formal",
+      "claim": "A task answer is recoverable from a view exactly when it is constant on view fibers.",
+      "scope": "Sufficiency is task-specific, not a statement of mental effort.",
+      "sources": [
+        {
+          "path": "MusicalCoordinates/TaskInformationSufficiency.lean",
+          "line": 25,
+          "declaration": "MusicalCoordinates.V79.sufficient_iff_fibers",
+          "sha256": "6da88d16c50d53b4a3488e22c183764ca8c999017ae501a66879cd815703b51b"
+        },
+        {
+          "path": "MusicalCoordinates/TaskInformationSufficiency.lean",
+          "line": 103,
+          "declaration": "MusicalCoordinates.V79.class_pair_insufficient_for_registered_distance",
+          "sha256": "6da88d16c50d53b4a3488e22c183764ca8c999017ae501a66879cd815703b51b"
+        }
+      ]
+    },
+    {
+      "id": "F08",
+      "kind": "Formal",
+      "claim": "Changing camera or modal home can preserve source pitch data.",
+      "scope": "No claim that panning or attention is free.",
+      "sources": [
+        {
+          "path": "MusicalCoordinates/SelectiveVisualization.lean",
+          "line": 37,
+          "declaration": "MusicalCoordinates.V80.camera_source_unchanged",
+          "sha256": "a61b543ed9a38ce8af23844a28a39fd000561b4a86688c20d4b3f01b5c6f1b4c"
+        },
+        {
+          "path": "MusicalCoordinates/SelectiveVisualization.lean",
+          "line": 87,
+          "declaration": "MusicalCoordinates.V80.rehome_pitch_invariant",
+          "sha256": "a61b543ed9a38ce8af23844a28a39fd000561b4a86688c20d4b3f01b5c6f1b4c"
+        },
+        {
+          "path": "MusicalCoordinates/SelectiveVisualization.lean",
+          "line": 93,
+          "declaration": "MusicalCoordinates.V80.local_distance_without_stars",
+          "sha256": "a61b543ed9a38ce8af23844a28a39fd000561b4a86688c20d4b3f01b5c6f1b4c"
+        }
+      ]
+    },
+    {
+      "id": "F09",
+      "kind": "Formal",
+      "claim": "Known and additional facts partition a required set.",
+      "scope": "Requires stable fact identity and valid retained information.",
+      "sources": [
+        {
+          "path": "MusicalCoordinates/KnowledgeAcquisition.lean",
+          "line": 8,
+          "declaration": "MusicalCoordinates.V86.marginal_partition",
+          "sha256": "6d1e0aecce0ee2fc795319e4d769e55bae755d574a7ff91519e63c2f528158ee"
+        },
+        {
+          "path": "MusicalCoordinates/KnowledgeAcquisition.lean",
+          "line": 14,
+          "declaration": "MusicalCoordinates.V86.pooled_le_private",
+          "sha256": "6d1e0aecce0ee2fc795319e4d769e55bae755d574a7ff91519e63c2f528158ee"
+        }
+      ]
+    },
+    {
+      "id": "F10",
+      "kind": "Formal",
+      "claim": "Cost comparison depends on setup, work and overhead.",
+      "scope": "Declared scalar costs; no empirically calibrated weights.",
+      "sources": [
+        {
+          "path": "MusicalCoordinates/WorkflowStrategyCosts.lean",
+          "line": 22,
+          "declaration": "MusicalCoordinates.V82.reuse_break_even",
+          "sha256": "97819470df6ec706bee21d0e6e692b546d59a9b6ef2605c027a5da1e425dbfdd"
+        },
+        {
+          "path": "MusicalCoordinates/WorkflowStrategyCosts.lean",
+          "line": 25,
+          "declaration": "MusicalCoordinates.V82.setup_break_even",
+          "sha256": "97819470df6ec706bee21d0e6e692b546d59a9b6ef2605c027a5da1e425dbfdd"
+        },
+        {
+          "path": "MusicalCoordinates/WorkflowStrategyCosts.lean",
+          "line": 28,
+          "declaration": "MusicalCoordinates.V82.cache_break_even",
+          "sha256": "97819470df6ec706bee21d0e6e692b546d59a9b6ef2605c027a5da1e425dbfdd"
+        }
+      ]
+    },
+    {
+      "id": "F11",
+      "kind": "Formal",
+      "claim": "Scoped compatibility maps invert when supplied context; economic break-even is conditional.",
+      "scope": "Does not show asymmetry of human learning.",
+      "sources": [
+        {
+          "path": "MusicalCoordinates/CurriculumEconomics.lean",
+          "line": 18,
+          "declaration": "MusicalCoordinates.V87.alignment_roundtrip",
+          "sha256": "348655c36512d3e253ebde0ee0c4cf0b39d7bb61ec2e57c74f91fcd89e9b725e"
+        },
+        {
+          "path": "MusicalCoordinates/CurriculumEconomics.lean",
+          "line": 22,
+          "declaration": "MusicalCoordinates.V87.home_roundtrip",
+          "sha256": "348655c36512d3e253ebde0ee0c4cf0b39d7bb61ec2e57c74f91fcd89e9b725e"
+        },
+        {
+          "path": "MusicalCoordinates/CurriculumEconomics.lean",
+          "line": 26,
+          "declaration": "MusicalCoordinates.V87.compatibility_break_even",
+          "sha256": "348655c36512d3e253ebde0ee0c4cf0b39d7bb61ec2e57c74f91fcd89e9b725e"
+        }
+      ]
+    },
+    {
+      "id": "F12",
+      "kind": "Formal",
+      "claim": "Shared signed differences, translations, cyclic shifts and registered quotient/remainder are exact.",
+      "scope": "Only the specified operations, not literal equivalence of music, history or astronomy.",
+      "sources": [
+        {
+          "path": "MusicalCoordinates/InterdisciplinaryOverlap.lean",
+          "line": 10,
+          "declaration": "MusicalCoordinates.V88.translation_preserves_difference",
+          "sha256": "35135599679000db56e5b49043e4a5109534138a5d17b13b2a00c33ce37ec6e8"
+        },
+        {
+          "path": "MusicalCoordinates/InterdisciplinaryOverlap.lean",
+          "line": 16,
+          "declaration": "MusicalCoordinates.V88.cyclic_shift_composition",
+          "sha256": "35135599679000db56e5b49043e4a5109534138a5d17b13b2a00c33ce37ec6e8"
+        },
+        {
+          "path": "MusicalCoordinates/InterdisciplinaryOverlap.lean",
+          "line": 23,
+          "declaration": "MusicalCoordinates.V88.quotient_remainder_register",
+          "sha256": "35135599679000db56e5b49043e4a5109534138a5d17b13b2a00c33ce37ec6e8"
+        },
+        {
+          "path": "MusicalCoordinates/InterdisciplinaryOverlap.lean",
+          "line": 46,
+          "declaration": "MusicalCoordinates.V88.historical_cross_epoch_adjustment",
+          "sha256": "35135599679000db56e5b49043e4a5109534138a5d17b13b2a00c33ce37ec6e8"
+        }
+      ]
+    },
+    {
+      "id": "M01",
+      "kind": "Finite model",
+      "claim": "Selective exposure: 30.37% fewer field occurrences with 29,673 correct outputs.",
+      "scope": "Declared field exposure ledger, not time.",
+      "sources": [
+        {
+          "path": "benchmark/selective_visualization_v0_80.py",
+          "sha256": "f7a6377a9476a7e167bbe2c7843c5fd9ab1a34933cef02217d239a951e0d29d4"
+        },
+        {
+          "path": "results/selective_visualization_v0_80.json",
+          "sha256": "3036baa00c1a7e710e3b5842f29c40bbe42dfaf0da978cb91f5695ab6d6d9d0c"
+        },
+        {
+          "path": "docs/SELECTIVE_VISUALIZATION_v0_80.md",
+          "sha256": "ec5dd5c283053dfc382c178191632f8c429554b65d30ccd7a49c01b82c3f1389"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "kind": "Finite model",
+      "claim": "Retention: 49.73% fewer field acquisitions versus isolated tasks.",
+      "scope": "Available to all retained controls with the same field requirements.",
+      "sources": [
+        {
+          "path": "benchmark/shared_task_information_v0_81.py",
+          "sha256": "de8417d11a209cc215442bdfa926ec61f856836a2352dda04d33da4820d44f6f"
+        },
+        {
+          "path": "results/shared_task_information_v0_81.json",
+          "sha256": "e57d7de4dd09412932916127f96ee70c71954eaaf66bbd713b3f2ec3e0993947"
+        },
+        {
+          "path": "docs/SHARED_TASK_INFORMATION_v0_81.md",
+          "sha256": "554692d696209502404a1c399469f3ae18aa7fc6533df800cc1bb5a151bf5db3"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "kind": "Finite model",
+      "claim": "Component reuse reduces arithmetic 54,288→33,792 but increases equal-weight cost 126,864→151,728 in the stated static workflow.",
+      "scope": "Cost weights can reverse winner; no universal dominance.",
+      "sources": [
+        {
+          "path": "benchmark/workflow_strategy_v0_82.py",
+          "sha256": "4277268aa3fa7b866075763a5522aa1046d2b926af090b858113c29b4256e88d"
+        },
+        {
+          "path": "results/workflow_strategy_v0_82.json",
+          "sha256": "6d78a511bafa26a7cc7a18ca2ceb5ca70e95997c09f987736cd3d21bb4004986"
+        },
+        {
+          "path": "docs/WORKFLOW_STRATEGY_COSTS_v0_82.md",
+          "sha256": "5bea46fa8a108905ef72b27b145337dfb766649b231ede27e93454c1309a1493"
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "kind": "Finite model",
+      "claim": "The unweighted class graph {2,3} has mean path length 1.5 versus 1.667 for {1,5}.",
+      "scope": "All 15 axis pairs; includes zero-distance destination, not visual complexity.",
+      "sources": [
+        {
+          "path": "benchmark/universal_geometry_v0_84.py",
+          "sha256": "1d303f017a1e0a05b784fc456eb201da3c13b4301071ce00a2665b4e24498791"
+        },
+        {
+          "path": "results/universal_geometry_v0_84.json",
+          "sha256": "ebf4b1e8a8c2d00760e8a1dc2ee55335be85ec68c46443ff4136594c3e500a8b"
+        },
+        {
+          "path": "docs/CONSOLIDATED_THESIS_v0_84.md",
+          "sha256": "18ea2d0d237027c31f0e2848e0a1e60a4db4b1feffb94d0219268d80b10e20f6"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "kind": "Finite model",
+      "claim": "Static patchwork preserves 19,152/107,604 shared occurrences; invariant key preserves all.",
+      "scope": "Typed-key contract; fixed-context common charts and convergent core can tie. Cache can avoid all online codec work.",
+      "sources": [
+        {
+          "path": "benchmark/representational_invariance_v0_85.py",
+          "sha256": "bb83589c42ad0dbfa376ba480a694cc88b88b63ffd7402e9a34993ed775992ea"
+        },
+        {
+          "path": "results/representational_invariance_v0_85.json",
+          "sha256": "a6afecd17d83e9653ccd2f319fd802e140e423dd28c2248e5faaf7e077cb68f4"
+        },
+        {
+          "path": "docs/REPRESENTATIONAL_INVARIANCE_v0_85.md",
+          "sha256": "e3af15ca882fbe7d44b4929c0ec0fa665d4b241c94f352692dea9513cd43062b"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "kind": "Finite model",
+      "claim": "Materialized records: 4,312 private, 1,953 native pooled, 325 canonical; both generators require zero precomputed answers.",
+      "scope": "Record counts not minimum information or human learning costs.",
+      "sources": [
+        {
+          "path": "benchmark/knowledge_acquisition_v0_86.py",
+          "sha256": "f5e0f084f885158f23f25e6664d40f13f0f5d7a886ae2d8e92647d51ceb930e9"
+        },
+        {
+          "path": "results/knowledge_acquisition_v0_86.json",
+          "sha256": "fec3c8153b90e21b154a44bad240605609edae5780e4de3bc5ca519f7d471c78"
+        },
+        {
+          "path": "docs/KNOWLEDGE_ACQUISITION_v0_86.md",
+          "sha256": "7e94fca5bfb0654451c00e86c4e9484f96aab1f7462065873bcc51a0f80c68c3"
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "kind": "Finite model",
+      "claim": "Matched schedules: all math-ready at 8 vs 16, first conventional communication at 10 vs 6; balanced tie 177.",
+      "scope": "22 equal-cost bundles; fixed sequencing policy and selected prerequisites.",
+      "sources": [
+        {
+          "path": "benchmark/curriculum_economics_v0_87.py",
+          "sha256": "5946f54379a60855393c97be9677573bd0cfcacd57dcbad99c34945ef14146f8"
+        },
+        {
+          "path": "results/curriculum_economics_v0_87.json",
+          "sha256": "9a247bd513de711f6e23102076d51bb46a71726b3018ad137550e19b9dd4ab37"
+        },
+        {
+          "path": "docs/CURRICULUM_ECONOMICS_v0_87.md",
+          "sha256": "f8cb25a9c65a3aaf2e8238d451ccf075626fad22790ca575063c12e3020e0926"
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "kind": "Finite model",
+      "claim": "Six scoped subjects: 52 separate vs 26 shared-core units.",
+      "scope": "Perfect reuse, equal costs, zero bridge overhead; not measured transfer.",
+      "sources": [
+        {
+          "path": "benchmark/interdisciplinary_overlap_v0_88.py",
+          "sha256": "1f6e3a5184ac9bd2ca1994cf457789aa8c1f4d2da939308d76624506c88645ca"
+        },
+        {
+          "path": "results/interdisciplinary_overlap_v0_88.json",
+          "sha256": "1134f555586667c83d19bfd052dbb50d556051ab018c48eea6cbed8dc5bd003a"
+        },
+        {
+          "path": "docs/INTERDISCIPLINARY_OVERLAP_v0_88.md",
+          "sha256": "8d6691e5f609773aec37ea77d1a865fa3ce70e9699d392f6eeed91c3644f681a"
+        }
+      ]
+    },
+    {
+      "id": "M09",
+      "kind": "Finite model",
+      "claim": "Expanded representation audit: 3,257 state occurrences; enriched labels can remove ambiguity and pitch-only encoding may omit spelling.",
+      "scope": "Bounded input/output contracts; full historical date and directed cyclic pitch-distance controls.",
+      "sources": [
+        {
+          "path": "benchmark/educational_barriers_v0_88.py",
+          "sha256": "53182eadbaa94e05a56f9a183847f3329b7de73d50c4ac3488b71cc1cd041e47"
+        },
+        {
+          "path": "results/educational_barriers_v0_88.json",
+          "sha256": "843460e50db7d5d22e79c0fa6717649ac9ab01155188708dfee53307c9dcd921"
+        },
+        {
+          "path": "docs/INTERDISCIPLINARY_OVERLAP_v0_88.md",
+          "sha256": "8d6691e5f609773aec37ea77d1a865fa3ce70e9699d392f6eeed91c3644f681a"
+        }
+      ]
+    },
+    {
+      "id": "P01",
+      "kind": "Design hypothesis",
+      "claim": "Stable geography may aid acquisition, retention and generalization.",
+      "scope": "Targeted external research motivates experiment; no effect estimate or human outcomes.",
+      "sources": [
+        {
+          "path": "docs/COGNITIVE_EVIDENCE_v0_83.md",
+          "sha256": "2ca2ffeab31132b6bf67e07e9d1208123da978a99ca8ccb98db62677534fa239"
+        },
+        {
+          "path": "results/cognitive_evidence_register_v0_83.csv",
+          "sha256": "bcb2aeee2d1a254d2638c428ea53d5c9af095c83a029a9d8e415b50ac8b94c2f"
+        },
+        {
+          "path": "docs/COGNITIVE_EXPERIMENT_PROTOCOL_v0_83.md",
+          "sha256": "ef2b81abc57819ca0fa729b5f71fe2033e31b25720dcb8061c161f70480f4095"
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "kind": "Prototype",
+      "claim": "Four instructional conditions and common candidate forms with exploratory transfer questions.",
+      "scope": "Self-paced adult demonstration, not validated assessment or causal experiment.",
+      "sources": [
+        {
+          "path": "docs/LEARNING_LAB_v0_89.md",
+          "sha256": "41fd9db72a0acdd66b247cc06946d12ae6147265ad7b11a061af28b2974d7903"
+        },
+        {
+          "path": "docs/research/v089/lab-core.js",
+          "sha256": "75b2d086737dd276fd13d6819a6bc3a9e32dd1acac60dea50ed7f6bdcd9ee434"
+        },
+        {
+          "path": "integration/model/learning_lab.test.js",
+          "sha256": "423d58cbf17e91bc5256c8f1bdf2c6f49cb6ece262ef0f5eabce9d26dc9bd7ad"
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "kind": "Draft protocol",
+      "claim": "Adult feasibility design, synthetic allocation, fixed-context transitions and missing-score bounds.",
+      "scope": "No ethics approval, recruitment, participants or efficacy estimate; later independent review required.",
+      "sources": [
+        {
+          "path": "docs/PILOT_PROTOCOL_v0_90.md",
+          "sha256": "6e50199cfd5c4fe9ff46ae33361ff6e0a6f95644d5479c976eb552bb3930627f"
+        },
+        {
+          "path": "docs/research/v090/pilot-core.js",
+          "sha256": "454fc5cad258ef9e37c529b36a4c6a24d28ff7473671d98a38fdf00d64940de0"
+        },
+        {
+          "path": "integration/model/pilot_protocol.test.js",
+          "sha256": "261472e7d25c609bf79dc08150fab30bd351d0ee9d97f7d1e084923bbbb6133e"
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "kind": "Design hypothesis",
+      "claim": "Foundation-first and cross-subject instruction may improve lifetime acquisition and transfer.",
+      "scope": "Separate controlled studies needed; school-age outcomes untested.",
+      "sources": [
+        {
+          "path": "docs/CURRICULUM_ECONOMICS_v0_87.md",
+          "sha256": "f8cb25a9c65a3aaf2e8238d451ccf075626fad22790ca575063c12e3020e0926"
+        },
+        {
+          "path": "docs/INTERDISCIPLINARY_OVERLAP_v0_88.md",
+          "sha256": "8d6691e5f609773aec37ea77d1a865fa3ce70e9699d392f6eeed91c3644f681a"
+        },
+        {
+          "path": "docs/PILOT_PROTOCOL_v0_90.md",
+          "sha256": "6e50199cfd5c4fe9ff46ae33361ff6e0a6f95644d5479c976eb552bb3930627f"
+        }
+      ]
+    }
+  ]
+}
