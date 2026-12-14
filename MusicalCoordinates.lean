@@ -173,3 +173,6 @@ import MusicalCoordinates.ArchitecturalNecessity
 
 -- v0.79: task information sufficiency and finite lower bounds
 import MusicalCoordinates.TaskInformationSufficiency
+
+-- v0.80: retained geometry, selective visualization and navigation
+import MusicalCoordinates.SelectiveVisualization

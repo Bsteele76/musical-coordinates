@@ -1,0 +1,1083 @@
+{
+  "counts": {
+    "camera_round_trips": 10584,
+    "class_projection_cells": 165564,
+    "crop_cells": 98280,
+    "frame_switch_cells": 110376,
+    "home_change_cells": 110376,
+    "pan_overlap_cells": 278208,
+    "rendered_cells": 331128,
+    "rotation_cells": 110376,
+    "star_only_invariance_cells": 110376,
+    "views": 10584
+  },
+  "scope": "Finite camera/readout audit. Retained state, not mental memory. No cognitive or time weights. Counts overlap.",
+  "task_totals": {
+    "full_field_occurrences": 129150,
+    "removal_witnesses": 31,
+    "state_readouts": 29673,
+    "task_count": 12,
+    "visible_field_occurrences": 89922
+  },
+  "tasks": [
+    {
+      "full_fields": [
+        "p",
+        "q",
+        "h",
+        "a"
+      ],
+      "omitted_fields": [
+        "a",
+        "h"
+      ],
+      "removal_witnesses": [
+        {
+          "removed": "p",
+          "witness": {
+            "answer_1": [
+              0,
+              0
+            ],
+            "answer_2": [
+              6,
+              10
+            ],
+            "observation": [
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "p": 0,
+              "q": 0
+            },
+            "state_2": {
+              "a": 0,
+              "h": 0,
+              "p": 1,
+              "q": 0
+            }
+          }
+        },
+        {
+          "removed": "q",
+          "witness": {
+            "answer_1": [
+              0,
+              0
+            ],
+            "answer_2": [
+              1,
+              2
+            ],
+            "observation": [
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "p": 0,
+              "q": 0
+            },
+            "state_2": {
+              "a": 0,
+              "h": 0,
+              "p": 0,
+              "q": 1
+            }
+          }
+        }
+      ],
+      "states": 4116,
+      "task": "ascending_local_interval",
+      "visible_fields": [
+        "p",
+        "q"
+      ]
+    },
+    {
+      "full_fields": [
+        "p",
+        "h",
+        "a"
+      ],
+      "omitted_fields": [
+        "a",
+        "h"
+      ],
+      "removal_witnesses": [
+        {
+          "removed": "p",
+          "witness": {
+            "answer_1": [
+              0,
+              4,
+              7
+            ],
+            "answer_2": [
+              2,
+              5,
+              9
+            ],
+            "observation": [],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "p": 0
+            },
+            "state_2": {
+              "a": 0,
+              "h": 0,
+              "p": 1
+            }
+          }
+        }
+      ],
+      "states": 588,
+      "task": "local_triad",
+      "visible_fields": [
+        "p"
+      ]
+    },
+    {
+      "full_fields": [
+        "p",
+        "h",
+        "a"
+      ],
+      "omitted_fields": [
+        "a"
+      ],
+      "removal_witnesses": [
+        {
+          "removed": "h",
+          "witness": {
+            "answer_1": 1,
+            "answer_2": 7,
+            "observation": [
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "p": 0
+            },
+            "state_2": {
+              "a": 0,
+              "h": 1,
+              "p": 0
+            }
+          }
+        },
+        {
+          "removed": "p",
+          "witness": {
+            "answer_1": 1,
+            "answer_2": 2,
+            "observation": [
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "p": 0
+            },
+            "state_2": {
+              "a": 0,
+              "h": 0,
+              "p": 1
+            }
+          }
+        }
+      ],
+      "states": 588,
+      "task": "tonic_relative_degree",
+      "visible_fields": [
+        "h",
+        "p"
+      ]
+    },
+    {
+      "full_fields": [
+        "p",
+        "h",
+        "a"
+      ],
+      "omitted_fields": [
+        "h"
+      ],
+      "removal_witnesses": [
+        {
+          "removed": "a",
+          "witness": {
+            "answer_1": 0,
+            "answer_2": 1,
+            "observation": [
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "p": 0
+            },
+            "state_2": {
+              "a": 1,
+              "h": 0,
+              "p": 0
+            }
+          }
+        },
+        {
+          "removed": "p",
+          "witness": {
+            "answer_1": 0,
+            "answer_2": 2,
+            "observation": [
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "p": 0
+            },
+            "state_2": {
+              "a": 0,
+              "h": 0,
+              "p": 1
+            }
+          }
+        }
+      ],
+      "states": 588,
+      "task": "absolute_pitch_class",
+      "visible_fields": [
+        "a",
+        "p"
+      ]
+    },
+    {
+      "full_fields": [
+        "p",
+        "h",
+        "a",
+        "t"
+      ],
+      "omitted_fields": [
+        "h"
+      ],
+      "removal_witnesses": [
+        {
+          "removed": "a",
+          "witness": {
+            "answer_1": 10,
+            "answer_2": 11,
+            "observation": [
+              0,
+              -2
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "p": 0,
+              "t": -2
+            },
+            "state_2": {
+              "a": 1,
+              "h": 0,
+              "p": 0,
+              "t": -2
+            }
+          }
+        },
+        {
+          "removed": "p",
+          "witness": {
+            "answer_1": 10,
+            "answer_2": 0,
+            "observation": [
+              0,
+              -2
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "p": 0,
+              "t": -2
+            },
+            "state_2": {
+              "a": 0,
+              "h": 0,
+              "p": 1,
+              "t": -2
+            }
+          }
+        },
+        {
+          "removed": "t",
+          "witness": {
+            "answer_1": 10,
+            "answer_2": 11,
+            "observation": [
+              0,
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "p": 0,
+              "t": -2
+            },
+            "state_2": {
+              "a": 0,
+              "h": 0,
+              "p": 0,
+              "t": -1
+            }
+          }
+        }
+      ],
+      "states": 2940,
+      "task": "transposed_absolute_class",
+      "visible_fields": [
+        "a",
+        "p",
+        "t"
+      ]
+    },
+    {
+      "full_fields": [
+        "p",
+        "q",
+        "k",
+        "l",
+        "a"
+      ],
+      "omitted_fields": [
+        "a"
+      ],
+      "removal_witnesses": [
+        {
+          "removed": "k",
+          "witness": {
+            "answer_1": 0,
+            "answer_2": -12,
+            "observation": [
+              0,
+              0,
+              -1
+            ],
+            "state_1": {
+              "a": 0,
+              "k": -1,
+              "l": -1,
+              "p": 0,
+              "q": 0
+            },
+            "state_2": {
+              "a": 0,
+              "k": 0,
+              "l": -1,
+              "p": 0,
+              "q": 0
+            }
+          }
+        },
+        {
+          "removed": "l",
+          "witness": {
+            "answer_1": 0,
+            "answer_2": 12,
+            "observation": [
+              0,
+              0,
+              -1
+            ],
+            "state_1": {
+              "a": 0,
+              "k": -1,
+              "l": -1,
+              "p": 0,
+              "q": 0
+            },
+            "state_2": {
+              "a": 0,
+              "k": -1,
+              "l": 0,
+              "p": 0,
+              "q": 0
+            }
+          }
+        },
+        {
+          "removed": "p",
+          "witness": {
+            "answer_1": 0,
+            "answer_2": -2,
+            "observation": [
+              0,
+              -1,
+              -1
+            ],
+            "state_1": {
+              "a": 0,
+              "k": -1,
+              "l": -1,
+              "p": 0,
+              "q": 0
+            },
+            "state_2": {
+              "a": 0,
+              "k": -1,
+              "l": -1,
+              "p": 1,
+              "q": 0
+            }
+          }
+        },
+        {
+          "removed": "q",
+          "witness": {
+            "answer_1": 0,
+            "answer_2": 2,
+            "observation": [
+              0,
+              -1,
+              -1
+            ],
+            "state_1": {
+              "a": 0,
+              "k": -1,
+              "l": -1,
+              "p": 0,
+              "q": 0
+            },
+            "state_2": {
+              "a": 0,
+              "k": -1,
+              "l": -1,
+              "p": 0,
+              "q": 1
+            }
+          }
+        }
+      ],
+      "states": 5292,
+      "task": "same_frame_voice_delta",
+      "visible_fields": [
+        "k",
+        "l",
+        "p",
+        "q"
+      ]
+    },
+    {
+      "full_fields": [
+        "p",
+        "q",
+        "k",
+        "l",
+        "a",
+        "b"
+      ],
+      "omitted_fields": [],
+      "removal_witnesses": [
+        {
+          "removed": "a",
+          "witness": {
+            "answer_1": 0,
+            "answer_2": -2,
+            "observation": [
+              0,
+              0,
+              -1,
+              -1,
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "b": 0,
+              "k": -1,
+              "l": -1,
+              "p": 0,
+              "q": 0
+            },
+            "state_2": {
+              "a": 2,
+              "b": 0,
+              "k": -1,
+              "l": -1,
+              "p": 0,
+              "q": 0
+            }
+          }
+        },
+        {
+          "removed": "b",
+          "witness": {
+            "answer_1": 0,
+            "answer_2": 2,
+            "observation": [
+              0,
+              0,
+              -1,
+              -1,
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "b": 0,
+              "k": -1,
+              "l": -1,
+              "p": 0,
+              "q": 0
+            },
+            "state_2": {
+              "a": 0,
+              "b": 2,
+              "k": -1,
+              "l": -1,
+              "p": 0,
+              "q": 0
+            }
+          }
+        },
+        {
+          "removed": "k",
+          "witness": {
+            "answer_1": 0,
+            "answer_2": -12,
+            "observation": [
+              0,
+              0,
+              -1,
+              0,
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "b": 0,
+              "k": -1,
+              "l": -1,
+              "p": 0,
+              "q": 0
+            },
+            "state_2": {
+              "a": 0,
+              "b": 0,
+              "k": 0,
+              "l": -1,
+              "p": 0,
+              "q": 0
+            }
+          }
+        },
+        {
+          "removed": "l",
+          "witness": {
+            "answer_1": 0,
+            "answer_2": 12,
+            "observation": [
+              0,
+              0,
+              -1,
+              0,
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "b": 0,
+              "k": -1,
+              "l": -1,
+              "p": 0,
+              "q": 0
+            },
+            "state_2": {
+              "a": 0,
+              "b": 0,
+              "k": -1,
+              "l": 0,
+              "p": 0,
+              "q": 0
+            }
+          }
+        },
+        {
+          "removed": "p",
+          "witness": {
+            "answer_1": 0,
+            "answer_2": -2,
+            "observation": [
+              0,
+              -1,
+              -1,
+              0,
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "b": 0,
+              "k": -1,
+              "l": -1,
+              "p": 0,
+              "q": 0
+            },
+            "state_2": {
+              "a": 0,
+              "b": 0,
+              "k": -1,
+              "l": -1,
+              "p": 1,
+              "q": 0
+            }
+          }
+        },
+        {
+          "removed": "q",
+          "witness": {
+            "answer_1": 0,
+            "answer_2": 2,
+            "observation": [
+              0,
+              -1,
+              -1,
+              0,
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "b": 0,
+              "k": -1,
+              "l": -1,
+              "p": 0,
+              "q": 0
+            },
+            "state_2": {
+              "a": 0,
+              "b": 0,
+              "k": -1,
+              "l": -1,
+              "p": 0,
+              "q": 1
+            }
+          }
+        }
+      ],
+      "states": 3969,
+      "task": "cross_frame_voice_delta",
+      "visible_fields": [
+        "a",
+        "b",
+        "k",
+        "l",
+        "p",
+        "q"
+      ]
+    },
+    {
+      "full_fields": [
+        "heard",
+        "a",
+        "h"
+      ],
+      "omitted_fields": [
+        "h"
+      ],
+      "removal_witnesses": [
+        {
+          "removed": "a",
+          "witness": {
+            "answer_1": 0,
+            "answer_2": 11,
+            "observation": [
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "heard": 0
+            },
+            "state_2": {
+              "a": 1,
+              "h": 0,
+              "heard": 0
+            }
+          }
+        },
+        {
+          "removed": "heard",
+          "witness": {
+            "answer_1": 0,
+            "answer_2": 1,
+            "observation": [
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "heard": 0
+            },
+            "state_2": {
+              "a": 0,
+              "h": 0,
+              "heard": 1
+            }
+          }
+        }
+      ],
+      "states": 1008,
+      "task": "ideal_relative_pitch_input",
+      "visible_fields": [
+        "a",
+        "heard"
+      ]
+    },
+    {
+      "full_fields": [
+        "x",
+        "pattern",
+        "a",
+        "h"
+      ],
+      "omitted_fields": [
+        "a",
+        "h"
+      ],
+      "removal_witnesses": [
+        {
+          "removed": "pattern",
+          "witness": {
+            "answer_1": 1,
+            "answer_2": 0,
+            "observation": [
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "pattern": 0,
+              "x": 0
+            },
+            "state_2": {
+              "a": 0,
+              "h": 0,
+              "pattern": 1,
+              "x": 0
+            }
+          }
+        },
+        {
+          "removed": "x",
+          "witness": {
+            "answer_1": 1,
+            "answer_2": 0,
+            "observation": [
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "pattern": 0,
+              "x": 0
+            },
+            "state_2": {
+              "a": 0,
+              "h": 0,
+              "pattern": 0,
+              "x": 1
+            }
+          }
+        }
+      ],
+      "states": 2016,
+      "task": "foreground_membership",
+      "visible_fields": [
+        "pattern",
+        "x"
+      ]
+    },
+    {
+      "full_fields": [
+        "absolute",
+        "t",
+        "a",
+        "h"
+      ],
+      "omitted_fields": [
+        "a",
+        "h"
+      ],
+      "removal_witnesses": [
+        {
+          "removed": "absolute",
+          "witness": {
+            "answer_1": 46,
+            "answer_2": 47,
+            "observation": [
+              -2
+            ],
+            "state_1": {
+              "a": 0,
+              "absolute": 48,
+              "h": 0,
+              "t": -2
+            },
+            "state_2": {
+              "a": 0,
+              "absolute": 49,
+              "h": 0,
+              "t": -2
+            }
+          }
+        },
+        {
+          "removed": "t",
+          "witness": {
+            "answer_1": 46,
+            "answer_2": 47,
+            "observation": [
+              48
+            ],
+            "state_1": {
+              "a": 0,
+              "absolute": 48,
+              "h": 0,
+              "t": -2
+            },
+            "state_2": {
+              "a": 0,
+              "absolute": 48,
+              "h": 0,
+              "t": -1
+            }
+          }
+        }
+      ],
+      "states": 5040,
+      "task": "absolute_chromatic_step",
+      "visible_fields": [
+        "absolute",
+        "t"
+      ]
+    },
+    {
+      "full_fields": [
+        "p",
+        "h",
+        "a",
+        "k"
+      ],
+      "omitted_fields": [
+        "h"
+      ],
+      "removal_witnesses": [
+        {
+          "removed": "a",
+          "witness": {
+            "answer_1": [
+              [
+                1,
+                8
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "answer_2": [
+              [
+                1,
+                9
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "observation": [
+              0,
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "k": 0,
+              "p": 0
+            },
+            "state_2": {
+              "a": 1,
+              "h": 0,
+              "k": 0,
+              "p": 0
+            }
+          }
+        },
+        {
+          "removed": "k",
+          "witness": {
+            "answer_1": [],
+            "answer_2": [
+              [
+                1,
+                8
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "observation": [
+              0,
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "k": -1,
+              "p": 0
+            },
+            "state_2": {
+              "a": 0,
+              "h": 0,
+              "k": 0,
+              "p": 0
+            }
+          }
+        },
+        {
+          "removed": "p",
+          "witness": {
+            "answer_1": [
+              [
+                1,
+                8
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "answer_2": [
+              [
+                1,
+                10
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "observation": [
+              0,
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "k": 0,
+              "p": 0
+            },
+            "state_2": {
+              "a": 0,
+              "h": 0,
+              "k": 0,
+              "p": 1
+            }
+          }
+        }
+      ],
+      "states": 1764,
+      "task": "guitar_positions",
+      "visible_fields": [
+        "a",
+        "k",
+        "p"
+      ]
+    },
+    {
+      "full_fields": [
+        "p",
+        "h",
+        "a",
+        "k"
+      ],
+      "omitted_fields": [
+        "a",
+        "h"
+      ],
+      "removal_witnesses": [
+        {
+          "removed": "k",
+          "witness": {
+            "answer_1": [
+              -12,
+              -8,
+              -5
+            ],
+            "answer_2": [
+              0,
+              4,
+              7
+            ],
+            "observation": [
+              0
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "k": -1,
+              "p": 0
+            },
+            "state_2": {
+              "a": 0,
+              "h": 0,
+              "k": 0,
+              "p": 0
+            }
+          }
+        },
+        {
+          "removed": "p",
+          "witness": {
+            "answer_1": [
+              -12,
+              -8,
+              -5
+            ],
+            "answer_2": [
+              -10,
+              -7,
+              -3
+            ],
+            "observation": [
+              -1
+            ],
+            "state_1": {
+              "a": 0,
+              "h": 0,
+              "k": -1,
+              "p": 0
+            },
+            "state_2": {
+              "a": 0,
+              "h": 0,
+              "k": -1,
+              "p": 1
+            }
+          }
+        }
+      ],
+      "states": 1764,
+      "task": "registered_relative_triad",
+      "visible_fields": [
+        "k",
+        "p"
+      ]
+    }
+  ],
+  "version": "0.80"
+}
