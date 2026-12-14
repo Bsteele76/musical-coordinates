@@ -178,3 +178,6 @@ import MusicalCoordinates.TaskInformationSufficiency
 import MusicalCoordinates.SelectiveVisualization
 
 import MusicalCoordinates.SharedTaskInformation
+
+-- v0.82: matched workflow strategies and conditional cost thresholds
+import MusicalCoordinates.WorkflowStrategyCosts
