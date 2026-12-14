@@ -98,7 +98,7 @@ theorem local_distance_without_stars (g : Scene) (x y u v : ℤ) :
 -- Change chart basis by a horizontal anchor shift; the sounding pitch agrees.
 theorem chart_alignment (g : Scene) (x y : ℤ) :
     relativeAt (x+g.anchor) y = absoluteAt g x y := by
-  unfold relativeAt absoluteAt V77.liftPitch
+  change (x + g.anchor) + 5 * y = g.anchor + (x + 5 * y)
   ring
 
 theorem class_projection_shift (p t : ℤ) : ((p%12)+t)%12 = (p+t)%12 := by omega
