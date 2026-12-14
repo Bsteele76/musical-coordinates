@@ -1,0 +1,587 @@
+{
+  "checks": {
+    "composition": 7500,
+    "cycle": 588,
+    "displacement": 625,
+    "frame": 144,
+    "grid": 2401,
+    "identity": 144,
+    "octave_ratio": 169,
+    "register": 290,
+    "translation": 8125
+  },
+  "controls": {
+    "conventional_shared_core": "Identical model and cost when equivalent keys and bridges are used",
+    "zero_transfer": "No acquisition discount; bridge can add cost"
+  },
+  "domains": {
+    "arithmetic": [
+      "identity",
+      "displacement",
+      "translation",
+      "cycle",
+      "register",
+      "composition"
+    ],
+    "computing": [
+      "identity",
+      "frame",
+      "cycle",
+      "grid",
+      "register",
+      "composition"
+    ],
+    "geography": [
+      "identity",
+      "displacement",
+      "translation",
+      "frame",
+      "grid"
+    ],
+    "geometry": [
+      "identity",
+      "displacement",
+      "translation",
+      "frame",
+      "grid",
+      "composition"
+    ],
+    "music": [
+      "identity",
+      "displacement",
+      "translation",
+      "frame",
+      "cycle",
+      "grid",
+      "register",
+      "composition",
+      "octave_ratio"
+    ],
+    "physics": [
+      "displacement",
+      "register",
+      "octave_ratio"
+    ]
+  },
+  "kernels": {
+    "composition": "Successive shifts compose by addition",
+    "cycle": "Residue class and wraparound in a 12-slot cycle",
+    "displacement": "Signed difference on a registered integer line",
+    "frame": "Coordinate conversion with explicit offset",
+    "grid": "Integer grid and weighted displacement",
+    "identity": "Fixed address distinct from a selected origin",
+    "octave_ratio": "Octave count gives powers of two in the ideal pitch model",
+    "register": "Quotient and residue distinguish repeated cycles",
+    "translation": "Common shift preserves signed differences"
+  },
+  "ledger": [
+    {
+      "core_available": 9,
+      "domain": "music",
+      "local_new": 5,
+      "private_total": 14,
+      "shared_new": 9,
+      "shared_reused": 0,
+      "shared_total": 14
+    },
+    {
+      "core_available": 9,
+      "domain": "arithmetic",
+      "local_new": 2,
+      "private_total": 22,
+      "shared_new": 0,
+      "shared_reused": 6,
+      "shared_total": 16
+    },
+    {
+      "core_available": 9,
+      "domain": "geometry",
+      "local_new": 2,
+      "private_total": 30,
+      "shared_new": 0,
+      "shared_reused": 6,
+      "shared_total": 18
+    },
+    {
+      "core_available": 9,
+      "domain": "geography",
+      "local_new": 3,
+      "private_total": 38,
+      "shared_new": 0,
+      "shared_reused": 5,
+      "shared_total": 21
+    },
+    {
+      "core_available": 9,
+      "domain": "computing",
+      "local_new": 2,
+      "private_total": 46,
+      "shared_new": 0,
+      "shared_reused": 6,
+      "shared_total": 23
+    },
+    {
+      "core_available": 9,
+      "domain": "physics",
+      "local_new": 3,
+      "private_total": 52,
+      "shared_new": 0,
+      "shared_reused": 3,
+      "shared_total": 26
+    }
+  ],
+  "limits": {
+    "arithmetic": "Same integer operation, not a complete mathematics curriculum.",
+    "computing": "Modular arithmetic does not imply coding competence.",
+    "geography": "Abstract flat grid only; no geodesic or latitude/longitude claim.",
+    "geometry": "Weighted pitch displacement is not Euclidean distance; kernel has aliases.",
+    "music": "Pitch readiness is not rhythm, expression, hearing or instrument proficiency.",
+    "physics": "Ideal octave ratio is exact; equal-tempered fourth/fifth only approximate 4:3 and 3:2. Amplitude, timbre and wave propagation are not inferred from pitch class."
+  },
+  "local": {
+    "arithmetic": [
+      "number_notation",
+      "arithmetic_practice"
+    ],
+    "computing": [
+      "program_syntax",
+      "debugging"
+    ],
+    "geography": [
+      "map_scale",
+      "geodetic_limits",
+      "map_practice"
+    ],
+    "geometry": [
+      "euclidean_length",
+      "geometric_practice"
+    ],
+    "music": [
+      "pitch_names",
+      "modal_home",
+      "diatonic_structure",
+      "musical_practice",
+      "legacy_readouts"
+    ],
+    "physics": [
+      "wave_model",
+      "measurement",
+      "acoustics_practice"
+    ]
+  },
+  "music_prior_coverage_distribution": {
+    "0": 120,
+    "1": 0,
+    "2": 0,
+    "3": 24,
+    "4": 0,
+    "5": 24,
+    "6": 84,
+    "7": 24,
+    "8": 168,
+    "9": 276
+  },
+  "orders": 720,
+  "pairs": [
+    {
+      "a": "music",
+      "b": "arithmetic",
+      "count": 6,
+      "overlap": [
+        "composition",
+        "cycle",
+        "displacement",
+        "identity",
+        "register",
+        "translation"
+      ],
+      "union": 9
+    },
+    {
+      "a": "music",
+      "b": "geometry",
+      "count": 6,
+      "overlap": [
+        "composition",
+        "displacement",
+        "frame",
+        "grid",
+        "identity",
+        "translation"
+      ],
+      "union": 9
+    },
+    {
+      "a": "music",
+      "b": "geography",
+      "count": 5,
+      "overlap": [
+        "displacement",
+        "frame",
+        "grid",
+        "identity",
+        "translation"
+      ],
+      "union": 9
+    },
+    {
+      "a": "music",
+      "b": "computing",
+      "count": 6,
+      "overlap": [
+        "composition",
+        "cycle",
+        "frame",
+        "grid",
+        "identity",
+        "register"
+      ],
+      "union": 9
+    },
+    {
+      "a": "music",
+      "b": "physics",
+      "count": 3,
+      "overlap": [
+        "displacement",
+        "octave_ratio",
+        "register"
+      ],
+      "union": 9
+    },
+    {
+      "a": "arithmetic",
+      "b": "geometry",
+      "count": 4,
+      "overlap": [
+        "composition",
+        "displacement",
+        "identity",
+        "translation"
+      ],
+      "union": 8
+    },
+    {
+      "a": "arithmetic",
+      "b": "geography",
+      "count": 3,
+      "overlap": [
+        "displacement",
+        "identity",
+        "translation"
+      ],
+      "union": 8
+    },
+    {
+      "a": "arithmetic",
+      "b": "computing",
+      "count": 4,
+      "overlap": [
+        "composition",
+        "cycle",
+        "identity",
+        "register"
+      ],
+      "union": 8
+    },
+    {
+      "a": "arithmetic",
+      "b": "physics",
+      "count": 2,
+      "overlap": [
+        "displacement",
+        "register"
+      ],
+      "union": 7
+    },
+    {
+      "a": "geometry",
+      "b": "geography",
+      "count": 5,
+      "overlap": [
+        "displacement",
+        "frame",
+        "grid",
+        "identity",
+        "translation"
+      ],
+      "union": 6
+    },
+    {
+      "a": "geometry",
+      "b": "computing",
+      "count": 4,
+      "overlap": [
+        "composition",
+        "frame",
+        "grid",
+        "identity"
+      ],
+      "union": 8
+    },
+    {
+      "a": "geometry",
+      "b": "physics",
+      "count": 1,
+      "overlap": [
+        "displacement"
+      ],
+      "union": 8
+    },
+    {
+      "a": "geography",
+      "b": "computing",
+      "count": 3,
+      "overlap": [
+        "frame",
+        "grid",
+        "identity"
+      ],
+      "union": 8
+    },
+    {
+      "a": "geography",
+      "b": "physics",
+      "count": 1,
+      "overlap": [
+        "displacement"
+      ],
+      "union": 7
+    },
+    {
+      "a": "computing",
+      "b": "physics",
+      "count": 1,
+      "overlap": [
+        "register"
+      ],
+      "union": 8
+    }
+  ],
+  "scenario_counts": {
+    "private_lower": 13,
+    "shared_lower": 16,
+    "tie": 1
+  },
+  "scenarios": [
+    {
+      "bridge": 0.0,
+      "private": 52.0,
+      "private_minus_shared": 0.0,
+      "reuse": 0.0,
+      "shared": 52.0
+    },
+    {
+      "bridge": 0.5,
+      "private": 52.0,
+      "private_minus_shared": -2.5,
+      "reuse": 0.0,
+      "shared": 54.5
+    },
+    {
+      "bridge": 1.0,
+      "private": 52.0,
+      "private_minus_shared": -5.0,
+      "reuse": 0.0,
+      "shared": 57.0
+    },
+    {
+      "bridge": 2.0,
+      "private": 52.0,
+      "private_minus_shared": -10.0,
+      "reuse": 0.0,
+      "shared": 62.0
+    },
+    {
+      "bridge": 4.0,
+      "private": 52.0,
+      "private_minus_shared": -20.0,
+      "reuse": 0.0,
+      "shared": 72.0
+    },
+    {
+      "bridge": 6.0,
+      "private": 52.0,
+      "private_minus_shared": -30.0,
+      "reuse": 0.0,
+      "shared": 82.0
+    },
+    {
+      "bridge": 0.0,
+      "private": 52.0,
+      "private_minus_shared": 6.5,
+      "reuse": 0.25,
+      "shared": 45.5
+    },
+    {
+      "bridge": 0.5,
+      "private": 52.0,
+      "private_minus_shared": 4.0,
+      "reuse": 0.25,
+      "shared": 48.0
+    },
+    {
+      "bridge": 1.0,
+      "private": 52.0,
+      "private_minus_shared": 1.5,
+      "reuse": 0.25,
+      "shared": 50.5
+    },
+    {
+      "bridge": 2.0,
+      "private": 52.0,
+      "private_minus_shared": -3.5,
+      "reuse": 0.25,
+      "shared": 55.5
+    },
+    {
+      "bridge": 4.0,
+      "private": 52.0,
+      "private_minus_shared": -13.5,
+      "reuse": 0.25,
+      "shared": 65.5
+    },
+    {
+      "bridge": 6.0,
+      "private": 52.0,
+      "private_minus_shared": -23.5,
+      "reuse": 0.25,
+      "shared": 75.5
+    },
+    {
+      "bridge": 0.0,
+      "private": 52.0,
+      "private_minus_shared": 13.0,
+      "reuse": 0.5,
+      "shared": 39.0
+    },
+    {
+      "bridge": 0.5,
+      "private": 52.0,
+      "private_minus_shared": 10.5,
+      "reuse": 0.5,
+      "shared": 41.5
+    },
+    {
+      "bridge": 1.0,
+      "private": 52.0,
+      "private_minus_shared": 8.0,
+      "reuse": 0.5,
+      "shared": 44.0
+    },
+    {
+      "bridge": 2.0,
+      "private": 52.0,
+      "private_minus_shared": 3.0,
+      "reuse": 0.5,
+      "shared": 49.0
+    },
+    {
+      "bridge": 4.0,
+      "private": 52.0,
+      "private_minus_shared": -7.0,
+      "reuse": 0.5,
+      "shared": 59.0
+    },
+    {
+      "bridge": 6.0,
+      "private": 52.0,
+      "private_minus_shared": -17.0,
+      "reuse": 0.5,
+      "shared": 69.0
+    },
+    {
+      "bridge": 0.0,
+      "private": 52.0,
+      "private_minus_shared": 19.5,
+      "reuse": 0.75,
+      "shared": 32.5
+    },
+    {
+      "bridge": 0.5,
+      "private": 52.0,
+      "private_minus_shared": 17.0,
+      "reuse": 0.75,
+      "shared": 35.0
+    },
+    {
+      "bridge": 1.0,
+      "private": 52.0,
+      "private_minus_shared": 14.5,
+      "reuse": 0.75,
+      "shared": 37.5
+    },
+    {
+      "bridge": 2.0,
+      "private": 52.0,
+      "private_minus_shared": 9.5,
+      "reuse": 0.75,
+      "shared": 42.5
+    },
+    {
+      "bridge": 4.0,
+      "private": 52.0,
+      "private_minus_shared": -0.5,
+      "reuse": 0.75,
+      "shared": 52.5
+    },
+    {
+      "bridge": 6.0,
+      "private": 52.0,
+      "private_minus_shared": -10.5,
+      "reuse": 0.75,
+      "shared": 62.5
+    },
+    {
+      "bridge": 0.0,
+      "private": 52.0,
+      "private_minus_shared": 26.0,
+      "reuse": 1.0,
+      "shared": 26.0
+    },
+    {
+      "bridge": 0.5,
+      "private": 52.0,
+      "private_minus_shared": 23.5,
+      "reuse": 1.0,
+      "shared": 28.5
+    },
+    {
+      "bridge": 1.0,
+      "private": 52.0,
+      "private_minus_shared": 21.0,
+      "reuse": 1.0,
+      "shared": 31.0
+    },
+    {
+      "bridge": 2.0,
+      "private": 52.0,
+      "private_minus_shared": 16.0,
+      "reuse": 1.0,
+      "shared": 36.0
+    },
+    {
+      "bridge": 4.0,
+      "private": 52.0,
+      "private_minus_shared": 6.0,
+      "reuse": 1.0,
+      "shared": 46.0
+    },
+    {
+      "bridge": 6.0,
+      "private": 52.0,
+      "private_minus_shared": -4.0,
+      "reuse": 1.0,
+      "shared": 56.0
+    }
+  ],
+  "scope": "Constructed finite exercise families; no measured human transfer.",
+  "total_checks": 19986,
+  "totals": {
+    "local": 17,
+    "private": 52,
+    "private_core": 35,
+    "shared": 26,
+    "shared_core": 9
+  }
+}

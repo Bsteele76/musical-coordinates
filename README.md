@@ -1,7 +1,16 @@
 # Musical Coordinates
 
+<!-- MC-RESEARCH-V088-START -->
+## Latest research supplement — v0.88: Music as a foundational educational discipline
+
+**[Read v0.88 →](https://bsteele76.github.io/musical-coordinates/research/v088/)** · [Markdown](docs/INTERDISCIPLINARY_OVERLAP_v0_88.md) · [Lean](MusicalCoordinates/InterdisciplinaryOverlap.lean) · [Python](benchmark/interdisciplinary_overlap_v0_88.py) · [Exact results](results/interdisciplinary_overlap_v0_88.json)
+
+Nine scoped mathematical kernels, a matched six-subject acquisition ledger, and eight comparative representation probes distinguish mathematical overlap from actual learning transfer. Equivalent conventional shared cores tie; bridge costs can offset reuse. No measured learning-time or child outcome claim. Baseline v0.87 `683702c` (author-reported); check Actions for v0.88.
+Comparative audit: [Python](benchmark/educational_barriers_v0_88.py) · [Exact results](results/educational_barriers_v0_88.json). Includes historical timelines, language/spelling, astronomy, computing and conventional controls.
+<!-- MC-RESEARCH-V088-END -->
+
 <!-- MC-RESEARCH-V087-START -->
-## Latest research supplement — v0.87: First-principles education, compatibility and curriculum economics
+## Research supplement — v0.87: First-principles education, compatibility and curriculum economics
 
 **[Read v0.87 →](https://bsteele76.github.io/musical-coordinates/research/v087/)** · [Markdown](docs/CURRICULUM_ECONOMICS_v0_87.md) · [Lean](MusicalCoordinates/CurriculumEconomics.lean) · [Python](benchmark/curriculum_economics_v0_87.py) · [Exact results](results/curriculum_economics_v0_87.json)
 

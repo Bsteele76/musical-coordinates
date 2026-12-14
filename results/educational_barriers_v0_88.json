@@ -1,0 +1,363 @@
+{
+  "cases": [
+    {
+      "coordinate": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 25,
+        "max_answers": 1,
+        "witness": null
+      },
+      "descriptions": [
+        "Signed generic diatonic step count (zero-based, stronger than unsigned interval number)",
+        "Starting diatonic identity plus generic steps",
+        "Signed semitone displacement"
+      ],
+      "enriched": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 105,
+        "max_answers": 1,
+        "witness": null
+      },
+      "name": "signed_chromatic_displacement",
+      "raw": {
+        "ambiguous_keys": 12,
+        "decodable": false,
+        "keys": 15,
+        "max_answers": 2,
+        "witness": {
+          "answers": [
+            -11,
+            -10
+          ],
+          "key": -6
+        }
+      },
+      "states": 105
+    },
+    {
+      "coordinate": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 7,
+        "max_answers": 1,
+        "witness": null
+      },
+      "descriptions": [
+        "Tonic-relative degree, zero-based",
+        "Degree and modal home",
+        "Permanent diatonic identity"
+      ],
+      "enriched": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 49,
+        "max_answers": 1,
+        "witness": null
+      },
+      "name": "permanent_relative_identity_from_degree",
+      "raw": {
+        "ambiguous_keys": 7,
+        "decodable": false,
+        "keys": 7,
+        "max_answers": 7,
+        "witness": {
+          "answers": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "key": 0
+        }
+      },
+      "states": 49
+    },
+    {
+      "coordinate": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 12,
+        "max_answers": 1,
+        "witness": null
+      },
+      "descriptions": [
+        "Absolute pitch class",
+        "Absolute pitch class and collection alignment",
+        "Permanent chromatic identity"
+      ],
+      "enriched": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 144,
+        "max_answers": 1,
+        "witness": null
+      },
+      "name": "permanent_relative_identity_from_absolute",
+      "raw": {
+        "ambiguous_keys": 12,
+        "decodable": false,
+        "keys": 12,
+        "max_answers": 12,
+        "witness": {
+          "answers": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "key": 0
+        }
+      },
+      "states": 144
+    },
+    {
+      "coordinate": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 144,
+        "max_answers": 1,
+        "witness": null
+      },
+      "descriptions": [
+        "Two absolute pitch classes",
+        "Absolute endpoints with alignment (unnecessary)",
+        "Two relative pitch classes"
+      ],
+      "enriched": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 1728,
+        "max_answers": 1,
+        "witness": null
+      },
+      "name": "directed_cyclic_distance",
+      "raw": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 144,
+        "max_answers": 1,
+        "witness": null
+      },
+      "states": 1728
+    },
+    {
+      "coordinate": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 625,
+        "max_answers": 1,
+        "witness": null
+      },
+      "descriptions": [
+        "Two pitch classes, no register",
+        "Two registered coordinates",
+        "Two registered coordinates"
+      ],
+      "enriched": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 625,
+        "max_answers": 1,
+        "witness": null
+      },
+      "name": "registered_displacement",
+      "raw": {
+        "ambiguous_keys": 144,
+        "decodable": false,
+        "keys": 144,
+        "max_answers": 5,
+        "witness": {
+          "answers": [
+            -24,
+            -12,
+            0,
+            12,
+            24
+          ],
+          "key": [
+            0,
+            0
+          ]
+        }
+      },
+      "states": 625
+    },
+    {
+      "coordinate": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 144,
+        "max_answers": 1,
+        "witness": null
+      },
+      "descriptions": [
+        "Pitch class alone",
+        "Explicit lattice indices",
+        "Explicit lattice indices"
+      ],
+      "enriched": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 144,
+        "max_answers": 1,
+        "witness": null
+      },
+      "name": "lattice_location",
+      "raw": {
+        "ambiguous_keys": 12,
+        "decodable": false,
+        "keys": 12,
+        "max_answers": 12,
+        "witness": {
+          "answers": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              11
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              5
+            ]
+          ],
+          "key": 0
+        }
+      },
+      "states": 144
+    },
+    {
+      "coordinate": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 441,
+        "max_answers": 1,
+        "witness": null
+      },
+      "descriptions": [
+        "Full BC/AD year labels, exact decoding possible",
+        "Astronomical year coordinates after normalization",
+        "Signed year coordinates"
+      ],
+      "enriched": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 441,
+        "max_answers": 1,
+        "witness": null
+      },
+      "name": "historical_year_displacement",
+      "raw": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 441,
+        "max_answers": 1,
+        "witness": null
+      },
+      "states": 441
+    },
+    {
+      "coordinate": {
+        "ambiguous_keys": 9,
+        "decodable": false,
+        "keys": 12,
+        "max_answers": 2,
+        "witness": {
+          "answers": [
+            "B#",
+            "C"
+          ],
+          "key": 0
+        }
+      },
+      "descriptions": [
+        "Original spelling",
+        "Pitch class plus original spelling",
+        "Pitch class alone"
+      ],
+      "enriched": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 21,
+        "max_answers": 1,
+        "witness": null
+      },
+      "name": "spelling_recovery_control",
+      "raw": {
+        "ambiguous_keys": 0,
+        "decodable": true,
+        "keys": 21,
+        "max_answers": 1,
+        "witness": null
+      },
+      "states": 21
+    }
+  ],
+  "natural_note_gaps": [
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1
+  ],
+  "scope": "Specified finite input/output contracts; decodability is not directness, storage size, latency or human transfer.",
+  "total_states": 3257,
+  "year_arithmetic": {
+    "naive_signed_label_failures": 220,
+    "normalized_failures": 0,
+    "ordered_pairs": 441
+  }
+}
