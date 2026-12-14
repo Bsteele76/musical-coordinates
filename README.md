@@ -1,7 +1,13 @@
 # Musical Coordinates
 
+<!-- MC-RESEARCH-V090-START -->
+## Latest research supplement — v0.90: Experimental protocol and pilot preparation
+
+**[Open the synthetic pilot rehearsal](https://bsteele76.github.io/musical-coordinates/research/v090/)** · [Draft protocol](docs/PILOT_PROTOCOL_v0_90.md). Candidate baseline, fixed-context switching blocks, balanced synthetic allocation, feasibility summaries and missing-score bounds. No recruitment, human data, efficacy findings, preregistration or ethics approval. Baseline v0.89 `ea65552` (author-reported).
+<!-- MC-RESEARCH-V090-END -->
+
 <!-- MC-RESEARCH-V089-START -->
-## Latest research supplement — v0.89: Experimental learning laboratory
+## Research supplement — v0.89: Experimental learning laboratory
 
 **[Open the local-only learning laboratory](https://bsteele76.github.io/musical-coordinates/research/v089/)** · [Design and export specification](docs/LEARNING_LAB_v0_89.md)
 
