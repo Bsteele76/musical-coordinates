@@ -170,3 +170,6 @@ import MusicalCoordinates.GenerativeGeometry
 
 -- v0.78: architectural necessity, invariant keys and equivalent encodings
 import MusicalCoordinates.ArchitecturalNecessity
+
+-- v0.79: task information sufficiency and finite lower bounds
+import MusicalCoordinates.TaskInformationSufficiency
