@@ -1,0 +1,2632 @@
+{
+  "scope": "one diatonic point, modal home, chromatic anchor; no register in finite context state; no timing or cognitive costs",
+  "context_states": 588,
+  "architectures": {
+    "A_ordinal_star": {
+      "fields": [
+        "degree",
+        "star",
+        "home"
+      ],
+      "full_roundtrips": 588,
+      "subset_profiles": [
+        {
+          "fields": [],
+          "observations": 1,
+          "fiber_histogram": {
+            "588": 1
+          },
+          "determined": [],
+          "collision_witnesses": {
+            "point": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "home": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "degree": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                1,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "degree"
+          ],
+          "observations": 7,
+          "fiber_histogram": {
+            "84": 7
+          },
+          "determined": [
+            "degree"
+          ],
+          "collision_witnesses": {
+            "point": {
+              "observation": [
+                1
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "home": {
+              "observation": [
+                1
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [
+                1
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                1
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "star"
+          ],
+          "observations": 12,
+          "fiber_histogram": {
+            "49": 12
+          },
+          "determined": [
+            "star"
+          ],
+          "collision_witnesses": {
+            "point": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                10
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "home": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                10
+              ],
+              "values": [
+                0,
+                10
+              ]
+            },
+            "degree": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                1,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "home"
+          ],
+          "observations": 7,
+          "fiber_histogram": {
+            "84": 7
+          },
+          "determined": [
+            "home"
+          ],
+          "collision_witnesses": {
+            "point": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "degree": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                1,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "degree",
+            "star"
+          ],
+          "observations": 84,
+          "fiber_histogram": {
+            "7": 84
+          },
+          "determined": [
+            "star",
+            "degree"
+          ],
+          "collision_witnesses": {
+            "point": {
+              "observation": [
+                1,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                1,
+                10
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "home": {
+              "observation": [
+                1,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                1,
+                10
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [
+                1,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                1,
+                10
+              ],
+              "values": [
+                0,
+                10
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "degree",
+            "home"
+          ],
+          "observations": 49,
+          "fiber_histogram": {
+            "12": 49
+          },
+          "determined": [
+            "point",
+            "home",
+            "degree"
+          ],
+          "collision_witnesses": {
+            "anchor": {
+              "observation": [
+                1,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                1,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "star",
+            "home"
+          ],
+          "observations": 84,
+          "fiber_histogram": {
+            "7": 84
+          },
+          "determined": [
+            "home",
+            "star"
+          ],
+          "collision_witnesses": {
+            "point": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                10
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                10
+              ],
+              "values": [
+                0,
+                10
+              ]
+            },
+            "degree": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                10
+              ],
+              "values": [
+                1,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "degree",
+            "star",
+            "home"
+          ],
+          "observations": 588,
+          "fiber_histogram": {
+            "1": 588
+          },
+          "determined": [
+            "point",
+            "home",
+            "anchor",
+            "star",
+            "degree"
+          ],
+          "collision_witnesses": {}
+        }
+      ],
+      "minimal_determinants": {
+        "point": [
+          [
+            "degree",
+            "home"
+          ]
+        ],
+        "home": [
+          [
+            "home"
+          ]
+        ],
+        "anchor": [
+          [
+            "degree",
+            "home",
+            "star"
+          ]
+        ],
+        "star": [
+          [
+            "star"
+          ]
+        ],
+        "degree": [
+          [
+            "degree"
+          ]
+        ]
+      },
+      "update_checks": 11172,
+      "changed_fields_histograms": {
+        "home": {
+          "0": 588,
+          "2": 3528
+        },
+        "anchor": {
+          "0": 588,
+          "1": 6468
+        }
+      }
+    },
+    "B_point_star": {
+      "fields": [
+        "point",
+        "star",
+        "home"
+      ],
+      "full_roundtrips": 588,
+      "subset_profiles": [
+        {
+          "fields": [],
+          "observations": 1,
+          "fiber_histogram": {
+            "588": 1
+          },
+          "determined": [],
+          "collision_witnesses": {
+            "point": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "home": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "degree": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                1,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "point"
+          ],
+          "observations": 7,
+          "fiber_histogram": {
+            "84": 7
+          },
+          "determined": [
+            "point"
+          ],
+          "collision_witnesses": {
+            "home": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "degree": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                1,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "star"
+          ],
+          "observations": 12,
+          "fiber_histogram": {
+            "49": 12
+          },
+          "determined": [
+            "star"
+          ],
+          "collision_witnesses": {
+            "point": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                10
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "home": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                10
+              ],
+              "values": [
+                0,
+                10
+              ]
+            },
+            "degree": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                1,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "home"
+          ],
+          "observations": 7,
+          "fiber_histogram": {
+            "84": 7
+          },
+          "determined": [
+            "home"
+          ],
+          "collision_witnesses": {
+            "point": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "degree": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                1,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "point",
+            "star"
+          ],
+          "observations": 84,
+          "fiber_histogram": {
+            "7": 84
+          },
+          "determined": [
+            "point",
+            "anchor",
+            "star"
+          ],
+          "collision_witnesses": {
+            "home": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "degree": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                1,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "point",
+            "home"
+          ],
+          "observations": 49,
+          "fiber_histogram": {
+            "12": 49
+          },
+          "determined": [
+            "point",
+            "home",
+            "degree"
+          ],
+          "collision_witnesses": {
+            "anchor": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "star",
+            "home"
+          ],
+          "observations": 84,
+          "fiber_histogram": {
+            "7": 84
+          },
+          "determined": [
+            "home",
+            "star"
+          ],
+          "collision_witnesses": {
+            "point": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                10
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                10
+              ],
+              "values": [
+                0,
+                10
+              ]
+            },
+            "degree": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                10
+              ],
+              "values": [
+                1,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "point",
+            "star",
+            "home"
+          ],
+          "observations": 588,
+          "fiber_histogram": {
+            "1": 588
+          },
+          "determined": [
+            "point",
+            "home",
+            "anchor",
+            "star",
+            "degree"
+          ],
+          "collision_witnesses": {}
+        }
+      ],
+      "minimal_determinants": {
+        "point": [
+          [
+            "point"
+          ]
+        ],
+        "home": [
+          [
+            "home"
+          ]
+        ],
+        "anchor": [
+          [
+            "point",
+            "star"
+          ]
+        ],
+        "star": [
+          [
+            "star"
+          ]
+        ],
+        "degree": [
+          [
+            "home",
+            "point"
+          ]
+        ]
+      },
+      "update_checks": 11172,
+      "changed_fields_histograms": {
+        "home": {
+          "0": 588,
+          "1": 3528
+        },
+        "anchor": {
+          "0": 588,
+          "1": 6468
+        }
+      }
+    },
+    "C_ordinal_anchor": {
+      "fields": [
+        "degree",
+        "anchor",
+        "home"
+      ],
+      "full_roundtrips": 588,
+      "subset_profiles": [
+        {
+          "fields": [],
+          "observations": 1,
+          "fiber_histogram": {
+            "588": 1
+          },
+          "determined": [],
+          "collision_witnesses": {
+            "point": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "home": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "degree": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                1,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "degree"
+          ],
+          "observations": 7,
+          "fiber_histogram": {
+            "84": 7
+          },
+          "determined": [
+            "degree"
+          ],
+          "collision_witnesses": {
+            "point": {
+              "observation": [
+                1
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "home": {
+              "observation": [
+                1
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [
+                1
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                1
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "anchor"
+          ],
+          "observations": 12,
+          "fiber_histogram": {
+            "49": 12
+          },
+          "determined": [
+            "anchor"
+          ],
+          "collision_witnesses": {
+            "point": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "home": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0,
+                2
+              ]
+            },
+            "degree": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                1,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "home"
+          ],
+          "observations": 7,
+          "fiber_histogram": {
+            "84": 7
+          },
+          "determined": [
+            "home"
+          ],
+          "collision_witnesses": {
+            "point": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "degree": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                1,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "degree",
+            "anchor"
+          ],
+          "observations": 84,
+          "fiber_histogram": {
+            "7": 84
+          },
+          "determined": [
+            "anchor",
+            "degree"
+          ],
+          "collision_witnesses": {
+            "point": {
+              "observation": [
+                1,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "home": {
+              "observation": [
+                1,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                1,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "degree",
+            "home"
+          ],
+          "observations": 49,
+          "fiber_histogram": {
+            "12": 49
+          },
+          "determined": [
+            "point",
+            "home",
+            "degree"
+          ],
+          "collision_witnesses": {
+            "anchor": {
+              "observation": [
+                1,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                1,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "anchor",
+            "home"
+          ],
+          "observations": 84,
+          "fiber_histogram": {
+            "7": 84
+          },
+          "determined": [
+            "home",
+            "anchor"
+          ],
+          "collision_witnesses": {
+            "point": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0,
+                2
+              ]
+            },
+            "degree": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                1,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "degree",
+            "anchor",
+            "home"
+          ],
+          "observations": 588,
+          "fiber_histogram": {
+            "1": 588
+          },
+          "determined": [
+            "point",
+            "home",
+            "anchor",
+            "star",
+            "degree"
+          ],
+          "collision_witnesses": {}
+        }
+      ],
+      "minimal_determinants": {
+        "point": [
+          [
+            "degree",
+            "home"
+          ]
+        ],
+        "home": [
+          [
+            "home"
+          ]
+        ],
+        "anchor": [
+          [
+            "anchor"
+          ]
+        ],
+        "star": [
+          [
+            "anchor",
+            "degree",
+            "home"
+          ]
+        ],
+        "degree": [
+          [
+            "degree"
+          ]
+        ]
+      },
+      "update_checks": 11172,
+      "changed_fields_histograms": {
+        "home": {
+          "0": 588,
+          "2": 3528
+        },
+        "anchor": {
+          "0": 588,
+          "1": 6468
+        }
+      }
+    },
+    "D_point_anchor": {
+      "fields": [
+        "point",
+        "anchor",
+        "home"
+      ],
+      "full_roundtrips": 588,
+      "subset_profiles": [
+        {
+          "fields": [],
+          "observations": 1,
+          "fiber_histogram": {
+            "588": 1
+          },
+          "determined": [],
+          "collision_witnesses": {
+            "point": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "home": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "degree": {
+              "observation": [],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                1,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "point"
+          ],
+          "observations": 7,
+          "fiber_histogram": {
+            "84": 7
+          },
+          "determined": [
+            "point"
+          ],
+          "collision_witnesses": {
+            "home": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "degree": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                1,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "anchor"
+          ],
+          "observations": 12,
+          "fiber_histogram": {
+            "49": 12
+          },
+          "determined": [
+            "anchor"
+          ],
+          "collision_witnesses": {
+            "point": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "home": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0,
+                2
+              ]
+            },
+            "degree": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                1,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "home"
+          ],
+          "observations": 7,
+          "fiber_histogram": {
+            "84": 7
+          },
+          "determined": [
+            "home"
+          ],
+          "collision_witnesses": {
+            "point": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "anchor": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "degree": {
+              "observation": [
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                1,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "point",
+            "anchor"
+          ],
+          "observations": 84,
+          "fiber_histogram": {
+            "7": 84
+          },
+          "determined": [
+            "point",
+            "anchor",
+            "star"
+          ],
+          "collision_witnesses": {
+            "home": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "degree": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                1,
+                7
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "point",
+            "home"
+          ],
+          "observations": 49,
+          "fiber_histogram": {
+            "12": 49
+          },
+          "determined": [
+            "point",
+            "home",
+            "degree"
+          ],
+          "collision_witnesses": {
+            "anchor": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "anchor",
+            "home"
+          ],
+          "observations": 84,
+          "fiber_histogram": {
+            "7": 84
+          },
+          "determined": [
+            "home",
+            "anchor"
+          ],
+          "collision_witnesses": {
+            "point": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            "star": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0,
+                2
+              ]
+            },
+            "degree": {
+              "observation": [
+                0,
+                0
+              ],
+              "state_1": [
+                0,
+                0,
+                0
+              ],
+              "state_2": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                1,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "fields": [
+            "point",
+            "anchor",
+            "home"
+          ],
+          "observations": 588,
+          "fiber_histogram": {
+            "1": 588
+          },
+          "determined": [
+            "point",
+            "home",
+            "anchor",
+            "star",
+            "degree"
+          ],
+          "collision_witnesses": {}
+        }
+      ],
+      "minimal_determinants": {
+        "point": [
+          [
+            "point"
+          ]
+        ],
+        "home": [
+          [
+            "home"
+          ]
+        ],
+        "anchor": [
+          [
+            "anchor"
+          ]
+        ],
+        "star": [
+          [
+            "anchor",
+            "point"
+          ]
+        ],
+        "degree": [
+          [
+            "home",
+            "point"
+          ]
+        ]
+      },
+      "update_checks": 11172,
+      "changed_fields_histograms": {
+        "home": {
+          "0": 588,
+          "1": 3528
+        },
+        "anchor": {
+          "0": 588,
+          "1": 6468
+        }
+      }
+    }
+  },
+  "raw_pair": {
+    "fields": [
+      "degree",
+      "star"
+    ],
+    "observations": 84,
+    "fiber_histogram": {
+      "7": 84
+    },
+    "determined": [
+      "star",
+      "degree"
+    ],
+    "collision_witnesses": {
+      "point": {
+        "observation": [
+          1,
+          0
+        ],
+        "state_1": [
+          0,
+          0,
+          0
+        ],
+        "state_2": [
+          1,
+          1,
+          10
+        ],
+        "values": [
+          0,
+          1
+        ]
+      },
+      "home": {
+        "observation": [
+          1,
+          0
+        ],
+        "state_1": [
+          0,
+          0,
+          0
+        ],
+        "state_2": [
+          1,
+          1,
+          10
+        ],
+        "values": [
+          0,
+          1
+        ]
+      },
+      "anchor": {
+        "observation": [
+          1,
+          0
+        ],
+        "state_1": [
+          0,
+          0,
+          0
+        ],
+        "state_2": [
+          1,
+          1,
+          10
+        ],
+        "values": [
+          0,
+          10
+        ]
+      }
+    }
+  },
+  "invariant_point_orbit_sizes": [
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    84
+  ],
+  "full_roundtrips": 2352,
+  "subset_state_observations": 18816,
+  "context_update_checks": 44688,
+  "context_commutation_checks": 197568,
+  "signed_composition_triples": 15625
+}

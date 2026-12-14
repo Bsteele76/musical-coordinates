@@ -164,3 +164,9 @@ import MusicalCoordinates.TechnologyIntegration
 
 -- v0.74: partial adoption and staged migration economics
 import MusicalCoordinates.StagedMigration
+
+-- v0.77: generative pitch geometry, independent frames and selective views
+import MusicalCoordinates.GenerativeGeometry
+
+-- v0.78: architectural necessity, invariant keys and equivalent encodings
+import MusicalCoordinates.ArchitecturalNecessity
