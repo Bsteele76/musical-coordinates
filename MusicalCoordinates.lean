@@ -187,3 +187,6 @@ import MusicalCoordinates.UniversalPitchGeography
 
 -- v0.85: invariant keys, displaced information and transition accounting
 import MusicalCoordinates.RepresentationalInvariance
+
+-- v0.86: marginal knowledge acquisition and conditional setup cost
+import MusicalCoordinates.KnowledgeAcquisition

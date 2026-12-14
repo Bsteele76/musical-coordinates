@@ -1,0 +1,432 @@
+{
+  "all_nonempty_curriculum_subsets": 255,
+  "assumptions": [
+    "same isolated task costs",
+    "same semantic queries",
+    "all ordered distinct interval pairs within each v0.85 task scope",
+    "unbounded materialized tables, perfect retention",
+    "native pooling across tasks with identical descriptors",
+    "canonical pooling includes genuinely relevant home/anchor/root context",
+    "table entries are not independent information bits or mental effort",
+    "generator and native codecs can be shared by competing architectures",
+    "holdout is a deterministic split, not a human learning sample"
+  ],
+  "full_materialized_records": {
+    "canonical_pooled": 325,
+    "native_pooled": 1953,
+    "task_private": 4312
+  },
+  "holdout": {
+    "canonical_pooled": {
+      "direct_hits": 215,
+      "holdout_records": 325,
+      "misses": 110,
+      "train_records": 215
+    },
+    "native_pooled": {
+      "direct_hits": 877,
+      "holdout_records": 1953,
+      "misses": 1076,
+      "train_records": 877
+    },
+    "task_private": {
+      "direct_hits": 1874,
+      "holdout_records": 4312,
+      "misses": 2438,
+      "train_records": 1874
+    }
+  },
+  "holdout_novel_semantic_facts": 110,
+  "holdout_semantic_facts": 325,
+  "holdout_states": 516,
+  "query_occurrences_checked": 138768,
+  "rule_backend": {
+    "diatonic_landmark_constants": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      9,
+      11
+    ],
+    "holdout_answers_generatable": 325,
+    "native_codec_families": [
+      "degree7",
+      "tonic12",
+      "star"
+    ],
+    "native_holdout_keys_checked": 1953,
+    "note": "Both canonical and native decode/derive backends can generate all held-out queries. Formula acquisition, native output work, and execution costs not priced.",
+    "precomputed_answer_records": 0,
+    "semantic_fact_families": [
+      "point",
+      "interval",
+      "tonic_distance",
+      "absolute_pitch",
+      "triad_member"
+    ]
+  },
+  "semantic_family_counts": {
+    "absolute_pitch": 84,
+    "interval": 96,
+    "point": 12,
+    "tonic_distance": 84,
+    "triad_member": 49
+  },
+  "subset_cost_profiles": {
+    "canonical_pooled": [
+      {
+        "maximum": 192,
+        "mean": 131.125,
+        "minimum": 84,
+        "subsets": 8,
+        "tasks": 1
+      },
+      {
+        "maximum": 276,
+        "mean": 200.392857,
+        "minimum": 84,
+        "subsets": 28,
+        "tasks": 2
+      },
+      {
+        "maximum": 325,
+        "mean": 250.178571,
+        "minimum": 133,
+        "subsets": 56,
+        "tasks": 3
+      },
+      {
+        "maximum": 325,
+        "mean": 284.857143,
+        "minimum": 182,
+        "subsets": 70,
+        "tasks": 4
+      },
+      {
+        "maximum": 325,
+        "mean": 307.303571,
+        "minimum": 182,
+        "subsets": 56,
+        "tasks": 5
+      },
+      {
+        "maximum": 325,
+        "mean": 319.892857,
+        "minimum": 231,
+        "subsets": 28,
+        "tasks": 6
+      },
+      {
+        "maximum": 325,
+        "mean": 325.0,
+        "minimum": 325,
+        "subsets": 8,
+        "tasks": 7
+      },
+      {
+        "maximum": 325,
+        "mean": 325.0,
+        "minimum": 325,
+        "subsets": 1,
+        "tasks": 8
+      }
+    ],
+    "native_pooled": [
+      {
+        "maximum": 840,
+        "mean": 539.0,
+        "minimum": 112,
+        "subsets": 8,
+        "tasks": 1
+      },
+      {
+        "maximum": 1512,
+        "mean": 967.5,
+        "minimum": 112,
+        "subsets": 28,
+        "tasks": 2
+      },
+      {
+        "maximum": 1904,
+        "mean": 1298.625,
+        "minimum": 441,
+        "subsets": 56,
+        "tasks": 3
+      },
+      {
+        "maximum": 1953,
+        "mean": 1545.5,
+        "minimum": 784,
+        "subsets": 70,
+        "tasks": 4
+      },
+      {
+        "maximum": 1953,
+        "mean": 1721.25,
+        "minimum": 784,
+        "subsets": 56,
+        "tasks": 5
+      },
+      {
+        "maximum": 1953,
+        "mean": 1839.0,
+        "minimum": 1113,
+        "subsets": 28,
+        "tasks": 6
+      },
+      {
+        "maximum": 1953,
+        "mean": 1911.875,
+        "minimum": 1624,
+        "subsets": 8,
+        "tasks": 7
+      },
+      {
+        "maximum": 1953,
+        "mean": 1953.0,
+        "minimum": 1953,
+        "subsets": 1,
+        "tasks": 8
+      }
+    ],
+    "task_private": [
+      {
+        "maximum": 840,
+        "mean": 539.0,
+        "minimum": 112,
+        "subsets": 8,
+        "tasks": 1
+      },
+      {
+        "maximum": 1680,
+        "mean": 1078.0,
+        "minimum": 224,
+        "subsets": 28,
+        "tasks": 2
+      },
+      {
+        "maximum": 2352,
+        "mean": 1617.0,
+        "minimum": 616,
+        "subsets": 56,
+        "tasks": 3
+      },
+      {
+        "maximum": 3024,
+        "mean": 2156.0,
+        "minimum": 1288,
+        "subsets": 70,
+        "tasks": 4
+      },
+      {
+        "maximum": 3696,
+        "mean": 2695.0,
+        "minimum": 1960,
+        "subsets": 56,
+        "tasks": 5
+      },
+      {
+        "maximum": 4088,
+        "mean": 3234.0,
+        "minimum": 2632,
+        "subsets": 28,
+        "tasks": 6
+      },
+      {
+        "maximum": 4200,
+        "mean": 3773.0,
+        "minimum": 3472,
+        "subsets": 8,
+        "tasks": 7
+      },
+      {
+        "maximum": 4312,
+        "mean": 4312.0,
+        "minimum": 4312,
+        "subsets": 1,
+        "tasks": 8
+      }
+    ]
+  },
+  "task_count": 8,
+  "task_sequence": {
+    "canonical_pooled": [
+      {
+        "already_available": 0,
+        "cumulative": 84,
+        "new_records": 84,
+        "requested_records": 84,
+        "task": "chord_A"
+      },
+      {
+        "already_available": 84,
+        "cumulative": 84,
+        "new_records": 0,
+        "requested_records": 84,
+        "task": "chord_B"
+      },
+      {
+        "already_available": 35,
+        "cumulative": 147,
+        "new_records": 63,
+        "requested_records": 98,
+        "task": "harmony"
+      },
+      {
+        "already_available": 98,
+        "cumulative": 241,
+        "new_records": 94,
+        "requested_records": 192,
+        "task": "melody"
+      },
+      {
+        "already_available": 49,
+        "cumulative": 325,
+        "new_records": 84,
+        "requested_records": 133,
+        "task": "chart"
+      },
+      {
+        "already_available": 133,
+        "cumulative": 325,
+        "new_records": 0,
+        "requested_records": 133,
+        "task": "voice"
+      },
+      {
+        "already_available": 192,
+        "cumulative": 325,
+        "new_records": 0,
+        "requested_records": 192,
+        "task": "ear"
+      },
+      {
+        "already_available": 133,
+        "cumulative": 325,
+        "new_records": 0,
+        "requested_records": 133,
+        "task": "instrument"
+      }
+    ],
+    "native_pooled": [
+      {
+        "already_available": 0,
+        "cumulative": 112,
+        "new_records": 112,
+        "requested_records": 112,
+        "task": "chord_A"
+      },
+      {
+        "already_available": 112,
+        "cumulative": 112,
+        "new_records": 0,
+        "requested_records": 112,
+        "task": "chord_B"
+      },
+      {
+        "already_available": 63,
+        "cumulative": 441,
+        "new_records": 329,
+        "requested_records": 392,
+        "task": "harmony"
+      },
+      {
+        "already_available": 0,
+        "cumulative": 1281,
+        "new_records": 840,
+        "requested_records": 840,
+        "task": "melody"
+      },
+      {
+        "already_available": 0,
+        "cumulative": 1953,
+        "new_records": 672,
+        "requested_records": 672,
+        "task": "chart"
+      },
+      {
+        "already_available": 672,
+        "cumulative": 1953,
+        "new_records": 0,
+        "requested_records": 672,
+        "task": "voice"
+      },
+      {
+        "already_available": 840,
+        "cumulative": 1953,
+        "new_records": 0,
+        "requested_records": 840,
+        "task": "ear"
+      },
+      {
+        "already_available": 672,
+        "cumulative": 1953,
+        "new_records": 0,
+        "requested_records": 672,
+        "task": "instrument"
+      }
+    ],
+    "task_private": [
+      {
+        "already_available": 0,
+        "cumulative": 112,
+        "new_records": 112,
+        "requested_records": 112,
+        "task": "chord_A"
+      },
+      {
+        "already_available": 0,
+        "cumulative": 224,
+        "new_records": 112,
+        "requested_records": 112,
+        "task": "chord_B"
+      },
+      {
+        "already_available": 0,
+        "cumulative": 616,
+        "new_records": 392,
+        "requested_records": 392,
+        "task": "harmony"
+      },
+      {
+        "already_available": 0,
+        "cumulative": 1456,
+        "new_records": 840,
+        "requested_records": 840,
+        "task": "melody"
+      },
+      {
+        "already_available": 0,
+        "cumulative": 2128,
+        "new_records": 672,
+        "requested_records": 672,
+        "task": "chart"
+      },
+      {
+        "already_available": 0,
+        "cumulative": 2800,
+        "new_records": 672,
+        "requested_records": 672,
+        "task": "voice"
+      },
+      {
+        "already_available": 0,
+        "cumulative": 3640,
+        "new_records": 840,
+        "requested_records": 840,
+        "task": "ear"
+      },
+      {
+        "already_available": 0,
+        "cumulative": 4312,
+        "new_records": 672,
+        "requested_records": 672,
+        "task": "instrument"
+      }
+    ]
+  },
+  "training_semantic_facts": 215,
+  "training_states": 72
+}

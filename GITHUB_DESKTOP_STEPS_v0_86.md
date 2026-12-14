@@ -1,0 +1,2 @@
+# Install v0.86
+Baseline: v0.85 commit 32fbb2f. Extract the update ZIP and merge its relative paths into the existing repository via GitHub Desktop > Repository > Show in Explorer. Replace matching files, verify no unrelated deletions, commit `Add v0.86 knowledge acquisition and generative reuse audit`, push main and inspect all three GitHub Actions workflows. No earlier modules or applications need deletion. The Lean compilation and full regression/browser suites have not been completed locally.

@@ -1,7 +1,15 @@
 # Musical Coordinates
 
+<!-- MC-RESEARCH-V086-START -->
+## Latest research supplement — v0.86: Economics of musical knowledge acquisition
+
+**[Read v0.86 →](https://bsteele76.github.io/musical-coordinates/research/v086/)** · [Markdown](docs/KNOWLEDGE_ACQUISITION_v0_86.md) · [Lean](MusicalCoordinates/KnowledgeAcquisition.lean) · [Python](benchmark/knowledge_acquisition_v0_86.py) · [Exact results](results/knowledge_acquisition_v0_86.json)
+
+Matched finite query scopes distinguish private, native-pooled and invariant semantic materialization from shared rule-based generation. Both formula controls need no precomputed answers. Record counts are not human learning costs. Baseline v0.85 `32fbb2f`; check Actions for v0.86 verification.
+<!-- MC-RESEARCH-V086-END -->
+
 <!-- MC-RESEARCH-V085-START -->
-## Latest research supplement — v0.85: Architectural invariance and global knowledge efficiency
+## Research supplement — v0.85: Architectural invariance and global knowledge efficiency
 
 **[Read v0.85 →](https://bsteele76.github.io/musical-coordinates/research/v085/)** · [Markdown](docs/REPRESENTATIONAL_INVARIANCE_v0_85.md) · [Lean](MusicalCoordinates/RepresentationalInvariance.lean) · [Python](benchmark/representational_invariance_v0_85.py) · [Exact results](results/representational_invariance_v0_85.json)
 
