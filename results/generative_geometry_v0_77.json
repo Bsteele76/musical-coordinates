@@ -1,0 +1,15 @@
+{
+  "tile_points": 144,
+  "period_pairs": 144,
+  "tile_translation_checks": 20736,
+  "registered_checks": 2401,
+  "foreground_orientations": 12,
+  "point_home_anchor_checks": 588,
+  "same_frame_distance_checks": 3125,
+  "cross_frame_distance_checks": 15625,
+  "unique_pitch_classes": 12,
+  "multiplicity_per_class": 12,
+  "unique_translation_classes": 12,
+  "diatonic_contexts": 84,
+  "scope": "finite pitch checks; not total unique experiments or measured cognitive costs"
+}
