@@ -1,0 +1,9033 @@
+{
+  "answer_overlap": {
+    "joint_all_answers": 4116,
+    "joint_all_bits": 13,
+    "pairs": [
+      {
+        "answer_only_sufficient": true,
+        "conditional_bits": 0,
+        "joint_answers": 13,
+        "joint_bits": 4,
+        "max_target_answers_given_source": 1,
+        "source": "ascending_local_interval",
+        "source_answers": 13,
+        "target": "ascending_local_interval",
+        "target_answers": 13,
+        "witness": null
+      },
+      {
+        "answer_only_sufficient": false,
+        "conditional_bits": 3,
+        "joint_answers": 49,
+        "joint_bits": 6,
+        "max_target_answers_given_source": 7,
+        "source": "ascending_local_interval",
+        "source_answers": 13,
+        "target": "local_triad",
+        "target_answers": 7,
+        "witness": {
+          "shared_answer": [
+            0,
+            0
+          ],
+          "state_1": {
+            "a": 0,
+            "h": 0,
+            "p": 0,
+            "q": 0
+          },
+          "state_2": {
+            "a": 0,
+            "h": 0,
+            "p": 1,
+            "q": 1
+          },
+          "target_1": [
+            0,
+            4,
+            7
+          ],
+          "target_2": [
+            2,
+            5,
+            9
+          ]
+        }
+      },
+      {
+        "answer_only_sufficient": false,
+        "conditional_bits": 3,
+        "joint_answers": 91,
+        "joint_bits": 7,
+        "max_target_answers_given_source": 7,
+        "source": "ascending_local_interval",
+        "source_answers": 13,
+        "target": "tonic_relative_degree",
+        "target_answers": 7,
+        "witness": {
+          "shared_answer": [
+            0,
+            0
+          ],
+          "state_1": {
+            "a": 0,
+            "h": 0,
+            "p": 0,
+            "q": 0
+          },
+          "state_2": {
+            "a": 0,
+            "h": 1,
+            "p": 0,
+            "q": 0
+          },
+          "target_1": 1,
+          "target_2": 7
+        }
+      },
+      {
+        "answer_only_sufficient": false,
+        "conditional_bits": 4,
+        "joint_answers": 156,
+        "joint_bits": 8,
+        "max_target_answers_given_source": 12,
+        "source": "ascending_local_interval",
+        "source_answers": 13,
+        "target": "absolute_pitch_class",
+        "target_answers": 12,
+        "witness": {
+          "shared_answer": [
+            0,
+            0
+          ],
+          "state_1": {
+            "a": 0,
+            "h": 0,
+            "p": 0,
+            "q": 0
+          },
+          "state_2": {
+            "a": 1,
+            "h": 0,
+            "p": 0,
+            "q": 0
+          },
+          "target_1": 0,
+          "target_2": 1
+        }
+      },
+      {
+        "answer_only_sufficient": false,
+        "conditional_bits": 3,
+        "joint_answers": 49,
+        "joint_bits": 6,
+        "max_target_answers_given_source": 7,
+        "source": "local_triad",
+        "source_answers": 7,
+        "target": "ascending_local_interval",
+        "target_answers": 13,
+        "witness": {
+          "shared_answer": [
+            0,
+            4,
+            7
+          ],
+          "state_1": {
+            "a": 0,
+            "h": 0,
+            "p": 0,
+            "q": 0
+          },
+          "state_2": {
+            "a": 0,
+            "h": 0,
+            "p": 0,
+            "q": 1
+          },
+          "target_1": [
+            0,
+            0
+          ],
+          "target_2": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "answer_only_sufficient": true,
+        "conditional_bits": 0,
+        "joint_answers": 7,
+        "joint_bits": 3,
+        "max_target_answers_given_source": 1,
+        "source": "local_triad",
+        "source_answers": 7,
+        "target": "local_triad",
+        "target_answers": 7,
+        "witness": null
+      },
+      {
+        "answer_only_sufficient": false,
+        "conditional_bits": 3,
+        "joint_answers": 49,
+        "joint_bits": 6,
+        "max_target_answers_given_source": 7,
+        "source": "local_triad",
+        "source_answers": 7,
+        "target": "tonic_relative_degree",
+        "target_answers": 7,
+        "witness": {
+          "shared_answer": [
+            0,
+            4,
+            7
+          ],
+          "state_1": {
+            "a": 0,
+            "h": 0,
+            "p": 0,
+            "q": 0
+          },
+          "state_2": {
+            "a": 0,
+            "h": 1,
+            "p": 0,
+            "q": 0
+          },
+          "target_1": 1,
+          "target_2": 7
+        }
+      },
+      {
+        "answer_only_sufficient": false,
+        "conditional_bits": 4,
+        "joint_answers": 84,
+        "joint_bits": 7,
+        "max_target_answers_given_source": 12,
+        "source": "local_triad",
+        "source_answers": 7,
+        "target": "absolute_pitch_class",
+        "target_answers": 12,
+        "witness": {
+          "shared_answer": [
+            0,
+            4,
+            7
+          ],
+          "state_1": {
+            "a": 0,
+            "h": 0,
+            "p": 0,
+            "q": 0
+          },
+          "state_2": {
+            "a": 1,
+            "h": 0,
+            "p": 0,
+            "q": 0
+          },
+          "target_1": 0,
+          "target_2": 1
+        }
+      },
+      {
+        "answer_only_sufficient": false,
+        "conditional_bits": 4,
+        "joint_answers": 91,
+        "joint_bits": 7,
+        "max_target_answers_given_source": 13,
+        "source": "tonic_relative_degree",
+        "source_answers": 7,
+        "target": "ascending_local_interval",
+        "target_answers": 13,
+        "witness": {
+          "shared_answer": 1,
+          "state_1": {
+            "a": 0,
+            "h": 0,
+            "p": 0,
+            "q": 0
+          },
+          "state_2": {
+            "a": 0,
+            "h": 0,
+            "p": 0,
+            "q": 1
+          },
+          "target_1": [
+            0,
+            0
+          ],
+          "target_2": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "answer_only_sufficient": false,
+        "conditional_bits": 3,
+        "joint_answers": 49,
+        "joint_bits": 6,
+        "max_target_answers_given_source": 7,
+        "source": "tonic_relative_degree",
+        "source_answers": 7,
+        "target": "local_triad",
+        "target_answers": 7,
+        "witness": {
+          "shared_answer": 2,
+          "state_1": {
+            "a": 0,
+            "h": 6,
+            "p": 0,
+            "q": 0
+          },
+          "state_2": {
+            "a": 0,
+            "h": 0,
+            "p": 1,
+            "q": 0
+          },
+          "target_1": [
+            0,
+            4,
+            7
+          ],
+          "target_2": [
+            2,
+            5,
+            9
+          ]
+        }
+      },
+      {
+        "answer_only_sufficient": true,
+        "conditional_bits": 0,
+        "joint_answers": 7,
+        "joint_bits": 3,
+        "max_target_answers_given_source": 1,
+        "source": "tonic_relative_degree",
+        "source_answers": 7,
+        "target": "tonic_relative_degree",
+        "target_answers": 7,
+        "witness": null
+      },
+      {
+        "answer_only_sufficient": false,
+        "conditional_bits": 4,
+        "joint_answers": 84,
+        "joint_bits": 7,
+        "max_target_answers_given_source": 12,
+        "source": "tonic_relative_degree",
+        "source_answers": 7,
+        "target": "absolute_pitch_class",
+        "target_answers": 12,
+        "witness": {
+          "shared_answer": 1,
+          "state_1": {
+            "a": 0,
+            "h": 0,
+            "p": 0,
+            "q": 0
+          },
+          "state_2": {
+            "a": 1,
+            "h": 0,
+            "p": 0,
+            "q": 0
+          },
+          "target_1": 0,
+          "target_2": 1
+        }
+      },
+      {
+        "answer_only_sufficient": false,
+        "conditional_bits": 4,
+        "joint_answers": 156,
+        "joint_bits": 8,
+        "max_target_answers_given_source": 13,
+        "source": "absolute_pitch_class",
+        "source_answers": 12,
+        "target": "ascending_local_interval",
+        "target_answers": 13,
+        "witness": {
+          "shared_answer": 0,
+          "state_1": {
+            "a": 0,
+            "h": 0,
+            "p": 0,
+            "q": 0
+          },
+          "state_2": {
+            "a": 0,
+            "h": 0,
+            "p": 0,
+            "q": 1
+          },
+          "target_1": [
+            0,
+            0
+          ],
+          "target_2": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "answer_only_sufficient": false,
+        "conditional_bits": 3,
+        "joint_answers": 84,
+        "joint_bits": 7,
+        "max_target_answers_given_source": 7,
+        "source": "absolute_pitch_class",
+        "source_answers": 12,
+        "target": "local_triad",
+        "target_answers": 7,
+        "witness": {
+          "shared_answer": 2,
+          "state_1": {
+            "a": 2,
+            "h": 0,
+            "p": 0,
+            "q": 0
+          },
+          "state_2": {
+            "a": 0,
+            "h": 0,
+            "p": 1,
+            "q": 0
+          },
+          "target_1": [
+            0,
+            4,
+            7
+          ],
+          "target_2": [
+            2,
+            5,
+            9
+          ]
+        }
+      },
+      {
+        "answer_only_sufficient": false,
+        "conditional_bits": 3,
+        "joint_answers": 84,
+        "joint_bits": 7,
+        "max_target_answers_given_source": 7,
+        "source": "absolute_pitch_class",
+        "source_answers": 12,
+        "target": "tonic_relative_degree",
+        "target_answers": 7,
+        "witness": {
+          "shared_answer": 0,
+          "state_1": {
+            "a": 0,
+            "h": 0,
+            "p": 0,
+            "q": 0
+          },
+          "state_2": {
+            "a": 0,
+            "h": 1,
+            "p": 0,
+            "q": 0
+          },
+          "target_1": 1,
+          "target_2": 7
+        }
+      },
+      {
+        "answer_only_sufficient": true,
+        "conditional_bits": 0,
+        "joint_answers": 12,
+        "joint_bits": 4,
+        "max_target_answers_given_source": 1,
+        "source": "absolute_pitch_class",
+        "source_answers": 12,
+        "target": "absolute_pitch_class",
+        "target_answers": 12,
+        "witness": null
+      }
+    ],
+    "states": 4116,
+    "sum_individual_bits": 14
+  },
+  "delta": {
+    "forward_checks": 3969,
+    "local_alone_sufficient": false,
+    "max_cross_answers_given_local": 7,
+    "reverse_checks": 3969,
+    "states": 3969
+  },
+  "field_count": 12,
+  "masks": {
+    "absolute_chromatic_step": [
+      "absolute",
+      "t"
+    ],
+    "absolute_pitch_class": [
+      "a",
+      "p"
+    ],
+    "ascending_local_interval": [
+      "p",
+      "q"
+    ],
+    "cross_frame_voice_delta": [
+      "a",
+      "b",
+      "k",
+      "l",
+      "p",
+      "q"
+    ],
+    "foreground_membership": [
+      "pattern",
+      "x"
+    ],
+    "guitar_positions": [
+      "a",
+      "k",
+      "p"
+    ],
+    "ideal_relative_pitch_input": [
+      "a",
+      "heard"
+    ],
+    "local_triad": [
+      "p"
+    ],
+    "registered_relative_triad": [
+      "k",
+      "p"
+    ],
+    "same_frame_voice_delta": [
+      "k",
+      "l",
+      "p",
+      "q"
+    ],
+    "tonic_relative_degree": [
+      "h",
+      "p"
+    ],
+    "transposed_absolute_class": [
+      "a",
+      "p",
+      "t"
+    ]
+  },
+  "matched_layouts": {
+    "A_ordinal_star": {
+      "rows": [
+        {
+          "isolated_min": 7,
+          "order": [
+            "ascending_local_interval",
+            "local_triad",
+            "tonic_relative_degree",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "ascending_local_interval",
+            "local_triad",
+            "absolute_pitch_class",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "ascending_local_interval",
+            "tonic_relative_degree",
+            "local_triad",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_q",
+              "h",
+              "star_p",
+              "star_q"
+            ],
+            [
+              "degree_q",
+              "h",
+              "star_p",
+              "star_q"
+            ],
+            [
+              "degree_q",
+              "h",
+              "star_p",
+              "star_q"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "ascending_local_interval",
+            "tonic_relative_degree",
+            "absolute_pitch_class",
+            "local_triad"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "degree_q",
+              "h",
+              "star_p",
+              "star_q"
+            ],
+            [
+              "degree_q",
+              "h",
+              "star_p",
+              "star_q"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h",
+              "star_q"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "ascending_local_interval",
+            "absolute_pitch_class",
+            "local_triad",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h",
+              "star_q"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "ascending_local_interval",
+            "absolute_pitch_class",
+            "tonic_relative_degree",
+            "local_triad"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h",
+              "star_q"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "local_triad",
+            "ascending_local_interval",
+            "tonic_relative_degree",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "local_triad",
+            "ascending_local_interval",
+            "absolute_pitch_class",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h",
+              "star_q"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "local_triad",
+            "tonic_relative_degree",
+            "ascending_local_interval",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_q",
+              "h",
+              "star_p",
+              "star_q"
+            ],
+            [
+              "degree_q",
+              "h",
+              "star_p",
+              "star_q"
+            ],
+            [
+              "degree_q",
+              "h",
+              "star_p",
+              "star_q"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "local_triad",
+            "tonic_relative_degree",
+            "absolute_pitch_class",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h",
+              "star_q"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "local_triad",
+            "absolute_pitch_class",
+            "ascending_local_interval",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h",
+              "star_q"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "local_triad",
+            "absolute_pitch_class",
+            "tonic_relative_degree",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h",
+              "star_q"
+            ],
+            [
+              "degree_q",
+              "h",
+              "star_p",
+              "star_q"
+            ],
+            [
+              "degree_q",
+              "h",
+              "star_p",
+              "star_q"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "tonic_relative_degree",
+            "ascending_local_interval",
+            "local_triad",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "tonic_relative_degree",
+            "ascending_local_interval",
+            "absolute_pitch_class",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h",
+              "star_q"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "tonic_relative_degree",
+            "local_triad",
+            "ascending_local_interval",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "tonic_relative_degree",
+            "local_triad",
+            "absolute_pitch_class",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h",
+              "star_q"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "tonic_relative_degree",
+            "absolute_pitch_class",
+            "ascending_local_interval",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h",
+              "star_q"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "tonic_relative_degree",
+            "absolute_pitch_class",
+            "local_triad",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "absolute_pitch_class",
+            "ascending_local_interval",
+            "local_triad",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "star_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "star_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "absolute_pitch_class",
+            "ascending_local_interval",
+            "tonic_relative_degree",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "star_p"
+            ],
+            [
+              "degree_q",
+              "h",
+              "star_p",
+              "star_q"
+            ],
+            [
+              "degree_q",
+              "h",
+              "star_p",
+              "star_q"
+            ],
+            [
+              "degree_q",
+              "h",
+              "star_p",
+              "star_q"
+            ]
+          ],
+          "retained_path": [
+            [
+              "star_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "absolute_pitch_class",
+            "local_triad",
+            "ascending_local_interval",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "star_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "star_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "absolute_pitch_class",
+            "local_triad",
+            "tonic_relative_degree",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "star_p"
+            ],
+            [
+              "degree_q",
+              "h",
+              "star_p",
+              "star_q"
+            ],
+            [
+              "degree_q",
+              "h",
+              "star_p",
+              "star_q"
+            ],
+            [
+              "degree_q",
+              "h",
+              "star_p",
+              "star_q"
+            ]
+          ],
+          "retained_path": [
+            [
+              "star_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "absolute_pitch_class",
+            "tonic_relative_degree",
+            "ascending_local_interval",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "star_p"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "star_p"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "absolute_pitch_class",
+            "tonic_relative_degree",
+            "local_triad",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "star_p"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "star_p"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        }
+      ],
+      "totals": {
+        "isolated_min": 168,
+        "previous_only_min": 102,
+        "retained_union_min": 96
+      }
+    },
+    "B_point_star": {
+      "rows": [
+        {
+          "isolated_min": 6,
+          "order": [
+            "ascending_local_interval",
+            "local_triad",
+            "tonic_relative_degree",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "ascending_local_interval",
+            "local_triad",
+            "absolute_pitch_class",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "ascending_local_interval",
+            "tonic_relative_degree",
+            "local_triad",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "ascending_local_interval",
+            "tonic_relative_degree",
+            "absolute_pitch_class",
+            "local_triad"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "ascending_local_interval",
+            "absolute_pitch_class",
+            "local_triad",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p",
+              "q",
+              "star_q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "ascending_local_interval",
+            "absolute_pitch_class",
+            "tonic_relative_degree",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p",
+              "q",
+              "star_q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "local_triad",
+            "ascending_local_interval",
+            "tonic_relative_degree",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "local_triad",
+            "ascending_local_interval",
+            "absolute_pitch_class",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p",
+              "q",
+              "star_q"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "local_triad",
+            "tonic_relative_degree",
+            "ascending_local_interval",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "local_triad",
+            "tonic_relative_degree",
+            "absolute_pitch_class",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q",
+              "star_q"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "local_triad",
+            "absolute_pitch_class",
+            "ascending_local_interval",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q",
+              "star_q"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "local_triad",
+            "absolute_pitch_class",
+            "tonic_relative_degree",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "tonic_relative_degree",
+            "ascending_local_interval",
+            "local_triad",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "tonic_relative_degree",
+            "ascending_local_interval",
+            "absolute_pitch_class",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p",
+              "q",
+              "star_q"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "tonic_relative_degree",
+            "local_triad",
+            "ascending_local_interval",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "star_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "tonic_relative_degree",
+            "local_triad",
+            "absolute_pitch_class",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q",
+              "star_q"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "tonic_relative_degree",
+            "absolute_pitch_class",
+            "ascending_local_interval",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q",
+              "star_q"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "tonic_relative_degree",
+            "absolute_pitch_class",
+            "local_triad",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "star_p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "absolute_pitch_class",
+            "ascending_local_interval",
+            "local_triad",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "star_p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "star_p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "absolute_pitch_class",
+            "ascending_local_interval",
+            "tonic_relative_degree",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "star_p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "star_p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "absolute_pitch_class",
+            "local_triad",
+            "ascending_local_interval",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "star_p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "star_p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "absolute_pitch_class",
+            "local_triad",
+            "tonic_relative_degree",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "star_p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_path": [
+            [
+              "star_p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "absolute_pitch_class",
+            "tonic_relative_degree",
+            "ascending_local_interval",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "star_p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "star_p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 6,
+          "order": [
+            "absolute_pitch_class",
+            "tonic_relative_degree",
+            "local_triad",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "star_p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_path": [
+            [
+              "star_p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_union_min": 4
+        }
+      ],
+      "totals": {
+        "isolated_min": 144,
+        "previous_only_min": 100,
+        "retained_union_min": 96
+      }
+    },
+    "C_ordinal_anchor": {
+      "rows": [
+        {
+          "isolated_min": 9,
+          "order": [
+            "ascending_local_interval",
+            "local_triad",
+            "tonic_relative_degree",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "ascending_local_interval",
+            "local_triad",
+            "absolute_pitch_class",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "ascending_local_interval",
+            "tonic_relative_degree",
+            "local_triad",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "ascending_local_interval",
+            "tonic_relative_degree",
+            "absolute_pitch_class",
+            "local_triad"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "ascending_local_interval",
+            "absolute_pitch_class",
+            "local_triad",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "ascending_local_interval",
+            "absolute_pitch_class",
+            "tonic_relative_degree",
+            "local_triad"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "local_triad",
+            "ascending_local_interval",
+            "tonic_relative_degree",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "local_triad",
+            "ascending_local_interval",
+            "absolute_pitch_class",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "local_triad",
+            "tonic_relative_degree",
+            "ascending_local_interval",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "local_triad",
+            "tonic_relative_degree",
+            "absolute_pitch_class",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "local_triad",
+            "absolute_pitch_class",
+            "ascending_local_interval",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "local_triad",
+            "absolute_pitch_class",
+            "tonic_relative_degree",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "tonic_relative_degree",
+            "ascending_local_interval",
+            "local_triad",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "tonic_relative_degree",
+            "ascending_local_interval",
+            "absolute_pitch_class",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "tonic_relative_degree",
+            "local_triad",
+            "ascending_local_interval",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "tonic_relative_degree",
+            "local_triad",
+            "absolute_pitch_class",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "tonic_relative_degree",
+            "absolute_pitch_class",
+            "ascending_local_interval",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "tonic_relative_degree",
+            "absolute_pitch_class",
+            "local_triad",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "degree_p"
+            ],
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "absolute_pitch_class",
+            "ascending_local_interval",
+            "local_triad",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "absolute_pitch_class",
+            "ascending_local_interval",
+            "tonic_relative_degree",
+            "local_triad"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "absolute_pitch_class",
+            "local_triad",
+            "ascending_local_interval",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "absolute_pitch_class",
+            "local_triad",
+            "tonic_relative_degree",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "absolute_pitch_class",
+            "tonic_relative_degree",
+            "ascending_local_interval",
+            "local_triad"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ],
+            [
+              "degree_p",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 9,
+          "order": [
+            "absolute_pitch_class",
+            "tonic_relative_degree",
+            "local_triad",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 5,
+          "previous_path": [
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_path": [
+            [
+              "a",
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p"
+            ],
+            [
+              "degree_p",
+              "h"
+            ],
+            [
+              "degree_p",
+              "degree_q",
+              "h"
+            ]
+          ],
+          "retained_union_min": 4
+        }
+      ],
+      "totals": {
+        "isolated_min": 216,
+        "previous_only_min": 108,
+        "retained_union_min": 96
+      }
+    },
+    "D_point_anchor": {
+      "rows": [
+        {
+          "isolated_min": 7,
+          "order": [
+            "ascending_local_interval",
+            "local_triad",
+            "tonic_relative_degree",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "ascending_local_interval",
+            "local_triad",
+            "absolute_pitch_class",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "ascending_local_interval",
+            "tonic_relative_degree",
+            "local_triad",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "ascending_local_interval",
+            "tonic_relative_degree",
+            "absolute_pitch_class",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "ascending_local_interval",
+            "absolute_pitch_class",
+            "local_triad",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "ascending_local_interval",
+            "absolute_pitch_class",
+            "tonic_relative_degree",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p",
+              "q"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "local_triad",
+            "ascending_local_interval",
+            "tonic_relative_degree",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "local_triad",
+            "ascending_local_interval",
+            "absolute_pitch_class",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "local_triad",
+            "tonic_relative_degree",
+            "ascending_local_interval",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "a",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "a",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "local_triad",
+            "tonic_relative_degree",
+            "absolute_pitch_class",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "local_triad",
+            "absolute_pitch_class",
+            "ascending_local_interval",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "local_triad",
+            "absolute_pitch_class",
+            "tonic_relative_degree",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_path": [
+            [
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "tonic_relative_degree",
+            "ascending_local_interval",
+            "local_triad",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "tonic_relative_degree",
+            "ascending_local_interval",
+            "absolute_pitch_class",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "tonic_relative_degree",
+            "local_triad",
+            "ascending_local_interval",
+            "absolute_pitch_class"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "a",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "a",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "tonic_relative_degree",
+            "local_triad",
+            "absolute_pitch_class",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "tonic_relative_degree",
+            "absolute_pitch_class",
+            "ascending_local_interval",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "tonic_relative_degree",
+            "absolute_pitch_class",
+            "local_triad",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_path": [
+            [
+              "h",
+              "p"
+            ],
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "absolute_pitch_class",
+            "ascending_local_interval",
+            "local_triad",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "absolute_pitch_class",
+            "ascending_local_interval",
+            "tonic_relative_degree",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "absolute_pitch_class",
+            "local_triad",
+            "ascending_local_interval",
+            "tonic_relative_degree"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "h",
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "absolute_pitch_class",
+            "local_triad",
+            "tonic_relative_degree",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_path": [
+            [
+              "a",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "absolute_pitch_class",
+            "tonic_relative_degree",
+            "ascending_local_interval",
+            "local_triad"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "a",
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_path": [
+            [
+              "a",
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ],
+            [
+              "p"
+            ]
+          ],
+          "retained_union_min": 4
+        },
+        {
+          "isolated_min": 7,
+          "order": [
+            "absolute_pitch_class",
+            "tonic_relative_degree",
+            "local_triad",
+            "ascending_local_interval"
+          ],
+          "previous_only_min": 4,
+          "previous_path": [
+            [
+              "a",
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_path": [
+            [
+              "a",
+              "p"
+            ],
+            [
+              "h",
+              "p"
+            ],
+            [
+              "p"
+            ],
+            [
+              "p",
+              "q"
+            ]
+          ],
+          "retained_union_min": 4
+        }
+      ],
+      "totals": {
+        "isolated_min": 168,
+        "previous_only_min": 96,
+        "retained_union_min": 96
+      }
+    }
+  },
+  "overlap": [
+    {
+      "additional": [],
+      "not_needed": [],
+      "shared": [
+        "p",
+        "q"
+      ],
+      "source": "ascending_local_interval",
+      "target": "ascending_local_interval"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "q"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "ascending_local_interval",
+      "target": "local_triad"
+    },
+    {
+      "additional": [
+        "h"
+      ],
+      "not_needed": [
+        "q"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "ascending_local_interval",
+      "target": "tonic_relative_degree"
+    },
+    {
+      "additional": [
+        "a"
+      ],
+      "not_needed": [
+        "q"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "ascending_local_interval",
+      "target": "absolute_pitch_class"
+    },
+    {
+      "additional": [
+        "a",
+        "t"
+      ],
+      "not_needed": [
+        "q"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "ascending_local_interval",
+      "target": "transposed_absolute_class"
+    },
+    {
+      "additional": [
+        "k",
+        "l"
+      ],
+      "not_needed": [],
+      "shared": [
+        "p",
+        "q"
+      ],
+      "source": "ascending_local_interval",
+      "target": "same_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "a",
+        "b",
+        "k",
+        "l"
+      ],
+      "not_needed": [],
+      "shared": [
+        "p",
+        "q"
+      ],
+      "source": "ascending_local_interval",
+      "target": "cross_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "a",
+        "heard"
+      ],
+      "not_needed": [
+        "p",
+        "q"
+      ],
+      "shared": [],
+      "source": "ascending_local_interval",
+      "target": "ideal_relative_pitch_input"
+    },
+    {
+      "additional": [
+        "pattern",
+        "x"
+      ],
+      "not_needed": [
+        "p",
+        "q"
+      ],
+      "shared": [],
+      "source": "ascending_local_interval",
+      "target": "foreground_membership"
+    },
+    {
+      "additional": [
+        "absolute",
+        "t"
+      ],
+      "not_needed": [
+        "p",
+        "q"
+      ],
+      "shared": [],
+      "source": "ascending_local_interval",
+      "target": "absolute_chromatic_step"
+    },
+    {
+      "additional": [
+        "a",
+        "k"
+      ],
+      "not_needed": [
+        "q"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "ascending_local_interval",
+      "target": "guitar_positions"
+    },
+    {
+      "additional": [
+        "k"
+      ],
+      "not_needed": [
+        "q"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "ascending_local_interval",
+      "target": "registered_relative_triad"
+    },
+    {
+      "additional": [
+        "q"
+      ],
+      "not_needed": [],
+      "shared": [
+        "p"
+      ],
+      "source": "local_triad",
+      "target": "ascending_local_interval"
+    },
+    {
+      "additional": [],
+      "not_needed": [],
+      "shared": [
+        "p"
+      ],
+      "source": "local_triad",
+      "target": "local_triad"
+    },
+    {
+      "additional": [
+        "h"
+      ],
+      "not_needed": [],
+      "shared": [
+        "p"
+      ],
+      "source": "local_triad",
+      "target": "tonic_relative_degree"
+    },
+    {
+      "additional": [
+        "a"
+      ],
+      "not_needed": [],
+      "shared": [
+        "p"
+      ],
+      "source": "local_triad",
+      "target": "absolute_pitch_class"
+    },
+    {
+      "additional": [
+        "a",
+        "t"
+      ],
+      "not_needed": [],
+      "shared": [
+        "p"
+      ],
+      "source": "local_triad",
+      "target": "transposed_absolute_class"
+    },
+    {
+      "additional": [
+        "k",
+        "l",
+        "q"
+      ],
+      "not_needed": [],
+      "shared": [
+        "p"
+      ],
+      "source": "local_triad",
+      "target": "same_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "a",
+        "b",
+        "k",
+        "l",
+        "q"
+      ],
+      "not_needed": [],
+      "shared": [
+        "p"
+      ],
+      "source": "local_triad",
+      "target": "cross_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "a",
+        "heard"
+      ],
+      "not_needed": [
+        "p"
+      ],
+      "shared": [],
+      "source": "local_triad",
+      "target": "ideal_relative_pitch_input"
+    },
+    {
+      "additional": [
+        "pattern",
+        "x"
+      ],
+      "not_needed": [
+        "p"
+      ],
+      "shared": [],
+      "source": "local_triad",
+      "target": "foreground_membership"
+    },
+    {
+      "additional": [
+        "absolute",
+        "t"
+      ],
+      "not_needed": [
+        "p"
+      ],
+      "shared": [],
+      "source": "local_triad",
+      "target": "absolute_chromatic_step"
+    },
+    {
+      "additional": [
+        "a",
+        "k"
+      ],
+      "not_needed": [],
+      "shared": [
+        "p"
+      ],
+      "source": "local_triad",
+      "target": "guitar_positions"
+    },
+    {
+      "additional": [
+        "k"
+      ],
+      "not_needed": [],
+      "shared": [
+        "p"
+      ],
+      "source": "local_triad",
+      "target": "registered_relative_triad"
+    },
+    {
+      "additional": [
+        "q"
+      ],
+      "not_needed": [
+        "h"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "tonic_relative_degree",
+      "target": "ascending_local_interval"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "h"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "tonic_relative_degree",
+      "target": "local_triad"
+    },
+    {
+      "additional": [],
+      "not_needed": [],
+      "shared": [
+        "h",
+        "p"
+      ],
+      "source": "tonic_relative_degree",
+      "target": "tonic_relative_degree"
+    },
+    {
+      "additional": [
+        "a"
+      ],
+      "not_needed": [
+        "h"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "tonic_relative_degree",
+      "target": "absolute_pitch_class"
+    },
+    {
+      "additional": [
+        "a",
+        "t"
+      ],
+      "not_needed": [
+        "h"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "tonic_relative_degree",
+      "target": "transposed_absolute_class"
+    },
+    {
+      "additional": [
+        "k",
+        "l",
+        "q"
+      ],
+      "not_needed": [
+        "h"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "tonic_relative_degree",
+      "target": "same_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "a",
+        "b",
+        "k",
+        "l",
+        "q"
+      ],
+      "not_needed": [
+        "h"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "tonic_relative_degree",
+      "target": "cross_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "a",
+        "heard"
+      ],
+      "not_needed": [
+        "h",
+        "p"
+      ],
+      "shared": [],
+      "source": "tonic_relative_degree",
+      "target": "ideal_relative_pitch_input"
+    },
+    {
+      "additional": [
+        "pattern",
+        "x"
+      ],
+      "not_needed": [
+        "h",
+        "p"
+      ],
+      "shared": [],
+      "source": "tonic_relative_degree",
+      "target": "foreground_membership"
+    },
+    {
+      "additional": [
+        "absolute",
+        "t"
+      ],
+      "not_needed": [
+        "h",
+        "p"
+      ],
+      "shared": [],
+      "source": "tonic_relative_degree",
+      "target": "absolute_chromatic_step"
+    },
+    {
+      "additional": [
+        "a",
+        "k"
+      ],
+      "not_needed": [
+        "h"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "tonic_relative_degree",
+      "target": "guitar_positions"
+    },
+    {
+      "additional": [
+        "k"
+      ],
+      "not_needed": [
+        "h"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "tonic_relative_degree",
+      "target": "registered_relative_triad"
+    },
+    {
+      "additional": [
+        "q"
+      ],
+      "not_needed": [
+        "a"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "absolute_pitch_class",
+      "target": "ascending_local_interval"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "a"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "absolute_pitch_class",
+      "target": "local_triad"
+    },
+    {
+      "additional": [
+        "h"
+      ],
+      "not_needed": [
+        "a"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "absolute_pitch_class",
+      "target": "tonic_relative_degree"
+    },
+    {
+      "additional": [],
+      "not_needed": [],
+      "shared": [
+        "a",
+        "p"
+      ],
+      "source": "absolute_pitch_class",
+      "target": "absolute_pitch_class"
+    },
+    {
+      "additional": [
+        "t"
+      ],
+      "not_needed": [],
+      "shared": [
+        "a",
+        "p"
+      ],
+      "source": "absolute_pitch_class",
+      "target": "transposed_absolute_class"
+    },
+    {
+      "additional": [
+        "k",
+        "l",
+        "q"
+      ],
+      "not_needed": [
+        "a"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "absolute_pitch_class",
+      "target": "same_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "b",
+        "k",
+        "l",
+        "q"
+      ],
+      "not_needed": [],
+      "shared": [
+        "a",
+        "p"
+      ],
+      "source": "absolute_pitch_class",
+      "target": "cross_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "heard"
+      ],
+      "not_needed": [
+        "p"
+      ],
+      "shared": [
+        "a"
+      ],
+      "source": "absolute_pitch_class",
+      "target": "ideal_relative_pitch_input"
+    },
+    {
+      "additional": [
+        "pattern",
+        "x"
+      ],
+      "not_needed": [
+        "a",
+        "p"
+      ],
+      "shared": [],
+      "source": "absolute_pitch_class",
+      "target": "foreground_membership"
+    },
+    {
+      "additional": [
+        "absolute",
+        "t"
+      ],
+      "not_needed": [
+        "a",
+        "p"
+      ],
+      "shared": [],
+      "source": "absolute_pitch_class",
+      "target": "absolute_chromatic_step"
+    },
+    {
+      "additional": [
+        "k"
+      ],
+      "not_needed": [],
+      "shared": [
+        "a",
+        "p"
+      ],
+      "source": "absolute_pitch_class",
+      "target": "guitar_positions"
+    },
+    {
+      "additional": [
+        "k"
+      ],
+      "not_needed": [
+        "a"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "absolute_pitch_class",
+      "target": "registered_relative_triad"
+    },
+    {
+      "additional": [
+        "q"
+      ],
+      "not_needed": [
+        "a",
+        "t"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "transposed_absolute_class",
+      "target": "ascending_local_interval"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "a",
+        "t"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "transposed_absolute_class",
+      "target": "local_triad"
+    },
+    {
+      "additional": [
+        "h"
+      ],
+      "not_needed": [
+        "a",
+        "t"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "transposed_absolute_class",
+      "target": "tonic_relative_degree"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "t"
+      ],
+      "shared": [
+        "a",
+        "p"
+      ],
+      "source": "transposed_absolute_class",
+      "target": "absolute_pitch_class"
+    },
+    {
+      "additional": [],
+      "not_needed": [],
+      "shared": [
+        "a",
+        "p",
+        "t"
+      ],
+      "source": "transposed_absolute_class",
+      "target": "transposed_absolute_class"
+    },
+    {
+      "additional": [
+        "k",
+        "l",
+        "q"
+      ],
+      "not_needed": [
+        "a",
+        "t"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "transposed_absolute_class",
+      "target": "same_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "b",
+        "k",
+        "l",
+        "q"
+      ],
+      "not_needed": [
+        "t"
+      ],
+      "shared": [
+        "a",
+        "p"
+      ],
+      "source": "transposed_absolute_class",
+      "target": "cross_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "heard"
+      ],
+      "not_needed": [
+        "p",
+        "t"
+      ],
+      "shared": [
+        "a"
+      ],
+      "source": "transposed_absolute_class",
+      "target": "ideal_relative_pitch_input"
+    },
+    {
+      "additional": [
+        "pattern",
+        "x"
+      ],
+      "not_needed": [
+        "a",
+        "p",
+        "t"
+      ],
+      "shared": [],
+      "source": "transposed_absolute_class",
+      "target": "foreground_membership"
+    },
+    {
+      "additional": [
+        "absolute"
+      ],
+      "not_needed": [
+        "a",
+        "p"
+      ],
+      "shared": [
+        "t"
+      ],
+      "source": "transposed_absolute_class",
+      "target": "absolute_chromatic_step"
+    },
+    {
+      "additional": [
+        "k"
+      ],
+      "not_needed": [
+        "t"
+      ],
+      "shared": [
+        "a",
+        "p"
+      ],
+      "source": "transposed_absolute_class",
+      "target": "guitar_positions"
+    },
+    {
+      "additional": [
+        "k"
+      ],
+      "not_needed": [
+        "a",
+        "t"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "transposed_absolute_class",
+      "target": "registered_relative_triad"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "k",
+        "l"
+      ],
+      "shared": [
+        "p",
+        "q"
+      ],
+      "source": "same_frame_voice_delta",
+      "target": "ascending_local_interval"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "k",
+        "l",
+        "q"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "same_frame_voice_delta",
+      "target": "local_triad"
+    },
+    {
+      "additional": [
+        "h"
+      ],
+      "not_needed": [
+        "k",
+        "l",
+        "q"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "same_frame_voice_delta",
+      "target": "tonic_relative_degree"
+    },
+    {
+      "additional": [
+        "a"
+      ],
+      "not_needed": [
+        "k",
+        "l",
+        "q"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "same_frame_voice_delta",
+      "target": "absolute_pitch_class"
+    },
+    {
+      "additional": [
+        "a",
+        "t"
+      ],
+      "not_needed": [
+        "k",
+        "l",
+        "q"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "same_frame_voice_delta",
+      "target": "transposed_absolute_class"
+    },
+    {
+      "additional": [],
+      "not_needed": [],
+      "shared": [
+        "k",
+        "l",
+        "p",
+        "q"
+      ],
+      "source": "same_frame_voice_delta",
+      "target": "same_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "a",
+        "b"
+      ],
+      "not_needed": [],
+      "shared": [
+        "k",
+        "l",
+        "p",
+        "q"
+      ],
+      "source": "same_frame_voice_delta",
+      "target": "cross_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "a",
+        "heard"
+      ],
+      "not_needed": [
+        "k",
+        "l",
+        "p",
+        "q"
+      ],
+      "shared": [],
+      "source": "same_frame_voice_delta",
+      "target": "ideal_relative_pitch_input"
+    },
+    {
+      "additional": [
+        "pattern",
+        "x"
+      ],
+      "not_needed": [
+        "k",
+        "l",
+        "p",
+        "q"
+      ],
+      "shared": [],
+      "source": "same_frame_voice_delta",
+      "target": "foreground_membership"
+    },
+    {
+      "additional": [
+        "absolute",
+        "t"
+      ],
+      "not_needed": [
+        "k",
+        "l",
+        "p",
+        "q"
+      ],
+      "shared": [],
+      "source": "same_frame_voice_delta",
+      "target": "absolute_chromatic_step"
+    },
+    {
+      "additional": [
+        "a"
+      ],
+      "not_needed": [
+        "l",
+        "q"
+      ],
+      "shared": [
+        "k",
+        "p"
+      ],
+      "source": "same_frame_voice_delta",
+      "target": "guitar_positions"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "l",
+        "q"
+      ],
+      "shared": [
+        "k",
+        "p"
+      ],
+      "source": "same_frame_voice_delta",
+      "target": "registered_relative_triad"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "a",
+        "b",
+        "k",
+        "l"
+      ],
+      "shared": [
+        "p",
+        "q"
+      ],
+      "source": "cross_frame_voice_delta",
+      "target": "ascending_local_interval"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "a",
+        "b",
+        "k",
+        "l",
+        "q"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "cross_frame_voice_delta",
+      "target": "local_triad"
+    },
+    {
+      "additional": [
+        "h"
+      ],
+      "not_needed": [
+        "a",
+        "b",
+        "k",
+        "l",
+        "q"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "cross_frame_voice_delta",
+      "target": "tonic_relative_degree"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "b",
+        "k",
+        "l",
+        "q"
+      ],
+      "shared": [
+        "a",
+        "p"
+      ],
+      "source": "cross_frame_voice_delta",
+      "target": "absolute_pitch_class"
+    },
+    {
+      "additional": [
+        "t"
+      ],
+      "not_needed": [
+        "b",
+        "k",
+        "l",
+        "q"
+      ],
+      "shared": [
+        "a",
+        "p"
+      ],
+      "source": "cross_frame_voice_delta",
+      "target": "transposed_absolute_class"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "a",
+        "b"
+      ],
+      "shared": [
+        "k",
+        "l",
+        "p",
+        "q"
+      ],
+      "source": "cross_frame_voice_delta",
+      "target": "same_frame_voice_delta"
+    },
+    {
+      "additional": [],
+      "not_needed": [],
+      "shared": [
+        "a",
+        "b",
+        "k",
+        "l",
+        "p",
+        "q"
+      ],
+      "source": "cross_frame_voice_delta",
+      "target": "cross_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "heard"
+      ],
+      "not_needed": [
+        "b",
+        "k",
+        "l",
+        "p",
+        "q"
+      ],
+      "shared": [
+        "a"
+      ],
+      "source": "cross_frame_voice_delta",
+      "target": "ideal_relative_pitch_input"
+    },
+    {
+      "additional": [
+        "pattern",
+        "x"
+      ],
+      "not_needed": [
+        "a",
+        "b",
+        "k",
+        "l",
+        "p",
+        "q"
+      ],
+      "shared": [],
+      "source": "cross_frame_voice_delta",
+      "target": "foreground_membership"
+    },
+    {
+      "additional": [
+        "absolute",
+        "t"
+      ],
+      "not_needed": [
+        "a",
+        "b",
+        "k",
+        "l",
+        "p",
+        "q"
+      ],
+      "shared": [],
+      "source": "cross_frame_voice_delta",
+      "target": "absolute_chromatic_step"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "b",
+        "l",
+        "q"
+      ],
+      "shared": [
+        "a",
+        "k",
+        "p"
+      ],
+      "source": "cross_frame_voice_delta",
+      "target": "guitar_positions"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "a",
+        "b",
+        "l",
+        "q"
+      ],
+      "shared": [
+        "k",
+        "p"
+      ],
+      "source": "cross_frame_voice_delta",
+      "target": "registered_relative_triad"
+    },
+    {
+      "additional": [
+        "p",
+        "q"
+      ],
+      "not_needed": [
+        "a",
+        "heard"
+      ],
+      "shared": [],
+      "source": "ideal_relative_pitch_input",
+      "target": "ascending_local_interval"
+    },
+    {
+      "additional": [
+        "p"
+      ],
+      "not_needed": [
+        "a",
+        "heard"
+      ],
+      "shared": [],
+      "source": "ideal_relative_pitch_input",
+      "target": "local_triad"
+    },
+    {
+      "additional": [
+        "h",
+        "p"
+      ],
+      "not_needed": [
+        "a",
+        "heard"
+      ],
+      "shared": [],
+      "source": "ideal_relative_pitch_input",
+      "target": "tonic_relative_degree"
+    },
+    {
+      "additional": [
+        "p"
+      ],
+      "not_needed": [
+        "heard"
+      ],
+      "shared": [
+        "a"
+      ],
+      "source": "ideal_relative_pitch_input",
+      "target": "absolute_pitch_class"
+    },
+    {
+      "additional": [
+        "p",
+        "t"
+      ],
+      "not_needed": [
+        "heard"
+      ],
+      "shared": [
+        "a"
+      ],
+      "source": "ideal_relative_pitch_input",
+      "target": "transposed_absolute_class"
+    },
+    {
+      "additional": [
+        "k",
+        "l",
+        "p",
+        "q"
+      ],
+      "not_needed": [
+        "a",
+        "heard"
+      ],
+      "shared": [],
+      "source": "ideal_relative_pitch_input",
+      "target": "same_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "b",
+        "k",
+        "l",
+        "p",
+        "q"
+      ],
+      "not_needed": [
+        "heard"
+      ],
+      "shared": [
+        "a"
+      ],
+      "source": "ideal_relative_pitch_input",
+      "target": "cross_frame_voice_delta"
+    },
+    {
+      "additional": [],
+      "not_needed": [],
+      "shared": [
+        "a",
+        "heard"
+      ],
+      "source": "ideal_relative_pitch_input",
+      "target": "ideal_relative_pitch_input"
+    },
+    {
+      "additional": [
+        "pattern",
+        "x"
+      ],
+      "not_needed": [
+        "a",
+        "heard"
+      ],
+      "shared": [],
+      "source": "ideal_relative_pitch_input",
+      "target": "foreground_membership"
+    },
+    {
+      "additional": [
+        "absolute",
+        "t"
+      ],
+      "not_needed": [
+        "a",
+        "heard"
+      ],
+      "shared": [],
+      "source": "ideal_relative_pitch_input",
+      "target": "absolute_chromatic_step"
+    },
+    {
+      "additional": [
+        "k",
+        "p"
+      ],
+      "not_needed": [
+        "heard"
+      ],
+      "shared": [
+        "a"
+      ],
+      "source": "ideal_relative_pitch_input",
+      "target": "guitar_positions"
+    },
+    {
+      "additional": [
+        "k",
+        "p"
+      ],
+      "not_needed": [
+        "a",
+        "heard"
+      ],
+      "shared": [],
+      "source": "ideal_relative_pitch_input",
+      "target": "registered_relative_triad"
+    },
+    {
+      "additional": [
+        "p",
+        "q"
+      ],
+      "not_needed": [
+        "pattern",
+        "x"
+      ],
+      "shared": [],
+      "source": "foreground_membership",
+      "target": "ascending_local_interval"
+    },
+    {
+      "additional": [
+        "p"
+      ],
+      "not_needed": [
+        "pattern",
+        "x"
+      ],
+      "shared": [],
+      "source": "foreground_membership",
+      "target": "local_triad"
+    },
+    {
+      "additional": [
+        "h",
+        "p"
+      ],
+      "not_needed": [
+        "pattern",
+        "x"
+      ],
+      "shared": [],
+      "source": "foreground_membership",
+      "target": "tonic_relative_degree"
+    },
+    {
+      "additional": [
+        "a",
+        "p"
+      ],
+      "not_needed": [
+        "pattern",
+        "x"
+      ],
+      "shared": [],
+      "source": "foreground_membership",
+      "target": "absolute_pitch_class"
+    },
+    {
+      "additional": [
+        "a",
+        "p",
+        "t"
+      ],
+      "not_needed": [
+        "pattern",
+        "x"
+      ],
+      "shared": [],
+      "source": "foreground_membership",
+      "target": "transposed_absolute_class"
+    },
+    {
+      "additional": [
+        "k",
+        "l",
+        "p",
+        "q"
+      ],
+      "not_needed": [
+        "pattern",
+        "x"
+      ],
+      "shared": [],
+      "source": "foreground_membership",
+      "target": "same_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "a",
+        "b",
+        "k",
+        "l",
+        "p",
+        "q"
+      ],
+      "not_needed": [
+        "pattern",
+        "x"
+      ],
+      "shared": [],
+      "source": "foreground_membership",
+      "target": "cross_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "a",
+        "heard"
+      ],
+      "not_needed": [
+        "pattern",
+        "x"
+      ],
+      "shared": [],
+      "source": "foreground_membership",
+      "target": "ideal_relative_pitch_input"
+    },
+    {
+      "additional": [],
+      "not_needed": [],
+      "shared": [
+        "pattern",
+        "x"
+      ],
+      "source": "foreground_membership",
+      "target": "foreground_membership"
+    },
+    {
+      "additional": [
+        "absolute",
+        "t"
+      ],
+      "not_needed": [
+        "pattern",
+        "x"
+      ],
+      "shared": [],
+      "source": "foreground_membership",
+      "target": "absolute_chromatic_step"
+    },
+    {
+      "additional": [
+        "a",
+        "k",
+        "p"
+      ],
+      "not_needed": [
+        "pattern",
+        "x"
+      ],
+      "shared": [],
+      "source": "foreground_membership",
+      "target": "guitar_positions"
+    },
+    {
+      "additional": [
+        "k",
+        "p"
+      ],
+      "not_needed": [
+        "pattern",
+        "x"
+      ],
+      "shared": [],
+      "source": "foreground_membership",
+      "target": "registered_relative_triad"
+    },
+    {
+      "additional": [
+        "p",
+        "q"
+      ],
+      "not_needed": [
+        "absolute",
+        "t"
+      ],
+      "shared": [],
+      "source": "absolute_chromatic_step",
+      "target": "ascending_local_interval"
+    },
+    {
+      "additional": [
+        "p"
+      ],
+      "not_needed": [
+        "absolute",
+        "t"
+      ],
+      "shared": [],
+      "source": "absolute_chromatic_step",
+      "target": "local_triad"
+    },
+    {
+      "additional": [
+        "h",
+        "p"
+      ],
+      "not_needed": [
+        "absolute",
+        "t"
+      ],
+      "shared": [],
+      "source": "absolute_chromatic_step",
+      "target": "tonic_relative_degree"
+    },
+    {
+      "additional": [
+        "a",
+        "p"
+      ],
+      "not_needed": [
+        "absolute",
+        "t"
+      ],
+      "shared": [],
+      "source": "absolute_chromatic_step",
+      "target": "absolute_pitch_class"
+    },
+    {
+      "additional": [
+        "a",
+        "p"
+      ],
+      "not_needed": [
+        "absolute"
+      ],
+      "shared": [
+        "t"
+      ],
+      "source": "absolute_chromatic_step",
+      "target": "transposed_absolute_class"
+    },
+    {
+      "additional": [
+        "k",
+        "l",
+        "p",
+        "q"
+      ],
+      "not_needed": [
+        "absolute",
+        "t"
+      ],
+      "shared": [],
+      "source": "absolute_chromatic_step",
+      "target": "same_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "a",
+        "b",
+        "k",
+        "l",
+        "p",
+        "q"
+      ],
+      "not_needed": [
+        "absolute",
+        "t"
+      ],
+      "shared": [],
+      "source": "absolute_chromatic_step",
+      "target": "cross_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "a",
+        "heard"
+      ],
+      "not_needed": [
+        "absolute",
+        "t"
+      ],
+      "shared": [],
+      "source": "absolute_chromatic_step",
+      "target": "ideal_relative_pitch_input"
+    },
+    {
+      "additional": [
+        "pattern",
+        "x"
+      ],
+      "not_needed": [
+        "absolute",
+        "t"
+      ],
+      "shared": [],
+      "source": "absolute_chromatic_step",
+      "target": "foreground_membership"
+    },
+    {
+      "additional": [],
+      "not_needed": [],
+      "shared": [
+        "absolute",
+        "t"
+      ],
+      "source": "absolute_chromatic_step",
+      "target": "absolute_chromatic_step"
+    },
+    {
+      "additional": [
+        "a",
+        "k",
+        "p"
+      ],
+      "not_needed": [
+        "absolute",
+        "t"
+      ],
+      "shared": [],
+      "source": "absolute_chromatic_step",
+      "target": "guitar_positions"
+    },
+    {
+      "additional": [
+        "k",
+        "p"
+      ],
+      "not_needed": [
+        "absolute",
+        "t"
+      ],
+      "shared": [],
+      "source": "absolute_chromatic_step",
+      "target": "registered_relative_triad"
+    },
+    {
+      "additional": [
+        "q"
+      ],
+      "not_needed": [
+        "a",
+        "k"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "guitar_positions",
+      "target": "ascending_local_interval"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "a",
+        "k"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "guitar_positions",
+      "target": "local_triad"
+    },
+    {
+      "additional": [
+        "h"
+      ],
+      "not_needed": [
+        "a",
+        "k"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "guitar_positions",
+      "target": "tonic_relative_degree"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "k"
+      ],
+      "shared": [
+        "a",
+        "p"
+      ],
+      "source": "guitar_positions",
+      "target": "absolute_pitch_class"
+    },
+    {
+      "additional": [
+        "t"
+      ],
+      "not_needed": [
+        "k"
+      ],
+      "shared": [
+        "a",
+        "p"
+      ],
+      "source": "guitar_positions",
+      "target": "transposed_absolute_class"
+    },
+    {
+      "additional": [
+        "l",
+        "q"
+      ],
+      "not_needed": [
+        "a"
+      ],
+      "shared": [
+        "k",
+        "p"
+      ],
+      "source": "guitar_positions",
+      "target": "same_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "b",
+        "l",
+        "q"
+      ],
+      "not_needed": [],
+      "shared": [
+        "a",
+        "k",
+        "p"
+      ],
+      "source": "guitar_positions",
+      "target": "cross_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "heard"
+      ],
+      "not_needed": [
+        "k",
+        "p"
+      ],
+      "shared": [
+        "a"
+      ],
+      "source": "guitar_positions",
+      "target": "ideal_relative_pitch_input"
+    },
+    {
+      "additional": [
+        "pattern",
+        "x"
+      ],
+      "not_needed": [
+        "a",
+        "k",
+        "p"
+      ],
+      "shared": [],
+      "source": "guitar_positions",
+      "target": "foreground_membership"
+    },
+    {
+      "additional": [
+        "absolute",
+        "t"
+      ],
+      "not_needed": [
+        "a",
+        "k",
+        "p"
+      ],
+      "shared": [],
+      "source": "guitar_positions",
+      "target": "absolute_chromatic_step"
+    },
+    {
+      "additional": [],
+      "not_needed": [],
+      "shared": [
+        "a",
+        "k",
+        "p"
+      ],
+      "source": "guitar_positions",
+      "target": "guitar_positions"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "a"
+      ],
+      "shared": [
+        "k",
+        "p"
+      ],
+      "source": "guitar_positions",
+      "target": "registered_relative_triad"
+    },
+    {
+      "additional": [
+        "q"
+      ],
+      "not_needed": [
+        "k"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "registered_relative_triad",
+      "target": "ascending_local_interval"
+    },
+    {
+      "additional": [],
+      "not_needed": [
+        "k"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "registered_relative_triad",
+      "target": "local_triad"
+    },
+    {
+      "additional": [
+        "h"
+      ],
+      "not_needed": [
+        "k"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "registered_relative_triad",
+      "target": "tonic_relative_degree"
+    },
+    {
+      "additional": [
+        "a"
+      ],
+      "not_needed": [
+        "k"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "registered_relative_triad",
+      "target": "absolute_pitch_class"
+    },
+    {
+      "additional": [
+        "a",
+        "t"
+      ],
+      "not_needed": [
+        "k"
+      ],
+      "shared": [
+        "p"
+      ],
+      "source": "registered_relative_triad",
+      "target": "transposed_absolute_class"
+    },
+    {
+      "additional": [
+        "l",
+        "q"
+      ],
+      "not_needed": [],
+      "shared": [
+        "k",
+        "p"
+      ],
+      "source": "registered_relative_triad",
+      "target": "same_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "a",
+        "b",
+        "l",
+        "q"
+      ],
+      "not_needed": [],
+      "shared": [
+        "k",
+        "p"
+      ],
+      "source": "registered_relative_triad",
+      "target": "cross_frame_voice_delta"
+    },
+    {
+      "additional": [
+        "a",
+        "heard"
+      ],
+      "not_needed": [
+        "k",
+        "p"
+      ],
+      "shared": [],
+      "source": "registered_relative_triad",
+      "target": "ideal_relative_pitch_input"
+    },
+    {
+      "additional": [
+        "pattern",
+        "x"
+      ],
+      "not_needed": [
+        "k",
+        "p"
+      ],
+      "shared": [],
+      "source": "registered_relative_triad",
+      "target": "foreground_membership"
+    },
+    {
+      "additional": [
+        "absolute",
+        "t"
+      ],
+      "not_needed": [
+        "k",
+        "p"
+      ],
+      "shared": [],
+      "source": "registered_relative_triad",
+      "target": "absolute_chromatic_step"
+    },
+    {
+      "additional": [
+        "a"
+      ],
+      "not_needed": [],
+      "shared": [
+        "k",
+        "p"
+      ],
+      "source": "registered_relative_triad",
+      "target": "guitar_positions"
+    },
+    {
+      "additional": [],
+      "not_needed": [],
+      "shared": [
+        "k",
+        "p"
+      ],
+      "source": "registered_relative_triad",
+      "target": "registered_relative_triad"
+    }
+  ],
+  "overlap_totals": {
+    "additional": 227,
+    "not_needed": 227,
+    "shared": 145
+  },
+  "scope": "Exact defined task outputs; stable same-object field scope; synthetic changes and sound notifications; unweighted field acquisition counts, not time, bits, human learning or codec costs.",
+  "task_count": 12,
+  "version": "0.81",
+  "workflow": {
+    "acquisition_oracle_checks": 4032,
+    "answer_checks": 48384,
+    "examples": [
+      {
+        "order": [
+          "ascending_local_interval",
+          "local_triad",
+          "tonic_relative_degree",
+          "absolute_pitch_class",
+          "transposed_absolute_class",
+          "same_frame_voice_delta",
+          "cross_frame_voice_delta",
+          "ideal_relative_pitch_input",
+          "foreground_membership",
+          "absolute_chromatic_step",
+          "guitar_positions",
+          "registered_relative_triad"
+        ],
+        "regime": "static",
+        "runs": {
+          "isolated": {
+            "answers": [
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                4,
+                7
+              ],
+              1,
+              0,
+              2,
+              17,
+              19,
+              4,
+              1,
+              50,
+              [
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              [
+                0,
+                4,
+                7
+              ]
+            ],
+            "totals": {
+              "acquired_total": 31,
+              "first_acquisition": 12,
+              "reacquisition": 19,
+              "required": 31,
+              "steps": 12
+            },
+            "trace": [
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "ascending_local_interval"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "reacquisition": 1
+                },
+                "task": "local_triad"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1
+                },
+                "task": "tonic_relative_degree"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1
+                },
+                "task": "absolute_pitch_class"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 2
+                },
+                "task": "transposed_absolute_class"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2,
+                  "reacquisition": 2
+                },
+                "task": "same_frame_voice_delta"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 5
+                },
+                "task": "cross_frame_voice_delta"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1
+                },
+                "task": "ideal_relative_pitch_input"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "foreground_membership"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1
+                },
+                "task": "absolute_chromatic_step"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "reacquisition": 3
+                },
+                "task": "guitar_positions"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "reacquisition": 2
+                },
+                "task": "registered_relative_triad"
+              }
+            ]
+          },
+          "preloaded": {
+            "answers": [
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                4,
+                7
+              ],
+              1,
+              0,
+              2,
+              17,
+              19,
+              4,
+              1,
+              50,
+              [
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              [
+                0,
+                4,
+                7
+              ]
+            ],
+            "totals": {
+              "acquired_total": 12,
+              "eager_refresh": 0,
+              "hidden_reuse": 18,
+              "preload": 12,
+              "required": 31,
+              "steps": 12,
+              "visible_reuse": 13
+            },
+            "trace": [
+              {
+                "changed": [],
+                "counts": {
+                  "hidden_reuse": 2
+                },
+                "task": "ascending_local_interval"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "visible_reuse": 1
+                },
+                "task": "local_triad"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "hidden_reuse": 1,
+                  "visible_reuse": 1
+                },
+                "task": "tonic_relative_degree"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "hidden_reuse": 1,
+                  "visible_reuse": 1
+                },
+                "task": "absolute_pitch_class"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "hidden_reuse": 1,
+                  "visible_reuse": 2
+                },
+                "task": "transposed_absolute_class"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "hidden_reuse": 3,
+                  "visible_reuse": 1
+                },
+                "task": "same_frame_voice_delta"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "hidden_reuse": 2,
+                  "visible_reuse": 4
+                },
+                "task": "cross_frame_voice_delta"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "hidden_reuse": 1,
+                  "visible_reuse": 1
+                },
+                "task": "ideal_relative_pitch_input"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "hidden_reuse": 2
+                },
+                "task": "foreground_membership"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "hidden_reuse": 2
+                },
+                "task": "absolute_chromatic_step"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "hidden_reuse": 3
+                },
+                "task": "guitar_positions"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "visible_reuse": 2
+                },
+                "task": "registered_relative_triad"
+              }
+            ]
+          },
+          "previous": {
+            "answers": [
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                4,
+                7
+              ],
+              1,
+              0,
+              2,
+              17,
+              19,
+              4,
+              1,
+              50,
+              [
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              [
+                0,
+                4,
+                7
+              ]
+            ],
+            "totals": {
+              "acquired_total": 18,
+              "first_acquisition": 12,
+              "reacquisition": 6,
+              "required": 31,
+              "steps": 12,
+              "visible_reuse": 13
+            },
+            "trace": [
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "ascending_local_interval"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "visible_reuse": 1
+                },
+                "task": "local_triad"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "tonic_relative_degree"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "absolute_pitch_class"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 2
+                },
+                "task": "transposed_absolute_class"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2,
+                  "reacquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "same_frame_voice_delta"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1,
+                  "visible_reuse": 4
+                },
+                "task": "cross_frame_voice_delta"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "ideal_relative_pitch_input"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "foreground_membership"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1
+                },
+                "task": "absolute_chromatic_step"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "reacquisition": 3
+                },
+                "task": "guitar_positions"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "visible_reuse": 2
+                },
+                "task": "registered_relative_triad"
+              }
+            ]
+          },
+          "retained": {
+            "answers": [
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                4,
+                7
+              ],
+              1,
+              0,
+              2,
+              17,
+              19,
+              4,
+              1,
+              50,
+              [
+                [
+                  1,
+                  8
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              [
+                0,
+                4,
+                7
+              ]
+            ],
+            "totals": {
+              "acquired_total": 12,
+              "first_acquisition": 12,
+              "hidden_reuse": 6,
+              "required": 31,
+              "steps": 12,
+              "visible_reuse": 13
+            },
+            "trace": [
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "ascending_local_interval"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "visible_reuse": 1
+                },
+                "task": "local_triad"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "tonic_relative_degree"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "absolute_pitch_class"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 2
+                },
+                "task": "transposed_absolute_class"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2,
+                  "hidden_reuse": 1,
+                  "visible_reuse": 1
+                },
+                "task": "same_frame_voice_delta"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "hidden_reuse": 1,
+                  "visible_reuse": 4
+                },
+                "task": "cross_frame_voice_delta"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "ideal_relative_pitch_input"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "foreground_membership"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "hidden_reuse": 1
+                },
+                "task": "absolute_chromatic_step"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "hidden_reuse": 3
+                },
+                "task": "guitar_positions"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "visible_reuse": 2
+                },
+                "task": "registered_relative_triad"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "order": [
+          "ascending_local_interval",
+          "local_triad",
+          "tonic_relative_degree",
+          "absolute_pitch_class",
+          "transposed_absolute_class",
+          "same_frame_voice_delta",
+          "cross_frame_voice_delta",
+          "ideal_relative_pitch_input",
+          "foreground_membership",
+          "absolute_chromatic_step",
+          "guitar_positions",
+          "registered_relative_triad"
+        ],
+        "regime": "context",
+        "runs": {
+          "isolated": {
+            "answers": [
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                4,
+                7
+              ],
+              7,
+              2,
+              4,
+              17,
+              19,
+              0,
+              1,
+              50,
+              [
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              [
+                0,
+                4,
+                7
+              ]
+            ],
+            "totals": {
+              "acquired_total": 31,
+              "first_acquisition": 12,
+              "reacquisition": 19,
+              "required": 31,
+              "steps": 12
+            },
+            "trace": [
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "ascending_local_interval"
+              },
+              {
+                "changed": [
+                  "h"
+                ],
+                "counts": {
+                  "reacquisition": 1
+                },
+                "task": "local_triad"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1
+                },
+                "task": "tonic_relative_degree"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1
+                },
+                "task": "absolute_pitch_class"
+              },
+              {
+                "changed": [
+                  "h"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 2
+                },
+                "task": "transposed_absolute_class"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2,
+                  "reacquisition": 2
+                },
+                "task": "same_frame_voice_delta"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 5
+                },
+                "task": "cross_frame_voice_delta"
+              },
+              {
+                "changed": [
+                  "h"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1
+                },
+                "task": "ideal_relative_pitch_input"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "foreground_membership"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1
+                },
+                "task": "absolute_chromatic_step"
+              },
+              {
+                "changed": [
+                  "h"
+                ],
+                "counts": {
+                  "reacquisition": 3
+                },
+                "task": "guitar_positions"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "reacquisition": 2
+                },
+                "task": "registered_relative_triad"
+              }
+            ]
+          },
+          "preloaded": {
+            "answers": [
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                4,
+                7
+              ],
+              7,
+              2,
+              4,
+              17,
+              19,
+              0,
+              1,
+              50,
+              [
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              [
+                0,
+                4,
+                7
+              ]
+            ],
+            "totals": {
+              "acquired_total": 22,
+              "eager_refresh": 10,
+              "hidden_reuse": 18,
+              "preload": 12,
+              "required": 31,
+              "steps": 12,
+              "visible_reuse": 13
+            },
+            "trace": [
+              {
+                "changed": [],
+                "counts": {
+                  "hidden_reuse": 2
+                },
+                "task": "ascending_local_interval"
+              },
+              {
+                "changed": [
+                  "h"
+                ],
+                "counts": {
+                  "visible_reuse": 1
+                },
+                "task": "local_triad"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "hidden_reuse": 1,
+                  "visible_reuse": 1
+                },
+                "task": "tonic_relative_degree"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b"
+                ],
+                "counts": {
+                  "hidden_reuse": 1,
+                  "visible_reuse": 1
+                },
+                "task": "absolute_pitch_class"
+              },
+              {
+                "changed": [
+                  "h"
+                ],
+                "counts": {
+                  "hidden_reuse": 1,
+                  "visible_reuse": 2
+                },
+                "task": "transposed_absolute_class"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "hidden_reuse": 3,
+                  "visible_reuse": 1
+                },
+                "task": "same_frame_voice_delta"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b"
+                ],
+                "counts": {
+                  "hidden_reuse": 2,
+                  "visible_reuse": 4
+                },
+                "task": "cross_frame_voice_delta"
+              },
+              {
+                "changed": [
+                  "h"
+                ],
+                "counts": {
+                  "hidden_reuse": 1,
+                  "visible_reuse": 1
+                },
+                "task": "ideal_relative_pitch_input"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "hidden_reuse": 2
+                },
+                "task": "foreground_membership"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b"
+                ],
+                "counts": {
+                  "hidden_reuse": 2
+                },
+                "task": "absolute_chromatic_step"
+              },
+              {
+                "changed": [
+                  "h"
+                ],
+                "counts": {
+                  "hidden_reuse": 3
+                },
+                "task": "guitar_positions"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "visible_reuse": 2
+                },
+                "task": "registered_relative_triad"
+              }
+            ]
+          },
+          "previous": {
+            "answers": [
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                4,
+                7
+              ],
+              7,
+              2,
+              4,
+              17,
+              19,
+              0,
+              1,
+              50,
+              [
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              [
+                0,
+                4,
+                7
+              ]
+            ],
+            "totals": {
+              "acquired_total": 18,
+              "first_acquisition": 12,
+              "reacquisition": 6,
+              "required": 31,
+              "steps": 12,
+              "visible_reuse": 13
+            },
+            "trace": [
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "ascending_local_interval"
+              },
+              {
+                "changed": [
+                  "h"
+                ],
+                "counts": {
+                  "visible_reuse": 1
+                },
+                "task": "local_triad"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "tonic_relative_degree"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "absolute_pitch_class"
+              },
+              {
+                "changed": [
+                  "h"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 2
+                },
+                "task": "transposed_absolute_class"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2,
+                  "reacquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "same_frame_voice_delta"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1,
+                  "visible_reuse": 4
+                },
+                "task": "cross_frame_voice_delta"
+              },
+              {
+                "changed": [
+                  "h"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "ideal_relative_pitch_input"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "foreground_membership"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1
+                },
+                "task": "absolute_chromatic_step"
+              },
+              {
+                "changed": [
+                  "h"
+                ],
+                "counts": {
+                  "reacquisition": 3
+                },
+                "task": "guitar_positions"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "visible_reuse": 2
+                },
+                "task": "registered_relative_triad"
+              }
+            ]
+          },
+          "retained": {
+            "answers": [
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                4,
+                7
+              ],
+              7,
+              2,
+              4,
+              17,
+              19,
+              0,
+              1,
+              50,
+              [
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              [
+                0,
+                4,
+                7
+              ]
+            ],
+            "totals": {
+              "acquired_total": 14,
+              "first_acquisition": 12,
+              "hidden_reuse": 4,
+              "refresh": 2,
+              "required": 31,
+              "steps": 12,
+              "visible_reuse": 13
+            },
+            "trace": [
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "ascending_local_interval"
+              },
+              {
+                "changed": [
+                  "h"
+                ],
+                "counts": {
+                  "visible_reuse": 1
+                },
+                "task": "local_triad"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "tonic_relative_degree"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "absolute_pitch_class"
+              },
+              {
+                "changed": [
+                  "h"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 2
+                },
+                "task": "transposed_absolute_class"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2,
+                  "hidden_reuse": 1,
+                  "visible_reuse": 1
+                },
+                "task": "same_frame_voice_delta"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "refresh": 1,
+                  "visible_reuse": 4
+                },
+                "task": "cross_frame_voice_delta"
+              },
+              {
+                "changed": [
+                  "h"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "ideal_relative_pitch_input"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "foreground_membership"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "hidden_reuse": 1
+                },
+                "task": "absolute_chromatic_step"
+              },
+              {
+                "changed": [
+                  "h"
+                ],
+                "counts": {
+                  "hidden_reuse": 2,
+                  "refresh": 1
+                },
+                "task": "guitar_positions"
+              },
+              {
+                "changed": [],
+                "counts": {
+                  "visible_reuse": 2
+                },
+                "task": "registered_relative_triad"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "order": [
+          "ascending_local_interval",
+          "local_triad",
+          "tonic_relative_degree",
+          "absolute_pitch_class",
+          "transposed_absolute_class",
+          "same_frame_voice_delta",
+          "cross_frame_voice_delta",
+          "ideal_relative_pitch_input",
+          "foreground_membership",
+          "absolute_chromatic_step",
+          "guitar_positions",
+          "registered_relative_triad"
+        ],
+        "regime": "mixed",
+        "runs": {
+          "isolated": {
+            "answers": [
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                4,
+                7
+              ],
+              7,
+              2,
+              2,
+              19,
+              21,
+              2,
+              1,
+              52,
+              [
+                [
+                  5,
+                  11
+                ],
+                [
+                  6,
+                  6
+                ]
+              ],
+              [
+                16,
+                19,
+                23
+              ]
+            ],
+            "totals": {
+              "acquired_total": 31,
+              "first_acquisition": 12,
+              "reacquisition": 19,
+              "required": 31,
+              "steps": 12
+            },
+            "trace": [
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "ascending_local_interval"
+              },
+              {
+                "changed": [
+                  "h",
+                  "k",
+                  "l"
+                ],
+                "counts": {
+                  "reacquisition": 1
+                },
+                "task": "local_triad"
+              },
+              {
+                "changed": [
+                  "heard",
+                  "pattern",
+                  "x"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1
+                },
+                "task": "tonic_relative_degree"
+              },
+              {
+                "changed": [
+                  "a",
+                  "absolute",
+                  "b",
+                  "t"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1
+                },
+                "task": "absolute_pitch_class"
+              },
+              {
+                "changed": [
+                  "h",
+                  "p",
+                  "q"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 2
+                },
+                "task": "transposed_absolute_class"
+              },
+              {
+                "changed": [
+                  "k",
+                  "l"
+                ],
+                "counts": {
+                  "first_acquisition": 2,
+                  "reacquisition": 2
+                },
+                "task": "same_frame_voice_delta"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b",
+                  "heard",
+                  "pattern",
+                  "x"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 5
+                },
+                "task": "cross_frame_voice_delta"
+              },
+              {
+                "changed": [
+                  "absolute",
+                  "h",
+                  "t"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1
+                },
+                "task": "ideal_relative_pitch_input"
+              },
+              {
+                "changed": [
+                  "p",
+                  "q"
+                ],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "foreground_membership"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b",
+                  "k",
+                  "l"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1
+                },
+                "task": "absolute_chromatic_step"
+              },
+              {
+                "changed": [
+                  "h",
+                  "heard",
+                  "pattern",
+                  "x"
+                ],
+                "counts": {
+                  "reacquisition": 3
+                },
+                "task": "guitar_positions"
+              },
+              {
+                "changed": [
+                  "absolute",
+                  "t"
+                ],
+                "counts": {
+                  "reacquisition": 2
+                },
+                "task": "registered_relative_triad"
+              }
+            ]
+          },
+          "preloaded": {
+            "answers": [
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                4,
+                7
+              ],
+              7,
+              2,
+              2,
+              19,
+              21,
+              2,
+              1,
+              52,
+              [
+                [
+                  5,
+                  11
+                ],
+                [
+                  6,
+                  6
+                ]
+              ],
+              [
+                16,
+                19,
+                23
+              ]
+            ],
+            "totals": {
+              "acquired_total": 47,
+              "eager_refresh": 35,
+              "hidden_reuse": 18,
+              "preload": 12,
+              "required": 31,
+              "steps": 12,
+              "visible_reuse": 13
+            },
+            "trace": [
+              {
+                "changed": [],
+                "counts": {
+                  "hidden_reuse": 2
+                },
+                "task": "ascending_local_interval"
+              },
+              {
+                "changed": [
+                  "h",
+                  "k",
+                  "l"
+                ],
+                "counts": {
+                  "visible_reuse": 1
+                },
+                "task": "local_triad"
+              },
+              {
+                "changed": [
+                  "heard",
+                  "pattern",
+                  "x"
+                ],
+                "counts": {
+                  "hidden_reuse": 1,
+                  "visible_reuse": 1
+                },
+                "task": "tonic_relative_degree"
+              },
+              {
+                "changed": [
+                  "a",
+                  "absolute",
+                  "b",
+                  "t"
+                ],
+                "counts": {
+                  "hidden_reuse": 1,
+                  "visible_reuse": 1
+                },
+                "task": "absolute_pitch_class"
+              },
+              {
+                "changed": [
+                  "h",
+                  "p",
+                  "q"
+                ],
+                "counts": {
+                  "hidden_reuse": 1,
+                  "visible_reuse": 2
+                },
+                "task": "transposed_absolute_class"
+              },
+              {
+                "changed": [
+                  "k",
+                  "l"
+                ],
+                "counts": {
+                  "hidden_reuse": 3,
+                  "visible_reuse": 1
+                },
+                "task": "same_frame_voice_delta"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b",
+                  "heard",
+                  "pattern",
+                  "x"
+                ],
+                "counts": {
+                  "hidden_reuse": 2,
+                  "visible_reuse": 4
+                },
+                "task": "cross_frame_voice_delta"
+              },
+              {
+                "changed": [
+                  "absolute",
+                  "h",
+                  "t"
+                ],
+                "counts": {
+                  "hidden_reuse": 1,
+                  "visible_reuse": 1
+                },
+                "task": "ideal_relative_pitch_input"
+              },
+              {
+                "changed": [
+                  "p",
+                  "q"
+                ],
+                "counts": {
+                  "hidden_reuse": 2
+                },
+                "task": "foreground_membership"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b",
+                  "k",
+                  "l"
+                ],
+                "counts": {
+                  "hidden_reuse": 2
+                },
+                "task": "absolute_chromatic_step"
+              },
+              {
+                "changed": [
+                  "h",
+                  "heard",
+                  "pattern",
+                  "x"
+                ],
+                "counts": {
+                  "hidden_reuse": 3
+                },
+                "task": "guitar_positions"
+              },
+              {
+                "changed": [
+                  "absolute",
+                  "t"
+                ],
+                "counts": {
+                  "visible_reuse": 2
+                },
+                "task": "registered_relative_triad"
+              }
+            ]
+          },
+          "previous": {
+            "answers": [
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                4,
+                7
+              ],
+              7,
+              2,
+              2,
+              19,
+              21,
+              2,
+              1,
+              52,
+              [
+                [
+                  5,
+                  11
+                ],
+                [
+                  6,
+                  6
+                ]
+              ],
+              [
+                16,
+                19,
+                23
+              ]
+            ],
+            "totals": {
+              "acquired_total": 19,
+              "first_acquisition": 12,
+              "reacquisition": 6,
+              "refresh": 1,
+              "required": 31,
+              "steps": 12,
+              "visible_reuse": 12
+            },
+            "trace": [
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "ascending_local_interval"
+              },
+              {
+                "changed": [
+                  "h",
+                  "k",
+                  "l"
+                ],
+                "counts": {
+                  "visible_reuse": 1
+                },
+                "task": "local_triad"
+              },
+              {
+                "changed": [
+                  "heard",
+                  "pattern",
+                  "x"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "tonic_relative_degree"
+              },
+              {
+                "changed": [
+                  "a",
+                  "absolute",
+                  "b",
+                  "t"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "absolute_pitch_class"
+              },
+              {
+                "changed": [
+                  "h",
+                  "p",
+                  "q"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "refresh": 1,
+                  "visible_reuse": 1
+                },
+                "task": "transposed_absolute_class"
+              },
+              {
+                "changed": [
+                  "k",
+                  "l"
+                ],
+                "counts": {
+                  "first_acquisition": 2,
+                  "reacquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "same_frame_voice_delta"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b",
+                  "heard",
+                  "pattern",
+                  "x"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1,
+                  "visible_reuse": 4
+                },
+                "task": "cross_frame_voice_delta"
+              },
+              {
+                "changed": [
+                  "absolute",
+                  "h",
+                  "t"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "ideal_relative_pitch_input"
+              },
+              {
+                "changed": [
+                  "p",
+                  "q"
+                ],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "foreground_membership"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b",
+                  "k",
+                  "l"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "reacquisition": 1
+                },
+                "task": "absolute_chromatic_step"
+              },
+              {
+                "changed": [
+                  "h",
+                  "heard",
+                  "pattern",
+                  "x"
+                ],
+                "counts": {
+                  "reacquisition": 3
+                },
+                "task": "guitar_positions"
+              },
+              {
+                "changed": [
+                  "absolute",
+                  "t"
+                ],
+                "counts": {
+                  "visible_reuse": 2
+                },
+                "task": "registered_relative_triad"
+              }
+            ]
+          },
+          "retained": {
+            "answers": [
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                4,
+                7
+              ],
+              7,
+              2,
+              2,
+              19,
+              21,
+              2,
+              1,
+              52,
+              [
+                [
+                  5,
+                  11
+                ],
+                [
+                  6,
+                  6
+                ]
+              ],
+              [
+                16,
+                19,
+                23
+              ]
+            ],
+            "totals": {
+              "acquired_total": 19,
+              "first_acquisition": 12,
+              "refresh": 7,
+              "required": 31,
+              "steps": 12,
+              "visible_reuse": 12
+            },
+            "trace": [
+              {
+                "changed": [],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "ascending_local_interval"
+              },
+              {
+                "changed": [
+                  "h",
+                  "k",
+                  "l"
+                ],
+                "counts": {
+                  "visible_reuse": 1
+                },
+                "task": "local_triad"
+              },
+              {
+                "changed": [
+                  "heard",
+                  "pattern",
+                  "x"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "tonic_relative_degree"
+              },
+              {
+                "changed": [
+                  "a",
+                  "absolute",
+                  "b",
+                  "t"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "absolute_pitch_class"
+              },
+              {
+                "changed": [
+                  "h",
+                  "p",
+                  "q"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "refresh": 1,
+                  "visible_reuse": 1
+                },
+                "task": "transposed_absolute_class"
+              },
+              {
+                "changed": [
+                  "k",
+                  "l"
+                ],
+                "counts": {
+                  "first_acquisition": 2,
+                  "refresh": 1,
+                  "visible_reuse": 1
+                },
+                "task": "same_frame_voice_delta"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b",
+                  "heard",
+                  "pattern",
+                  "x"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "refresh": 1,
+                  "visible_reuse": 4
+                },
+                "task": "cross_frame_voice_delta"
+              },
+              {
+                "changed": [
+                  "absolute",
+                  "h",
+                  "t"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "visible_reuse": 1
+                },
+                "task": "ideal_relative_pitch_input"
+              },
+              {
+                "changed": [
+                  "p",
+                  "q"
+                ],
+                "counts": {
+                  "first_acquisition": 2
+                },
+                "task": "foreground_membership"
+              },
+              {
+                "changed": [
+                  "a",
+                  "b",
+                  "k",
+                  "l"
+                ],
+                "counts": {
+                  "first_acquisition": 1,
+                  "refresh": 1
+                },
+                "task": "absolute_chromatic_step"
+              },
+              {
+                "changed": [
+                  "h",
+                  "heard",
+                  "pattern",
+                  "x"
+                ],
+                "counts": {
+                  "refresh": 3
+                },
+                "task": "guitar_positions"
+              },
+              {
+                "changed": [
+                  "absolute",
+                  "t"
+                ],
+                "counts": {
+                  "visible_reuse": 2
+                },
+                "task": "registered_relative_triad"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "policies": [
+      "isolated",
+      "previous",
+      "retained",
+      "preloaded"
+    ],
+    "sessions": 1008,
+    "totals": {
+      "context": {
+        "isolated": {
+          "acquired_total": 10416,
+          "first_acquisition": 4032,
+          "reacquisition": 6384,
+          "required": 10416,
+          "steps": 4032
+        },
+        "preloaded": {
+          "acquired_total": 7392,
+          "eager_refresh": 3360,
+          "hidden_reuse": 6636,
+          "preload": 4032,
+          "required": 10416,
+          "steps": 4032,
+          "visible_reuse": 3780
+        },
+        "previous": {
+          "acquired_total": 6804,
+          "first_acquisition": 4032,
+          "reacquisition": 2604,
+          "refresh": 168,
+          "required": 10416,
+          "steps": 4032,
+          "visible_reuse": 3612
+        },
+        "retained": {
+          "acquired_total": 4872,
+          "first_acquisition": 4032,
+          "hidden_reuse": 1932,
+          "refresh": 840,
+          "required": 10416,
+          "steps": 4032,
+          "visible_reuse": 3612
+        }
+      },
+      "mixed": {
+        "isolated": {
+          "acquired_total": 10416,
+          "first_acquisition": 4032,
+          "reacquisition": 6384,
+          "required": 10416,
+          "steps": 4032
+        },
+        "preloaded": {
+          "acquired_total": 15792,
+          "eager_refresh": 11760,
+          "hidden_reuse": 6636,
+          "preload": 4032,
+          "required": 10416,
+          "steps": 4032,
+          "visible_reuse": 3780
+        },
+        "previous": {
+          "acquired_total": 7224,
+          "first_acquisition": 4032,
+          "reacquisition": 2604,
+          "refresh": 588,
+          "required": 10416,
+          "steps": 4032,
+          "visible_reuse": 3192
+        },
+        "retained": {
+          "acquired_total": 6804,
+          "first_acquisition": 4032,
+          "hidden_reuse": 420,
+          "refresh": 2772,
+          "required": 10416,
+          "steps": 4032,
+          "visible_reuse": 3192
+        }
+      },
+      "static": {
+        "isolated": {
+          "acquired_total": 10416,
+          "first_acquisition": 4032,
+          "reacquisition": 6384,
+          "required": 10416,
+          "steps": 4032
+        },
+        "preloaded": {
+          "acquired_total": 4032,
+          "eager_refresh": 0,
+          "hidden_reuse": 6636,
+          "preload": 4032,
+          "required": 10416,
+          "steps": 4032,
+          "visible_reuse": 3780
+        },
+        "previous": {
+          "acquired_total": 6636,
+          "first_acquisition": 4032,
+          "reacquisition": 2604,
+          "required": 10416,
+          "steps": 4032,
+          "visible_reuse": 3780
+        },
+        "retained": {
+          "acquired_total": 4032,
+          "first_acquisition": 4032,
+          "hidden_reuse": 2604,
+          "required": 10416,
+          "steps": 4032,
+          "visible_reuse": 3780
+        }
+      }
+    }
+  }
+}

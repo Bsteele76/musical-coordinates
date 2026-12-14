@@ -176,3 +176,5 @@ import MusicalCoordinates.TaskInformationSufficiency
 
 -- v0.80: retained geometry, selective visualization and navigation
 import MusicalCoordinates.SelectiveVisualization
+
+import MusicalCoordinates.SharedTaskInformation
