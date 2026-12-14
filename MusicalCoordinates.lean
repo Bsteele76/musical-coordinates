@@ -190,3 +190,6 @@ import MusicalCoordinates.RepresentationalInvariance
 
 -- v0.86: marginal knowledge acquisition and conditional setup cost
 import MusicalCoordinates.KnowledgeAcquisition
+
+-- v0.87: shared prerequisites and conditional compatibility economics
+import MusicalCoordinates.CurriculumEconomics

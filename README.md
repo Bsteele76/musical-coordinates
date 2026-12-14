@@ -1,7 +1,15 @@
 # Musical Coordinates
 
+<!-- MC-RESEARCH-V087-START -->
+## Latest research supplement — v0.87: First-principles education, compatibility and curriculum economics
+
+**[Read v0.87 →](https://bsteele76.github.io/musical-coordinates/research/v087/)** · [Markdown](docs/CURRICULUM_ECONOMICS_v0_87.md) · [Lean](MusicalCoordinates/CurriculumEconomics.lean) · [Python](benchmark/curriculum_economics_v0_87.py) · [Exact results](results/curriculum_economics_v0_87.json)
+
+A matched prerequisite graph compares foundation-first and optimized task-first sequencing, scoped reversible compatibility codecs and conditional lifetime costs. Earlier full mathematical readiness does not imply earlier communication or lower total learning cost. General education links are proposed, not experimentally verified. The update includes v0.86 dependencies; check Actions for verification.
+<!-- MC-RESEARCH-V087-END -->
+
 <!-- MC-RESEARCH-V086-START -->
-## Latest research supplement — v0.86: Economics of musical knowledge acquisition
+## Research supplement — v0.86: Economics of musical knowledge acquisition
 
 **[Read v0.86 →](https://bsteele76.github.io/musical-coordinates/research/v086/)** · [Markdown](docs/KNOWLEDGE_ACQUISITION_v0_86.md) · [Lean](MusicalCoordinates/KnowledgeAcquisition.lean) · [Python](benchmark/knowledge_acquisition_v0_86.py) · [Exact results](results/knowledge_acquisition_v0_86.json)
 
