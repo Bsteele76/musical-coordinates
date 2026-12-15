@@ -1,5 +1,9 @@
 # Musical Coordinates
 
+## v1.06 — Real-time instrumental geography
+
+[MIDI and virtual keyboard studio](https://bsteele76.github.io/musical-coordinates/research/v106/) · [Teacher guide](https://bsteele76.github.io/musical-coordinates/research/v106/guide.html) · [Supplement](PLATFORM_SUPPLEMENT_v1.06.md). Polyphonic registered note feedback, channel sustain and instrument projections; physical MIDI hardware testing pending.
+
 ## v1.05 — Voice geography
 
 [Voice studio](https://bsteele76.github.io/musical-coordinates/research/v105/) · [Teacher guide](https://bsteele76.github.io/musical-coordinates/research/v105/guide.html) · [Supplement](PLATFORM_SUPPLEMENT_v1.05.md). Local monophonic pitch feedback; synthetic tests, real-voice validation pending.

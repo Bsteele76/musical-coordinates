@@ -1,0 +1,26 @@
+"""Simulated MIDI inputs and virtual keyboard; no hardware required."""
+import os,re,unittest
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+ROOT=Path(__file__).resolve().parents[2]/'docs/research/v106';BASE=os.environ.get('MC_SITE_URL','http://127.0.0.1:8765').rstrip('/')
+MOCK='''window.midiFixture={deny:false,delay:false,closes:0,options:null};const f=midiFixture;const mk=(id)=>({id,name:'Fixture '+id,state:'connected',onmidimessage:null,close(){f.closes++;return Promise.resolve();}});f.a=mk('a');f.b=mk('b');f.access={inputs:new Map([['a',f.a],['b',f.b]]),onstatechange:null};f.send=(data,id='a')=>f[id].onmidimessage?.({data:new Uint8Array(data)});Object.defineProperty(navigator,'requestMIDIAccess',{configurable:true,value:async options=>{f.options=options;if(f.deny)throw Error('Fixture denied');if(f.delay)await new Promise(r=>setTimeout(r,250));return f.access;}});'''
+class MidiBrowser(unittest.TestCase):
+ def test_midi_lifecycle_and_virtual(self):
+  with sync_playwright() as pw:
+   b=pw.chromium.launch(headless=True,executable_path=os.environ.get('MC_CHROMIUM_EXECUTABLE') or None,args=['--no-sandbox']);p=b.new_page(viewport={'width':390,'height':844});errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
+   if os.environ.get('MC_SITE_FIXTURE_MODE')=='1':
+    h=(ROOT/'index.html').read_text();scripts=[];h=re.sub(r'<link rel="stylesheet" href="([^"]+)">',lambda m:'<style>'+(ROOT/m.group(1)).read_text()+'</style>',h)
+    def script(m):scripts.append((ROOT/m.group(1)).read_text());return ''
+    h=re.sub(r'<script defer src="([^"]+)"></script>',script,h);p.set_content(h.replace('</body>','<script>'+MOCK+'</script>'+''.join('<script>'+s+'</script>' for s in scripts)+'</body>'))
+   else:p.add_init_script(MOCK);p.goto(BASE+'/research/v106/')
+   self.assertEqual(p.locator('#mode option').count(),8);self.assertEqual(p.locator('#keyboard button').count(),25)
+   p.select_option('#mode','chord');p.click('#keyboard [data-note="60"]');p.click('#keyboard [data-note="64"]');p.click('#keyboard [data-note="67"]');self.assertIn('3 distinct',p.locator('#held-summary').inner_text());p.click('#check');self.assertIn('1 exact registered sets',p.locator('#score').inner_text());self.assertGreater(p.locator('#guitar .playing').count(),3);self.assertEqual(set(p.locator('#map .playing').evaluate_all('(els)=>els.map(e=>Number(e.dataset.p))')),{0,4,7});self.assertIn('Hidden',p.locator('#events').inner_text());p.check('#stars');self.assertNotIn('Hidden',p.locator('#events').inner_text());p.uncheck('#stars')
+   p.click('#virtual-clear');p.select_option('#mode','inversion');p.click('#keyboard [data-note="64"]');p.click('#keyboard [data-note="67"]');p.click('#keyboard [data-note="72"]');p.click('#check');self.assertIn('2 exact registered sets',p.locator('#score').inner_text());p.click('#virtual-clear');p.click('#pedal');p.click('#keyboard [data-note="60"]');p.click('#keyboard [data-note="60"]');self.assertIn('Pedal held',p.locator('#held').inner_text());p.click('#pedal');self.assertIn('No sounding',p.locator('#held-summary').inner_text())
+   p.select_option('#home','5');p.select_option('#foreground','five');p.select_option('#home','3');p.select_option('#foreground','neutral');self.assertEqual(p.locator('#home').input_value(),'5');p.select_option('#foreground','five');self.assertEqual(p.locator('#home').input_value(),'3');p.select_option('#foreground','seven')
+   p.click('#connect');p.wait_for_function("document.querySelector('#midi-status').textContent.includes('Fixture a')");self.assertEqual(p.evaluate('midiFixture.options.sysex'),False)
+   p.evaluate("midiFixture.send([144,60,95]);midiFixture.send([145,64,81]);midiFixture.send([176,64,127]);midiFixture.send([144,60,0])");self.assertIn('Pedal held',p.locator('#held').inner_text());self.assertEqual(p.locator('#held tr').count(),2);p.evaluate('midiFixture.send([176,64,0])');self.assertEqual(p.locator('#held tr').count(),1)
+   p.select_option('#alignment','2');self.assertIn('Re',p.locator('#held-summary').inner_text());p.select_option('#device','b');self.assertIn('No sounding',p.locator('#held-summary').inner_text());self.assertTrue(p.evaluate('midiFixture.a.onmidimessage===null'));p.evaluate("midiFixture.send([144,67,100],'b')");self.assertIn('1 distinct',p.locator('#held-summary').inner_text());p.evaluate("midiFixture.b.state='disconnected';midiFixture.access.onstatechange()") ;self.assertIn('No sounding',p.locator('#held-summary').inner_text());p.click('#disconnect');self.assertTrue(p.evaluate('midiFixture.access.onstatechange===null'))
+   p.evaluate('midiFixture.deny=true');p.click('#connect');p.wait_for_function("document.querySelector('#midi-status').textContent.includes('Fixture denied')");p.evaluate('midiFixture.deny=false;midiFixture.delay=true');p.click('#connect');p.click('#disconnect');p.wait_for_timeout(350);self.assertTrue(p.evaluate('midiFixture.a.onmidimessage===null'));self.assertIn('disconnected',p.locator('#midi-status').inner_text())
+   for mode in ['free','landmark','direction','octave','chord','inversion','melody','rotation']:p.select_option('#mode',mode);self.assertTrue(p.locator('#task').inner_text())
+   for w in (360,390,1280):p.set_viewport_size({'width':w,'height':900});self.assertLessEqual(p.evaluate('document.documentElement.scrollWidth'),w)
+   self.assertEqual(errors,[]);b.close()
