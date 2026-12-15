@@ -1,5 +1,11 @@
 # Musical Coordinates
 
+<!-- MC-RESEARCH-V095-START -->
+## Unified educational workspace — v0.95
+
+**[One landscape. Many activities.](https://bsteele76.github.io/musical-coordinates/research/v095/)** · [Workspace guide](https://bsteele76.github.io/musical-coordinates/research/v095/guide.html) · [Specification](docs/UNIFIED_WORKSPACE_v0_95.md). Six views share context, registered selection, chord and phrase in one session. Reuses the existing lesson, instrument and practice models. Earlier standalone tools and assessments remain separate. Baseline v0.94 `c53d9f3` (author-reported).
+<!-- MC-RESEARCH-V095-END -->
+
 <!-- MC-RESEARCH-V094-START -->
 ## Integrated practice — v0.94
 
