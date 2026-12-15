@@ -1,5 +1,9 @@
 # Musical Coordinates
 
+## v1.03 foundational music course
+
+[Beginner course](https://bsteele76.github.io/musical-coordinates/research/v103/) · [Instructor and recording guide](https://bsteele76.github.io/musical-coordinates/research/v103/guide.html) · [Supplement](PLATFORM_SUPPLEMENT_v1.03.md). Fifteen modules, worked audio examples, progressive map and assisted practice. Candidate teaching materials, not validated learning outcomes.
+
 ## v1.02 curriculum optimization supplement
 
 [Curriculum optimizer](https://bsteele76.github.io/musical-coordinates/research/v102/) — weighted milestone readiness, seeded feasible-order search, early-practice guard and review budget. [Method](PLATFORM_SUPPLEMENT_v1.02.md). Modeled costs, not measured learning outcomes.
