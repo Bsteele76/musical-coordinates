@@ -1,5 +1,9 @@
 # Musical Coordinates
 
+## v1.02 curriculum optimization supplement
+
+[Curriculum optimizer](https://bsteele76.github.io/musical-coordinates/research/v102/) — weighted milestone readiness, seeded feasible-order search, early-practice guard and review budget. [Method](PLATFORM_SUPPLEMENT_v1.02.md). Modeled costs, not measured learning outcomes.
+
 ## v1.01 curriculum research supplement
 
 [Master curriculum and knowledge dependency explorer](https://bsteele76.github.io/musical-coordinates/research/v101/) — 50 draft concepts, scheduling comparisons, and a teacher methodology guide. This is a research supplement to the frozen v1.00 platform citation; no new learning outcomes or formal declarations are claimed.

@@ -1,0 +1,3 @@
+const fs=require('node:fs'),path=require('node:path'),opt=require('./optimizer.js'),data=require('../v101/curriculum.json');
+const cases=[];for(const scenario of ['equal','ear','symbolic'])for(const [profile,weights] of Object.entries(opt.profiles))for(const guard of [false,true])cases.push({profile,...opt.optimize(data,{scenario,weights,guard})});
+const review=opt.optimize(data,{review:5});const report={version:'1.02',baseline_commit:'f2b7cb1',scope:'hypothetical milestone scheduling; no human outcome data',redundant_edges:opt.audit(data),cases,review};fs.writeFileSync(path.resolve(__dirname,'../../../results/curriculum_optimizer_v1_02.json'),JSON.stringify(report,null,2)+'\n');
