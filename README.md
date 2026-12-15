@@ -1,5 +1,9 @@
 # Musical Coordinates
 
+## v1.07 — Melodic navigation and mathematical transformations
+
+[Melodic navigation studio](https://bsteele76.github.io/musical-coordinates/research/v107/) · [Teacher guide](https://bsteele76.github.io/musical-coordinates/research/v107/guide.html) · [Supplement](PLATFORM_SUPPLEMENT_v1.07.md). Registered paths, rests, duration, transformations and monophonic MIDI phrase capture; hardware and educational outcomes remain untested.
+
 ## v1.06 — Real-time instrumental geography
 
 [MIDI and virtual keyboard studio](https://bsteele76.github.io/musical-coordinates/research/v106/) · [Teacher guide](https://bsteele76.github.io/musical-coordinates/research/v106/guide.html) · [Supplement](PLATFORM_SUPPLEMENT_v1.06.md). Polyphonic registered note feedback, channel sustain and instrument projections; physical MIDI hardware testing pending.
