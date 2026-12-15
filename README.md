@@ -1,5 +1,9 @@
 # Musical Coordinates
 
+## v1.10 — Integrated musical mansion
+
+[Shared musical session](https://bsteele76.github.io/musical-coordinates/research/v110/) · [Integration guide](https://bsteele76.github.io/musical-coordinates/research/v110/guide.html). Five existing studios and a shared-material mathematics room; local save and JSON exchange. Human outcomes and physical hardware remain untested.
+
 ## v1.09 — Music across the curriculum
 
 [Classroom studio](https://bsteele76.github.io/musical-coordinates/research/v109/) · [Teacher guide](https://bsteele76.github.io/musical-coordinates/research/v109/guide.html) · [Student worksheet](https://bsteele76.github.io/musical-coordinates/research/v109/worksheet.html). Twelve draft lessons; educational transfer untested.

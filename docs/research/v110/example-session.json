@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "a": 0,
+  "b": 0,
+  "h7": 5,
+  "h5": 0,
+  "foreground": "seven",
+  "stars": false,
+  "assist": "map",
+  "selected": 9,
+  "tempo": 100,
+  "drone": true,
+  "phrase": [
+    {
+      "p": 9,
+      "d": 1
+    },
+    {
+      "p": 12,
+      "d": 1
+    },
+    {
+      "p": 16,
+      "d": 1
+    },
+    {
+      "p": 19,
+      "d": 1
+    },
+    {
+      "p": 21,
+      "d": 1
+    }
+  ],
+  "chord": {
+    "token": "a",
+    "ps": [
+      9,
+      12,
+      16
+    ],
+    "source": "authored"
+  },
+  "progression": [
+    {
+      "token": "a",
+      "ps": [
+        9,
+        12,
+        16
+      ],
+      "source": "authored"
+    },
+    {
+      "token": "y",
+      "ps": [
+        5,
+        9,
+        12
+      ],
+      "source": "authored"
+    },
+    {
+      "token": "i",
+      "ps": [
+        0,
+        4,
+        7
+      ],
+      "source": "authored"
+    },
+    {
+      "token": "x",
+      "ps": [
+        7,
+        11,
+        14
+      ],
+      "source": "authored"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+"""Actual five studio scripts with shared state; fixture mode embeds the same static assets in same-origin srcdoc frames."""
+import os,re,json,unittest
+from pathlib import Path
+from playwright.sync_api import sync_playwright,expect
+ROOT=Path(__file__).resolve().parents[2]/'docs/research';BASE=os.environ.get('MC_SITE_URL','http://127.0.0.1:8765').rstrip('/')
+MOCK="""if(window.parent===window){window.mansionFixture={micStops:0,midiCloses:0};}else{const f=window.parent.mansionFixture;const AC=window.AudioContext;Object.defineProperty(navigator,'mediaDevices',{configurable:true,value:{getUserMedia:async()=>{const c=new AC(),o=c.createOscillator(),d=c.createMediaStreamDestination();o.connect(d);o.start();for(const t of d.stream.getTracks()){const stop=t.stop.bind(t);t.stop=()=>{f.micStops++;stop();try{o.stop();}catch{}c.close().catch(()=>{});};}return d.stream;}}});const port={id:'a',name:'Mansion MIDI fixture',state:'connected',onmidimessage:null,close(){f.midiCloses++;return Promise.resolve();}};Object.defineProperty(navigator,'requestMIDIAccess',{configurable:true,value:async()=>({inputs:new Map([['a',port]]),onstatechange:null})});}"""
+ROOMS={'melody':'v107','listening':'v104','voice':'v105','midi':'v106','harmony':'v108'}
+def inline(folder):
+ h=(folder/'index.html').read_text();scripts=[];h=re.sub(r'<link rel="stylesheet" href="([^"]+)">',lambda m:'<style>'+(folder/m.group(1)).read_text()+'</style>',h)
+ def script(m):scripts.append((folder/m.group(1)).read_text());return ''
+ h=re.sub(r'<script defer src="([^"]+)"></script>',script,h);return h.replace('</body>',''.join('<script>'+s+'</script>' for s in scripts)+'</body>')
+class MansionBrowser(unittest.TestCase):
+ def test_shared_room_roundtrip(self):
+  with sync_playwright() as pw:
+   b=pw.chromium.launch(headless=True,executable_path=os.environ.get('MC_CHROMIUM_EXECUTABLE') or None,args=['--no-sandbox']);p=b.new_page(viewport={'width':390,'height':844});errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
+   if os.environ.get('MC_SITE_FIXTURE_MODE')=='1':
+    frames={f'../{v}/':inline(ROOT/v).replace('</head>','<script>'+MOCK+'</script></head>') for v in ROOMS.values()};data=json.dumps(frames).replace('</','<\\/')
+    boot='''<script>'''+MOCK+'''</script><script>const fixtureFrames='''+data+''';const native=Object.getOwnPropertyDescriptor(HTMLIFrameElement.prototype,'src');Object.defineProperty(HTMLIFrameElement.prototype,'src',{...native,set(v){if(fixtureFrames[v])this.srcdoc=fixtureFrames[v];else native.set.call(this,v);}});const storage=new Map();Object.defineProperty(window,'localStorage',{value:{setItem:(k,v)=>storage.set(k,v),getItem:k=>storage.has(k)?storage.get(k):null,removeItem:k=>storage.delete(k)}});</script>'''
+    p.set_content(inline(ROOT/'v110').replace('</head>',boot+'</head>'))
+   else:p.add_init_script(MOCK);p.goto(BASE+'/research/v110/')
+   def frame(room):
+    p.wait_for_function("r=>document.querySelector('#room-status').textContent.startsWith(r[0].toUpperCase()+r.slice(1)+' room ready')",arg=room)
+    return p.frame_locator('#frame-host iframe')
+   def switch(room):p.locator(f'button[data-room="{room}"]').click();return frame(room) if room!='math' else None
+   f=frame('melody');self.assertIn('home La',p.locator('#context').inner_text());self.assertEqual(f.locator('#events tr').count(),5)
+   f.locator('#alignment').select_option('2');f.locator('#band').select_option('-1');f.locator('#foreground').select_option('five');f.locator('#home').select_option('4');f.locator('#foreground').select_option('seven');f.locator('#home').select_option('5');f.locator('#tempo').fill('120');f.locator('#pitch').fill('-3');f.locator('#duration').fill('0.5');f.locator('#add').click();f.locator('#rest').click();f.locator('#stars').check()
+   self.assertIn('6 sounding melody events / 6 beats',p.locator('#material').inner_text());self.assertIn('Collection 6',p.locator('#context').inner_text());self.assertIn('rest (0.5 beats)',p.locator('#phrase').text_content());
+   f=switch('listening');self.assertEqual(f.locator('#alignment').input_value(),'2');self.assertEqual(f.locator('#band').input_value(),'-1');self.assertEqual(f.locator('#home').input_value(),'5');f.get_by_role('button',name='Hear shared phrase').click();f.locator('#stop').click();f.locator('#assist').select_option('recall');self.assertTrue(p.locator('#material-details').is_hidden());
+   f=switch('voice');self.assertTrue(f.locator('#hide').is_checked());self.assertTrue(f.locator('#stars').is_checked());f.locator('#mode').select_option('melody');self.assertIn('Note 1 of 6',f.locator('#task').inner_text());self.assertIn('La',f.locator('#task').inner_text());f.locator('#foreground').select_option('five');self.assertEqual(f.locator('#home').input_value(),'4');f.locator('#hide').uncheck();f.locator('#start').click();expect(f.locator('#mic-status')).to_contain_text('Microphone on',timeout=10000)
+   f=switch('harmony');self.assertEqual(p.evaluate('mansionFixture.micStops'),1);self.assertEqual(f.locator('#foreground').input_value(),'five');self.assertEqual(f.locator('#home').input_value(),'4');f.locator('#token').fill('x3+2^1');f.locator('#parse').click();f.locator('#append').click();f.locator('#invert').click();f.locator('#append').click();self.assertIn('2 progression chords',p.locator('#material').inner_text());self.assertIn('manual inversion',p.locator('#chord').text_content());
+   f=switch('midi');f.locator('#mode').select_option('melody');self.assertIn('Step 1 of 6',f.locator('#task').inner_text());f.locator('#mode').select_option('chord');self.assertIn('Step 1 of 1',f.locator('#task').inner_text());f.locator('#connect').click();expect(f.locator('#midi-status')).to_contain_text('Mansion MIDI fixture');f.locator('#foreground').select_option('neutral');self.assertIn('neutral foreground',p.locator('#context').inner_text());f=switch('voice');self.assertEqual(p.evaluate('mansionFixture.midiCloses'),1);self.assertEqual(f.locator('#foreground').input_value(),'seven');self.assertIn('neutral foreground',p.locator('#context').inner_text());self.assertIn('neutral preference',p.locator('#projection').inner_text())
+   switch('math');self.assertIn('6 sounding events',p.locator('#math-phrase').inner_text());self.assertIn('First transition:',p.locator('#math-transition').inner_text());p.click('#save');self.assertIn('Saved locally',p.locator('#status').inner_text());p.click('#new');self.assertIn('5 sounding melody events',p.locator('#material').inner_text());p.click('#restore');self.assertIn('6 sounding melody events',p.locator('#material').inner_text());self.assertIn('neutral foreground',p.locator('#context').inner_text())
+   p.locator('#import').set_input_files({'name':'bad.json','mimeType':'application/json','buffer':b'{"schema":2}'});p.wait_for_function("document.querySelector('#status').textContent.includes('Import rejected')");self.assertIn('6 sounding melody events',p.locator('#material').inner_text())
+   # Import complete portable JSON from the actual local save, retaining the exact registered phrase and provenance.
+   saved=p.evaluate("localStorage.getItem('musical-coordinates-mansion-v1')");obj=json.loads(saved);
+   with p.expect_download(timeout=10000) as dl:p.click('#export')
+   self.assertEqual(json.loads(Path(dl.value.path()).read_text()),obj);
+   self.assertEqual(obj['phrase'][-2:], [{'p':-3,'d':.5},{'p':None,'d':.5}]);self.assertEqual(obj['chord']['source'],'manual inversion');self.assertEqual(obj['h5'],4);self.assertEqual(obj['h7'],5)
+   obj['a']=5;p.locator('#import').set_input_files({'name':'session.json','mimeType':'application/json','buffer':json.dumps(obj).encode()});p.wait_for_function("document.querySelector('#status').textContent==='Imported session.'");self.assertIn('Collection 9',p.locator('#context').inner_text());f=switch('melody');self.assertEqual(f.locator('#events tr').count(),7);self.assertEqual(f.locator('#tempo').input_value(),'120');self.assertEqual(f.locator('#foreground').input_value(),'neutral');self.assertEqual(f.locator('#home').input_value(),'5')
+   for w in (360,1280):p.set_viewport_size({'width':w,'height':900});self.assertLessEqual(p.evaluate('document.documentElement.scrollWidth'),w)
+   self.assertEqual(errors,[]);b.close()
