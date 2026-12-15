@@ -1,5 +1,11 @@
 # Musical Coordinates
 
+<!-- MC-RESEARCH-V094-START -->
+## Integrated practice — v0.94
+
+**[Navigate the musical landscape](https://bsteele76.github.io/musical-coordinates/research/v094/)** · [Practice guide](https://bsteele76.github.io/musical-coordinates/research/v094/guide.html) · [Specification](docs/INTEGRATED_PRACTICE_v0_94.md). Six practice activities, all seven modal patterns, optional home drone and bounded phrase builder. Local-only teaching prototype; no empirical outcome claims. Baseline v0.93 `e8b0a52` (author-reported).
+<!-- MC-RESEARCH-V094-END -->
+
 <!-- MC-RESEARCH-V093-START -->
 ## Instructional refinement — v0.93
 
