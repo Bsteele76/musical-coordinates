@@ -1,5 +1,11 @@
 # Musical Coordinates
 
+<!-- MC-RESEARCH-V093-START -->
+## Instructional refinement — v0.93
+
+**[See it. Hear it. Play it.](https://bsteele76.github.io/musical-coordinates/research/v093/)** · [Reviewer guide](https://bsteele76.github.io/musical-coordinates/research/v093/guide.html) · [Audit specification](docs/INSTRUCTIONAL_REFINEMENT_v0_93.md). Twelve prerequisite audits and paired activities, shared visual/audio/instrument state, bounded drone examples, piano and standard-tuned guitar projections. Teaching companion, not a study or independent review. Baseline v0.92 `a49a9e5` (author-reported).
+<!-- MC-RESEARCH-V093-END -->
+
 <!-- MC-RESEARCH-V092-START -->
 ## Beginner curriculum — v0.92
 
