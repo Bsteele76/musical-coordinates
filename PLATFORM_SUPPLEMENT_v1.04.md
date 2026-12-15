@@ -1,0 +1,9 @@
+# v1.04 — Integrated auditory geography
+
+Baseline: verified v1.03 commit 701fc3b (user's GitHub Actions screenshot); local reconstruction matched all 17 files in its update archive. This is an additive course companion, not a new mathematical core. v1.00 citation metadata and prior formal sources remain unchanged.
+
+Eight stages connect to the foundational course: direction, landmark, cyclic distance, seven diatonic perspectives, five pentatonic perspectives, transposition, registered path, diatonic chord root. Reuses the v0.98 identity registry and v0.92 registered pitch engine. Both home selections are retained across foreground switches; the modal quiz's hidden home is independent of the selected study home. Fixed collection versus fixed reference comparisons are explicit. Random alignment can reduce dependence on absolute cues; complete scale patterns are not evidence of perceived tonality in complete music.
+
+Practice scoring counts one first answer after complete playback, stratified by activity, actual home and map assistance. Reveal, skipped questions and study playback do not add scores. Map-hidden mode hides the question map and study section; answer names and known-home context remain available, so it is not a controlled recall test. Shuffled modal blocks support coverage but may be interrupted by skipped questions. Scores and settings are local to the current page; no account, microphone or network audio. The course and workspace remain separate sessions. Playback is bounded, synthesized and initiated by the user. No human learning gains or singing accuracy established.
+
+Reproduce: `node --test integration/model/ear-training.test.js`; `python -m unittest discover -s tests -p test_ear_training_v1_04.py`; browser: serve `docs` at localhost:8765 and run `python -m unittest discover -s integration/browser -p test_ear_training.py`. Existing GitHub workflows discover the new tests automatically.
