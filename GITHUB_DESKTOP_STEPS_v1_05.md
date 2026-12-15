@@ -1,0 +1,2 @@
+# Install v1.05
+Extract the update ZIP into the verified v1.04 repository root (allow overwrites of the three navigation files). GitHub Desktop: review changes, commit `Add v1.05 real-time voice geography and pitch feedback`, push main. Check Lean/Python, browser integration and Pages deployment. Open `research/v105/` on the deployed site and explicitly enable microphone permission for manual testing. Stop when finished.

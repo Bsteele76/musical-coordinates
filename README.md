@@ -1,5 +1,9 @@
 # Musical Coordinates
 
+## v1.05 — Voice geography
+
+[Voice studio](https://bsteele76.github.io/musical-coordinates/research/v105/) · [Teacher guide](https://bsteele76.github.io/musical-coordinates/research/v105/guide.html) · [Supplement](PLATFORM_SUPPLEMENT_v1.05.md). Local monophonic pitch feedback; synthetic tests, real-voice validation pending.
+
 ## v1.04 integrated auditory geography
 
 [Listening studio](https://bsteele76.github.io/musical-coordinates/research/v104/) · [Teacher guide](https://bsteele76.github.io/musical-coordinates/research/v104/guide.html) · [Supplement](PLATFORM_SUPPLEMENT_v1.04.md). Eight auditory stages, twelve foreground homes, study and scored practice. Session-only feedback, not validated learning outcomes.
