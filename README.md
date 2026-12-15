@@ -1,5 +1,11 @@
 # Musical Coordinates
 
+<!-- MC-RESEARCH-V092-START -->
+## Beginner curriculum — v0.92
+
+**[Learn the musical landscape](https://bsteele76.github.io/musical-coordinates/research/v092/)** · [Teacher guide](https://bsteele76.github.io/musical-coordinates/research/v092/guide.html) · [Curriculum specification](docs/FIRST_PRINCIPLES_CURRICULUM_v0_92.md). Twelve paired lessons and 36 common practice questions, with interactive pitch geography and optional sound. Candidate instruction, not validated or a research study. Baseline v0.91 `49ffb02` (author-reported).
+<!-- MC-RESEARCH-V092-END -->
+
 <!-- MC-RESEARCH-V091-START -->
 ## Latest research — v0.91: Consolidated thesis and adversarial review
 
