@@ -1,5 +1,11 @@
 # Musical Coordinates
 
+<!-- MC-RESEARCH-V097-START -->
+## Unified analogies and educational visualization — v0.97
+
+**[Analogy and visualization guide](https://bsteele76.github.io/musical-coordinates/research/v097/)** · [Seven views in the workspace](https://bsteele76.github.io/musical-coordinates/research/v095/#visual-views) · [Specification](docs/UNIFIED_ANALOGIES_v0_97.md). House and planet analogies distinguished from exact mathematical projections; shared state and identity cues retained. Candidate instruction, not validated human learning outcomes. Baseline v0.96 `4c6ee1f` (author-reported).
+<!-- MC-RESEARCH-V097-END -->
+
 <!-- MC-RESEARCH-V096-START -->
 ## Architecture and educational quality audit — v0.96
 
