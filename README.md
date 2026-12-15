@@ -1,5 +1,11 @@
 # Musical Coordinates
 
+## Research and educational platform — v1.00
+
+**[Universal Generative Pitch Geography](https://bsteele76.github.io/musical-coordinates/research/v100/)** · [Learn](https://bsteele76.github.io/musical-coordinates/research/v095/#journey) · [Practice](https://bsteele76.github.io/musical-coordinates/research/v095/) · [Evidence](https://bsteele76.github.io/musical-coordinates/research/v091/evidence.html) · [Critical review](https://bsteele76.github.io/musical-coordinates/research/v091/review.html).
+
+[Release notes](PLATFORM_RELEASE_v1.00.md) · [Platform citation](CITATION_PLATFORM.cff). Platform version `1.0.0` is distinct from the existing notation-editor application version. Baseline v0.99 `6f0bcf6` passed all three workflows (author screenshot); check Actions for this update. No new Lean declarations, independent peer review or human learning outcomes are claimed.
+
 <!-- MC-RESEARCH-V099-START -->
 ## Research and education platform — v0.99 release candidate
 

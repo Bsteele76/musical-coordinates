@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite the Musical Coordinates research and educational platform; for a particular claim cite its source version and commit."
+title: "Musical Coordinates: Universal Generative Pitch Geography"
+authors:
+  - family-names: Steele
+    given-names: Robert
+version: "1.0.0"
+type: software
+repository-code: "https://github.com/Bsteele76/musical-coordinates"
+url: "https://bsteele76.github.io/musical-coordinates/research/v100/"
+abstract: "Mathematical research, computational comparisons and an educational prototype. Human learning effectiveness has not been established."
