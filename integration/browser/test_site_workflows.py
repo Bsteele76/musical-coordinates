@@ -166,11 +166,11 @@ class EditorWorkflows(unittest.TestCase):
         self.page.locator('#mc-audition').click()
         self.assertIn('Audition',self.page.locator('#mc-play-status').inner_text())
 
-    def test_07_homepage_embedded_workbench_and_navigation(self):
+    def test_07_historical_laboratory_embedded_workbench_and_navigation(self):
         if os.environ.get('MC_SITE_FIXTURE_MODE') == '1':
-            self.page.set_content((ROOT/'docs/index.html').read_text(encoding='utf8'),wait_until='domcontentloaded')
+            self.page.set_content((ROOT/'docs/labs.html').read_text(encoding='utf8'),wait_until='domcontentloaded')
         else:
-            self.page.goto(BASE+'/',wait_until='domcontentloaded')
+            self.page.goto(BASE+'/labs.html',wait_until='domcontentloaded')
         self.page.locator('a[href="#notation-editor-inline"]').first.click()
         frame=self.page.frame_locator('iframe[title="Editable Coordinate Notation Workbench"]')
         frame.locator('#run-score-integrity').wait_for(timeout=30000)

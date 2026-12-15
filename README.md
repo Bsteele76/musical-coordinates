@@ -1,3 +1,9 @@
+## Public website — v1.13 navigation refinement
+
+[Start here](https://bsteele76.github.io/musical-coordinates/) · [Why Musical Coordinates?](https://bsteele76.github.io/musical-coordinates/why.html) · [Master curriculum](https://bsteele76.github.io/musical-coordinates/research/v112/) · [Practice mansion](https://bsteele76.github.io/musical-coordinates/research/v110/) · [Teaching resources](https://bsteele76.github.io/musical-coordinates/teaching.html) · [Current research and evidence](https://bsteele76.github.io/musical-coordinates/research/current.html) · [Reference](https://bsteele76.github.io/musical-coordinates/reference.html) · [Historical labs](https://bsteele76.github.io/musical-coordinates/labs.html)
+
+The v1.13 update consolidates public navigation and individual lesson access; prior citation milestones, curriculum content and mathematical engines are preserved. See [v1.13 release notes](PLATFORM_SUPPLEMENT_v1.13.md).
+
 # Musical Coordinates
 
 **Start here — [Master music curriculum (v1.12)](https://bsteele76.github.io/musical-coordinates/research/v112/)** · [Beginner course](https://bsteele76.github.io/musical-coordinates/research/v103/) · [Practice mansion](https://bsteele76.github.io/musical-coordinates/research/v110/) · [Instructor guide](https://bsteele76.github.io/musical-coordinates/research/v112/guide.html) · [Research hub](https://bsteele76.github.io/musical-coordinates/research/).

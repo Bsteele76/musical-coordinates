@@ -113,9 +113,9 @@ class TestDirectFrameAndLabels(unittest.TestCase):
          assert page.evaluate('document.documentElement.scrollWidth') <= 400
          assert not errors,errors
          print('PASS standalone editor direct frames, label modes, ocean, inheritance, note override, JSON, mobile')
-         # Homepage current buttons should still open embedded copy of the newly updated UI.
+         # Historical laboratory buttons still open the preserved embedded UI.
          page=browser.new_page(viewport={'width':1450,'height':1000});errors2=[];page.on('pageerror',lambda e:errors2.append(str(e)))
-         page.set_content((DOCS/'index.html').read_text(),wait_until='domcontentloaded')
+         page.set_content((DOCS/'labs.html').read_text(),wait_until='domcontentloaded')
          page.locator('a[href="#notation-editor-inline"]').first.click()
          assert page.locator('#notation-editor-inline').is_visible()
          iframe=page.frame_locator('iframe[title="Editable Coordinate Notation Workbench"]')
@@ -126,7 +126,7 @@ class TestDirectFrameAndLabels(unittest.TestCase):
          iframe.locator('select[aria-label="Moment 1 collection"]').select_option('9')
          assert '8(Do)' in iframe.locator('button.tabcell[data-col="0"][data-string="1"]').inner_text()
          assert not errors2,errors2
-         print('PASS embedded homepage editor and direct navigation')
+         print('PASS embedded historical laboratory editor and direct navigation')
          browser.close()
 
 
