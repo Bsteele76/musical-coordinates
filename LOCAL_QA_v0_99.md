@@ -1,0 +1,8 @@
+# Local QA — v0.99
+
+- Complete Node model suite: 80 passed, zero failed, one existing conditional skip (81 tests).
+- 3 new Chromium browser tests and 9 previous workspace/journey/visual/foreground tests passed. New tests include 390 px and 1280 px layout checks, keyboard focus versus selection, repeatable disclosure jump links, phrase focus, retained worked checks and accessible foreground descriptions. Local browser administrator policy blocks direct URL navigation even with intercepted routes; local tests used embedded actual CSS and JS for workspace, and static HTML/CSS fixtures for homepage/hub/audit layout. The hosted browser workflow exercises actual navigation. No comprehensive accessibility or audio audibility certification.
+- 4 new Python release integrity tests and 12 previous publication/quality/visual/foreground tests passed. Formal proof-placeholder guard passed. All 25 v0.91 claim entries and 33 declaration references validated via existing publication tests, including saved source fingerprints.
+- 57 HTML pages, 798 local references, 123 HTML fragment references, zero missing targets, bad fragments or duplicate IDs; 1,811 external/nonlocal references excluded. No complete Python suite or local Lean compilation (Lean unavailable).
+- Reconstructed v0.98 baseline from prior materials; all 20 v0.98 ZIP files byte-match that baseline. No unrelated deletions. Remote commit not independently fetched. New and changed files only are packaged. All earlier math models and v0.98 identity registry preserved byte-for-byte.
+- GitHub full Lean/Python, hosted browser and Pages workflows pending for v0.99. No independent review or empirical outcome claims.

@@ -1,0 +1,16 @@
+{
+  "baseline_commit": "9251795",
+  "baseline_source": "Reconstructed supplied archive and update packages; baseline CI screenshot author supplied; remote not independently fetched",
+  "new_lean_declarations": 0,
+  "independent_review_completed": false,
+  "human_outcomes_established": false,
+  "static_scan": {
+    "html_pages": 57,
+    "local_references": 798,
+    "html_fragments": 123,
+    "external_or_nonlocal_skipped": 1811,
+    "missing": [],
+    "bad_fragments": [],
+    "duplicate_ids": []
+  }
+}

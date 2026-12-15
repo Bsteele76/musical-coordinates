@@ -1,5 +1,11 @@
 # Musical Coordinates
 
+<!-- MC-RESEARCH-V099-START -->
+## Research and education platform — v0.99 release candidate
+
+[Learn](https://bsteele76.github.io/musical-coordinates/research/v095/#journey) · [Explore and practice](https://bsteele76.github.io/musical-coordinates/research/v095/) · [Read the thesis](https://bsteele76.github.io/musical-coordinates/research/v091/) · [Evaluate](https://bsteele76.github.io/musical-coordinates/research/v091/review.html) · [Release audit](https://bsteele76.github.io/musical-coordinates/research/v099/). v0.98 baseline `9251795` (author screenshot). The platform release series is distinct from the existing notation-editor application version 1.0.0. No new formal declarations, independent review or human outcomes are claimed.
+<!-- MC-RESEARCH-V099-END -->
+
 <!-- MC-RESEARCH-V098-START -->
 ## Permanent visual identities and pentatonic foreground — v0.98
 
