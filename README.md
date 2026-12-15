@@ -1,5 +1,7 @@
 # Musical Coordinates
 
+**v1.11 — Geographical fluency and retention:** [Practice trainer](https://bsteele76.github.io/musical-coordinates/research/v111/) · [Teacher guide](https://bsteele76.github.io/musical-coordinates/research/v111/guide.html). Progressive cues, transparent spaced review, paired practice and local records; not validated human learning measures.
+
 ## v1.10 — Integrated musical mansion
 
 [Shared musical session](https://bsteele76.github.io/musical-coordinates/research/v110/) · [Integration guide](https://bsteele76.github.io/musical-coordinates/research/v110/guide.html). Five existing studios and a shared-material mathematics room; local save and JSON exchange. Human outcomes and physical hardware remain untested.
