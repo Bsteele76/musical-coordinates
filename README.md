@@ -1,5 +1,9 @@
 # Musical Coordinates
 
+## v1.08 — Generative harmony and voice leading
+
+[Harmony studio](https://bsteele76.github.io/musical-coordinates/research/v108/) · [Teacher guide](https://bsteele76.github.io/musical-coordinates/research/v108/guide.html) · [Supplement](PLATFORM_SUPPLEMENT_v1.08.md). Established v0.34 chord grammar, registered voicings, bounded movement comparisons and MIDI capture; physical hardware testing pending.
+
 ## v1.07 — Melodic navigation and mathematical transformations
 
 [Melodic navigation studio](https://bsteele76.github.io/musical-coordinates/research/v107/) · [Teacher guide](https://bsteele76.github.io/musical-coordinates/research/v107/guide.html) · [Supplement](PLATFORM_SUPPLEMENT_v1.07.md). Registered paths, rests, duration, transformations and monophonic MIDI phrase capture; hardware and educational outcomes remain untested.
