@@ -14,7 +14,7 @@ class VisualViewsBrowser(unittest.TestCase):
         if os.environ.get('MC_SITE_FIXTURE_MODE')=='1':
             h=(ROOT/'index.html').read_text()
             for n in ['../research.css','workspace.css','../v097/views.css']:h=h.replace(f'<link rel="stylesheet" href="{n}">','<style>'+(ROOT/n).read_text()+'</style>')
-            scripts=['../v092/curriculum-core.js','../v092/lessons.js','../v093/studio-core.js','../v094/practice-core.js','workspace-core.js','workspace.js','../v096/journey-core.js','../v096/journey-ui.js','../v097/views-core.js','../v097/views-ui.js']
+            scripts=['../v092/curriculum-core.js','../v092/lessons.js','../v093/studio-core.js','../v094/practice-core.js','workspace-core.js','../v098/identity-core.js','workspace.js','../v096/journey-core.js','../v096/journey-ui.js','../v097/views-core.js','../v097/views-ui.js']
             for n in scripts:h=h.replace(f'<script defer src="{n}"></script>','')
             h=h.replace('</body>',''.join('<script>'+(ROOT/n).read_text()+'</script>' for n in scripts)+'</body>');self.p.set_content(h,wait_until='domcontentloaded')
         else:self.p.goto(BASE+'/research/v095/',wait_until='domcontentloaded')

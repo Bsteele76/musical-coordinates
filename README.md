@@ -1,5 +1,11 @@
 # Musical Coordinates
 
+<!-- MC-RESEARCH-V098-START -->
+## Permanent visual identities and pentatonic foreground — v0.98
+
+[Visual standard](https://bsteele76.github.io/musical-coordinates/research/v098/) · [Unified workspace](https://bsteele76.github.io/musical-coordinates/research/v095/) · [Specification](docs/PERMANENT_IDENTITIES_v0_98.md). Exact Excel palette, two address systems and independent retained homes; the original diatonic assessment and triad models are unchanged. Baseline v0.97 `56716cb` (author-reported).
+<!-- MC-RESEARCH-V098-END -->
+
 <!-- MC-RESEARCH-V097-START -->
 ## Unified analogies and educational visualization — v0.97
 
