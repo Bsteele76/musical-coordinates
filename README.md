@@ -1,5 +1,9 @@
 # Musical Coordinates
 
+## v1.09 — Music across the curriculum
+
+[Classroom studio](https://bsteele76.github.io/musical-coordinates/research/v109/) · [Teacher guide](https://bsteele76.github.io/musical-coordinates/research/v109/guide.html) · [Student worksheet](https://bsteele76.github.io/musical-coordinates/research/v109/worksheet.html). Twelve draft lessons; educational transfer untested.
+
 ## v1.08 — Generative harmony and voice leading
 
 [Harmony studio](https://bsteele76.github.io/musical-coordinates/research/v108/) · [Teacher guide](https://bsteele76.github.io/musical-coordinates/research/v108/guide.html) · [Supplement](PLATFORM_SUPPLEMENT_v1.08.md). Established v0.34 chord grammar, registered voicings, bounded movement comparisons and MIDI capture; physical hardware testing pending.
