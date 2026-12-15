@@ -1,5 +1,9 @@
 # Musical Coordinates
 
+## v1.01 curriculum research supplement
+
+[Master curriculum and knowledge dependency explorer](https://bsteele76.github.io/musical-coordinates/research/v101/) — 50 draft concepts, scheduling comparisons, and a teacher methodology guide. This is a research supplement to the frozen v1.00 platform citation; no new learning outcomes or formal declarations are claimed.
+
 ## Research and educational platform — v1.00
 
 **[Universal Generative Pitch Geography](https://bsteele76.github.io/musical-coordinates/research/v100/)** · [Learn](https://bsteele76.github.io/musical-coordinates/research/v095/#journey) · [Practice](https://bsteele76.github.io/musical-coordinates/research/v095/) · [Evidence](https://bsteele76.github.io/musical-coordinates/research/v091/evidence.html) · [Critical review](https://bsteele76.github.io/musical-coordinates/research/v091/review.html).

@@ -1,0 +1,2 @@
+# Install v1.01
+Extract the ZIP over the existing verified v1.00 repository root (not into a new subfolder). The only replaced files are README.md, docs/index.html and docs/research/index.html. Commit `Add v1.01 master curriculum and knowledge dependency analysis` on main, push, then inspect the Lean/Python, browser and Pages workflows. New page: `https://bsteele76.github.io/musical-coordinates/research/v101/`. The existing platform version marker remains 1.0.0 so its historical release tests and citation stay reproducible; this is a separately versioned research supplement.
