@@ -1,5 +1,9 @@
 # Musical Coordinates
 
+**Start here — [Master music curriculum (v1.12)](https://bsteele76.github.io/musical-coordinates/research/v112/)** · [Beginner course](https://bsteele76.github.io/musical-coordinates/research/v103/) · [Practice mansion](https://bsteele76.github.io/musical-coordinates/research/v110/) · [Instructor guide](https://bsteele76.github.io/musical-coordinates/research/v112/guide.html) · [Research hub](https://bsteele76.github.io/musical-coordinates/research/).
+
+39 proposed lessons across nine levels, covering introductions to all 50 master competencies; 15 existing beginner lessons and 24 new consolidation and advanced lessons. Human learning outcomes and physical hardware remain unverified.
+
 **v1.11 — Geographical fluency and retention:** [Practice trainer](https://bsteele76.github.io/musical-coordinates/research/v111/) · [Teacher guide](https://bsteele76.github.io/musical-coordinates/research/v111/guide.html). Progressive cues, transparent spaced review, paired practice and local records; not validated human learning measures.
 
 ## v1.10 — Integrated musical mansion

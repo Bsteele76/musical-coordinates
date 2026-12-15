@@ -1,0 +1,1255 @@
+{
+  "version": "1.12",
+  "baseline_commit": "f6db9a7",
+  "status": "proposed teaching sequence; not demonstrated mastery",
+  "levels": [
+    "Foundational musical geography",
+    "Auditory geography and singing",
+    "Instrumental navigation",
+    "Melodic fluency",
+    "Harmonic fluency",
+    "Internalization and retention",
+    "Improvisation and creative navigation",
+    "Composition, modulation and arrangement",
+    "Independent analysis and conventional communication"
+  ],
+  "lessons": [
+    {
+      "id": "L01",
+      "level": 1,
+      "title": "Sound, silence, pitch and pulse",
+      "minutes": 18,
+      "new": [
+        "listen",
+        "pulse",
+        "safe",
+        "echo"
+      ],
+      "review": [],
+      "tool": "103",
+      "source": "m01",
+      "script": "Before we name a single musical point, make a sound and then stop. A sound occupies time; silence can also occupy time. Tap four equally spaced beats. A pulse is the underlying regular beat, not necessarily every note you hear. You can leave a beat silent without losing your place. Now hum a comfortable note, stop, and hum it again. A pitch describes how high or low a sound is. A note is a musical event with a pitch and duration; a drum hit need not have a clear pitch.\n\nListen to two sounds. Decide whether the second sounds higher, lower or the same. You do not have to know its name. Copy the rhythm and, if comfortable, the pitch. Start on a pitch that suits your voice, not necessarily the demonstration register. You may use a keyboard or one guitar string instead of singing. We are already making music: listening, responding, and leaving space. Over the course we will learn a small permanent landscape that describes these sounds. For now, imagine learning a familiar house: we want to know our way around, not memorize a new floor plan each day.",
+      "demo": "Tap four beats. Sound on beats 1, 2 and 4, leave beat 3 silent. Repeat without speeding up. Then echo a two-note rising pair.",
+      "practice": "Play the three comparison clips in order; after each, say higher, lower or same. Echo a pitch pair at a comfortable octave. Use your voice, clap, or play one easy note on an instrument. Tap a steady pulse while making three sounds over four beats. Rest if uncomfortable.",
+      "check": "Tap eight steady beats and echo a short sound pattern. Self-check rather than forcing your voice.",
+      "answer": "Teacher checks the practical exit task against the competency criteria below. See the original three understanding checks and answer keys in the instructor guide.",
+      "math": "A timeline distinguishes position in time from the distance between events. Four beats have four beat positions; three gaps separate the first from the fourth.",
+      "questions": [
+        {
+          "prompt": "What continues through a silent beat?",
+          "choices": [
+            "The steady pulse",
+            "The sounding note",
+            "The pitch name"
+          ],
+          "answer": 0,
+          "why": "A pulse can continue even during silence."
+        },
+        {
+          "prompt": "What describes how high or low a sound is?",
+          "choices": [
+            "Tempo",
+            "Pitch",
+            "Loudness"
+          ],
+          "answer": 1,
+          "why": "Pitch concerns perceived height; tempo is speed."
+        },
+        {
+          "prompt": "Which is an echo?",
+          "choices": [
+            "Changing the starting note at random",
+            "Counting the colors",
+            "Repeating a heard pattern"
+          ],
+          "answer": 2,
+          "why": "Echoing means reproducing a pattern you heard."
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "level": 1,
+      "title": "Meet the permanent landmarks",
+      "minutes": 22,
+      "new": [
+        "landmarks",
+        "beatgroups",
+        "technique",
+        "perform"
+      ],
+      "review": [],
+      "tool": "103",
+      "source": "m02",
+      "script": "A musical landscape needs locations that keep their identities. We begin with Do, Mi and Sol, then reveal the remaining points as we need them. The names are relative to a collection, not universal absolute pitch names. In this example Do is aligned with C, but it can later align with any star. The triangle, diamond and circle remain the identities of Do, Mi and Sol. Their colors are permanent when their foreground is active. A different home does not rename them.\n\nPlay Do–Mi–Sol–Mi. Sing it, or play the same pattern on an instrument. Group the four sounds into four steady beats. First learn the small neighborhood, then make your way around it. If playing on guitar, choose a comfortable position on a single string or use the online keyboard; do not worry about speed. On a real instrument use relaxed movement and repeat slowly. The goal is to recognize the same pattern visually, aurally and physically. We will eventually reveal all twelve names and their positions; you do not need to memorize the entire map today.",
+      "demo": "In the demonstration C alignment, Do–Mi–Sol–Mi is C4–E4–G4–E4. These absolute names are optional at this stage; the relative labels identify the pattern.",
+      "practice": "Hear the three-note group, then the four-beat phrase. Echo it without looking, then check the map. Tap four beats and sing or play the four-note phrase. Try a shorter Do–Mi echo first if needed. Keep the wrist and voice comfortable.",
+      "check": "Perform Do–Mi–Sol–Mi on four steady beats and point to the three landmarks.",
+      "answer": "Teacher checks the practical exit task against the competency criteria below. See the original three understanding checks and answer keys in the instructor guide.",
+      "math": "A named landmark and its address are different from the distance measured from your current position.",
+      "questions": [
+        {
+          "prompt": "Which landmark uses the diamond?",
+          "choices": [
+            "Do",
+            "Mi",
+            "Sol"
+          ],
+          "answer": 1,
+          "why": "Mi is the permanent diamond."
+        },
+        {
+          "prompt": "If Do is aligned with D instead of C, what is the relative name of Mi?",
+          "choices": [
+            "Fa",
+            "F♯",
+            "Mi"
+          ],
+          "answer": 2,
+          "why": "Alignment changes absolute realization, not the relative name."
+        },
+        {
+          "prompt": "How many beat positions in the four-beat phrase?",
+          "choices": [
+            "Four",
+            "Three",
+            "Seven"
+          ],
+          "answer": 0,
+          "why": "The example has four steady beats."
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "level": 1,
+      "title": "Points, distances and directions",
+      "minutes": 20,
+      "new": [
+        "direction",
+        "step"
+      ],
+      "review": [],
+      "tool": "103",
+      "source": "m03",
+      "script": "Now we separate the point we are at from the distance we travel. A semitone is the uniform step of the twelve-tone equal-tempered pitch model used in this course. On a piano it is the gap between neighboring keys, black or white. On a guitar string it is one fret. On our horizontal map it is one step. Moving up in pitch is positive, moving down is negative, and repeating a registered pitch is zero movement. The horizontal direction on the map is right for +1, left for −1.\n\nDo has chromatic coordinate zero and Mi has coordinate four. Traveling from Do to Mi is plus four semitones; traveling back is minus four. Neither point has been renamed. We count gaps, not the number of points we touch. Listen to the two directions and try to imitate them. At first, you may recognize only the direction. Exact distance recognition takes practice. The mathematical measurement and the auditory experience should gradually become two ways of accessing the same relationship.",
+      "demo": "From coordinate 4 to 7: 7 − 4 = +3. From 7 to 4: 4 − 7 = −3. From 4 to 4: 0.",
+      "practice": "Listen to ascending and descending pairs. First identify direction; then count the semitone gaps on the visible map. On one guitar string move from fret 2 to fret 5 and back, or count three adjacent keyboard gaps in both directions.",
+      "check": "Explain the difference between Mi as a point and a distance of four semitones.",
+      "answer": "Teacher checks the practical exit task against the competency criteria below. See the original three understanding checks and answer keys in the instructor guide.",
+      "math": "Signed displacement = destination minus start. A point label is not an interval size.",
+      "questions": [
+        {
+          "prompt": "Move from 7 to 4. What is the signed distance?",
+          "choices": [
+            "+3",
+            "−3",
+            "−4"
+          ],
+          "answer": 1,
+          "why": "4 − 7 = −3."
+        },
+        {
+          "prompt": "Do to Mi is how many semitone gaps?",
+          "choices": [
+            "Four",
+            "Five",
+            "Three"
+          ],
+          "answer": 0,
+          "why": "Count gaps from 0 to 4, not endpoints."
+        },
+        {
+          "prompt": "What changes when we choose a different starting point?",
+          "choices": [
+            "The name Mi",
+            "The permanent color",
+            "The measured displacement"
+          ],
+          "answer": 2,
+          "why": "A new start changes the measurement, not identity."
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "level": 1,
+      "title": "Registered pitch and octaves",
+      "minutes": 20,
+      "new": [
+        "register",
+        "melody",
+        "acoustics"
+      ],
+      "review": [],
+      "tool": "103",
+      "source": "m04",
+      "script": "The musical line can extend in both directions. After twelve semitones we reach another occurrence of the same pitch-class identity, one octave higher. Do at coordinate zero and Do at coordinate twelve have the same class but are different registered pitches. The lower Do at minus twelve is another registered location. This distinction matters when we sing, play or track individual voices. An octave is also a frequency ratio of two to one: if a tone has frequency 220 hertz, the octave above has 440 hertz. In twelve-tone equal temperament, a semitone multiplies frequency by the twelfth root of two.\n\nListen to Do at three registers. They share a class but are not the same sound height. On the number line, we can measure the actual displacement between any two locations. Our map will repeat the same identities across registers. You may sing a comfortable octave instead of matching the recording exactly, but notice whether the task asks for class or exact register. This will help us distinguish transposition and octave changes from a change in the permanent landmark.",
+      "demo": "Do at 0 → Mi at 4 → Do at 12 has signed moves +4, +8. Do at 12 → Do at 0 is −12.",
+      "practice": "Compare the three Do examples, then echo Do–Mi–Do at any comfortable starting octave. Notice the final rise. Find two instances of the same letter on a keyboard twelve semitones apart, or two positions twelve frets apart on one guitar string if available.",
+      "check": "Distinguish class identity from register using two examples of Do.",
+      "answer": "Teacher checks the practical exit task against the competency criteria below. See the original three understanding checks and answer keys in the instructor guide.",
+      "math": "Registered pitch is modeled by an integer line; pitch class is its remainder modulo twelve. In 12-EDO, f(p+12)=2f(p).",
+      "questions": [
+        {
+          "prompt": "Do at 12 and Do at 0 are…",
+          "choices": [
+            "Different pitch classes",
+            "The same registered pitch",
+            "Same class, different registered pitches"
+          ],
+          "answer": 2,
+          "why": "They differ by one octave."
+        },
+        {
+          "prompt": "Move from 12 to 0. What is the signed displacement?",
+          "choices": [
+            "−12",
+            "0",
+            "+12"
+          ],
+          "answer": 0,
+          "why": "The actual movement is −12."
+        },
+        {
+          "prompt": "The octave above 220 Hz has what frequency?",
+          "choices": [
+            "230 Hz",
+            "440 Hz",
+            "110 Hz"
+          ],
+          "answer": 1,
+          "why": "An octave doubles frequency."
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "level": 1,
+      "title": "The twelve-point equator",
+      "minutes": 20,
+      "new": [
+        "cycle"
+      ],
+      "review": [],
+      "tool": "103",
+      "source": "m05",
+      "script": "Imagine wrapping the registered number line into a twelve-position circle. A movement of twelve returns to the same class, just as traveling around a clock returns to the same position. In our relative circle the labels Do, Da, Re, Ri, Mi, Fa, Fo, Sol, Sa, La, Li and Ti occur in chromatic order. Each clockwise step adds one semitone. The circle remembers the destination class, while the registered number line remembers how far and in which direction we traveled.\n\nStart at Li, coordinate ten, and move forward three steps. You pass Ti, Do and arrive at Da, coordinate one. The circle gives the destination but cannot tell whether the actual motion was plus three or minus nine unless we specify the path. We can use this simple operation in music, clocks and computer circular buffers. For now, keep the twelve locations fixed and move around them. The labels do not change when you decide to start somewhere else. This is why permanent addresses and measurement origins are separate.",
+      "demo": "10 + 3 = 13, and 13 mod 12 = 1 (Da). 10 − 9 = 1 also ends at Da, but describes a different registered movement.",
+      "practice": "Hear the two paths from Li to Da. Which rises and which falls? Check the class and the signed path separately. Play three ascending semitones on one string or keyboard. Then find the same destination class by moving downward nine semitones, if in range.",
+      "check": "Use the circle and line to explain two movements with the same destination class.",
+      "answer": "Teacher checks the practical exit task against the competency criteria below. See the original three understanding checks and answer keys in the instructor guide.",
+      "math": "Modulo arithmetic preserves cyclic destinations, not actual journey lengths. Compare the circle with the number line.",
+      "questions": [
+        {
+          "prompt": "10 + 3 modulo 12 equals…",
+          "choices": [
+            "1",
+            "13",
+            "3"
+          ],
+          "answer": 0,
+          "why": "13 leaves remainder 1."
+        },
+        {
+          "prompt": "Do the movements +3 and −9 always reach the same class?",
+          "choices": [
+            "No",
+            "Yes",
+            "Only in C"
+          ],
+          "answer": 1,
+          "why": "They differ by 12."
+        },
+        {
+          "prompt": "What cannot be inferred from destination class alone?",
+          "choices": [
+            "Its permanent label",
+            "Its chromatic remainder",
+            "The actual signed journey"
+          ],
+          "answer": 2,
+          "why": "Multiple registered paths end in the same class."
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "level": 1,
+      "title": "Seven continents and five oceans",
+      "minutes": 22,
+      "new": [
+        "foreground",
+        "home"
+      ],
+      "review": [],
+      "tool": "103",
+      "source": "m06",
+      "script": "Our twelve relative points divide into seven continents and five oceans. The seven foreground points are Do, Re, Mi, Fa, Sol, La and Ti. Their complementary five are Fo, Sa, Li, Da and Ri in their permanent pentatonic order. With Do aligned to C, the continents are the white-key collection and the oceans are the black-key collection. They are not two independent maps. In the seven-note view only the continents receive their colors. In the five-note view only the oceans receive theirs. We can also mute both sets.\n\nChoose Do as home and listen to the seven-note collection. Then choose La as home without moving the collection. The permanent identities have not changed, but each distance from home is different. Now switch the foreground to the five oceans. Fo is permanent pentatonic point one, but any of the five can become home. The two address systems are labels, not semitone measurements. Try singing just two or three notes against home; you do not need to recognize every modal pattern yet. The same landscape will be used for the later listening modules.",
+      "demo": "Seven classes {0,2,4,5,7,9,11}; five classes {6,8,10,1,3}. Their union is all twelve, and they have no shared members.",
+      "practice": "Hear the continent scale from Do and the ocean scale from Fo. Listen to Mi over Do, then over La. These are listening references, not tests of perceived mode. On a keyboard aligned to C, play three white keys and three black keys. On guitar, use the map or practice a short two-note pattern from each foreground.",
+      "check": "Switch foregrounds and identify one landmark from each without renaming it.",
+      "answer": "Teacher checks the practical exit task against the competency criteria below. See the original three understanding checks and answer keys in the instructor guide.",
+      "math": "Complementary sets partition a universal set. Address 4.5 is a label for Fo, not a distance of 4.5 semitones.",
+      "questions": [
+        {
+          "prompt": "How many distinct classes are in both foregrounds combined?",
+          "choices": [
+            "Seven",
+            "Five",
+            "Twelve"
+          ],
+          "answer": 2,
+          "why": "The complementary sets cover twelve classes."
+        },
+        {
+          "prompt": "Which is permanent pentatonic point 1?",
+          "choices": [
+            "Fo",
+            "Do",
+            "La"
+          ],
+          "answer": 0,
+          "why": "Fo is 1.0 in the five-point address system."
+        },
+        {
+          "prompt": "What changes when La becomes home in the same collection?",
+          "choices": [
+            "All permanent names",
+            "Distances from home",
+            "The collection alignment"
+          ],
+          "answer": 1,
+          "why": "Home changes the origin of measurement."
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "level": 1,
+      "title": "Fourths and fifths: the second direction",
+      "minutes": 20,
+      "new": [
+        "fourth"
+      ],
+      "review": [],
+      "tool": "103",
+      "source": "m07",
+      "script": "Our first axis advances one semitone per step. A second useful direction advances five semitones, called an ascending perfect fourth in conventional interval terminology for the spelled examples we use. Moving the opposite way gives minus five. On a pitch-class circle that same destination is seven semitones above the starting point, which corresponds to an ascending fifth in the appropriate spelling. Actual registered directions must remain distinct.\n\nStarting at Do, moving plus five reaches Fa. Another plus five reaches Li in the same class as coordinate ten; another reaches Ri at coordinate fifteen. Keep the same labels even though the traversal order is different from the chromatic equator. Since five and twelve share no divisor greater than one, twelve steps of plus five visit every class once before returning to the initial class. The horizontal and second axes thus both let us reach all twelve landmarks. Listen to the fourth and the fifth, and distinguish upward and downward movements. These directions will become the two axes of the complete lattice.",
+      "demo": "From Do at 0, +5 → Fa at 5; −5 → Sol at −5; +7 → Sol at 7. The last two share a class, not register.",
+      "practice": "Play the upward fourth, downward fourth and upward fifth examples. Compare the latter two. On one guitar string count five fret gaps, then reverse. If available, compare the same fifth/fourth relationship across adjacent strings in regular-fourth tuning regions.",
+      "check": "Explain why the same twelve landmarks can be traversed in another order.",
+      "answer": "Teacher checks the practical exit task against the competency criteria below. See the original three understanding checks and answer keys in the instructor guide.",
+      "math": "The residues 5k mod 12 for k=0…11 are all distinct because gcd(5,12)=1. This is modular navigation, not a claim about the best layout for every task.",
+      "questions": [
+        {
+          "prompt": "Our downward lattice axis adds how many semitones?",
+          "choices": [
+            "+7",
+            "+5",
+            "−5"
+          ],
+          "answer": 1,
+          "why": "Down on the map is +5 in pitch; page direction and pitch direction differ."
+        },
+        {
+          "prompt": "From Do, −5 and +7 reach…",
+          "choices": [
+            "Different pitch classes",
+            "The same registered pitch",
+            "The same pitch class"
+          ],
+          "answer": 2,
+          "why": "The two destinations differ by twelve."
+        },
+        {
+          "prompt": "How many steps of +5 before returning to the starting class?",
+          "choices": [
+            "Twelve",
+            "Five",
+            "Seven"
+          ],
+          "answer": 0,
+          "why": "Five is coprime with twelve."
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "level": 1,
+      "title": "The complete mathematical lattice",
+      "minutes": 22,
+      "new": [
+        "grid"
+      ],
+      "review": [],
+      "tool": "103",
+      "source": "m08",
+      "script": "We can now combine the two directions without replacing any earlier relationship. Moving right adds one semitone, moving down adds five. At a grid position x,y, the registered relative coordinate is x plus five times y. The permanent class is that result modulo twelve. A cell is a location in this drawing; several cells can represent the same registered pitch. For example, five steps to the right and one step down both reach coordinate five. More cells do not mean more fundamental identities.\n\nTry moving right twice and down once. The destination is coordinate seven, Sol. Reverse the path and return to Do. Pan the map or reveal more rows; the landmarks do not change. This is the operational mathematical geography, rather than a symbolic memory palace. Our house analogy explains familiarity, not a separate set of rooms to memorize. Our planet analogy will explain alignment. This lattice expresses actual pitch relationships in a defined coordinate system. You can use it for melodies, chords and instrument navigation. Learn a small region thoroughly before revealing more.",
+      "demo": "At (2,1), p=2+5=7 (Sol). At (5,0) and (0,1), p=5 (Fa), so the cells represent the same registered relative coordinate.",
+      "practice": "Listen to a path 0→2→7 and its reverse. Point to its successive locations on the map. Use the practice map: select one cell, then move two horizontal gaps and one vertical gap. Play those sounds; compare with a single-string version.",
+      "check": "Navigate a short two-axis path and explain how different cells can represent the same pitch.",
+      "answer": "Teacher checks the practical exit task against the competency criteria below. See the original three understanding checks and answer keys in the instructor guide.",
+      "math": "A weighted coordinate grid is a map from integer pairs to a registered integer; different paths can have equal net displacement.",
+      "questions": [
+        {
+          "prompt": "At (2,1), what is p?",
+          "choices": [
+            "3",
+            "7",
+            "10"
+          ],
+          "answer": 1,
+          "why": "2+5×1=7."
+        },
+        {
+          "prompt": "At (5,0) and (0,1), what is shared?",
+          "choices": [
+            "Neither identity nor register",
+            "Only the display cell",
+            "Registered coordinate 5"
+          ],
+          "answer": 2,
+          "why": "Both map to p=5."
+        },
+        {
+          "prompt": "What changes when you pan the map?",
+          "choices": [
+            "The visible region",
+            "The permanent identities",
+            "The musical interval formula"
+          ],
+          "answer": 0,
+          "why": "Panning changes exposure, not the underlying map."
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "level": 1,
+      "title": "Planet and stars: independent reference frames",
+      "minutes": 22,
+      "new": [
+        "frames",
+        "absolute_names"
+      ],
+      "review": [],
+      "tool": "103",
+      "source": "m09",
+      "script": "We now introduce the second reference frame. Think of the relative map as a small planet and the absolute pitch classes as twelve stars. Our collection alignment tells us which absolute pitch Do corresponds to. At four o’clock Do aligns with C. At six o’clock it aligns with D. The absolute stars stay fixed while the planet rotates. All relative landmarks rotate together, and the distances between them are preserved.\n\nWhen we need to communicate an absolute pitch or find it on a physical instrument, we use the alignment. When we want only the relationship from Mi to Sol, the stars are unnecessary: the distance is three semitones in every collection. We can turn the star layer off after orientation. Listen to a phrase in C alignment and then in D alignment. The actual pitches differ, but the shape is identical. Do is not a synonym for C; it is a permanent relative address with a changing absolute realization. Conventional pitch-class names can have several spellings. Here we are mapping pitch classes; spelling may carry extra musical meaning.",
+      "demo": "Collection 4: Mi=E, Sol=G. Collection 6: Mi=F♯, Sol=A. In either case Sol − Mi = 3 semitones.",
+      "practice": "Play both versions of Do–Mi–Sol–Mi. Echo the contour rather than trying to identify the absolute starting pitch without a reference. On a keyboard or one guitar string shift the four-note phrase two semitones upward. Keep the relative names the same.",
+      "check": "Transpose a phrase between C and D alignments and identify its unchanged relative sequence.",
+      "answer": "Teacher checks the practical exit task against the competency criteria below. See the original three understanding checks and answer keys in the instructor guide.",
+      "math": "For any common alignment a, (a+q)−(a+p)=q−p. The relative distance is independent of the common offset.",
+      "questions": [
+        {
+          "prompt": "At collection 6, what absolute class does Do realize?",
+          "choices": [
+            "C",
+            "D",
+            "E"
+          ],
+          "answer": 1,
+          "why": "The collection clock is 1=A, 4=C, 6=D."
+        },
+        {
+          "prompt": "How many semitones from Mi to Sol after common rotation?",
+          "choices": [
+            "Five",
+            "Two",
+            "Three"
+          ],
+          "answer": 2,
+          "why": "The common offset cancels: 7−4=3."
+        },
+        {
+          "prompt": "When are absolute names needed?",
+          "choices": [
+            "When realizing a specific absolute pitch",
+            "Every time a relative distance is measured",
+            "Whenever home changes"
+          ],
+          "answer": 0,
+          "why": "Relative-only relationships need no absolute name."
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "level": 1,
+      "title": "The three independent musical dials",
+      "minutes": 22,
+      "new": [
+        "registerdial",
+        "transfer"
+      ],
+      "review": [],
+      "tool": "103",
+      "source": "m10",
+      "script": "There are three controls we need to distinguish. First, collection alignment locates the relative planet against the absolute stars. Second, modal home selects the point from which we measure tonal relationships. Third, octave registration determines the registered height of the musical material. A foreground selector chooses whether we emphasize seven continents, five oceans or neither; it does not change the twelve underlying identities. In the workspace, separate home selections are retained for the two foregrounds.\n\nBegin at collection four with La as home and octave band zero. Change only home to Do; the phrase stays at the same absolute pitches but the listening reference changes. Reset La and change collection four to six; the phrase transposes by two semitones. Return to four and raise the octave band by one; every registered pitch increases by twelve. If the note remains Mi, its color and symbol remain those of Mi in every case. This is the difference between changing a variable and replacing a coordinate system. Use the interactive workspace to vary only one control at a time and predict the result before hearing it.",
+      "demo": "Mi at relative 4 in C alignment, band 0 = MIDI 64; D alignment = 66; C alignment, band +1 = 76. Home does not change this target pitch.",
+      "practice": "Listen to Mi over La, then Do, then the transposed phrase and higher-octave example. Say what changed in each. In the workspace set 4:6, select Mi, then change only one dial. On an instrument, reproduce the changes if within your range.",
+      "check": "Demonstrate the effect of all three dials one at a time.",
+      "answer": "Teacher checks the practical exit task against the competency criteria below. See the original three understanding checks and answer keys in the instructor guide.",
+      "math": "Independent variables distinguish offset, origin of measurement and register. This mirrors changing coordinates or references in geography and astronomy.",
+      "questions": [
+        {
+          "prompt": "Change home only. What stays fixed for a selected note?",
+          "choices": [
+            "Its absolute registered realization",
+            "Its distance from home",
+            "The listening reference"
+          ],
+          "answer": 0,
+          "why": "Home changes distances and reference, not the note."
+        },
+        {
+          "prompt": "Raise octave band by one. How much does MIDI pitch change?",
+          "choices": [
+            "+1",
+            "+12",
+            "+7"
+          ],
+          "answer": 1,
+          "why": "One octave contains twelve semitones."
+        },
+        {
+          "prompt": "Which operation rotates both complementary sets together?",
+          "choices": [
+            "Change home",
+            "Change foreground",
+            "Change alignment"
+          ],
+          "answer": 2,
+          "why": "Alignment changes absolute realization of every relative point."
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "level": 1,
+      "title": "Melody and modal listening",
+      "minutes": 28,
+      "new": [
+        "drone",
+        "earinterval",
+        "mode7",
+        "mode5",
+        "transposeear"
+      ],
+      "review": [],
+      "tool": "103",
+      "source": "m11",
+      "script": "A modal home is a reference for hearing, not a command to rename every note. Use Mi–Sol–Mi as a fixed motif. Against Do, its ascending cyclic distances are four, seven, four. Against La they are seven, ten, seven; in the registered example both notes actually lie below La. We can hear those relationships by sustaining a home tone while playing the motif. Singing can be approximate at first; compare with the demonstration and repeat without strain.\n\nWe will explore all seven diatonic homes, not just major and minor. Start with Do and La, then compare Re and Mi, Fa and Sol, and finally Ti. Hear the second, third, fourth, fifth, sixth and seventh from home; different combinations distinguish the patterns. For example, Dorian and Aeolian differ in their sixth, and Phrygian and Aeolian differ in their second. The five oceans likewise admit five home perspectives. These examples teach scale patterns and reference-relative listening; a drone does not by itself prove how a listener perceives the tonal center of a composition. Over time we want a stable association between landmark, sound and location.",
+      "demo": "Do home: Mi–Sol–Mi = 4–7–4 ascending cyclic semitones. La home: 7–10–7. Same pitch sequence, different reference.",
+      "practice": "Compare the fixed motif over Do and La. Then use the workspace scale playback for each of the seven and five homes; compare two at a time, not all at once. Sing Mi–Sol–Mi against a comfortable sustained reference, or play it while another instrument supplies the reference. Try again in a new alignment.",
+      "check": "Hear and explain one fixed motif over two homes. Continue practicing every modal pattern in later sessions.",
+      "answer": "Teacher checks the practical exit task against the competency criteria below. See the original three understanding checks and answer keys in the instructor guide.",
+      "math": "Holding one variable constant while varying another makes the comparison interpretable. Distinguish signed movement from cyclic distance.",
+      "questions": [
+        {
+          "prompt": "Does Mi change its permanent name when La becomes home?",
+          "choices": [
+            "Yes",
+            "No",
+            "Only in C"
+          ],
+          "answer": 1,
+          "why": "The point is invariant."
+        },
+        {
+          "prompt": "The ascending cyclic distance from La to Mi is…",
+          "choices": [
+            "5",
+            "−5",
+            "7"
+          ],
+          "answer": 2,
+          "why": "(4−9) mod 12 = 7."
+        },
+        {
+          "prompt": "What distinguishes Dorian from Aeolian in the standard seven-note interval patterns?",
+          "choices": [
+            "Sixth",
+            "Fifth",
+            "Third"
+          ],
+          "answer": 0,
+          "why": "Dorian has a nine-semitone sixth; Aeolian has eight."
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "level": 1,
+      "title": "Instrumental realization: piano and guitar",
+      "minutes": 25,
+      "new": [
+        "keyboard",
+        "guitar"
+      ],
+      "review": [],
+      "tool": "103",
+      "source": "m12",
+      "script": "The universal geography is not defined by any one instrument. A piano places chromatic pitches in order across adjacent keys. A guitar places pitches along strings with a semitone per fret. Standard guitar tuning, low to high, has open-string MIDI pitches 40,45,50,55,59,64. Most adjacent strings differ by five semitones, but the fourth-to-fifth strings in this low-to-high list differ by four. We must map that discontinuity correctly; we do not distort the abstract mathematical lattice to make it fit the instrument.\n\nSelect Mi in C alignment, band zero. Its registered MIDI pitch is 64, which can be played on different guitar strings at different fret positions and on one corresponding piano key. We call the guitar strings B1, B2, B3, Tenor, Alto and Soprano from low to high in our interface. The fretboard view may show only a limited range. If a pitch lies outside that view, pan or change the physical realization rather than renaming the pitch. Practice slowly, keeping your hands relaxed. Knowing the geography does not automatically supply technique; repeated comfortable movement develops that separately.",
+      "demo": "E4/MIDI 64 appears at B3 fret 14 (outside 0–12), Tenor fret 9, Alto fret 5, Soprano open. Each equals open-string MIDI + fret.",
+      "practice": "Listen to the same registered pitch on the synthesized map; compare with the pitch on your instrument, accounting for tuning and octave. In the workspace choose collection 4, band 0, Mi. Find a playable position. On guitar compare Tenor 9, Alto 5 and Soprano 0 if comfortable. On piano find E4.",
+      "check": "Find a pitch in at least one instrument projection and explain its connection to the map.",
+      "answer": "Teacher checks the practical exit task against the competency criteria below. See the original three understanding checks and answer keys in the instructor guide.",
+      "math": "A physical projection is a mapping. A guitar position (string, fret) maps to one pitch, but several positions can map to the same pitch.",
+      "questions": [
+        {
+          "prompt": "Tenor open MIDI 55 plus fret 9 gives…",
+          "choices": [
+            "64",
+            "55",
+            "69"
+          ],
+          "answer": 0,
+          "why": "55+9=64."
+        },
+        {
+          "prompt": "The standard G-to-B tuning gap is…",
+          "choices": [
+            "Five semitones",
+            "Four semitones",
+            "Seven semitones"
+          ],
+          "answer": 1,
+          "why": "55 to 59 is four."
+        },
+        {
+          "prompt": "Why can two guitar locations sound the same registered pitch?",
+          "choices": [
+            "The notes are renamed",
+            "The strings are identical",
+            "The open pitch plus fret can be equal"
+          ],
+          "answer": 2,
+          "why": "Different physical positions can map to the same pitch."
+        }
+      ]
+    },
+    {
+      "id": "L13",
+      "level": 1,
+      "title": "Foundational harmony: build chords",
+      "minutes": 24,
+      "new": [
+        "root",
+        "triads",
+        "chordquality",
+        "progressions"
+      ],
+      "review": [],
+      "tool": "103",
+      "source": "m13",
+      "script": "A chord is a group of notes sounding together or functioning as a harmonic unit. We can build a diatonic triad by starting on a foreground point and taking every other foreground point twice. The construction root is a local origin for building the chord. It is not necessarily the modal home of the music. Choose Mi as root: the triad is Mi–Sol–Ti, permanent points three, five and seven. Choose La as root: the triad is La–Do–Mi, permanent points six, one and three. Mi remains the same class in both, although the registered voicing can differ.\n\nMeasure the chord from its root: Mi–Sol–Ti has offsets zero, three and seven. La–Do–Mi has the same pattern when we place Do and Mi above La. Both are minor triads in conventional terms. The Do triad has offsets zero, four and seven; the Ti triad has zero, three and six. Listen to each arpeggio and then to the simultaneous chord. Change roots without changing the home. This keeps chord construction and modal perspective independent. A progression is a sequence of chords; try moving from one structure to another while noticing shared landmarks.",
+      "demo": "Mi root at 4 gives [4,7,11]. La root at 9 gives [9,12,16]. Both have offsets [0,3,7]. Do root [0,4,7] and Ti root [11,14,17] illustrate other triad qualities.",
+      "practice": "Hear each chord as an arpeggio followed by simultaneous notes. Compare the two minor structures and the major and diminished examples. Build Mi and La triads in the workspace. Sing or play one note at a time first; a physical three-note chord shape is optional. Alternate two chords with a steady pulse.",
+      "check": "Build two chords from different roots while retaining one modal home, and explain their common landmark.",
+      "answer": "Teacher checks the practical exit task against the competency criteria below. See the original three understanding checks and answer keys in the instructor guide.",
+      "math": "The same root-relative offset pattern may occur at different permanent points. Set membership and registered voicing are different descriptions.",
+      "questions": [
+        {
+          "prompt": "Which permanent points form the Mi triad?",
+          "choices": [
+            "3–5–7",
+            "1–3–5",
+            "6–1–3"
+          ],
+          "answer": 0,
+          "why": "Every other foreground point from Mi."
+        },
+        {
+          "prompt": "What are La-triad root-relative offsets?",
+          "choices": [
+            "0,4,7",
+            "0,3,7",
+            "0,3,6"
+          ],
+          "answer": 1,
+          "why": "[9,12,16] minus 9."
+        },
+        {
+          "prompt": "Choosing a different chord root must change…",
+          "choices": [
+            "The modal home",
+            "The names of notes",
+            "The chord construction origin"
+          ],
+          "answer": 2,
+          "why": "Home and construction root are independent."
+        }
+      ]
+    },
+    {
+      "id": "L14",
+      "level": 1,
+      "title": "Musical exploration: phrases and transposition",
+      "minutes": 24,
+      "new": [
+        "motif",
+        "melodytranspose",
+        "chromatic",
+        "improvise"
+      ],
+      "review": [],
+      "tool": "103",
+      "source": "m14",
+      "script": "A motif is a short recognizable musical idea. Start with Do–Mi–Sol–Mi, played as four even beats. Change the final note or repeat the first two notes. Add a rest or change the articulation. The geographical identity of a note and the time at which we play it are separate pieces of information. We can vary rhythm, register or dynamics without redefining a pitch-class address.\n\nNow add a muted ocean as a passing tone. Try Mi–Fo–Sol, a three-semitone path with a two-semitone step followed by a one-semitone step. A foreground is an emphasis, not a prohibition on using other notes. Keep the permanent names even when a chromatic point appears. Next transpose the entire phrase by changing alignment while keeping the relative sequence and rhythmic pattern. Finally improvise a two-beat answer to your original four-beat idea over a sustained home. You do not need to produce a complicated melody. A good starting exercise is to choose a small neighborhood, listen to the home and deliberately vary one feature. The goal is increasingly fluent navigation of the same landscape.",
+      "demo": "Original [0,4,7,4]; varied [0,4,6,7]; transposed version in alignment +2 has absolute MIDI [62,66,68,69] for the varied phrase.",
+      "practice": "Compare original, changed rhythm and chromatic version. Hear the chromatic version at C and D alignments. Create a short answer. Use the phrase pad or workspace to choose three to eight notes. Sing or play them over a steady pulse; insert a rest manually when performing.",
+      "check": "Create and perform a short phrase, then change one feature and explain what stayed constant.",
+      "answer": "Teacher checks the practical exit task against the competency criteria below. See the original three understanding checks and answer keys in the instructor guide.",
+      "math": "A transformation preserves specified invariants: transposition preserves signed intervals; a rhythmic variation can preserve pitch order while changing timing.",
+      "questions": [
+        {
+          "prompt": "Can a muted ocean be used in a melody?",
+          "choices": [
+            "No",
+            "Yes",
+            "Only in another octave"
+          ],
+          "answer": 1,
+          "why": "Foreground is emphasis, not a prohibition."
+        },
+        {
+          "prompt": "What remains fixed in a pure common transposition?",
+          "choices": [
+            "Absolute pitch names",
+            "The absolute starting frequency",
+            "Signed relative intervals"
+          ],
+          "answer": 2,
+          "why": "All pitches shift by the same amount."
+        },
+        {
+          "prompt": "A rest changes which aspect of a phrase?",
+          "choices": [
+            "Timing",
+            "Permanent pitch identities",
+            "Collection alignment"
+          ],
+          "answer": 0,
+          "why": "A rest creates time without a sounding note."
+        }
+      ]
+    },
+    {
+      "id": "L15",
+      "level": 1,
+      "title": "Historical compatibility and communication",
+      "minutes": 24,
+      "new": [
+        "rhythmread",
+        "phrasing",
+        "legacyinterval",
+        "staff",
+        "roman",
+        "ensemble"
+      ],
+      "review": [],
+      "tool": "103",
+      "source": "m15",
+      "script": "Musical Coordinates is designed to preserve understanding while allowing communication with musicians who use conventional notation. In collection four, Do–Mi–Sol maps to C–E–G, a C major triad. In collection six it maps to D–F-sharp–A, a D major triad. In collection four with La as home, the Mi triad is E minor and can be labeled v in a natural-minor functional context; with Do as home it is iii. The chord's permanent construction points stay three, five, seven. The Roman numeral is a derived tonic-relative description, not a permanent address.\n\nConventional staff notation can encode registered pitch, rhythm, clefs and spelling. Chord symbols often omit voicing, and a pitch-class map alone does not specify rhythm, spelling or articulation. These are genuine information distinctions. Learn conventional terms as a language for sharing music rather than replacing the mental landscape. Clap a quarter-note pulse, then put two eighth-note sounds within one beat. Sing or play a phrase with a chosen articulation or dynamic. Tell a partner the conventional chord label and the pulse, then play together. This module introduces translation and communication; full staff literacy and ensemble skill require extended practice.",
+      "demo": "4:1 Mi–Sol–Ti = E–G–B = Em = iii; 4:6 the same triad can be v (natural minor). Conventional chord labels depend on spelling and function; this is a specific example.",
+      "practice": "Hear the Mi triad over Do and La. Tap four quarter-note beats, with two eighth-note sounds in each beat. Notice phrasing and timing independently of pitch. Communicate one chord and a four-beat phrase to another musician using familiar terms. If alone, write the conventional names, then check by playing.",
+      "check": "Explain one relationship using both permanent addresses and conventional terminology, and perform it at a steady pulse.",
+      "answer": "Teacher checks the practical exit task against the competency criteria below. See the original three understanding checks and answer keys in the instructor guide.",
+      "math": "Translation can preserve some information while omitting other fields. A class label does not encode octave; a chord symbol need not encode voicing.",
+      "questions": [
+        {
+          "prompt": "In C alignment, what chord is Mi–Sol–Ti?",
+          "choices": [
+            "C major",
+            "A minor",
+            "E minor"
+          ],
+          "answer": 2,
+          "why": "E–G–B forms E minor."
+        },
+        {
+          "prompt": "A conventional chord symbol alone usually does not specify…",
+          "choices": [
+            "Exact registered voicing",
+            "The chord root",
+            "The general chord quality"
+          ],
+          "answer": 0,
+          "why": "Many voicings realize one chord symbol."
+        },
+        {
+          "prompt": "With Do as home in C alignment, the Mi triad is…",
+          "choices": [
+            "v",
+            "iii",
+            "I"
+          ],
+          "answer": 1,
+          "why": "Mi is the third foreground position from Do; the triad is minor."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Hear the landmarks against home",
+      "minutes": 25,
+      "new": [],
+      "review": [
+        "drone",
+        "earinterval",
+        "landmarks"
+      ],
+      "tool": "104",
+      "script": "Begin with a comfortable reference. Home is a hearing reference, not a new name for all the points. Play Do, then Mi and Sol, and ask the learner to anticipate each sound. Let them use the map initially. Keep the collection unchanged and move home to La. The pitches of the original phrase are unchanged, but their relationship to home changes. Use headphones at comfortable volume; no absolute-pitch ability is expected.",
+      "demo": "At alignment 4, compare Mi at 4 and Sol at 7 against Do at 0 and La at 9. Their mutual distance is +3; ascending distances from La are 7 and 10.",
+      "practice": "Use the landmark and distance stages in the listening studio. Begin with three points, then add others. Sing each answer before checking if comfortable.",
+      "check": "With La home, what is the ascending cyclic distance to Mi? What is the signed movement from Mi to Sol in the same band?",
+      "answer": "7; +3 semitones. Verify both by listening and arithmetic.",
+      "id": "L16"
+    },
+    {
+      "level": 2,
+      "title": "Seven and five listening perspectives",
+      "minutes": 35,
+      "new": [],
+      "review": [
+        "mode7",
+        "mode5",
+        "transposeear",
+        "foreground"
+      ],
+      "tool": "104",
+      "script": "Keep the seven continents named and colored as before. Listen to each home-to-octave pattern, using a drone or reference. Compare the third, seventh and sixth, then other distinguishing intervals; do not reduce all seven perspectives to major and minor. Bring the oceans forward only when practicing their five homes. Contrast holding collection fixed with holding sounding home fixed. The former changes the reference pitch; the latter requires a collection rotation.",
+      "demo": "Dorian and Aeolian differ at the sixth: 9 versus 8 semitones. Phrygian and Aeolian differ at the second: 1 versus 2. Fo pentatonic home has pattern 0,2,4,7,9.",
+      "practice": "Compare all seven and all five patterns, then identify two unfamiliar presentations at a new alignment. Keep separate records for five and seven homes.",
+      "check": "In a fixed collection, does changing home alter the sounding pitch of Mi? How would you keep the home pitch fixed while changing its permanent identity?",
+      "answer": "No. Change alignment by the negative of the change in home coordinate, with register adjusted if necessary.",
+      "id": "L17"
+    },
+    {
+      "level": 2,
+      "title": "Sing, verify and adjust",
+      "minutes": 30,
+      "new": [],
+      "review": [
+        "safe",
+        "echo",
+        "drone",
+        "earinterval",
+        "register"
+      ],
+      "tool": "105",
+      "script": "The voice gives direct experience of the geography. First imagine a landmark, then hear it, then sing a comfortable sustained sound. Use the local pitch feedback as a guide, not as a judgment of singing ability. Distinguish a wrong landmark, the correct landmark in a different octave, and fine deviation. In the voice studio reference playback ends before pitch detection resumes; this is not simultaneous drone tracking. Stop whenever singing is uncomfortable.",
+      "demo": "In collection 4 and band 0, Mi at 4 corresponds to E4. E3 has the same permanent identity and is 1200 cents below the target. A pitch 20 cents flat in the target octave is a different kind of error.",
+      "practice": "Try target matching and recall for Do, Mi and Sol at comfortable register. Without a mic, use a teacher or instrument reference and note the feedback as self-assessed.",
+      "check": "If the target is Mi at 4 and the detected coordinate is −8, what is preserved and what changes?",
+      "answer": "Mi is preserved; the sounding register is one octave lower. A teacher checks three comfortable attempts, not vocal timbre.",
+      "id": "L18"
+    },
+    {
+      "level": 3,
+      "title": "Keyboard projection and registered movement",
+      "minutes": 25,
+      "new": [],
+      "review": [
+        "keyboard",
+        "registerdial",
+        "perform"
+      ],
+      "tool": "106",
+      "script": "The keyboard is a projection of the map, not the origin of the map. Choose a collection and band before locating the corresponding physical keys. A physical key can acquire a different relative identity after realignment, but the relative landscape itself does not change. Begin with a slow pulse and a short phrase, then use alternate octaves. The virtual keyboard works without hardware.",
+      "demo": "At collection 4, band 0, Do–Mi–Sol gives MIDI 60,64,67. At collection 6 it gives 62,66,69. The signed distances remain +4 and +3.",
+      "practice": "Play the three-note phrase at both alignments and then one octave lower. Check the registered coordinates, not only pitch classes.",
+      "check": "At collection 6, band 0, what MIDI notes realize [0,4,7]?",
+      "answer": "62,66,69. Demonstrate both alignments without relabeling Do, Mi or Sol.",
+      "id": "L19"
+    },
+    {
+      "level": 3,
+      "title": "Bass-first guitar geography",
+      "minutes": 30,
+      "new": [],
+      "review": [
+        "guitar",
+        "grid",
+        "technique"
+      ],
+      "tool": "106",
+      "script": "Use the bass-first string orientation B1, B2, B3, Tenor, Alto, Soprano. A fret step adds one semitone; most adjacent open strings differ by five, but the Tenor-to-Alto gap is four. Show why the instrument is a physical projection with a tuning discontinuity, rather than the source of the universal map. There may be several possible fret positions for the same registered pitch. Do not infer the string from MIDI alone.",
+      "demo": "Standard open-string MIDI notes are 40,45,50,55,59,64. MIDI 64 is Soprano open, Alto fret 5, Tenor fret 9 and B3 fret 14, among other positions.",
+      "practice": "Locate two realizations of the same note, then play a short phrase using either string path. Use a comfortable fingering and stop if strained.",
+      "check": "Which adjacent standard guitar strings differ by four semitones, and where is MIDI 64 on Alto?",
+      "answer": "Tenor to Alto; fret 5. Teacher checks actual pitches rather than a prescribed fingering.",
+      "id": "L20"
+    },
+    {
+      "level": 3,
+      "title": "Play a phrase and a simultaneous configuration",
+      "minutes": 30,
+      "new": [],
+      "review": [
+        "perform",
+        "beatgroups",
+        "triads"
+      ],
+      "tool": "106",
+      "script": "Practice a short rhythm before adding pitches. A phrase is sequential; a chord is simultaneous. Use the same landmarks for both. On a MIDI keyboard observe note-on and note-off and pedal-held sounds. Exact registered matches and pitch-class matches answer different questions. The studio does not grade rhythm or fingering, so have the learner tap or count a pulse independently.",
+      "demo": "Play [0,4,7,4] one per beat, then [0,4,7] simultaneously. Next play [4,7,12] and observe that membership remains Do, Mi, Sol while the bass changes.",
+      "practice": "Use virtual or physical MIDI keyboard for a phrase and chord; repeat once at a different alignment. A guitarist may use manual teacher feedback.",
+      "check": "What differs between the phrase and chord? Is [4,7,12] an exact registered match for [0,4,7]?",
+      "answer": "Sequence versus simultaneity; no, although pitch-class membership matches.",
+      "id": "L21"
+    },
+    {
+      "level": 4,
+      "title": "Registered journeys and silence",
+      "minutes": 25,
+      "new": [],
+      "review": [
+        "melody",
+        "register",
+        "direction"
+      ],
+      "tool": "107",
+      "script": "Lay out pitch as a registered line and elapsed beats as a separate time axis. A rest has duration and no pitch; do not treat silence as coordinate zero. A sequence of named landmarks can describe different registered journeys. Calculate distance between successive sounding events even across a rest, but do not claim that the voice sounded during the rest.",
+      "demo": "Compare [0,4,7,4,0] and [0,4,−5,4,0]. Both have net displacement 0; travel is 14 and 26. Insert a one-beat rest between Mi and Sol.",
+      "practice": "Build both paths, choose unequal durations, insert a rest and save a comparison in the melody studio.",
+      "check": "For [0,4,−5,4,0], what are the range, net displacement and total travel?",
+      "answer": "9, 0, 26 semitones respectively.",
+      "id": "L22"
+    },
+    {
+      "level": 4,
+      "title": "Transform a motif without rebuilding it",
+      "minutes": 30,
+      "new": [],
+      "review": [
+        "motif",
+        "melodytranspose",
+        "frames"
+      ],
+      "tool": "107",
+      "script": "Start with a motif that the learner can already sing. Change one dimension at a time. A relative chromatic shift moves the notes inside the map; collection rotation changes their absolute realization. Reflection around a registered pivot reverses signed intervals. Retrograde reverses the ordered events, including duration and rests. Musical effect matters in addition to the mathematical rule.",
+      "demo": "Reflect [0,4,7] about 4 to get [8,4,1]; reflect again to restore. Rotate from 4 to 6 without changing [0,4,7]. Double durations to change rhythm only.",
+      "practice": "Create a motif and three contrasting versions. Sing or play each. Identify the operation and preserve the original.",
+      "check": "What is the reflection of [2,5,7] around 5? Which operation preserves all relative identities while changing sounding key?",
+      "answer": "[8,5,3]; collection rotation.",
+      "id": "L23"
+    },
+    {
+      "level": 4,
+      "title": "Neighbors, contour and expressive timing",
+      "minutes": 30,
+      "new": [],
+      "review": [
+        "chromatic",
+        "phrasing",
+        "rhythmread"
+      ],
+      "tool": "107",
+      "script": "An ocean landmark is a permanent location, not a mistake. Explore a chromatic neighbor and return, then compare a passing note connecting two destinations. Keep the seven foreground identities available while dimming the five oceans; reveal the ocean names when needed. Distinguish duration, articulation and loudness. A numerical path can specify pitch and duration without fully encoding expressive performance.",
+      "demo": "Compare Mi–Fa–Mi (4,5,4) with Mi–Ri–Mi (4,3,4). Play Mi–Fa–Fo–Sol (4,5,6,7) with varied durations and a final rest.",
+      "practice": "Create two versions of a four-beat phrase with the same destination and contrasting articulation. Capture monophonic MIDI if available; reject overlapping capture and use manual entry otherwise.",
+      "check": "Which permanent point is at 6? Does changing only duration change contour?",
+      "answer": "Fo; no. Teacher listens to both phrasing variants without assigning artistic quality from the path length.",
+      "id": "L24"
+    },
+    {
+      "level": 5,
+      "title": "Generative extensions and alterations",
+      "minutes": 35,
+      "new": [
+        "extensions"
+      ],
+      "review": [
+        "chordquality",
+        "chromatic",
+        "triads",
+        "root"
+      ],
+      "tool": "108",
+      "script": "A chord root is a local construction reference, not the modal home and not necessarily the bass. The original v0.34 grammar uses the permanent root letter and a count of regular two-continent jumps. A bare letter defaults to two jumps; x3 is four initial voices. Separate deletion, octave replacement and explicit duplication. The bounded grammar does not encode arbitrary ocean roots or all chromatic edits; preserve its token as provenance and use the registered editor for these changes.",
+      "demo": "Parse x3 = [7,11,14,17], x3-4 = [7,11,17], x32^1 = [7,23,14,17], x3+2^1 = [7,11,14,17,23]. The modifier 2 measures directed continental distance, not semitones.",
+      "practice": "Generate seventh and extended stacks on three permanent roots. Compare a deletion, replacement and duplication. Manually alter one pitch chromatically and retain the original token.",
+      "check": "What is the difference between x32^1 and x3+2^1? Does x3 mean three notes?",
+      "answer": "Replacement versus an additional octave occurrence; no, three jumps produce four initial occurrences.",
+      "id": "L25"
+    },
+    {
+      "level": 5,
+      "title": "Registered voicing and inversions",
+      "minutes": 30,
+      "new": [
+        "voicing"
+      ],
+      "review": [
+        "chordquality",
+        "register",
+        "root"
+      ],
+      "tool": "108",
+      "script": "Membership tells us which permanent identities are present; a registered voicing also preserves octave and repeated occurrences. Inversion changes the lowest sounding component without requiring a new permanent name for the root. Do not infer root uniquely from a captured pitch set. A declared root is part of authored harmonic information. Listen to the bass and each upper voice separately.",
+      "demo": "Do triad [0,4,7], first inversion [4,7,12], second inversion [7,12,16]. Compare [0,4,7,12], which doubles Do without adding a new pitch class.",
+      "practice": "Generate i, edit its voicing into two inversions and a doubling. Capture a chord from MIDI if available and explicitly declare its root.",
+      "check": "Compare [4,7,12] with [0,4,7]. Which identities and root are preserved? Which landmark is lowest?",
+      "answer": "Do, Mi, Sol and declared Do root persist; Mi is lowest in the first list.",
+      "id": "L26"
+    },
+    {
+      "level": 5,
+      "title": "Voice leading and harmonic progressions",
+      "minutes": 35,
+      "new": [
+        "voicelead"
+      ],
+      "review": [
+        "voicing",
+        "melody",
+        "progressions"
+      ],
+      "tool": "108",
+      "script": "Compare corresponding registered voice occurrences from one chord to the next. The sum of absolute displacements is one explicit objective, not an artistic verdict. For equal-sized lists under that objective, sorted pairing minimizes movement if voice assignment is free; authored identities may require other pairings. A minimum-motion voicing can violate desired bass, range, texture or style constraints. Hear both alternatives.",
+      "demo": "From [0,4,7] to [5,9,12], paired movement is 15. From [0,4,7] to [0,5,9] it is 3. Both destinations are Fa harmony.",
+      "practice": "Build i–y–x–i; compare root-position and nearby voicings. Keep the original progression and write one musical reason for choosing each.",
+      "check": "What is the total movement from [0,4,7] to [0,5,9]? Does this prove the latter is more beautiful?",
+      "answer": "3 semitones; no. Assess calculations and audible choices separately.",
+      "id": "L27"
+    },
+    {
+      "level": 6,
+      "title": "Recall without changing the map",
+      "minutes": 25,
+      "new": [],
+      "review": [
+        "landmarks",
+        "grid",
+        "step"
+      ],
+      "tool": "111",
+      "script": "Knowing the landscape is different from reading it. Begin at full map, then symbols, selected landmarks and hidden map. The permanent identities remain unchanged. Distinguish a successful assisted attempt from a hidden-map attempt; consulting the map is productive practice, not failure. Multiple-choice questions still supply cues. Do not treat accuracy on them as proof of free recall.",
+      "demo": "From Mi at 4, move right 1 and down 1: 4+1+5=10, Li. Solve with the map and again with it hidden using a different starting point.",
+      "practice": "Complete five spatial and five distance items at a suitable assistance level. Reduce assistance when ready; record the level actually used.",
+      "check": "From Sol at 7, move left 2 and up 1. What permanent point results?",
+      "answer": "0, Do. Check map-hidden and map-assisted scores separately.",
+      "id": "L28"
+    },
+    {
+      "level": 6,
+      "title": "Spaced review and delayed retrieval",
+      "minutes": 20,
+      "new": [],
+      "review": [
+        "mode7",
+        "mode5",
+        "earinterval"
+      ],
+      "tool": "111",
+      "script": "Review relationships that are unfamiliar rather than repeating every scale indiscriminately. The trainer uses explicit 1, 3, 7, 14 and 30 day review intervals after correct responses; incorrect responses reset the streak and schedule ten-minute review. These are provisional teaching defaults. A response after 24 hours can be labeled delayed, but intervening practice is unknown. Avoid interpreting a single score as mastery.",
+      "demo": "Choose two weak relationships, practice today and record a planned return tomorrow. Compare actual elapsed time with scheduled review, keeping the assistance level constant.",
+      "practice": "Save local practice records and revisit due items on later days. Include a short independent singing or playing task on paper; those scores are not automatically merged.",
+      "check": "Why must a map-assisted result not be treated as independent map-hidden retention?",
+      "answer": "The available cues differ; the assisted answer cannot establish unaided retrieval. Record both separately.",
+      "id": "L29"
+    },
+    {
+      "level": 6,
+      "title": "Cross-task fluency with one session",
+      "minutes": 30,
+      "new": [],
+      "review": [
+        "melody",
+        "earinterval",
+        "perform",
+        "chordquality"
+      ],
+      "tool": "110",
+      "script": "Build one phrase in the mansion and move between rooms without rebuilding it. Listen, sing held notes, play the registered sequence, analyze distance and construct supporting harmony. Preserve context and distinguish a genuine musical change from repeated setup. Shared-session recall is a software property; it does not prove human transfer. Do not count a guided paired answer as independent assessment.",
+      "demo": "Use 4:6 and [9,12,16,19,21], all one beat. Total travel and net displacement are both 12. Listen in one room, then check pitches in Voice and MIDI.",
+      "practice": "Export the session and restore it later. Ask the learner to navigate a new example without seeing the previous solution.",
+      "check": "What survives room changes? What is not assessed by the Voice room?",
+      "answer": "Shared context and registered material survive; voice rhythm and silence are not graded. Use the actual room features and a separate rhythm check.",
+      "id": "L30"
+    },
+    {
+      "level": 7,
+      "title": "Constrained journeys to a destination",
+      "minutes": 30,
+      "new": [],
+      "review": [
+        "improvise",
+        "motif",
+        "melody",
+        "drone"
+      ],
+      "tool": "107",
+      "script": "Improvisation begins with a familiar home and an intentional destination. Choose a small subset of permanent landmarks and a comfortable pulse. The current note, destination, chord root and home can all differ. Ask for several journeys rather than memorizing a prescribed lick. Leave space and listen before moving. The existing melody studio can compare written paths; spontaneous performance is a teacher-guided activity.",
+      "demo": "Mi to La: [4,9], [4,5,7,9], [4,7,11,9]. All end at 9; the third travels 9 semitones rather than 5.",
+      "practice": "Over a remembered or teacher-provided home reference, improvise three short endings at La. Use no more than five sounding notes per phrase.",
+      "check": "Give two distinct paths from 4 to 9 with the same destination but different total travel.",
+      "answer": "Many answers; for example [4,9] travels 5 and [4,7,11,9] travels 9. Check endpoints and intentional phrasing.",
+      "id": "L31"
+    },
+    {
+      "level": 7,
+      "title": "Rhythmic motifs and call-and-response",
+      "minutes": 30,
+      "new": [],
+      "review": [
+        "improvise",
+        "motif",
+        "phrasing",
+        "beatgroups"
+      ],
+      "tool": "107",
+      "script": "Use a short call as shared material. First preserve its pitch path while changing the rhythm; then preserve its rhythm while changing the path. Add silence so a phrase can breathe. The goal is to recognize and transform a musical idea, not to fill every beat. Model a call and response by singing or playing with a teacher, and use the melody studio to inspect the authored results.",
+      "demo": "Call [0,4,7] with durations [1,1,2]. Response [7,4,0] with [1,1,2]. A rhythm variant [0.5,0.5,3] lasts the same four beats.",
+      "practice": "Create four call-and-response pairs. Include at least one rest and one octave displacement. Perform them with a steady pulse.",
+      "check": "Give a different three-duration pattern totaling four beats. Does preserving durations require preserving pitch?",
+      "answer": "For example 2,1,1; no. Teacher checks pulse and recognizable contrast.",
+      "id": "L32"
+    },
+    {
+      "level": 7,
+      "title": "Target changing harmony without changing home",
+      "minutes": 35,
+      "new": [],
+      "review": [
+        "improvise",
+        "progressions",
+        "triads",
+        "mode7",
+        "mode5"
+      ],
+      "tool": "108",
+      "script": "Keep one collection and home while the accompaniment changes. Each chord highlights a configuration of the same geography. Choose a destination that belongs to the next chord, then find a route toward it. Passing and neighbor tones can be used deliberately. A chord member is not automatically the most musical choice; listen to placement and expression. Use a teacher, recorded backing of your own, or alternating studio playback; continuous interactive backing is not yet implemented.",
+      "demo": "At 4:6 use a–y–i–x. Target Mi, La, Sol and Ti respectively; all retain their permanent identities. Try approaching Ti from Do.",
+      "practice": "Improvise over the four chord sequence with a partner or recorded accompaniment. Repeat in a new alignment while preserving the relative motif.",
+      "check": "Which target belongs to x harmony: Ti or Fa? Does the home have to become Sol when x sounds?",
+      "answer": "Ti (x triad is Sol–Ti–Re); no. Evaluate whether the target is reached at the intended time.",
+      "id": "L33"
+    },
+    {
+      "level": 8,
+      "title": "Texture and independent voices",
+      "minutes": 35,
+      "new": [
+        "texture"
+      ],
+      "review": [
+        "voicelead",
+        "phrasing",
+        "melody"
+      ],
+      "tool": "108",
+      "script": "Two voices can move independently while sharing the same map and time. Label the voices by their role or occurrence rather than inferring identity from pitch height alone. A static chord snapshot is not a full polyphonic score. Show contrary, similar and oblique motion. Use separate written event lines or the existing notation workbench when suitable; the monophonic melody capture does not represent overlapping voices.",
+      "demo": "Voice A: [0,2,4]; Voice B: [7,7,5]. First transition is oblique; second is contrary. Their simultaneous spacings are 7,5,1 semitones.",
+      "practice": "Write two three-event lines, sing or play them separately and together with a partner. Mark voice identities, onset and duration in a table.",
+      "check": "If one voice rises while the other stays still, what motion is this? What additional data are needed beyond a chord set?",
+      "answer": "Oblique motion; voice assignments and timing (including durations).",
+      "id": "L34"
+    },
+    {
+      "level": 8,
+      "title": "Collection change versus modal reinterpretation",
+      "minutes": 35,
+      "new": [
+        "modulate"
+      ],
+      "review": [
+        "progressions",
+        "melodytranspose",
+        "registerdial"
+      ],
+      "tool": "110",
+      "script": "A change of home inside one collection and a change of collection alignment are independent operations. To keep absolute pitches while changing alignment, adjust relative coordinates by the opposite amount; to transpose, keep the relative coordinates unchanged. A musical modulation requires perceptual and harmonic context, not merely a changed dropdown. Write successive context records and distinguish declared context from inferred tonal hearing. The integrated session has a single active context; timed modulation is a manual exercise here.",
+      "demo": "At a=0, [0,4,7] sounds MIDI 60,64,67. Reframe to a=2 with [−2,2,5] to preserve those pitches. Keep [0,4,7] instead to transpose by +2.",
+      "practice": "Create two short sections, one changing home only and one changing alignment. Save separate sessions; compare a common sounding pivot and explain the intended hearing.",
+      "check": "If alignment rises two semitones, how must p change to keep the same sounding pitch?",
+      "answer": "Subtract two from p with band fixed. Teacher distinguishes arithmetic reframe from evidence of tonal modulation.",
+      "id": "L35"
+    },
+    {
+      "level": 8,
+      "title": "Compose and arrange a short piece",
+      "minutes": 45,
+      "new": [
+        "compose"
+      ],
+      "review": [
+        "motif",
+        "progressions",
+        "texture",
+        "modulate"
+      ],
+      "tool": "110",
+      "script": "Compose a small piece by defining context, a motif, phrase timing and supporting harmonic configurations. Develop contrast and return, and choose voicings for an audible reason. Arrangement can change register, texture and instrument while retaining recognizable material. Preserve the authored melody and progression, then make a separate timed voice table to specify their synchronization. The current mansion does not automatically combine them into a multitrack arrangement.",
+      "demo": "Plan an eight-bar form A–A′–B–A using two bars per section. Start with [0,4,7,4], vary its rhythm, contrast with a different home, then return. Write one chord per bar and one bass line.",
+      "practice": "Create and perform or render an original short piece. Export the shared session plus a written arrangement with timed parts and contexts; use the notation editor or external DAW if desired.",
+      "check": "What information must a complete arrangement preserve that a melody and an untimed chord list alone do not?",
+      "answer": "Timing alignment, voice assignments, registered parts, durations, context changes and any specified expression. Teacher reviews the artifact and stated choices.",
+      "id": "L36"
+    },
+    {
+      "level": 9,
+      "title": "Conventional literacy as translation",
+      "minutes": 35,
+      "new": [],
+      "review": [
+        "absolute_names",
+        "staff",
+        "legacyinterval",
+        "roman",
+        "rhythmread"
+      ],
+      "tool": "103",
+      "script": "Learn conventional communication after the stable relationships are understood, while allowing earlier exposure when performance requires it. Show how staff position, clef, key signature and accidentals jointly determine written pitch. Letter steps do not measure uniform semitones. Roman numerals and Nashville numbers are useful relative encodings; they are not permanent point identities. Distinguish spelled pitch from equal-tempered pitch-class equivalence and keep timing and register when translating.",
+      "demo": "In collection 4, La–Do–Mi is A–C–E; with La home it may be labeled i in A minor. With Do home the same harmony may be vi. The permanent construction token remains a.",
+      "practice": "Translate a short phrase to staff or MIDI using the existing notation workbench and check the round trip. Manually retain spelling and context where the translator lacks support.",
+      "check": "Why can a and conventional Roman i or vi describe the same notes without being interchangeable names?",
+      "answer": "a identifies the permanent La construction; i/vi depend on tonic-relative function. Verify exact pitch and rhythm separately.",
+      "id": "L37"
+    },
+    {
+      "level": 9,
+      "title": "Independent analysis across changing contexts",
+      "minutes": 40,
+      "new": [
+        "analysis"
+      ],
+      "review": [
+        "modulate",
+        "staff",
+        "voicelead"
+      ],
+      "tool": "110",
+      "script": "Analyze an unfamiliar short score or self-authored example. Separate observations from interpretive hypotheses. Record exact pitch and time, propose a collection and home, note out-of-foreground pitches, and give evidence for a context change. A pitch inventory alone cannot prove perceived tonic. Identify motifs, chord membership, declared roots when available, voicings and voice movement. Compare alternative interpretations and translate the conclusion for a conventional musician.",
+      "demo": "In a C-collection phrase [9,12,16,19,21], repeated arrival at La suggests a possible La center, but does not establish it by itself. Add the accompanying chords and cadence evidence before choosing a label.",
+      "practice": "Analyze eight to sixteen bars of an unfamiliar teacher-provided or original piece. Record uncertainty and check at least two registered calculations.",
+      "check": "Is membership in the C collection sufficient to distinguish Ionian from Aeolian? Name two useful additional observations.",
+      "answer": "No; examples include cadences, sustained bass, repeated melodic arrivals and harmony. Assess explicit evidence, not agreement with one interpretation.",
+      "id": "L38"
+    },
+    {
+      "level": 9,
+      "title": "Capstone: perform, explain and teach",
+      "minutes": 45,
+      "new": [],
+      "review": [
+        "ensemble",
+        "analysis",
+        "compose",
+        "transfer"
+      ],
+      "tool": "109",
+      "script": "Bring the entire journey together. The learner chooses a short original piece, explains its permanent landscape and performs or demonstrates it. Invite a partner to use conventional terminology and bridge between both languages. Then teach one mathematical principle using the piece and solve a new nonmusical example. The assessment records practical, auditory, conceptual and communication abilities separately. It is not a validated certification of advanced musicianship.",
+      "demo": "Use the piece to show a signed pitch move, a rhythmic transformation and one voice-leading decision. Compare a conventional description and the coordinate description without deleting register or duration.",
+      "practice": "Present a brief performance, a written analysis, an exported musical session and a five-minute interdisciplinary explanation. Obtain feedback and identify one practice goal.",
+      "check": "If a traveler moves +7 then −5 units, give distance and displacement, then demonstrate an equivalent musical path.",
+      "answer": "Distance 12 and displacement +2. Teacher uses the rubric and accepts alternative creative realizations.",
+      "id": "L39"
+    }
+  ]
+}

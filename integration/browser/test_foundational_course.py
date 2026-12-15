@@ -24,3 +24,16 @@ class FoundationalCourseBrowser(unittest.TestCase):
    for w in (390,1280):
     p.set_viewport_size({'width':w,'height':900});self.assertLessEqual(p.evaluate('document.documentElement.scrollWidth'),w)
    self.assertEqual(errors,[]);b.close()
+ def test_direct_module_route(self):
+  with sync_playwright() as pw:
+   b=pw.chromium.launch(headless=True,executable_path=os.environ.get('MC_CHROMIUM_EXECUTABLE') or None,args=['--no-sandbox']);p=b.new_page()
+   for query,expected in [('?module=m11',10),('?module=invalid',0)]:
+    if os.environ.get('MC_SITE_FIXTURE_MODE')=='1':
+     h=(ROOT/'index.html').read_text();scripts=[]
+     h=re.sub(r'<link rel="stylesheet" href="([^"]+)">',lambda m:'<style>'+(ROOT/m.group(1)).read_text()+'</style>',h)
+     def script(m):
+      source=(ROOT/m.group(1)).read_text();scripts.append(source.replace('new URLSearchParams(location.search)',f'new URLSearchParams({json.dumps(query)})'));return ''
+     h=re.sub(r'<script defer src="([^"]+)"></script>',script,h);p.set_content(h.replace('</body>',''.join('<script>'+s+'</script>' for s in scripts)+'</body>'))
+    else:p.goto(BASE+'/research/v103/'+query)
+    self.assertEqual(p.locator('#lesson-title').inner_text(),D['modules'][expected]['title'])
+   b.close()
