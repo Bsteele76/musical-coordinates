@@ -1,0 +1,2 @@
+# Install v0.96
+Extract the update into the root of the verified v0.95 repository. Merge directories and replace matching files. No deletions are intended. Existing v0.95 workspace HTML/CSS/controller receive targeted changes; its mathematical core and earlier standalone tools remain unchanged. Commit: `Add v0.96 educational architecture audit and guided journey`. Push main, check Lean/Python, browser integration and Pages deployment. Open `research/v095/#journey` and `research/v096/`. No human testing or independent review has occurred.

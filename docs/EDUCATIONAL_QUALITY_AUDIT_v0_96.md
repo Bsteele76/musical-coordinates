@@ -1,0 +1,23 @@
+# v0.96 — Architecture and educational quality audit
+
+Baseline: v0.95 cfabf1e, author-provided screenshot, reconstructed from the supplied archive and update ZIPs. The remote repository could not be fetched in this environment. No new Lean declarations; no empirical claims. The nine-area audit is at `research/v096/index.html`, with independent-review instructions and blank worksheet at `research/v096/review.html`.
+
+## Scope and findings
+
+1. **Identity:** `curriculum-core.js`, `lab-core.js` and `translation_reader.js` agree on all 12 names and seven foreground offsets. Legacy translator represents oceans with fractional point labels; workspace uses names and chromatic coordinates instead. The planet and bridge palettes differ, and recent educational tools mostly use two foreground/background colors. Adopt the planet's exact palette for a persistent stripe in the workspace (not a background replacement) and the notation editor's symbol codes for the legend. The five oceans share a color; each has a distinct name and symbol. Symbols are not a complete geometric shape standard. No global palette migration is attempted.
+2. **Frames:** test all 144 alignment/class pairs against the independent legacy translator. The collection selector includes absolute anchor names, even with the overlay hidden; some exercises require absolute pitch. Relative computations do not require alignment conversion. The overlay itself does not change stored data.
+3. **Dials:** existing workspace model's alignment, home and band remain independent; registration is `p + 12*b` and absolute MIDI is `60+a+p+12*b`. Other tools may use different reference octaves or continuous rotations; do not silently equate their band values.
+4. **Geography:** add an optional guided journey inside the existing workspace. Six entry lessons cover 1; 2–4; 5–6; 7–8; 9–11; 12. Selecting a stage previews directions, applying changes only lesson, rows and tab. It does not reset the viewport origin. If the example is not visible, pan or center explicitly. Intermediate lessons are still selected manually. Worked examples often use collection 4; the learner may choose that explicitly.
+5. **Overlap:** stage application preserves selected pitch, chord root, phrase, context, quiz key and all other state. Self-checks use a local Set, not persistence or research data. The UI retains question response and feedback across activity/lesson changes when question settings are unchanged.
+6. **Auditory/physical:** instrument selection retains exact registered pitch; guitar has duplicate positions. Fix focus restoration to use the exact string/fret ID instead of the first matching MIDI value. Sound range guards and silent practice retained; no audio audibility measurement or performance assessment.
+7. **Access:** preserve text labels, visible focus, keyboard inputs, optional sound, scrolling map and instrumental projection; make the stage controls easy to find; after quiz submission focus the next-question button. Mobile viewport check is not WCAG conformance. Human assistive technology testing and novice observation remain needed.
+8. **Compatibility:** legacy translation check concerns pitch-class mapping, not notation spelling, rhythms, chord voicing or all existing tools. Integrated conventional path retained; not all four research arms have matched reviewed instructional materials.
+9. **Cross-subject:** stage directions include map, signed line, grid, frame, navigation and language examples. No transfer claim.
+
+## Review and release gates
+
+Review worksheet: 12 criteria, ratings 0 blocking / 1 revise / 2 acceptable / N/A not reviewed. Require evidence and dispositions, not an average rating. No independent reviewers or participants have been enrolled. Pilot authorization, ethics determination, matched teaching materials, consent and data handling remain pending. Existing standalone apps and assessment remain separate and do not share workspace state. No refresh persistence. The scope is recent educational contracts and selected legacy identity references, not all historical features or accessibility standards.
+
+## Reproduce
+
+`node --test integration/model/educational-audit.test.js` checks the shared names, 144 mappings, 241 registered identity cases, planet and editor source values, 2,520 guided stage/context pairs, and six stage definitions. Browser integration checks optional journey and retained quiz state, exact guitar-position focus, stable identity stripe, and viewport width. Use the existing CI workflow for HTTP-hosted tests; local fixture mode is supported. Existing publication fingerprint checks are unchanged.

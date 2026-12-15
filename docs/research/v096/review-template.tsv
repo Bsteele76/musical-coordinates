@@ -1,0 +1,13 @@
+criterion_id	criterion	rating_0_1_2_or_NA	expected	observed	reproduction_steps	suggested_revision	disposition
+R01	Identity and measurement						
+R02	Reference frames						
+R03	Registration and direction						
+R04	Navigation and overlap						
+R05	Auditory and physical mapping						
+R06	Beginner prerequisites						
+R07	Accessibility and usability						
+R08	Comparison fairness						
+R09	Historical compatibility						
+R10	Interdisciplinary accuracy						
+R11	Evidence claims						
+R12	Assessment separation						

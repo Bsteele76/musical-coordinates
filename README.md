@@ -1,5 +1,11 @@
 # Musical Coordinates
 
+<!-- MC-RESEARCH-V096-START -->
+## Architecture and educational quality audit — v0.96
+
+**[Guided beginner journey](https://bsteele76.github.io/musical-coordinates/research/v095/#journey)** · [Quality audit](https://bsteele76.github.io/musical-coordinates/research/v096/) · [Independent review packet](https://bsteele76.github.io/musical-coordinates/research/v096/review.html) · [Specification](docs/EDUCATIONAL_QUALITY_AUDIT_v0_96.md). Optional six-stage journey, permanent identity cues and focus fixes. Bounded internal audit; independent review and human outcomes pending.
+<!-- MC-RESEARCH-V096-END -->
+
 <!-- MC-RESEARCH-V095-START -->
 ## Unified educational workspace — v0.95
 
